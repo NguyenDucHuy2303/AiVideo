@@ -35,14 +35,14 @@ test("a Page gets one Reel at a time: late ones wait GAP after the last", () => 
   assert.deepEqual(lastReels([byHand], lines), {});
 });
 
-test("a Reel waits for its YouTube link, and for that video to be out", () => {
-  assert.equal(dueReel(job({ published: {} }), files, S, lines, NOW), undefined); // (no link pasted)
+test("a Reel goes without a YouTube link, but waits for a linked video to be out", () => {
+  assert.ok(dueReel(job({ published: {} }), files, S, lines, NOW)); // (no link pasted: goes anyway, 9/12/2026)
   assert.equal(dueReel(job({ published: { long: { ...film, publishAt: "2026-11-16T12:30:00Z" } } }), files, S, lines, NOW), undefined); // (film scheduled later)
   assert.ok(dueReel(job(), files, S, lines, NOW));
   // A "Did you know?" Short: its own link.
   const fact = (o: Partial<Job>) => job({ kind: "fact-vi", shorts: undefined, published: {}, exported: { shorts: [ex("2026-11-16T09:00:00Z")] }, ...o });
   const ffiles = ["video.mp4"];
-  assert.equal(dueReel(fact({}), ffiles, S, lines, NOW), undefined);
+  assert.ok(dueReel(fact({}), ffiles, S, lines, NOW));
   assert.ok(dueReel(fact({ published: { shorts: [{ ...film, url: "https://youtube.com/shorts/s", publishAt: "2026-11-16T09:00:00Z" }] }, exported: {} }), ffiles, S, lines, NOW));
 });
 
@@ -53,4 +53,12 @@ test("linkOfShort: the film; a fact Short its long version once out by its time,
   assert.deepEqual(linkOfShort(f, 0), { url: mine.url, publishAt: mine.publishAt, own: true });
   assert.equal(linkOfShort(f, 0, { ...film, url: "https://youtu.be/L" })?.url, "https://youtu.be/L");
   assert.equal(linkOfShort(f, 0, { ...film, url: "https://youtu.be/L", publishAt: "2026-11-20T12:00:00Z" })?.url, mine.url);
+});
+
+test("no Reel at night", () => {
+  const at = (h: number) => { const d = new Date(NOW.getTime() + 86400000); // (the next day: the Short is due)
+    d.setHours(h, 30, 0, 0); return d; };
+  assert.equal(dueReel(job(), files, S, lines, at(23)), undefined);
+  assert.equal(dueReel(job(), files, S, lines, at(3)), undefined);
+  assert.ok(dueReel(job(), files, S, lines, at(21)));
 });

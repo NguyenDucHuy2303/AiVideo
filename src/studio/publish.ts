@@ -777,8 +777,7 @@ function autoForm(job: Job, cfg: ChannelCfg, key: string, publishAt?: string, no
   const f = job.facebook?.[key];
   if (f) return [{ label: "Studio đã đăng", value: f.byHand ? `có sẵn trên Trang ${cfg.name} (anh đăng tay trước)` : `Reel lên Trang ${cfg.name} lúc ${when(new Date(f.at))}`, note: f.url }];
   return [
-    { label: "Studio tự đăng", value: publishAt ? `Reel lên Trang ${cfg.name} lúc ${when(new Date(publishAt))}` : `Reel lên Trang ${cfg.name} khi có giờ đăng`, note: noLink ? "khi đã có link YouTube" : "anh không cần làm gì" },
-    ...(noLink ? [{ label: "Chờ link YouTube", value: isFactJob(job) ? "Tải Short này lên YouTube (hẹn giờ cũng được) rồi dán link vào trang duyệt" : "Tải video chính lên YouTube (hẹn giờ cũng được) rồi dán link vào trang duyệt", must: true, note: "bài Facebook luôn có link YouTube: chưa có link thì studio chưa đăng" }] : []),
+    { label: "Studio tự đăng", value: publishAt ? `Reel lên Trang ${cfg.name} lúc ${when(new Date(publishAt))}` : `Reel lên Trang ${cfg.name} khi có giờ đăng`, note: noLink ? "chưa có link YouTube thì đăng không kèm link" : "anh không cần làm gì" },
     ...(job.fbError ? [{ label: "Lần trước lỗi", value: job.fbError, must: true, note: "studio thử lại sau 30 phút" }] : []),
   ];
 }

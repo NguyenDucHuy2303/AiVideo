@@ -85,12 +85,13 @@ export function linkToComment(text: string, lang: string): { caption: string; co
   return { caption: lines.join("\n"), comment: `${comment} 🎬` };
 }
 
-/** Where a post's YouTube link goes until the user pastes it (the studio fills it in then;
- *  Facebook is never posted with it: facebook.ts waits for the link). */
+/** Where a TikTok post's YouTube link goes until the user pastes it (the studio fills it in
+ *  then). A Facebook post has no line at all until there is a link. */
 export const LINK_WAIT = "[link YouTube: studio tự điền khi anh dán link video vào trang duyệt]";
 
 /**
- * The words of one post. Every post carries a YouTube link (the user's rule, 16/11/2026): a
+ * The words of one post. A post carries a YouTube link when there is one (16/11/2026; since
+ * 9/12/2026 Facebook no longer waits for it): a
  * film's Short the whole film's, a "Did you know?" Short its long version's once that is out,
  * else its own on YouTube (`own`; publish.ts linkOfShort). TikTok makes no link in a caption
  * clickable: the link is written out (to copy) and the profile's (bio) named under it.
@@ -101,7 +102,9 @@ export function socialText(platform: Platform, meta: Meta, o: { what: What; kind
   const label = o.own ? (vi ? "Xem trên YouTube" : "Watch on YouTube")
     : `${o.isFact ? (vi ? "Xem giải thích đầy đủ" : "Watch the full explanation") : vi ? "Xem trọn phim" : "Watch the whole video"}${vi ? " trên YouTube" : " on YouTube"}`;
   const bio = vi ? `👉 Link bấm được ở trang cá nhân (bio) của kênh ${o.youtube ?? o.channel}` : `👉 Tap the link in our bio (${o.youtube ?? o.channel})`;
-  const full = o.what !== "short" ? "" : `${label}: ${o.link ?? LINK_WAIT}${platform === "tiktok" ? `\n${bio}` : ""}`;
+  // (Facebook goes out without a link when there is none yet, the user's rule of 9/12/2026:
+  // a Reel no longer waits for YouTube; TikTok, posted by hand, keeps the gap to fill)
+  const full = o.what !== "short" || (platform === "facebook" && !o.link) ? "" : `${label}: ${o.link ?? LINK_WAIT}${platform === "tiktok" ? `\n${bio}` : ""}`;
   const follow = vi ? `Theo dõi ${o.channel} để cùng bé xem video mới mỗi ngày nhé!` : `Follow ${o.channel} for more videos to watch with your kids!`;
   return [title, blurb, parentLine(meta.lang, o.kind, meta.title), full, follow, hashtagsOf(meta.lang, o.kind, platform).join(" ")].filter(Boolean).join("\n\n").slice(0, 2200);
 }

@@ -57,6 +57,9 @@ export function lastReels(jobs: Job[], lines: Line[]): Record<string, number> {
 }
 
 /** The Short of a job due on Facebook now: approved, its time come, not posted, its Page free. */
+/** No Reel at night (22:00–7:00 on this machine's clock): late ones wait for the morning. */
+export const quiet = (now: Date): boolean => now.getHours() >= 22 || now.getHours() < 7;
+
 export function dueReel(job: Job, files: string[], settings: PublishSettings, lines: Line[], now = new Date(), last: Record<string, number> = {}): { what: "short"; index: number; file: string; channel: string } | undefined {
   if (job.status !== "done" || job.publishHold || (job.fbRetryAt && new Date(job.fbRetryAt) > now)) return undefined;
   for (const item of allItems(job, files)) {
@@ -65,10 +68,12 @@ export function dueReel(job: Job, files: string[], settings: PublishSettings, li
     if (!autoFacebook(cfg) || job.social?.[socialKey("facebook", "short", item.index)]) continue;
     const at = (job.published?.shorts?.[item.index!] ?? job.exported?.shorts?.[item.index!])?.publishAt;
     if (!at || new Date(at) > now || (last[channel] && now.getTime() - last[channel]! < GAP_MS)) continue;
-    // Every post carries its YouTube link (the user's rule, 16/11/2026): it waits for the link,
-    // and for that video to be out on YouTube (a link to a scheduled video shows nothing yet).
+    // Since 9/12/2026 (the user's rule) a Reel does not wait for YouTube: no link pasted, it goes
+    // without one. A link pasted for a video still scheduled: it waits for that video to be out
+    // (a link to a scheduled video shows nothing yet).
     const link = linkOfShort(job, item.index!);
-    if (!link || new Date(link.publishAt) > now) continue;
+    if (link && new Date(link.publishAt) > now) continue;
+    if (quiet(now)) continue;
     return { what: "short", index: item.index!, file: item.file, channel };
   }
   return undefined;
@@ -112,7 +117,7 @@ export async function postDue(slug: string, settings: PublishSettings, lines: Li
     const post = (await socialPosts(job, files, settings, lines)).find((p) => p.what === "short" && p.index === due.index);
     const text = post?.text.facebook;
     if (!text) throw new Error("không có lời đăng Facebook");
-    if (text.includes(LINK_WAIT) || !/https:\/\/(youtu\.be|youtube\.com)\//.test(text)) throw new Error("lời đăng Facebook chưa có link YouTube");
+    if (text.includes(LINK_WAIT)) throw new Error("lời đăng Facebook còn chỗ trống chờ link");
     // The link in the Page's first comment when it may comment (fbside.ts writes it), the
     // caption pointing there; else in the caption, as before.
     const split = (await pageScopes(sec!, page.token)).includes(COMMENT_SCOPE) ? linkToComment(text, cfg.lang) : undefined;

@@ -45,8 +45,10 @@ test("a Short's post: its own line first, always a YouTube link (written out on 
   const fb = socialText("facebook", meta(), { ...o, link: "https://youtu.be/abcdefghijk" });
   assert.ok(fb.includes("Xem trọn phim trên YouTube: https://youtu.be/abcdefghijk"));
   assert.ok(!fb.includes("bio"));
-  // No link yet: the place for it, filled in once the user pastes it (Facebook waits for it).
-  assert.ok(socialText("facebook", meta(), o).includes(LINK_WAIT));
+  // No link yet: TikTok keeps the place for it; Facebook goes without the line.
+  assert.ok(!socialText("facebook", meta(), o).includes(LINK_WAIT)); // (Facebook: no line until a link, 9/12/2026)
+  assert.ok(!/YouTube:/.test(socialText("facebook", meta(), o)));
+  assert.ok(socialText("tiktok", meta(), o).includes(LINK_WAIT));
   // A fact Short: its own link until its long version is out; then the explanation.
   const factMeta = meta({ lang: "en", title: "Wombat poop is a cube? #Shorts", description: "Wombats make cube poop." });
   const own = socialText("facebook", factMeta, { what: "short", kind: "fact", channel: "Ask Huy", isFact: true, own: true, link: "https://youtube.com/shorts/abc" });
