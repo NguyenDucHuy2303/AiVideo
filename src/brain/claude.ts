@@ -133,7 +133,11 @@ export async function askClaude(a: Ask): Promise<{ text: string; data?: unknown;
   const cfg = await brainSettings();
   if (cfg.paused) throw new BrainPaused("Claude đang tạm dừng (bạn cần token cho việc khác)");
   const phase = a.phase ?? "write", cap = phase === "produce" ? cfg.perProduceTokens : cfg.perJobTokens;
-  const [job, day] = [await spent({ job: a.job, phase, since: await roundStart(a.job, phase) }), await spent({ today: true })];
+  // Proposing topics ("topics", "topics-qa"…) has no job file and comes back every few days: its
+  // cap is per day (counted since it began, it ran out on 29/11/2026 and no story topic came for
+  // ten days). An era's research, done once, still counts all together.
+  const since = /^topics(-|$)/.test(a.job) ? new Date(new Date().setHours(0, 0, 0, 0)).toISOString() : await roundStart(a.job, phase);
+  const [job, day] = [await spent({ job: a.job, phase, since }), await spent({ today: true })];
   if (job >= cap) throw new BudgetExceeded(`job "${a.job}" has spent ${job} of its ${cap} ${phase} tokens (this round)`);
   if (day >= cfg.perDayTokens) throw new BudgetExceeded(`today's ${day} of ${cfg.perDayTokens} tokens are spent`);
   const bin = await findClaude();
