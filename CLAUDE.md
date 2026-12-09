@@ -28,7 +28,8 @@ Kênh thứ hai **Ask Huy** (tiếng Anh, trẻ 6–12, mỗi video trả lời 
   - Giọng nam yếu hơn: am_michael, bm_lewis.
 - **Mọi video có tiếng Anh** (Ask Huy, bản tiếng Anh của truyện, tập phim) làm giọng qua `src/audio/voicefix.ts` `voicesChecked`.
   - Whisper nghe từng câu, so theo âm (`englishcheck.ts`, `src/tts/ipa.py`).
-  - Từ đang dạy và câu ngắn (từ 4 chữ trở xuống) phải đúng từng âm.
+  - Từ đang dạy và câu ngắn (từ 4 chữ trở xuống) phải đúng từng âm. Câu ngắn được đạt khi cả câu đọc liền ra cùng âm ("Poop dice" nghe ra "Pooped ice", "berry" nghe ra "Barry"; `runTogether`); sai một nguyên âm (bed/bad) vẫn là sai.
+  - Không soát (từ 9/12/2026, người dùng đồng ý): tiếng kêu và từ tượng thanh (`NOISES`, chữ kéo dài "Rrrrr", "Aaaah"), tên riêng và từ bịa không có trong từ điển ("Miso", "Boy-un-see"). Số có dấu phẩy ("5,000") được viết ra chữ trước khi Kokoro đọc (`src/tts/numwords-en.ts`).
   - Sai thì đổi sang giọng tốt kế tiếp, 3 lượt; vẫn sai thì dừng, không render.
 - Từ 17/11/2026 không còn bài Học tiếng Anh kiểu cũ (dạy trên bảng, `formats.ts`); dòng `hoc-tieng-anh` chỉ làm tập phim.
 - Con vật, đồ vật biết nói (tối đa 2 mỗi tập), tự giới thiệu tên tiếng Anh.
@@ -104,6 +105,7 @@ Node ≥ 22.18 chạy TypeScript trực tiếp, không có bước build. Import
 
 - Tiếng Việt: VieNeu-TTS (`vendor/vieneu`), dàn giọng theo nhân vật trong `src/studio/cast.ts`.
 - Tiếng Anh: Kokoro-82M (`vendor/kokoro`, Python 3.12 do uv cài riêng).
+- VieNeu chỉ dùng mô hình đã có trên máy (`HF_HUB_OFFLINE` trong `engines.ts`): bản mới trên HuggingFace ngày 5/12/2026 làm hỏng mọi bài tiếng Việt. Muốn nâng cấp thì cố ý tải về và nghe thử trước.
 
 ## Máy
 

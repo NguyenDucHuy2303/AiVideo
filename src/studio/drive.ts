@@ -31,7 +31,13 @@ const EVERY_MS = 5 * 60_000;
 export const driveState: { ready: boolean; busy?: string; lastPush?: string; lastError?: string; calendarAt?: string } = { ready: false };
 
 const exists = (p: string) => fs.access(p).then(() => true, () => false);
+/** studio/settings.json "drive": {"off": true}: turned off by the user (9/12/2026, rclone's shared
+ * client hit Google's rate limit), nothing is copied until it is turned on again. */
+export async function driveOff(): Promise<boolean> {
+  try { return !!JSON.parse(await fs.readFile(path.join(ROOT, "studio", "settings.json"), "utf8")).drive?.off; } catch { return false; }
+}
 export async function driveReady(): Promise<boolean> {
+  if (await driveOff()) return false;
   if (!(await exists(RCLONE)) || !(await exists(RCLONE_CONF))) return false;
   return /^\[wata\]/m.test(await fs.readFile(RCLONE_CONF, "utf8"));
 }

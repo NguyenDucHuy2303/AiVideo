@@ -1,3 +1,4 @@
+import { cardinal } from "./numwords-en.ts";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { AUDIO_SAMPLE_RATE, FFMPEG, TIMEOUTS } from "../config.ts";
@@ -126,11 +127,13 @@ export interface NarrateContext {
 /** Synthesize one sentence, cached by engine fingerprint + spoken text. Returns path and duration. */
 /**
  * Text as an engine should read it: Vietnamese numbers, ranges and signs written out for the
- * Vietnamese engines; for English (Kokoro reads numbers itself) only the signs it would spell.
+ * Vietnamese engines; for English the signs Kokoro would spell, and amounts with commas in words
+ * (Kokoro read "5,000" so that Whisper heard "5, 0, 0, 0", 9/12/2026). Other numbers it reads
+ * well (years, small numbers), so they stay as written.
  */
 export function speakable(text: string, lang: "vi" | "en"): string {
   if (lang === "vi") return normalizeForSpeech(text);
-  return text.normalize("NFC").replace(/(\d)\s?[-–]\s?(\d)/g, "$1 to $2").replace(/&/g, " and ").replace(/[*_#"“”«»()[\]]/g, " ").replace(/\s+/g, " ").trim();
+  return text.normalize("NFC").replace(/\b\d{1,3}(?:,\d{3})+\b/g, (m) => cardinal(Number(m.replace(/,/g, "")))).replace(/(\d)\s?[-–]\s?(\d)/g, "$1 to $2").replace(/&/g, " and ").replace(/[*_#"“”«»()[\]]/g, " ").replace(/\s+/g, " ").trim();
 }
 
 async function sentenceAudio(spoken: string, ctx: NarrateContext, fingerprint: string): Promise<{ file: string; seconds: number }> {
