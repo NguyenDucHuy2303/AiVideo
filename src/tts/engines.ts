@@ -138,10 +138,14 @@ type Worker = { proc: ChildProcess; queue: ((reply: { ok?: boolean; error?: stri
 const workers = new Map<string, Worker>();
 
 /** A Python worker kept alive for the build (one per engine): JSON lines in, JSON lines out. */
-function pyWorker(name: string, python: string, script: string): Worker {
+function pyWorker(name: string, python: string, script: string, offline = false): Worker {
   const running = workers.get(name);
   if (running && running.proc.exitCode === null) return running;
-  const proc = spawn(python, [script], { stdio: ["pipe", "pipe", "pipe"] });
+  // offline: the model comes from the local Hugging Face cache only. An upstream update (VieNeu on
+  // 5/12/2026) must not replace the tested model mid-production (its new files also broke
+  // onnxruntime's external-data check). To update, run once online on purpose and listen first.
+  // (Kokoro stays online: it fetches each voice the first time it is used.)
+  const proc = spawn(python, [script], { stdio: ["pipe", "pipe", "pipe"], env: offline ? { ...process.env, HF_HUB_OFFLINE: "1" } : process.env });
   const queue: Worker["queue"] = [];
   let buffer = "", stderr = "";
   proc.stdout!.setEncoding("utf8").on("data", (d: string) => {
@@ -187,7 +191,7 @@ export const vieneu: TtsEngine = {
   async synthesize(text, outWav, opts) {
     const raw = `${outWav}.raw.wav`;
     try {
-      await workerRequest(pyWorker("VieNeu", VIENEU_PYTHON, VIENEU_WORKER), "VieNeu", text, opts.voice, raw);
+      await workerRequest(pyWorker("VieNeu", VIENEU_PYTHON, VIENEU_WORKER, true), "VieNeu", text, opts.voice, raw);
       // 48 kHz from the model; speed changes keep the pitch (atempo).
       const af = voiceFilters(opts.speed, opts.pitch);
       await run(FFMPEG, ["-hide_banner", "-nostdin", "-y", "-v", "error", "-i", raw, ...(af.length ? ["-af", af.join(",")] : []), "-ac", "1", outWav], { timeoutMs: TIMEOUT_MS });
