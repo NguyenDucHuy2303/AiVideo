@@ -32,9 +32,10 @@ import path from "node:path";
 import { Readable } from "node:stream";
 import { STUDIO_DIR } from "../brain/claude.ts";
 import { exists } from "../utils/fs.ts";
-import { jobDir, loadJob, saveJob, type Job } from "./jobs.ts";
+import { jobDir, listJobs, loadJob, saveJob, type Job } from "./jobs.ts";
 import { relevantSources, storyCopy } from "./copy.ts";
 import { lineOf, type Line } from "./pick.ts";
+import { jobOccasion } from "./occasions.ts";
 import { PLATFORM_NAME, platformsOf, SETTINGS_VI, shortHooks, socialText, type Platform } from "./social.ts";
 
 export const SECRETS = path.join(STUDIO_DIR, "secrets");
@@ -636,7 +637,7 @@ async function folderOf(job: Job, title: string): Promise<string> {
  * The sheet marks what is already published and fills the film's link into the Shorts once
  * known. Returns the folder (undefined if there was nothing to lay out).
  */
-export async function exportJob(slug: string, jobs: Job[], settings: PublishSettings, lines: Line[], opts: { force?: boolean; now?: Date } = {}): Promise<string | undefined> {
+export async function exportJob(slug: string, jobs: Job[], settings: PublishSettings, lines: Line[], opts: { force?: boolean; now?: Date; fresh?: boolean } = {}): Promise<string | undefined> {
   const job = await loadJob(slug), dir = jobDir(slug);
   const files = await fsp.readdir(dir).catch(() => [] as string[]);
   const items = allItems(job, files).filter((item) => {
@@ -657,7 +658,7 @@ export async function exportJob(slug: string, jobs: Job[], settings: PublishSett
   const sections: string[] = [], exported: NonNullable<Job["exported"]> = {};
   for (const [n, item] of items.entries()) {
     const channel = channelOf(job, item.what, lines), cfg = settings[channel]!, done = publishedOf(job, item);
-    const before = exportedOf(job, item);
+    const before = opts.fresh ? undefined : exportedOf(job, item);
     const at = done ? new Date(done.publishAt) : before ? new Date(before.publishAt)
       : nextSlot(cfg, item.what, takenOn(channel), opts.now, item.what !== "long" && !isFactJob(job) ? filmAt : undefined);
     if (!at) continue;
@@ -685,7 +686,7 @@ export async function exportJob(slug: string, jobs: Job[], settings: PublishSett
     "1. Đăng mục 1 (video chính, không phải Short) trước, đặt lịch đúng giờ ghi bên dưới.",
     "2. Mở trang duyệt của studio, bài này, mục YouTube: dán link mục 1 vào ô \"Đã đăng\" NGAY khi tải lên (hẹn giờ cũng có link).",
     `   Studio tự điền link đó vào mô tả các Short trong tệp này (chỗ ${LINK_HERE}) và vào lời đăng TikTok, Facebook.`,
-    "   Facebook chỉ được studio đăng khi đã có link này: chưa dán link thì bài Facebook phải chờ.",
+    "   Facebook: studio tự đăng đúng giờ, có link thì kèm link (chưa dán link thì đăng không kèm link).",
     "3. Đăng từng Short theo giờ của nó, rồi dán link từng cái vào trang duyệt.",
     "", "",
   ].join("\n");
@@ -695,7 +696,7 @@ export async function exportJob(slug: string, jobs: Job[], settings: PublishSett
   await fsp.writeFile(path.join(folder, "dang-tiktok-facebook.txt"), socialSheet(String(plan.title ?? job.topic).split(" | ")[0]!, posts));
   // A Short of the film before it was made again (cut again from the new one, at night): its old
   // file leaves the folder, its time stays (the new cut takes it, staleExport).
-  for (const [i, x] of (job.exported?.shorts ?? []).entries()) {
+  for (const [i, x] of (opts.fresh ? [] : job.exported?.shorts ?? []).entries()) {
     if (!x || exported.shorts?.[i] || job.published?.shorts?.[i] || items.some((it) => it.what === "short" && it.index === i)) continue;
     (exported.shorts ??= [])[i] = x;
     await fsp.rm(path.join(folder, fileNameOf(job, { what: "short", file: "", index: i })), { force: true });
@@ -704,6 +705,39 @@ export async function exportJob(slug: string, jobs: Job[], settings: PublishSett
   fresh.exported = exported;
   await saveJob(fresh);
   return folder;
+}
+
+/** The videos of a job laid out but not on YouTube yet: their times. */
+const unposted = (job: Job): string[] => [
+  ...(job.exported?.long && !job.published?.long ? [job.exported.long.publishAt] : []),
+  ...(job.exported?.en && !job.published?.en ? [job.exported.en.publishAt] : []),
+  ...(job.exported?.shorts ?? []).flatMap((x, i) => x && !job.published?.shorts?.[i] ? [x.publishAt] : []),
+];
+
+/**
+ * Lay the calendar out again (the user's "Xếp lại lịch", 11/12/2026): every video ready to post
+ * (done, not held) and not on YouTube yet gives up its time, late or not, and takes the next free
+ * times from now, in the order it had (the oldest first; one for an occasion coming up before
+ * all; a Short still after its film). What is on
+ * YouTube keeps its time. Returns how many videos moved.
+ */
+export async function reflow(settings: PublishSettings, lines: Line[], opts: { now?: Date } = {}): Promise<{ jobs: number; videos: number }> {
+  // (a video for an occasion coming up goes first, soonest occasion first: Christmas before Christmas)
+  const now = opts.now ?? new Date();
+  const ready = (await listJobs()).filter((j) => j.status === "done" && !j.publishHold && unposted(j).length)
+    .map((j) => ({ slug: j.slug, first: unposted(j).sort()[0]!, n: unposted(j).length, occ: jobOccasion(j, now)?.date ?? "9999" }))
+    .sort((a, b) => a.occ.localeCompare(b.occ) || a.first.localeCompare(b.first) || a.slug.localeCompare(b.slug));
+  // (all give up their times first, in memory: the order is theirs, not the free times' left
+  // between them; on disk each keeps its old times until its new ones are written, so the
+  // scheduler never sees one without times and lays it out on its own meanwhile)
+  const mine = new Set(ready.map((r) => r.slug));
+  let jobs = (await listJobs()).map((j) => mine.has(j.slug) ? { ...j, exported: {} } : j);
+  for (const r of ready) {
+    await exportJob(r.slug, jobs, settings, lines, { now: opts.now, fresh: true });
+    const fresh = await loadJob(r.slug);
+    jobs = jobs.map((j) => j.slug === r.slug ? fresh : j);
+  }
+  return { jobs: ready.length, videos: ready.reduce((a, r) => a + r.n, 0) };
 }
 
 // ── TikTok and Facebook (posted by hand) ──────────────────────────────────────────────────
@@ -906,7 +940,6 @@ export async function checkOne(slug: string, what: What, index: number | undefin
 
 /** Take a locked channel's unconfirmed auto uploads off their jobs (kept in lockedVideos). */
 async function unpublishLocked(channel: string): Promise<void> {
-  const { listJobs } = await import("./jobs.ts");
   for (const j of await listJobs()) {
     const p = j.published;
     if (!p) continue;

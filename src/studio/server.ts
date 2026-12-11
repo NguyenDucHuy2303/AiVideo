@@ -25,7 +25,7 @@ import { costumeSheet } from "./design.ts";
 import { BRAND_DIR, BRAND_THEMES } from "../animation/brand/brand.ts";
 import { calendar } from "./calendar.ts";
 import { driveReady, driveState, KEEP_DAYS } from "./drive.ts";
-import { authUrl, EXPORT_DIR, exportJob, finishAuth, hasClient, markDownloaded, markPublished, markSocial, postState, publishSettings, savePublishSettings, socialPosts, token, type Mode, type What } from "./publish.ts";
+import { authUrl, EXPORT_DIR, exportJob, reflow, finishAuth, hasClient, markDownloaded, markPublished, markSocial, postState, publishSettings, savePublishSettings, socialPosts, token, type Mode, type What } from "./publish.ts";
 import { allowed, hostAllowed, isLoopback, keyCookie, keyMatches, lanAddress, phoneKey, phoneLink } from "./phone.ts";
 import { CA_NAME, caCert, ensureCerts } from "./tls.ts";
 import { PLATFORMS, type Platform } from "./social.ts";
@@ -235,6 +235,10 @@ async function handle(req: http.IncomingMessage, res: http.ServerResponse): Prom
       return json(res, { hasKey: await hasApiKey(), seasonal: { vi: seasonal("vi"), en: seasonal("en") }, popular: raw?.popular ?? {}, day: raw?.day });
     }
     // The posting calendar (calendar.ts) and Google Drive's state (drive.ts).
+    if (req.method === "POST" && parts[1] === "calendar" && parts[2] === "reflow") {
+      const s = await scheduleSettings();
+      try { return json(res, await reflow(s.publish, s.pick.lines)); } catch (err) { return json(res, { error: (err as Error).message }, 500); }
+    }
     if (req.method === "GET" && parts[1] === "calendar") {
       const days = Math.min(31, Math.max(1, Number(url.searchParams.get("days")) || 7));
       return json(res, { entries: calendar(await listJobs(), await publishSettings(), { days }), drive: { ...driveState, ready: await driveReady() }, keepDays: KEEP_DAYS });
