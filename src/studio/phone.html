@@ -194,8 +194,10 @@ async function drawCalendar() {
   const doneAll = (e) => e.url && Object.values(e.social).every(Boolean);
   const row = (e) => {
     const at = new Date(e.at), todo = [e.url ? "" : "YouTube", ...Object.entries(e.social).filter(([, d]) => !d).map(([p]) => p === "tiktok" ? "TikTok" : "Facebook")].filter(Boolean);
-    return `<div class="job" onclick="open_('${e.slug}')" style="${doneAll(e) ? "opacity:.5" : ""}">
-      <b>${at.toTimeString().slice(0, 5)} · ${esc(e.label)}</b><small style="display:block">${esc(e.channelName)} · ${esc(e.folder)}</small>
+    // (green: on YouTube; amber: not yet; red: late, as on the studio page, 11/12/2026)
+    const [bg, edge, pill] = e.url ? ["#e9f7ec", "#2e8b57", "✔ Đã lên YouTube"] : e.late ? ["#fdecea", "#b3261e", "✘ Chưa đăng YouTube (quá giờ)"] : ["#fff8e6", "#e0a84a", "○ Chưa đăng YouTube"];
+    return `<div class="job" onclick="open_('${e.slug}')" style="background:${bg};border-left:6px solid ${edge};${doneAll(e) ? "opacity:.6" : ""}">
+      <b>${at.toTimeString().slice(0, 5)}${at.toDateString() !== today ? ` <small>${day(at)}</small>` : ""} · ${esc(e.label)}</b> <span style="display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:700;background:${edge};color:#fff">${pill}</span><small style="display:block">${esc(e.channelName)} · ${esc(e.folder)}</small>
       <small style="display:block">${todo.length ? `${e.late ? "⚠ quá giờ · " : ""}còn: ${todo.join(", ")}` : "✔ đã đăng hết"}</small></div>`;
   };
   const late = c.entries.filter((e) => e.late), rest = c.entries.filter((e) => !e.late);

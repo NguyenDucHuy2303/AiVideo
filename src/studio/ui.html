@@ -92,6 +92,18 @@
   .fact small { display: block; color: var(--muted); font-size: 12px; }
   .pgrid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 18px; align-items: start; }
   @media (max-width: 1250px) { .pgrid { grid-template-columns: 1fr; } }
+  /* Lịch đăng: green = on YouTube, amber = not yet, red = late; links keep their colour once visited. */
+  table.cal { border-collapse: separate; border-spacing: 0 4px; }
+  table.cal tr td:first-child { border-left: 5px solid transparent; padding-left: 8px; }
+  table.cal tr.cal-on td { background: #e9f7ec; } table.cal tr.cal-on td:first-child { border-left-color: #2e8b57; }
+  table.cal tr.cal-off td { background: #fff8e6; } table.cal tr.cal-off td:first-child { border-left-color: #e0a84a; }
+  table.cal tr.cal-late td { background: #fdecea; } table.cal tr.cal-late td:first-child { border-left-color: #b3261e; }
+  table.cal a.caltopic, table.cal a.caltopic:visited { color: var(--ink); font-weight: 600; text-decoration: none; }
+  table.cal a.caltopic:hover { text-decoration: underline; }
+  .ytpill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 13.5px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .ytpill.on, .ytpill.on:visited { background: #2e8b57; color: #fff; }
+  .ytpill.off { background: #f3d58c; color: #6b4a00; }
+  .ytpill.late { background: #b3261e; color: #fff; }
   .plink { margin: 14px 0 4px; padding: 10px 14px; border: 2px dashed var(--red); border-radius: 12px; background: #fff6ee; }
   .plink.ok { border-style: solid; border-color: var(--green); background: #effaf1; }
   .plink .prow { display: flex; gap: 8px; margin: 6px 0 4px; } .plink input { flex: 1; font: inherit; padding: 6px 10px; border-radius: 8px; border: 1.5px solid var(--line); }
@@ -412,13 +424,16 @@ const CAL_DAYS = ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ N
 const calDay = (d) => `${CAL_DAYS[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1}`;
 const calTime = (d) => d.toTimeString().slice(0, 5);
 function calRow(e) {
+  // One colour for what is on YouTube, another for what is not (the user's ask, 11/12/2026),
+  // not the browser's visited-link colour.
   const at = new Date(e.at), soc = Object.entries(e.social);
-  const yt = e.url ? `<a href="${esc(e.url)}" target="_blank">✔ YouTube</a>` : e.late ? `<b style="color:#b3261e">✘ YouTube (quá giờ)</b>` : "○ YouTube";
+  const yt = e.url ? `<a class="ytpill on" href="${esc(e.url)}" target="_blank">✔ Đã lên YouTube</a>` : e.late ? `<span class="ytpill late">✘ Chưa đăng YouTube (quá giờ)</span>` : `<span class="ytpill off">○ Chưa đăng YouTube</span>`;
   const others = soc.map(([p, done]) => `${done ? "✔" : "○"} ${p === "tiktok" ? "TikTok" : "Facebook"}`).join(" · ");
   const all = e.url && soc.every(([, d]) => d);
-  return `<tr style="${all ? "opacity:.55" : ""}"><td style="width:13%"><b>${calTime(at)}</b>${e.late ? `<br><small>${calDay(at)}</small>` : ""}</td><td style="width:15%">${esc(e.channelName)}</td><td style="width:13%">${esc(e.label)}</td>
-    <td style="width:34%"><a href="#${e.slug}" onclick="openFromCalendar('${e.slug}');return false">${esc(e.folder)}</a><br><small class="meta">${esc(e.file)}</small></td>
-    <td>${yt}<br><small>${others}</small></td></tr>`;
+  const notToday = at.toDateString() !== new Date().toDateString();
+  return `<tr class="${e.url ? "cal-on" : e.late ? "cal-late" : "cal-off"}" style="${all ? "opacity:.6" : ""}"><td style="width:13%"><b>${calTime(at)}</b>${e.late || notToday ? `<br><small>${calDay(at)}</small>` : ""}</td><td style="width:15%">${esc(e.channelName)}</td><td style="width:13%">${esc(e.label)}</td>
+    <td style="width:34%"><a class="caltopic" href="#${e.slug}" onclick="openFromCalendar('${e.slug}');return false">${esc(e.folder)}</a><br><small class="meta">${esc(e.file)}</small></td>
+    <td>${yt}${others ? `<br><small>${others}</small>` : ""}</td></tr>`;
 }
 /** What to paste where, for every video of a topic (the same as dang-len-youtube.txt and dang-tiktok-facebook.txt). */
 const CLIP = [];
@@ -507,11 +522,11 @@ async function showCalendar() {
     ? `<p class="meta">☁ Google Drive: mỗi chủ đề được chép lên thư mục <b>Wata</b> (kèm tệp <b>Lich dang.txt</b>), xóa khỏi Drive ${c.keepDays} ngày sau khi đăng hết.${d.busy ? ` Đang chép: <b>${esc(d.busy)}</b>.` : ""}${d.lastPush ? ` Lần chép gần nhất: ${ago(d.lastPush)}.` : ""}</p>${d.lastError ? `<div class="warn">Drive lỗi: ${esc(d.lastError)}</div>` : ""}`
     : `<div class="warn">Chưa kết nối Google Drive: video chỉ nằm trên máy ở nhà. Cách kết nối: README, mục “Google Drive”.</div>`;
   let h = `<h2>Lịch đăng</h2>${drive}
-    <section><h3>Hôm nay cần đăng${today.length ? ` · ${today.length}` : ""}</h3>${today.some((e) => e.uploadBy) ? `<p class="meta">Gồm cả video cuối tuần: tải lên hôm nay và chọn <b>Lên lịch</b> đúng giờ ghi ở từng video.</p>` : ""}${today.length ? `<table style="table-layout:fixed">${today.map(calRow).join("")}</table>` : `<p class="meta">Hôm nay không còn gì phải đăng.</p>`}</section>`;
-  if (late.length) h += `<section><h3 style="color:#b3261e">Đã quá giờ, chưa đăng YouTube · ${late.length}</h3><table style="table-layout:fixed">${late.map(calRow).join("")}</table></section>`;
+    <section><h3>Hôm nay cần đăng${today.length ? ` · ${today.length}` : ""}</h3><p class="meta"><span class="ytpill on">✔ Đã lên YouTube</span> <span class="ytpill off">○ Chưa đăng YouTube</span> <span class="ytpill late">✘ Quá giờ</span></p>${today.some((e) => e.uploadBy) ? `<p class="meta">Gồm cả video cuối tuần: tải lên hôm nay và chọn <b>Lên lịch</b> đúng giờ ghi ở từng video.</p>` : ""}${today.length ? `<table class="cal" style="table-layout:fixed">${today.map(calRow).join("")}</table>` : `<p class="meta">Hôm nay không còn gì phải đăng.</p>`}</section>`;
+  if (late.length) h += `<section><h3 style="color:#b3261e">Đã quá giờ, chưa đăng YouTube · ${late.length}</h3><table class="cal" style="table-layout:fixed">${late.map(calRow).join("")}</table></section>`;
   const days = [];
   for (const e of rest) { const k = new Date(e.at).toDateString(); if (k === todayKey || e.uploadBy === ymd) continue; (days.at(-1)?.[0] === k ? days.at(-1)[1] : (days.push([k, []]), days.at(-1)[1])).push(e); }
-  h += days.length ? days.map(([k, es]) => `<section><h3>${calDay(new Date(k))}${es[0].uploadBy ? ` <small style="color:#b3261e">· anh bận: tải lên và hẹn giờ trước, chậm nhất ${calDay(new Date(es[0].uploadBy + "T12:00"))}</small>` : ""}</h3><table style="table-layout:fixed">${es.map(calRow).join("")}</table></section>`).join("")
+  h += days.length ? days.map(([k, es]) => `<section><h3>${calDay(new Date(k))}${es[0].uploadBy ? ` <small style="color:#b3261e">· anh bận: tải lên và hẹn giờ trước, chậm nhất ${calDay(new Date(es[0].uploadBy + "T12:00"))}</small>` : ""}</h3><table class="cal" style="table-layout:fixed">${es.map(calRow).join("")}</table></section>`).join("")
     : `<section><p class="meta">Chưa có video nào xếp lịch cho những ngày tới. Video được xếp giờ khi studio duyệt xong và gom vào thư mục đăng.</p></section>`;
   h += `<p class="meta">Giờ đăng theo khung giờ của từng kênh (tab Đăng YouTube). TikTok và Facebook: đăng cùng giờ với YouTube.</p>
     <section><button class="fixb" style="padding:8px 14px;border-radius:10px;border:2px solid;cursor:pointer" onclick="reflowCalendar()">🔁 Xếp lại lịch</button>
