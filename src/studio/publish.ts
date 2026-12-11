@@ -550,7 +550,7 @@ export function youtubeForm(file: string, meta: Meta, cfg: ChannelCfg, what: Wha
     { label: "Danh mục", value: CATEGORY_VI[meta.categoryId] ?? meta.categoryId },
     { label: "Các mục khác", value: "Giữ mặc định", note: "bình luận tự tắt khi chọn dành cho trẻ em, như vậy là bình thường" },
     at ? { label: "Chế độ hiển thị", value: `Lên lịch: ${when(at)}`, must: true } : { label: "Chế độ hiển thị", value: "Giờ đăng được xếp khi studio duyệt xong video" },
-    { label: "Đăng xong", value: "Dán link video vào trang duyệt của studio (bài này, mục YouTube) rồi bấm ✔ Đã đăng" },
+    { label: "Đăng xong", value: "Dán link video vào ô 🔗 ngay dưới lời đăng này (trang duyệt của studio) rồi bấm ✔ Đã đăng" },
   ];
 }
 
@@ -684,7 +684,7 @@ export async function exportJob(slug: string, jobs: Job[], settings: PublishSett
     "",
     "Cách đăng:",
     "1. Đăng mục 1 (video chính, không phải Short) trước, đặt lịch đúng giờ ghi bên dưới.",
-    "2. Mở trang duyệt của studio, bài này, mục YouTube: dán link mục 1 vào ô \"Đã đăng\" NGAY khi tải lên (hẹn giờ cũng có link).",
+    "2. Mở trang duyệt của studio, bài này, mục Lời đăng: dán link mục 1 vào ô 🔗 ngay dưới lời đăng của nó NGAY khi tải lên (hẹn giờ cũng có link).",
     `   Studio tự điền link đó vào mô tả các Short trong tệp này (chỗ ${LINK_HERE}) và vào lời đăng TikTok, Facebook.`,
     "   Facebook: studio tự đăng đúng giờ, có link thì kèm link (chưa dán link thì đăng không kèm link).",
     "3. Đăng từng Short theo giờ của nó, rồi dán link từng cái vào trang duyệt.",

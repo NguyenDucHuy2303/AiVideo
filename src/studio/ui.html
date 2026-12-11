@@ -92,6 +92,9 @@
   .fact small { display: block; color: var(--muted); font-size: 12px; }
   .pgrid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 18px; align-items: start; }
   @media (max-width: 1250px) { .pgrid { grid-template-columns: 1fr; } }
+  .plink { margin: 14px 0 4px; padding: 10px 14px; border: 2px dashed var(--red); border-radius: 12px; background: #fff6ee; }
+  .plink.ok { border-style: solid; border-color: var(--green); background: #effaf1; }
+  .plink .prow { display: flex; gap: 8px; margin: 6px 0 4px; } .plink input { flex: 1; font: inherit; padding: 6px 10px; border-radius: 8px; border: 1.5px solid var(--line); }
   .colh { font-size: 13px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); margin: 0 0 8px; font-weight: 700; }
   .fld { border: 1.5px solid var(--line); border-radius: 12px; background: #fff; margin-bottom: 12px; overflow: hidden; }
   .fh { display: flex; align-items: center; gap: 10px; padding: 7px 8px 7px 12px; background: #faf3e6; border-bottom: 1px solid var(--line); }
@@ -270,7 +273,7 @@ async function show(slug) {
         <td>${p.publishAt ? new Date(p.publishAt).toLocaleString("vi", { weekday: "short", day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" }) : "<span class='nope'>chưa xếp</span>"}</td>
         <td>${job.downloaded?.[p.file] ? `✔ ${new Date(job.downloaded[p.file]).toLocaleString("vi", { day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" })}` : "<span class='nope'>chưa</span>"}</td>
         <td>${yt(p) ? `<a href="${esc(yt(p).url)}" target="_blank">✔ đã đăng</a>` : "<span class='nope'>chưa</span>"}</td>${cell(p, "tiktok")}${cell(p, "facebook")}</tr>`).join("")}</table>
-      <p class="meta">Tải về: bấm nút ở mục Video, hoặc lấy trong thư mục ~/youtube. YouTube: dán link ở mục YouTube bên dưới. TikTok: tích vào ô khi đã đăng. Facebook: studio tự đăng Reel đúng giờ. Đủ dấu ✔ thì bài chuyển sang tab “✔ Đã đăng hết”.</p></section>`;
+      <p class="meta">Tải về: bấm nút ở mục Video, hoặc lấy trong thư mục ~/youtube. YouTube: dán link ngay dưới lời đăng của từng video (mục Lời đăng, khung ▶ YouTube). TikTok: tích vào ô khi đã đăng. Facebook: studio tự đăng Reel đúng giờ. Đủ dấu ✔ thì bài chuyển sang tab “✔ Đã đăng hết”.</p></section>`;
     if (posts.length) h += postWords(posts, yt);
   }
   if (!qa) { const art = await artSection(job, d.art, d.redrawing); h += job.status === "done" && art ? `<details class="fold"><summary>🎨 Phong cách vẽ, intro và outro <small class="meta">(đổi thì render lại)</small></summary>${art}</details>` : art; }
@@ -449,7 +452,17 @@ function postWords(posts, yt) {
       <div class="facts">${facts.map((r) => `<div class="fact"><small>${esc(r.label)}</small><b>${esc(r.value)}</b>${r.note ? `<small>${esc(r.note)}</small>` : ""}</div>`).join("")}</div>
       <div class="pgrid"><div><p class="colh">Chép rồi dán</p>${copies.map(fld).join("") || `<p class="meta">Không có ô nào cần chép.</p>`}</div>
         <div><p class="colh">Chọn trên trang tải lên (theo thứ tự)</p><ul class="picks">${picks.map((r) => `<li class="${r.must ? "must" : ""}"><span class="k">${esc(r.label)}</span><span class="v">${esc(r.value)}</span>${r.note ? `<span class="n">${esc(r.note)}</span>` : ""}</li>`).join("")}</ul>
-        ${end ? `<p class="ptail">✔ ${esc(end.value)}</p>` : ""}</div></div></div>`;
+        ${end ? `<p class="ptail">✔ ${esc(end.value)}</p>` : ""}</div></div>${pl === "youtube" ? linkBox(p) : ""}</div>`;
+  };
+  // The YouTube link, right under the words it goes with (the user's ask, 11/12/2026): paste, ✔,
+  // and the next video not on YouTube yet opens.
+  const linkBox = (p) => {
+    const done = yt(p);
+    if (done) return `<div class="plink ok">✔ Đã lên YouTube: <a href="${esc(done.url)}" target="_blank">${esc(done.url)}</a></div>`;
+    if (!p.publishAt || jobs.find((j) => j.slug === current)?.status !== "done") return "";
+    return `<div class="plink"><b>🔗 Đăng xong, dán link YouTube của video này:</b>
+      <div class="prow"><input id="pubw-${p.what}-${p.index ?? 0}" placeholder="https://youtu.be/…" onkeydown="if(event.key==='Enter')markPublished('${p.what}', ${p.index ?? "undefined"}, this.id)"><button class="fixb" onclick="markPublished('${p.what}', ${p.index ?? "undefined"}, 'pubw-${p.what}-${p.index ?? 0}')">✔ Đã đăng</button></div>
+      ${p.what === "long" ? `<small class="meta">Dán link video dài trước: studio tự điền nó vào mô tả các Short và lời đăng Facebook, TikTok.</small>` : ""}</div>`;
   };
   const card = (p, i) => `<div class="pcard" data-i="${i}" style="${i === POSTSEL.i ? "" : "display:none"}">
       <div class="ptabs">${plats(p).map((pl) => `<button class="ptab ${pl === (POSTSEL.pl[p.file] || "youtube") ? "on" : ""}" onclick="pickPlat(${i}, '${p.file}', '${pl}')">${pl === "facebook" && p.what === "short" ? "f Facebook Reels" : PLAT[pl]}${doneOn(p, pl) ? `<span class="ok-mark">✔ đã đăng</span>` : ""}</button>`).join("")}</div>
@@ -574,12 +587,18 @@ async function exportNow() {
   else alert(`Đã gom vào:\n${r.dirs[0]}`);
   await load(); show(current);
 }
-async function markPublished(what, index) {
-  const url = $(`#pub-${what}-${index ?? 0}`).value.trim();
+async function markPublished(what, index, box) {
+  const url = $(`#${box || `pub-${what}-${index ?? 0}`}`).value.trim();
   if (!url) return alert("Dán link YouTube của video vừa đăng");
   const r = await fetch(`/api/job/${current}/published`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ what, index, url }) }).then((r) => r.json());
   if (r.error) return alert(r.error);
-  await load(); show(current);
+  // (pasted in Lời đăng: the next video not on YouTube yet comes up there, the page where it was)
+  const y = $("#detail").scrollTop;
+  if (box) { const { posts } = await fetch(`/api/job/${current}/social`).then((r) => r.json()); const job = (await fetch(`/api/job/${current}`).then((r) => r.json())).job || {};
+    const pub = job.published || {}, on = (p) => p.what === "short" ? pub.shorts?.[p.index] : pub[p.what];
+    const next = posts.findIndex((p, k) => k > POSTSEL.i && !on(p)), any = posts.findIndex((p) => !on(p));
+    if (next >= 0 || any >= 0) POSTSEL.i = next >= 0 ? next : any; }
+  await load(); await show(current); $("#detail").scrollTop = y;
 }
 async function socialDone(platform, what, index, done) {
   const r = await fetch(`/api/job/${current}/social`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ platform, what, index, done }) }).then((r) => r.json());
