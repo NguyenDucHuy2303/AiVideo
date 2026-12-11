@@ -473,11 +473,13 @@ export function linkOfShort(job: Job, index: number, long?: Published): { url: s
 }
 /** Everything of a job that goes on YouTube, in upload order: the film, its Shorts, its English version. */
 export function allItems(job: Job, files: string[]): Item[] {
-  if (isFactJob(job)) return files.includes("video.mp4") ? [{ what: "short", file: "video.mp4", index: 0 }] : [];
+  // (a video whose file went once out on YouTube, prune.ts, still counts)
+  const has = (f: string) => files.includes(f) || !!job.pruned?.[f];
+  if (isFactJob(job)) return has("video.mp4") ? [{ what: "short", file: "video.mp4", index: 0 }] : [];
   const out: Item[] = [];
-  if (files.includes("video.mp4")) out.push({ what: "long", file: "video.mp4" });
+  if (has("video.mp4")) out.push({ what: "long", file: "video.mp4" });
   (job.shorts ?? []).forEach((f, i) => out.push({ what: "short", file: f, index: i }));
-  if (files.includes("video.en.mp4")) out.push({ what: "en", file: "video.en.mp4" });
+  if (has("video.en.mp4")) out.push({ what: "en", file: "video.en.mp4" });
   return out;
 }
 /** The names inside the topic folder: the main film by its language, like its label (an Ask

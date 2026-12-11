@@ -5,6 +5,7 @@
  * details (publish.ts metaOf): no brain, no tokens.
  */
 import fs from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { ROOT } from "../config.ts";
 import type { Meta, What } from "./publish.ts";
@@ -15,7 +16,21 @@ export const PLATFORM_NAME: Record<Platform, string> = { tiktok: "TikTok", faceb
 
 /** Which platforms a video goes to: a vertical Short to both, a 16:9 film to Facebook only. */
 // (only Shorts leave YouTube since 16/11/2026: films are watched whole on YouTube, not on Facebook)
-export const platformsOf = (what: What): Platform[] => (what === "short" ? ["tiktok", "facebook"] : []);
+/**
+ * TikTok switched off (studio/settings.json "tiktok": {"off": true}; the user, 11/12/2026: "tạm
+ * thời không đăng TikTok, bỏ qua nó đi"): no TikTok words, nothing left to tick, a topic is
+ * "posted in full" without it. Read at most once a minute; tests keep TikTok (NODE_TEST_CONTEXT).
+ */
+let offRead = 0, tiktokOff = false;
+export function tiktokIsOff(): boolean {
+  if (process.env.NODE_TEST_CONTEXT) return false;
+  if (Date.now() - offRead > 60_000) {
+    offRead = Date.now();
+    try { tiktokOff = !!JSON.parse(readFileSync(path.join(ROOT, "studio", "settings.json"), "utf8")).tiktok?.off; } catch { /* (kept as it was) */ }
+  }
+  return tiktokOff;
+}
+export const platformsOf = (what: What): Platform[] => (what === "short" ? [...(tiktokIsOff() ? [] : ["tiktok" as const]), "facebook"] : []);
 
 /** Hashtags by language and kind: few and plain (TikTok and Facebook rank by them, not by many). */
 export function hashtagsOf(lang: string, kind: string | undefined, platform: Platform): string[] {
