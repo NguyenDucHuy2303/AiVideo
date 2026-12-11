@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 16.87,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 11.81,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.5\">Breathing In and Out</text><rect x=\"60\" y=\"110\" width=\"400\" height=\"380\" rx=\"40\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1.5\"/><rect x=\"70\" y=\"440\" width=\"380\" height=\"36\" rx=\"18\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\"/><icon name=\"lungs\" x=\"130\" y=\"150\" size=\"260\" class=\"pulse\" data-in=\"4\"/><path d=\"M130 90 V165 M105 140 L130 170 L155 140\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"6\"/><path d=\"M390 90 V165 M365 140 L390 170 L415 140\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"6.5\"/><text x=\"260\" y=\"545\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"5\">Tightens: air in</text><rect x=\"540\" y=\"110\" width=\"400\" height=\"380\" rx=\"40\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"8\"/><path d=\"M550 490 Q740 330 930 490 Z\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"9\"/><icon name=\"lungs\" x=\"650\" y=\"200\" size=\"180\" data-in=\"9.5\"/><path d=\"M610 170 V95 M585 120 L610 90 L635 120\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"10.5\"/><path d=\"M870 170 V95 M845 120 L870 90 L895 120\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"11\"/><text x=\"740\" y=\"545\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"10\">Relaxes: air out</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "lungs": {
+        "body": "<g fill=\"none\"><path fill=\"#ffce7c\" d=\"m22.1 17.14l-4.95-4.95q-.15-.15-.15-.36V2.31c0-.17-.14-.31-.31-.31h-1.38c-.17 0-.31.14-.31.31v9.52c0 .13-.05.26-.15.35L9.9 17.14l1.41 1.42l4.51-4.51c.1-.1.26-.1.35 0l4.51 4.51z\"/><path fill=\"#f3ad61\" d=\"M15 3.97h2c.28 0 .5-.22.5-.5s-.22-.5-.5-.5h-2c-.28 0-.5.22-.5.5s.22.5.5.5m0 2.01h2c.28 0 .5-.23.5-.5c0-.28-.22-.5-.5-.5h-2c-.28 0-.5.22-.5.5s.22.5.5.5m2 2h-2c-.28 0-.5-.22-.5-.5s.22-.5.5-.5h2c.28 0 .5.22.5.5c0 .27-.22.5-.5.5m-2 2h2c.28 0 .5-.22.5-.5s-.22-.5-.5-.5h-2c-.28 0-.5.22-.5.5s.22.5.5.5\"/><path fill=\"#f99ea3\" d=\"M13.99 8.97c0-2.21-1.79-4-4-4c-1.19 0-2.26.52-3 1.35L4.92 8.68A11.65 11.65 0 0 0 2 16.39v11.3c0 1.438 1.252 2.424 2.53 2.3h5.84c2 0 3.63-1.62 3.63-3.63V13.48l-.01.002zm4.02 0c0-2.21 1.79-4 4-4c1.19 0 2.26.52 3 1.35l2.08 2.35c1.87 2.14 2.91 4.88 2.91 7.72v11.3c0 1.442-1.259 2.43-2.54 2.298v.002h-5.83c-2 0-3.63-1.62-3.63-3.63V13.48l.01.002z\"/><path fill=\"#ff8687\" d=\"M2 18.676V16.39q0-.18.006-.359h.004c0 .08.062.309.338.546c.257.22.656.403 1.183.403h7.297c.762 0 1.57-.314 2.185-.84c.613-.524.956-1.187.956-1.85H14v3.619c-.902.663-2.03 1.07-3.172 1.07H3.531c-.548 0-1.067-.11-1.531-.303M4.013 29.98C2.935 29.838 2 28.933 2 27.69v-1.01h.016c0 .412.289.853.88 1.123c.593.27 1.232.239 1.643-.035l.042-.028l6.478-3.441c1.842-1.1 2.91-1.846 2.91-3.393H14v3.84c-.598.485-1.253.875-1.844 1.227l-.115.069l-6.438 3.42a3.36 3.36 0 0 1-1.59.518M30 18.676V16.39q0-.18-.006-.359h-.004c0 .08-.062.309-.338.546c-.257.22-.656.403-1.183.403h-7.297c-.762 0-1.57-.314-2.185-.84c-.613-.524-.956-1.187-.956-1.85H18v3.619c.902.663 2.03 1.07 3.172 1.07h7.297c.548 0 1.067-.11 1.531-.303M27.987 29.98C29.065 29.838 30 28.933 30 27.69v-1.01h-.016c0 .412-.289.853-.88 1.123c-.593.27-1.232.239-1.643-.035l-.041-.028l-6.48-3.44c-1.842-1.1-2.91-1.846-2.91-3.393H18v3.84c.598.485 1.253.875 1.844 1.227l.115.069l6.438 3.42a3.35 3.35 0 0 0 1.59.518\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 10.12
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

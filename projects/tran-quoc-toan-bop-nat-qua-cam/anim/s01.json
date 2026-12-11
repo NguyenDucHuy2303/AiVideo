@@ -1,0 +1,151 @@
+{
+  "narration": "Các bạn nhỏ ơi, có bao giờ các bạn giận đến mức bóp nát cả một quả cam mà không hề hay biết không? Ngày xưa, có một cậu thiếu niên đã như thế, vì cậu thương đất nước vô cùng. Hôm nay, Huy Kể Chuyện sẽ kể cho các bạn nghe câu chuyện Trần Quốc Toản bóp nát quả cam.",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "quoc_toan",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "still",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ly_tran",
+  "duration": 16.033333333333335,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 0,
+      "scale": 0.92,
+      "facing": -1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 8.02,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "quoc_toan",
+      "at": 4.8100000000000005,
+      "dur": 9.620000000000001
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "quoc_toan",
+        "ngua_toan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 8.02,
+      "type": "close",
+      "on": [
+        "quoc_toan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

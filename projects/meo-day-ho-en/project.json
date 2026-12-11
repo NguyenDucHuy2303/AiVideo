@@ -1,0 +1,36 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_fable",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "co_tich_lang_que",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Cat": "am_michael",
+    "Tiger": "am_fenrir",
+    "Myna Bird": "af_heart"
+  },
+  "speakers": {
+    "Cat": [
+      "meo"
+    ],
+    "Tiger": [
+      "ho"
+    ],
+    "Myna Bird": [
+      "chim_sao"
+    ]
+  },
+  "thumbnail": {
+    "title": "The Cat Teaches the Tiger",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "mau_nuoc",
+  "brand": {
+    "intro": "sach_truyen",
+    "outro": "sach_truyen"
+  }
+}

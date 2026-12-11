@@ -1,0 +1,49 @@
+{
+  "slug": "vi-sao-bach-tuoc-co-toi-3-trai-tim-va-mau-mau-xanh",
+  "topic": "Vì sao bạch tuộc có tới 3 trái tim và máu màu xanh?",
+  "status": "failed",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-19T10:03:31.402Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-19T11:05:44.248Z",
+      "status": "writing",
+      "info": "chờ thử lại: Claude Code failed on qa-write: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits and"
+    },
+    {
+      "at": "2026-11-19T11:38:01.627Z",
+      "status": "writing",
+      "info": "chờ thử lại: Claude Code failed on qa-write: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits and"
+    },
+    {
+      "at": "2026-11-19T16:29:12.682Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-21T10:00:08.121Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-11-21T10:16:08.506Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-21T10:44:29.673Z",
+      "status": "failed",
+      "info": "/home/huynguyen/.nvm/versions/node/v22.23.3/bin/node exited with 1"
+    }
+  ],
+  "kind": "qa-vi",
+  "summary": "Bản dài của Short \"Bạn có biết bạch tuộc có tới 3 trái tim và máu màu xanh?\"",
+  "wanted": true,
+  "fromShort": "ban-co-biet-bach-tuoc-co-toi-3-trai-tim-va-mau-mau-xanh",
+  "retryAt": "2026-11-19T12:08:01.626Z",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "error": "/home/huynguyen/.nvm/versions/node/v22.23.3/bin/node exited with 1"
+}

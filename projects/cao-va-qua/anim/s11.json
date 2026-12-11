@@ -1,0 +1,112 @@
+{
+  "narration": "Cáo (hớn hở): \"Chà chà! Lông chị đen bóng như hạt nhãn, óng ánh như tơ!\" Cáo (vui vẻ): \"Cả khu rừng này chẳng ai đẹp bằng chị đâu!\" Quạ nghe vậy, khẽ vươn cổ, xòe đôi cánh ra khoe.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "joy"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "proud",
+        "then": "raise",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.233333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "cao",
+      "at": 4.62,
+      "do": "talk",
+      "face": "joy",
+      "talk": 1
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "proud"
+    },
+    {
+      "actor": "qua",
+      "at": 4.62,
+      "do": "raise",
+      "face": "proud"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "cao",
+      "at": 2.7699999999999996,
+      "dur": 5.539999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao",
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 8.53,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 5.97,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "stretch",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Kitten Eyes</text><line x1=\"120\" y1=\"460\" x2=\"880\" y2=\"460\" stroke=\"#3a2a20\" stroke-width=\"6\" class=\"draw\" data-in=\"0.8\"/><circle cx=\"250\" cy=\"460\" r=\"14\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"1\"/><circle cx=\"750\" cy=\"460\" r=\"14\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3.5\"/><icon name=\"sleeping kitten\" x=\"150\" y=\"190\" size=\"200\" data-in=\"1.5\"/><text x=\"250\" y=\"530\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"2\">Day one</text><icon name=\"kitten\" x=\"650\" y=\"190\" size=\"200\" class=\"float\" data-in=\"4\"/><text x=\"750\" y=\"530\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"4.5\">2 weeks</text><path d=\"M390 330 L600 330\" stroke=\"#4aa3e0\" stroke-width=\"8\" fill=\"none\" class=\"flow\" stroke-dasharray=\"20 12\" data-in=\"3\"/></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 5.12
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

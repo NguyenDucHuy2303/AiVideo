@@ -43,13 +43,14 @@
       const mine = acts.filter((a) => a.actor === c.id);
       if (mine.some((a) => a.onto || a.move?.speed !== undefined || a.move?.by !== undefined)) continue;
       const to = mine.find((a) => a.move?.to !== undefined);
-      stand.push({ c, to, home: to ? to.move.to : c.x, s: c.scale ?? 1 });
+      stand.push({ c, to, home: to ? to.move.to : c.x, s: c.scale ?? 1, y: c.y ?? 0 });
     }
     stand.sort((a, b) => a.home - b.home);
     for (let i = 0; i < stand.length; ) {
-      // A cluster: everyone within a body's width of the one before.
+      // A cluster: everyone within a body's width of the one before, in the same row (people one
+      // in front of the other, y apart, overlap on purpose).
       let j = i + 1;
-      while (j < stand.length && stand[j].home - stand[j - 1].home < 120 * Math.max(stand[j].s, stand[j - 1].s)) j++;
+      while (j < stand.length && Math.abs(stand[j].y - stand[j - 1].y) < 20 && stand[j].home - stand[j - 1].home < 120 * Math.max(stand[j].s, stand[j - 1].s)) j++;
       if (j - i > 1) {
         const group = stand.slice(i, j), gap = 340 * Math.max(...group.map((g) => g.s));
         const mid = group.reduce((n, g) => n + g.home, 0) / group.length;
@@ -84,10 +85,13 @@
       S.matScope = { mats: {}, list: [] };
       const rig = kind === "horse" ? WA.horse.build(S, actorLayer, c.look || {}) : kind === "critter" ? WA.critters.build(S, actorLayer, c.look || {}) : kind === "animal" ? WA.animal.build(S, actorLayer, c.look || {}) : WA.human.build(S, actorLayer, c.look || {}, seed);
       const shadow = WA.core.el("ellipse", { fill: "url(#shadow)", rx: 0, ry: 0 }, shadowLayer);
+      // A small dark patch right where the feet meet the ground (contact shadow, 11/12/2026): the
+      // soft cast shadow alone hardly showed on bright paintings, and the characters looked pasted on.
+      const contact = WA.core.el("ellipse", { fill: "url(#contact)", rx: 0, ry: 0 }, shadowLayer);
       const acts = (scene.actions || []).filter((a) => a.actor === c.id).sort((a, b) => a.at - b.at);
       // The little things a person does, planned once for the scene (acting.js).
       const events = kind === "human" && WA.acting ? WA.acting.plan(seed, (scene.duration || 10) * (scene.timeScale ?? 1)) : [];
-      actors[c.id] = { c, rig, shadow, acts, seed, events, horse: kind !== "human", kind, R: kind === "critter" ? WA.critters : kind === "animal" ? WA.animal : kind === "horse" ? WA.horse : WA.human, mats: S.matScope.list, flip: false };
+      actors[c.id] = { c, rig, shadow, contact, acts, seed, events, horse: kind !== "human", kind, R: kind === "critter" ? WA.critters : kind === "animal" ? WA.animal : kind === "horse" ? WA.horse : WA.human, mats: S.matScope.list, flip: false };
       S.matScope = null;
     }
     // Talking gestures within each spoken line (clip time), fixed by the speaker.
@@ -115,6 +119,11 @@
     // and hills, which have a palette per time of day). The light does not change during a scene,
     // so it is multiplied into their colours once here: a filter would cost a third more per frame.
     Object.assign(S.light, scene.light || {});
+    // Over a painting, the characters take its light (backdrops.ts toneOf: the hue of its sky).
+    if (scene.backdrop && scene.backdrop.tone && !(scene.light && scene.light.tint)) {
+      S.light.tint = WA.core.mixColor(S.light.tint, scene.backdrop.tone, 0.45);
+      S.light.amt = Math.min(0.45, S.light.amt + 0.08);
+    }
     {
       const L = S.light, tint = [1, 3, 5].map((k) => parseInt(L.tint.slice(k, k + 2), 16) / 255);
       const m = tint.map((v) => L.bright * (1 - L.amt + L.amt * v));
@@ -292,7 +301,13 @@
       if (line && line.actor === id) {
         const k = (clip - line.from) / (line.to - line.from);
         out.talk = clamp((line.env[Math.floor((clip - line.from) * 30)] ?? 0) * 1.25);
-        out.viseme = line.visemes[Math.min(line.visemes.length - 1, Math.floor(k * line.visemes.length))] || "a";
+        // (timed mouth shapes from the voice itself when there are some: story.ts mouthCues)
+        if (line.mouth && line.mouth.length) {
+          const into = clip - line.from;
+          let m = line.mouth[0];
+          for (const c of line.mouth) { if (c[0] > into) break; m = c; }
+          out.viseme = m[1];
+        } else out.viseme = line.visemes[Math.min(line.visemes.length - 1, Math.floor(k * line.visemes.length))] || "a";
         if (line.face) out.face = line.face; // how the line is said: "Mẹ (mừng rỡ): …"
       }
       const listening = line && line.actor !== id && !A.horse && !cur.lookAt && actors[line.actor] ? line.actor : null;
@@ -378,6 +393,12 @@
         A.shadow.setAttribute("rx", f2(w * (1 - 0.5 * air) * (1 + cast * 0.6)));
         A.shadow.setAttribute("ry", f2(w * (A.horse ? 0.12 : 0.16) * (1 - 0.3 * air)));
         A.shadow.setAttribute("opacity", f2(hidden ? 0 : p.opacity * (1 - 0.7 * air)));
+        const touch = (1 - Math.min(1, air * 4)) ** 2; // gone as soon as the feet leave the ground
+        A.contact.setAttribute("cx", f2(pts.feet[0] + (A.horse ? 10 * p.scale * p.facing : 0)));
+        A.contact.setAttribute("cy", "3");
+        A.contact.setAttribute("rx", f2(w * (A.horse ? 0.8 : 0.62)));
+        A.contact.setAttribute("ry", f2(w * (A.horse ? 0.07 : 0.085)));
+        A.contact.setAttribute("opacity", f2(hidden ? 0 : p.opacity * touch));
       }
       for (const { o, node } of objects) {
         const show = (o.from === undefined ? 1 : WA.core.smooth(seg(t, o.from, o.from + 0.3))) * (o.until === undefined ? 1 : 1 - WA.core.smooth(seg(t, o.until, o.until + 0.3)));

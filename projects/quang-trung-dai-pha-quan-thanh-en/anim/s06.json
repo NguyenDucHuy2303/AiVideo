@@ -1,0 +1,393 @@
+{
+  "narration": "Ở Thăng Long, tướng Tây Sơn là Ngô Văn Sở đang giữ thành. Quân ta ít hơn giặc nhiều lần. Các tướng họp lại bàn kế. Ngô Văn Sở (lo lắng): \"Giặc đông quá. Chúng ta nên đánh ngay hay chờ thời?\" Ngô Thì Nhậm (dõng dạc): \"Thưa tướng quân, ta hãy tạm lui về núi Tam Điệp, giữ quân cho vẹn toàn, rồi báo tin cho Bắc Bình Vương.\"",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ngo_van_so",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "ngo_thi_nham",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "point",
+        "thenFace": "determined"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "cac_tuong",
+      "count": 2,
+      "act": "idle",
+      "then": "worry"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "tay_son",
+  "duration": 15.933333333333334,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "mountain",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ngo_van_so",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "heavy",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#a02020",
+            "trim": "#c9a227",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a1a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#8b1a1a"
+        },
+        "headwear": "helmet",
+        "beard": "#2a2a2a",
+        "cape": false,
+        "props": [
+          {
+            "type": "sword"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy",
+          "mustache": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ngo_thi_nham",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f5f9f",
+            "trim": "#f0e6d2",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#f0e6d2",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#1a1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "beard": "#2a2a2a",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "linh_tay_son",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#b03a2a",
+            "trim": "#5a4028",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2e22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4028",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#c0392b"
+        },
+        "headwear": "non_chop",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1.1
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "cac_tuong_1",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "heavy",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#a02020",
+            "trim": "#c9a227",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a1a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#8b1a1a"
+        },
+        "headwear": "helmet",
+        "beard": "#1a1a1a",
+        "cape": false,
+        "props": [
+          {
+            "type": "sword"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy",
+          "mustache": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "cac_tuong_2",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "heavy",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#a02020",
+            "trim": "#c9a227",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a1a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#8b1a1a"
+        },
+        "headwear": "helmet",
+        "beard": "#1a1a1a",
+        "cape": false,
+        "props": [
+          {
+            "type": "sword"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy",
+          "mustache": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ngo_van_so",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "ngo_van_so",
+      "at": 7.97,
+      "do": "talk",
+      "face": "worried",
+      "talk": 1
+    },
+    {
+      "actor": "ngo_thi_nham",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "ngo_thi_nham",
+      "at": 7.97,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "linh_tay_son",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "cac_tuong_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cac_tuong_1",
+      "at": 7.97,
+      "do": "worry"
+    },
+    {
+      "actor": "cac_tuong_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cac_tuong_2",
+      "at": 8.32,
+      "do": "worry"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ngo_van_so",
+        "ngo_thi_nham",
+        "linh_tay_son"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.97,
+      "type": "full",
+      "on": [
+        "ngo_van_so"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "narration": "Rồi năm 1285, quân Nguyên Mông kéo sang thật. Cầm đầu là Thoát Hoan, cưỡi ngựa cao lớn, dẫn theo đoàn quân đông nghịt. Thoát Hoan (cười): \"Nước nhỏ thế này, ta đánh vài ngày là xong!\"",
+  "plan": {
+    "set": "palace",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "thoat_hoan",
+        "place": "center",
+        "enter": "none",
+        "act": "ride",
+        "face": "laugh",
+        "then": "point",
+        "thenFace": "laugh"
+      }
+    ],
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ly_tran",
+  "duration": 11.166666666666666,
+  "time": "day",
+  "mood": "battle",
+  "set": {
+    "name": "palace",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "thoat_hoan",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "heavy",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#5a3a1a",
+          "skirt": "#3b3b3b",
+          "trim": "#b8962e"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 0,
+      "scale": 1.1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "thoat_hoan",
+      "at": 0,
+      "do": "ride",
+      "face": "laugh"
+    },
+    {
+      "actor": "thoat_hoan",
+      "at": 5.58,
+      "do": "point",
+      "face": "laugh"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 13.166666666666666
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "thoat_hoan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.58,
+      "type": "close",
+      "on": [
+        "thoat_hoan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

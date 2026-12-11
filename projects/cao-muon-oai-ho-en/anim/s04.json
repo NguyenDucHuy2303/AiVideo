@@ -1,0 +1,69 @@
+{
+  "narration": "Lại có một chú Cáo lông đỏ, đuôi xù, đôi mắt láo liên. Cáo rất ranh mãnh, lúc nào cũng nghĩ ra mưu mẹo. Cáo (cười): \"Hì hì, ta là con vật khôn nhất khu rừng này!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "heroic",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.833333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": 0,
+      "scale": 0.7,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "cao",
+      "at": 4.92,
+      "do": "heroic",
+      "face": "proud"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

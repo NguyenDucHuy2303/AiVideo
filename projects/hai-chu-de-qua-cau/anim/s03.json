@@ -1,0 +1,68 @@
+{
+  "narration": "Một buổi sáng đẹp trời, bên này suối có chú Dê Trắng đang gặm cỏ. Chú có bộ râu dài và đôi sừng cong cong. Chú ngẩng đầu nhìn sang bờ bên kia. Dê Trắng (hớn hở): \"Ôi chao, cỏ non bên kia suối xanh mướt quá! Ta phải sang đó ăn một bữa thật no mới được!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "center",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 14.433333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": 0,
+      "scale": 0.85,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "eat",
+      "face": "happy"
+    },
+    {
+      "actor": "de_trang",
+      "at": 7.22,
+      "do": "point",
+      "face": "joy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "de_trang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

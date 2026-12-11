@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 16.5,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 11.55,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#2a2a40\" data-in=\"0\">End of the wombat gut</text><circle cx=\"500\" cy=\"330\" r=\"200\" fill=\"#f8b4b4\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"500\" cy=\"330\" r=\"100\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"500\" cy=\"330\" r=\"60\" fill=\"#8d5a3b\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1.5\"/><path d=\"M359 189A200 200 0 0 1 641 189L571 259A100 100 0 0 0 429 259Z\" fill=\"#8e5a7a\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"8\"/><path d=\"M359 471A200 200 0 0 0 641 471L571 401A100 100 0 0 1 429 401Z\" fill=\"#8e5a7a\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"8\"/><text x=\"40\" y=\"340\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\" data-in=\"5\">stretchy</text><line x1=\"220\" y1=\"330\" x2=\"310\" y2=\"330\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5\"/><text x=\"730\" y=\"150\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\" data-in=\"9\">stiffer</text><line x1=\"720\" y1=\"140\" x2=\"620\" y2=\"200\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"9\"/></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 9.9
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

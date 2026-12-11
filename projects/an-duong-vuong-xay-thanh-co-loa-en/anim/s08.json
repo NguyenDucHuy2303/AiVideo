@@ -1,0 +1,133 @@
+{
+  "narration": "Mọi người lại đắp, thành lại đổ. Cứ thế, xây mấy lần cũng không xong. Đêm đêm, quanh chân thành còn vang lên tiếng gió rít và tiếng gà gáy rất lạ. An Dương Vương (thở dài): \"Đã xây bao nhiêu lần rồi, cớ sao cứ đổ mãi thế này?\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "an_duong_vuong",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "medium"
+  },
+  "era": "au_lac",
+  "duration": 13.5,
+  "time": "dawn",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 6.75,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    }
+  ],
+  "fx": [
+    {
+      "fx": "shake",
+      "at": 6.75,
+      "power": 0.5
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.75,
+      "type": "close",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

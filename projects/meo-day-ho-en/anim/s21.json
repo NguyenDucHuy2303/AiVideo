@@ -1,0 +1,121 @@
+{
+  "narration": "Nhưng mèo còn nhanh hơn. Vút một cái, mèo bám vuốt vào thân cây, leo thoăn thoắt lên tận ngọn cao. Hổ vồ hụt, đâm sầm vào gốc cây, lá rụng lả tả. Hổ (sửng sốt): \"Ơ kìa! Sao thầy lên được trên ấy?\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "run",
+        "face": "determined",
+        "then": "sit",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "fall",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "shake",
+      "pop"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.7,
+  "time": "day",
+  "mood": "battle",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": -748.8000000000001,
+      "scale": 1.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "run",
+      "face": "determined",
+      "move": {
+        "by": -420,
+        "ease": "linear"
+      },
+      "dur": 12.7
+    },
+    {
+      "actor": "meo",
+      "at": 6.35,
+      "do": "sit",
+      "face": "determined"
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "fall",
+      "face": "surprised"
+    },
+    {
+      "actor": "ho",
+      "at": 6.35,
+      "do": "worry",
+      "face": "surprised"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "shake",
+      "at": 6.35,
+      "power": 0.5
+    },
+    {
+      "fx": "pop",
+      "on": "meo",
+      "at": 6.35,
+      "dur": 7.619999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "meo",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

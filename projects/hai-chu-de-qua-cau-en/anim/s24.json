@@ -1,0 +1,112 @@
+{
+  "narration": "Dê Vàng (vui vẻ): \"Tớ ở gần đầu cầu hơn. Để tớ lùi lại, cậu đi trước nhé!\" Dê Nâu (mừng rỡ): \"Thật hả? Cảm ơn cậu nhiều lắm!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "de_vang",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "de_nau",
+        "place": "right",
+        "enter": "none",
+        "act": "raise",
+        "face": "joy",
+        "then": "bow",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 5.466666666666667,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "de_vang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#f1d27a"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    },
+    {
+      "id": "de_nau",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#8a5a36"
+      },
+      "x": 520,
+      "scale": 0.85,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_vang",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "de_vang",
+      "at": 2.73,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "de_nau",
+      "at": 0,
+      "do": "raise",
+      "face": "joy"
+    },
+    {
+      "actor": "de_nau",
+      "at": 2.73,
+      "do": "bow",
+      "face": "joy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "de_vang",
+      "at": 1.64,
+      "dur": 3.28
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "de_vang",
+        "de_nau"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 10.77,
+  "duration": 12.73,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -14,6 +14,27 @@
       "type": "human",
       "look": "huy",
       "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
     }
   ],
   "actions": [
@@ -24,16 +45,22 @@
       "face": "determined"
     },
     {
-      "actor": "huy",
-      "at": 1.4,
-      "do": "point",
-      "face": "determined"
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
     },
     {
-      "actor": "huy",
-      "at": 7.54,
-      "do": "talk",
-      "face": "determined"
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
     }
   ],
   "shots": [
@@ -41,17 +68,23 @@
       "at": 0,
       "type": "full",
       "on": [
-        "huy"
+        "huy",
+        "hung",
+        "boi",
+        "beo"
       ],
-      "dx": 0.33,
-      "share": 0.56,
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
       "gy": 0.9,
       "push": 0.05
     }
   ],
   "mood": "playful",
   "board": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><ellipse cx=\"500\" cy=\"330\" rx=\"380\" ry=\"190\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"6\" stroke-dasharray=\"20 12\" data-in=\"0.3\"/><icon name=\"sun\" x=\"440\" y=\"280\" size=\"120\" class=\"pulse\" data-in=\"0.5\"/><icon name=\"earth\" x=\"410\" y=\"80\" size=\"90\" data-in=\"2\"/><line x1=\"455\" y1=\"170\" x2=\"500\" y2=\"60\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"2\"/><icon name=\"earth\" x=\"780\" y=\"290\" size=\"90\" data-in=\"3.5\"/><line x1=\"825\" y1=\"380\" x2=\"870\" y2=\"270\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"3.5\"/><icon name=\"earth\" x=\"410\" y=\"470\" size=\"90\" data-in=\"5\"/><line x1=\"455\" y1=\"560\" x2=\"500\" y2=\"450\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"5\"/><icon name=\"earth\" x=\"60\" y=\"290\" size=\"90\" data-in=\"6.5\"/><line x1=\"105\" y1=\"380\" x2=\"150\" y2=\"270\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"6.5\"/></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><ellipse cx=\"500\" cy=\"320\" rx=\"340\" ry=\"200\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"6\" stroke-dasharray=\"18 12\" class=\"flow\" data-in=\"0.5\"/><icon name=\"sun\" x=\"440\" y=\"260\" size=\"120\" class=\"pulse\" data-in=\"1\"/><icon name=\"earth\" x=\"440\" y=\"90\" size=\"80\" data-in=\"2\"/><icon name=\"earth\" x=\"780\" y=\"280\" size=\"80\" data-in=\"3\"/><icon name=\"earth\" x=\"440\" y=\"460\" size=\"80\" data-in=\"4\"/><icon name=\"earth\" x=\"120\" y=\"280\" size=\"80\" data-in=\"5\"/><line x1=\"500\" y1=\"170\" x2=\"530\" y2=\"90\" stroke=\"#e53935\" stroke-width=\"7\" data-in=\"6\"/><line x1=\"900\" y1=\"350\" x2=\"930\" y2=\"270\" stroke=\"#e53935\" stroke-width=\"7\" data-in=\"6.5\"/><line x1=\"500\" y1=\"540\" x2=\"530\" y2=\"460\" stroke=\"#e53935\" stroke-width=\"7\" data-in=\"7\"/><line x1=\"160\" y1=\"350\" x2=\"190\" y2=\"270\" stroke=\"#e53935\" stroke-width=\"7\" data-in=\"7.5\"/></svg>",
     "style": "grid",
     "icons": {
       "sun": {
@@ -64,7 +97,8 @@
         "width": 32,
         "height": 32
       }
-    }
+    },
+    "reveal": 7.64
   },
   "speakerShots": false,
   "backdrop": {

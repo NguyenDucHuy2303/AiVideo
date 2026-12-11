@@ -1,0 +1,308 @@
+{
+  "narration": "Nhà vua cho thợ đóng thuyền chiến, thợ rèn đúc thật nhiều mũi tên đồng. Dân thì khai rừng làm ruộng. Dân làng (vui vẻ): \"Có thành vững, có nỏ thần, chúng ta yên tâm cấy lúa rồi!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cao_lo",
+        "place": "center",
+        "enter": "none",
+        "act": "swing",
+        "face": "proud",
+        "then": "none",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "dan_lang",
+      "count": 3,
+      "act": "cheer",
+      "then": "none"
+    },
+    "fx": [],
+    "objects": [
+      "rice",
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  "era": "au_lac",
+  "duration": 9.566666666666666,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      },
+      {
+        "type": "nong",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "cao_lo",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#2f3f6b",
+            "trim": "#b08a3e",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#3e2a18",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#b08a3e",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "beard": "#1a1a1a",
+        "tattoo": true,
+        "bracelets": true,
+        "props": [
+          {
+            "type": "spear"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy",
+          "mustache": "thick",
+          "iris": "#2e1c10",
+          "eyeScale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "dan_lang_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a5e34",
+            "trim": "#6b4a2b",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#5a3e26",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "stick"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "dan_lang_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a5e34",
+            "trim": "#6b4a2b",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#5a3e26",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "stick"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "dan_lang_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a5e34",
+            "trim": "#6b4a2b",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#5a3e26",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "stick"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao_lo",
+      "at": 0,
+      "do": "swing",
+      "face": "proud"
+    },
+    {
+      "actor": "dan_lang_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "dan_lang_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "dan_lang_3",
+      "at": 0,
+      "do": "cheer"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "cao_lo"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.78,
+      "type": "full",
+      "on": [
+        "cao_lo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

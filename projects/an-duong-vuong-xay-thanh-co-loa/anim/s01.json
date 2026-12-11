@@ -1,0 +1,202 @@
+{
+  "narration": "Các bạn nhỏ ơi, ngày xưa chưa có gạch, chưa có xi măng, ông cha ta đã xây thành giữ nước bằng cách nào nhỉ? Có một tòa thành cuộn tròn như vỏ ốc, và một chú rùa vàng biết nói đấy. Hôm nay, Huy Kể Chuyện sẽ kể cho các bạn nghe truyền thuyết An Dương Vương xây thành Cổ Loa.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "an_duong_vuong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      },
+      {
+        "id": "rua_vang",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "au_lac",
+  "duration": 17.133333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#e0b432",
+            "trim": "#fff0a8",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#c99a20",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#fff0a8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#f0e6b8"
+        },
+        "beard": "#f0e6b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy",
+          "iris": "#4a3020",
+          "eyeScale": 1
+        },
+        "bracelets": true
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 8.57,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "rua_vang",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "an_duong_vuong",
+      "at": 5.14,
+      "dur": 10.28
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "an_duong_vuong",
+        "rua_vang"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.17,
+      "type": "close",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 11.65,
+      "type": "close",
+      "on": [
+        "rua_vang"
+      ],
+      "push": 0.05
+    }
+  ]
+}

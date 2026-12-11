@@ -1,0 +1,123 @@
+{
+  "castFile": "cast.json",
+  "duration": 15.8,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "joy"
+    },
+    {
+      "actor": "boi",
+      "at": 1.4,
+      "do": "point",
+      "face": "joy"
+    },
+    {
+      "actor": "boi",
+      "at": 11.06,
+      "do": "talk",
+      "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Lightning is fire?</text><icon name=\"storm cloud\" x=\"380\" y=\"120\" size=\"240\" class=\"float\" data-in=\"1\"/><icon name=\"fire\" x=\"200\" y=\"400\" size=\"120\" class=\"pulse\" data-in=\"4\"/><icon name=\"fire\" x=\"440\" y=\"420\" size=\"120\" class=\"pulse\" data-in=\"6\"/><icon name=\"fire\" x=\"700\" y=\"400\" size=\"120\" class=\"pulse\" data-in=\"8\"/><path d=\"M440 340 L400 400 M500 350 L500 410 M560 340 L610 400\" stroke=\"#fb8c00\" stroke-width=\"6\" fill=\"none\" class=\"flow\" data-in=\"3\"/><text x=\"850\" y=\"250\" font-family=\"sans-serif\" font-size=\"72\" fill=\"#e53935\" data-in=\"10\">?</text></svg>",
+    "style": "sketch",
+    "icons": {
+      "storm cloud": {
+        "body": "<g fill=\"none\"><path fill=\"#b4acbc\" d=\"M27.938 8.838c-3.896-3.797-10.104-3.78-13.963.026a5.036 5.036 0 0 0-5.987 2.065A7.457 7.457 0 0 0 1 18.374a7.47 7.47 0 0 0 1.62 4.644a7.48 7.48 0 0 0 5.96 2.946h12.69a9.37 9.37 0 0 0 7.634-3.925c3.012-3.956 2.677-9.635-.965-13.2z\"/><path fill=\"#f3eef8\" d=\"M14.55 9.704c3.46-3.55 9.14-3.61 12.69-.15c3.28 3.21 3.58 8.33.86 11.89a8.37 8.37 0 0 1-6.83 3.52H8.58c-2.11 0-3.98-1-5.17-2.56A6.47 6.47 0 0 1 2 18.374a6.457 6.457 0 0 1 6.589-6.458a4.04 4.04 0 0 1 5.624-1.849q.163-.184.337-.363\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "fire": {
+        "body": "<g fill=\"none\"><path fill=\"#ff6723\" d=\"M26 19.34c0 6.1-5.05 11.005-11.15 10.641c-6.269-.374-10.56-6.403-9.752-12.705c.489-3.833 2.286-7.12 4.242-9.67c.34-.445.689 3.136 1.038 2.742c.35-.405 3.594-6.019 4.722-7.991a.694.694 0 0 1 1.028-.213C18.394 3.854 26 10.277 26 19.34\"/><path fill=\"#ffb02e\" d=\"M23 21.851c0 4.042-3.519 7.291-7.799 7.144c-4.62-.156-7.788-4.384-7.11-8.739C9.07 14.012 15.48 10 15.48 10S23 14.707 23 21.851\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 9.48
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

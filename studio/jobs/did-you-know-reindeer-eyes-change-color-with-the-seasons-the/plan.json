@@ -1,0 +1,172 @@
+{
+  "title": "Reindeer Eyes Change Color!",
+  "question": "Did you know reindeer eyes change color with the seasons?",
+  "answer": "A reindeer's eyes change from golden in summer to blue in winter, and scientists think the blue helps them notice danger in the dark.",
+  "description": "Reindeer eyes change color with the seasons, golden in summer and blue in winter. Find out why, and how it helps them in the dark.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "zoom",
+        "what": "Close-up of a friendly reindeer face. Its eye glows golden, then flips to glowing blue, with sparkles and a question mark."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Did you know a shiny layer at the back of a reindeer's eye changes color with the seasons?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "Cutaway of a reindeer eye. A shiny layer at the back is highlighted like a little mirror, with a light ray bouncing off it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "At the back of a reindeer's eye is a shiny layer. It works a bit like a mirror."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "A mirror in an eye?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Bright summer in the far north. Green tundra, a big sun, and a reindeer whose eye shows a golden shine."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "In summer, the far north has very long, bright days. The shiny layer has one color then. In winter it changes."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "A shiny layer, like treasure!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Snowy winter night with a moon and stars. A reindeer stands in snow, its eye shining blue. Hùng stands beside it with a blue-painted nose."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "In winter, the days are short and dark. Then the layer changes color."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "I tried to change my nose color to match. Oops."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Two eye pictures side by side. Left, golden eye with a sharp picture. Right, blue eye with a slightly blurry picture but a glow of dim light being caught."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Scientists think the winter color helps reindeer avoid danger in dim light. But the picture gets a little blurrier."
+        },
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "So it is their night mode!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy, Hùng, Bối and Beo wave. Huy holds a golden and a blue reindeer eye card. A big Ask Huy follow button pops up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "The shiny layer changes color with the seasons! Follow Ask Huy for more wow facts."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Wow! Color-changing eyes!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The shiny layer behind the retina of the eye, the tapetum lucidum, reflects light back through the retina and helps some animals see in dim light.",
+      "source": "Tapetum lucidum (Wikipedia)"
+    },
+    {
+      "claim": "The color of the tapetum lucidum in reindeer changes with the seasons, which helps them avoid predators in low-light winter, at the price of blurrier vision.",
+      "source": "Tapetum lucidum (Wikipedia)"
+    },
+    {
+      "claim": "In ruminants, the tapetum can be golden green with a blue edge or pale blue. The golden-in-summer and blue-in-winter colors are the commonly told version of the reindeer change, and the sources only say the color changes with the seasons.",
+      "source": "Tapetum lucidum (Wikipedia)"
+    },
+    {
+      "claim": "Reindeer live in Arctic conditions, where summers have very long daylight and winters have long darkness.",
+      "source": "Arctic (Wikipedia) and Reindeer (Simple Wikipedia)"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

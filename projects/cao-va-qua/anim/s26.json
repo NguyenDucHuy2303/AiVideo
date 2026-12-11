@@ -1,0 +1,179 @@
+{
+  "narration": "Quạ ngậm cá bay về cây đa. Và ai lại lò dò tới gốc cây thế kia? Chính là Cáo! Hươu (lo lắng): \"Cáo lại đến kìa!\" Cáo (vui vẻ): \"Chào chị Quạ! Hôm nay trông chị còn xinh hơn hôm trước nhiều lắm!\"",
+  "plan": {
+    "set": "field",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "sit",
+        "face": "determined",
+        "then": "sit",
+        "thenFace": "determined"
+      },
+      {
+        "id": "cao",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "huou",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "call",
+        "thenFace": "worried"
+      },
+      {
+        "id": "ca",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "full"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.733333333333333,
+  "time": "dawn",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": 2420,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "huou",
+      "type": "animal",
+      "look": {
+        "species": "deer",
+        "color": "#a8744a"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    },
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": 520,
+      "scale": 0.4,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "determined"
+    },
+    {
+      "actor": "qua",
+      "at": 5.37,
+      "do": "sit",
+      "face": "determined"
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 520,
+        "ease": "out"
+      },
+      "dur": 4.83,
+      "face": "happy"
+    },
+    {
+      "actor": "cao",
+      "at": 4.83,
+      "do": "still",
+      "face": "happy"
+    },
+    {
+      "actor": "cao",
+      "at": 5.37,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "huou",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "huou",
+      "at": 5.37,
+      "do": "call",
+      "face": "worried",
+      "talk": 1,
+      "move": {
+        "by": 595,
+        "ease": "in"
+      },
+      "dur": 5.363333333333332
+    },
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua",
+        "cao",
+        "huou",
+        "ca"
+      ],
+      "push": 0.06
+    }
+  ]
+}

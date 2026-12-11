@@ -1,0 +1,24 @@
+{
+  "slug": "did-you-know-a-day-on-the-moon-s-surface-lasts-about-29-eart",
+  "topic": "Did you know a day on the Moon's surface lasts about 29 Earth days, and a single sunrise there takes hours to finish?",
+  "status": "review",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-27T14:57:08.950Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-27T14:57:54.424Z",
+      "status": "review"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Kids love space facts; it's checkable (a lunar day/synodic month is about 29.5 Earth days) and easy to show with a Moon and Sun picture. It is different from the Venus fact.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 7.2,
+    "why": "Mở đầu hấp dẫn, có hài hước (Beo, Hùng) và chủ đề \"Mặt Trăng\" nhiều người tìm, dễ dựng hình; nhưng ngày Mặt Trăng dài ~29,5 ngày Trái Đất (ngày mặt trời, chuẩn), còn đoạn \"mặt trời mọc mất khoảng một giờ\" khá mơ hồ, thiếu nguồn rõ ràng (phụ thuộc vị trí) và giải thích chưa trọn (không nói vì sao Mặt Trăng quay chậm/khóa thủy triều), phần giữa hơi dạng liệt kê nên kịch tính thấp hơn các chủ đề khác.",
+    "hash": "7d31f507b14d63f0"
+  }
+}

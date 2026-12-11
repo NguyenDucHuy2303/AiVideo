@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "scene": 23,
+      "quote": "Scientists think the core is about 5,000 to 6,000 degrees.",
+      "problem": "No unit is given. The source says 5000–6000 °C. Without \"Celsius\", a child may hear a different scale.",
+      "fix": "Scientists think the core is about 5,000 to 6,000 degrees Celsius. That is about as hot as the surface of the Sun!"
+    },
+    {
+      "scene": 19,
+      "quote": "Bối: S waves cannot go through liquid. So the middle must be liquid! Huy: Yes!",
+      "problem": "Huy agrees that the middle is liquid. Only the outer core is liquid, and the very middle (the inner core) is solid. This is only fixed later, so it misleads for a while.",
+      "fix": "Bối: S waves cannot go through liquid. So the middle must be liquid! Huy: Good thinking! Part of it is, the outer part of the core."
+    },
+    {
+      "scene": 28,
+      "quote": "That is how scientists think about the Earth.",
+      "problem": "Misleading. Scientists do not spin the Earth to find the liquid. They use earthquake waves, and the egg trick is only a comparison.",
+      "fix": "Scientists use earthquake waves instead of spinning, but the idea is the same: you can learn what is inside without opening it."
+    },
+    {
+      "scene": 26,
+      "quote": "I have two eggs. A grown-up boiled one until it was hard. The other one is raw, still runny inside.",
+      "problem": "The activity uses a raw egg that children may copy, and it can drop and break. Raw egg can carry germs, but the script gives no hygiene warning.",
+      "fix": "Hùng: I have two eggs. A grown-up boiled one until it was hard. The other one is raw, so spin them on a tray, and wash your hands after touching the raw egg."
+    }
+  ]
+}

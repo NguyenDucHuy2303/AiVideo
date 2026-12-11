@@ -1,0 +1,191 @@
+{
+  "title": "Christmas trees take years to grow!",
+  "question": "Did you know a Christmas tree can take about 7 to 10 years to grow tall enough to be sold?",
+  "answer": "Many Christmas trees are grown on farms, and a single tree can take about 7 to 10 years to get tall enough to be sold.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A tall decorated Christmas tree in a cozy room. A calendar with many pages flips beside it, and a big question mark glows above the tree."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Did you know a Christmas tree can take many years to grow before it is sold?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "A sunny tree farm with neat straight rows of green fir trees, like a giant garden. A farmer waves."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Many Christmas trees do not grow in wild forests. They grow on tree farms, in neat rows."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Like carrots?"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Yes, but much taller!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "Close-up of a farmer's hands planting a tiny baby tree in the soil. A label says sapling."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "First, farmers plant tiny baby trees. They are called saplings. A sapling is a young tree, small enough to hold."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Four trees in a row growing taller from left to right, with a calendar showing years 1, 3, 5 and 8 under them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Then the trees grow slowly. Farmers look after them for years, and each year they get a little taller."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So a tree sold now was planted a long time ago!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Left, trees squeezed close together, looking thin and crowded. Right, trees with space between them, looking full and happy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Trees also need room. If they are too crowded, they grow more slowly. So farmers give them space."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "scene",
+        "what": "A tall tree is loaded onto a truck, and Hùng stands tiny next to it holding a tiny sapling, looking at the huge tree."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "At last, the tree is tall enough. It goes on a truck, and then to a home near you."
+        },
+        {
+          "who": "Hùng",
+          "how": "tired",
+          "text": "I get tired waiting ten minutes for toast!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiling next to a glowing Christmas tree, with a Follow Ask Huy button and a little bell."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "Wow! A Christmas tree waits for many years for its big day. Follow Ask Huy for more wow facts!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye, trees!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The term tree farm is used for Christmas tree farms, and Christmas trees are often grown on plantations.",
+      "source": "Tree plantation"
+    },
+    {
+      "claim": "On a plantation, saplings are planted and looked after for the first few years.",
+      "source": "Tree plantation"
+    },
+    {
+      "claim": "When trees become crowded, growth slows because of competition, so trees are thinned out to give the rest room to grow.",
+      "source": "Tree plantation"
+    },
+    {
+      "claim": "A Christmas tree is usually an evergreen coniferous tree that is cut and brought into the home.",
+      "source": "Christmas tree"
+    },
+    {
+      "claim": "A single Christmas tree takes about 7 to 10 years to reach selling height. This is the fact given for this Short. It is not stated in the supplied articles, and the time varies by tree type and farm, so the script says about.",
+      "source": "Brief for this Short (not in the supplied sources)"
+    }
+  ],
+  "description": "Christmas trees are often grown on farms, and one tree can take about 7 to 10 years to get tall enough to sell. Follow Ask Huy for more wow facts!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

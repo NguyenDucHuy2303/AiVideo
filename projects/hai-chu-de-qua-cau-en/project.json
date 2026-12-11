@@ -1,0 +1,40 @@
+{
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "co_tich_lang_que",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "White Goat": "am_michael",
+    "Black Goat": "bm_lewis",
+    "Golden Goat": "am_puck",
+    "Brown Goat": "am_adam"
+  },
+  "speakers": {
+    "White Goat": [
+      "de_trang"
+    ],
+    "Black Goat": [
+      "de_den"
+    ],
+    "Golden Goat": [
+      "de_vang"
+    ],
+    "Brown Goat": [
+      "de_nau"
+    ]
+  },
+  "thumbnail": {
+    "title": "The Two Goats on the Bridge",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "mau_nuoc",
+  "brand": {
+    "intro": "sach_truyen",
+    "outro": "sach_truyen"
+  }
+}

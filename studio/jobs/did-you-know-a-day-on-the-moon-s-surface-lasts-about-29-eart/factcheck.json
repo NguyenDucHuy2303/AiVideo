@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 5,
+      "quote": "On the Moon, the Sun creeps up so slowly that it takes an hour or more.",
+      "problem": "The sources give no length for a lunar sunrise. They only say the Moon turns slowly and that daylight lasts about two weeks. The number is unsupported. It is also stated as a flat fact, though it is only a rough estimate for one place on the Moon.",
+      "fix": "On the Moon, the Sun creeps up very slowly. Scientists work out that it takes about an hour for the Sun to rise fully, in places near the Moon's middle."
+    },
+    {
+      "scene": 6,
+      "quote": "Yes! Scientists measure it by how slowly the Moon turns.",
+      "problem": "This is misleading. Nobody has stood on the Moon and timed a sunrise with this method. Scientists calculate it from how slowly the Moon turns. The sources do not say this either.",
+      "fix": "Yes! Scientists can work it out from how slowly the Moon turns."
+    },
+    {
+      "scene": 7,
+      "quote": "One Moon day is about 29 Earth days, and its sunrise takes over an hour!",
+      "problem": "It repeats the unsupported sunrise claim as a firm fact. \"Over an hour\" is also more than the estimate of about an hour.",
+      "fix": "One Moon day is about 29 Earth days, and a sunrise there takes about an hour, scientists think!"
+    }
+  ]
+}

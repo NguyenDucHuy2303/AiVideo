@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 19.3,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 13.51,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "scared"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Sand melts into liquid</text><circle cx=\"500\" cy=\"320\" r=\"240\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"1\"/><circle cx=\"400\" cy=\"220\" r=\"22\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"2\"/><circle cx=\"470\" cy=\"190\" r=\"22\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"2.5\"/><circle cx=\"540\" cy=\"230\" r=\"22\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3\"/><circle cx=\"600\" cy=\"200\" r=\"22\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3.5\"/><path d=\"M300 330 Q400 290 500 340 Q600 390 700 340 L700 430 Q500 520 300 430 Z\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"7\"/><path d=\"M500 440 L500 520\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-linecap=\"round\" class=\"flow\" data-in=\"11\"/><text x=\"820\" y=\"260\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"4\">Sand grains</text><text x=\"720\" y=\"420\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"8\">Gooey glow</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 11.58
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -50,6 +50,11 @@
       "at": "2026-11-18T01:56:48.324Z",
       "status": "done",
       "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-11-18T17:51:26.026Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
     }
   ],
   "kind": "ngụ ngôn",
@@ -101,38 +106,87 @@
     "seconds": 342
   },
   "autoApproved": "2026-11-18T01:40:48.640Z",
-  "exported": {
+  "exported": {},
+  "drive": {
+    "folder": "Đeo nhạc cho mèo",
+    "mtime": 1795073668905.477,
+    "at": "2026-11-19T07:37:38.147Z"
+  },
+  "english": "done",
+  "published": {
     "long": {
-      "dir": "/home/huynguyen/youtube/Đeo nhạc cho mèo",
+      "videoId": "aDFkNgGpwag",
+      "url": "https://youtu.be/aDFkNgGpwag",
       "publishAt": "2026-11-21T12:30:00.000Z",
       "channel": "huy-ke-chuyen",
-      "at": "2026-11-18T01:40:48.667Z"
+      "at": "2026-11-19T07:30:19.045Z",
+      "manual": true
     },
     "shorts": [
       {
-        "dir": "/home/huynguyen/youtube/Đeo nhạc cho mèo",
+        "videoId": "IyGvbQhMdVs",
+        "url": "https://youtube.com/shorts/IyGvbQhMdVs",
         "publishAt": "2026-11-23T00:30:00.000Z",
         "channel": "huy-ke-chuyen",
-        "at": "2026-11-18T01:40:48.668Z"
+        "at": "2026-11-19T07:31:27.756Z",
+        "manual": true
       },
       {
-        "dir": "/home/huynguyen/youtube/Đeo nhạc cho mèo",
+        "videoId": "Tadjh9_l-Dc",
+        "url": "https://youtube.com/shorts/Tadjh9_l-Dc",
         "publishAt": "2026-11-23T05:00:00.000Z",
         "channel": "huy-ke-chuyen",
-        "at": "2026-11-18T01:40:48.669Z"
+        "at": "2026-11-19T07:32:33.410Z",
+        "manual": true
       },
       {
-        "dir": "/home/huynguyen/youtube/Đeo nhạc cho mèo",
+        "videoId": "7d9ZYGEv8Sc",
+        "url": "https://youtube.com/shorts/7d9ZYGEv8Sc",
         "publishAt": "2026-11-23T10:00:00.000Z",
         "channel": "huy-ke-chuyen",
-        "at": "2026-11-18T01:40:48.670Z"
+        "at": "2026-11-19T07:33:27.821Z",
+        "manual": true
       }
-    ]
+    ],
+    "en": {
+      "videoId": "2339b0hNJ8Y",
+      "url": "https://youtu.be/2339b0hNJ8Y",
+      "publishAt": "2026-11-23T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-11-19T07:34:28.876Z",
+      "manual": true
+    }
   },
-  "drive": {
-    "folder": "Đeo nhạc cho mèo",
-    "mtime": 1794966048677.6606,
-    "at": "2026-11-18T01:43:44.738Z"
+  "social": {
+    "facebook:short:0": "2026-11-23T00:30:24.934Z",
+    "facebook:short:1": "2026-11-23T05:00:16.548Z",
+    "facebook:short:2": "2026-11-23T10:00:19.249Z"
   },
-  "english": "ready"
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1119170904220735",
+      "postId": "122108293545549373",
+      "url": "https://www.facebook.com/reel/1119170904220735/",
+      "at": "2026-11-23T00:30:24.934Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1894338121929992",
+      "postId": "122108437389549373",
+      "url": "https://www.facebook.com/reel/1894338121929992/",
+      "at": "2026-11-23T05:00:16.548Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1167876425924027",
+      "postId": "122108702985549373",
+      "url": "https://www.facebook.com/reel/1167876425924027/",
+      "at": "2026-11-23T10:00:19.249Z"
+    }
+  },
+  "pruned": {
+    "video.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/1.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/2.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/3.mp4": "2026-12-11T04:36:37.013Z",
+    "video.en.mp4": "2026-12-11T04:36:37.013Z"
+  }
 }

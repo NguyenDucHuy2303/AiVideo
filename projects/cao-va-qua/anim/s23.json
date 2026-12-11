@@ -1,0 +1,129 @@
+{
+  "narration": "Gà (buồn rầu): \"Lúc nãy chúng em gọi chị mãi, mà chị mải nghe khen nên không nghe thấy.\" Quạ (thở dài): \"Các em nói đúng. Chị nghe lời ngọt nên quên mất con cá mình đang ngậm.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ga",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "sad",
+        "then": "idle",
+        "thenFace": "sad"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "worried"
+      },
+      {
+        "id": "ca",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.433333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ga",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#b8863b"
+      },
+      "x": -520,
+      "scale": 0.7,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": -520,
+      "scale": 0.4,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ga",
+      "at": 0,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    },
+    {
+      "actor": "ga",
+      "at": 4.22,
+      "do": "idle",
+      "face": "sad"
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "sad"
+    },
+    {
+      "actor": "qua",
+      "at": 4.22,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ga",
+        "qua",
+        "ca"
+      ],
+      "push": 0.06
+    }
+  ]
+}

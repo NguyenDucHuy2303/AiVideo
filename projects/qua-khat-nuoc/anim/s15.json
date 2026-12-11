@@ -1,0 +1,68 @@
+{
+  "narration": "Bác Quạ nghĩ, hay là xô cho bình đổ ra? Rồi bác vội lắc đầu. Quạ (lo lắng): \"Không được. Bình mà đổ thì nước thấm xuống đất hết, chẳng ai được uống nữa.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "idle",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.433333333333334,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "qua",
+      "at": 4.22,
+      "do": "idle",
+      "face": "worried"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

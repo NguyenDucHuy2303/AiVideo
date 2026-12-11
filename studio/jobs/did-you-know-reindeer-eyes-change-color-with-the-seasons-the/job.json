@@ -1,0 +1,84 @@
+{
+  "slug": "did-you-know-reindeer-eyes-change-color-with-the-seasons-the",
+  "topic": "Did you know reindeer eyes change color with the seasons? They look golden in summer and blue in winter, which helps them see in the dark!",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-06T12:06:35.291Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-06T12:07:28.769Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-09T10:48:27.349Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 6.5/10)"
+    },
+    {
+      "at": "2026-12-09T10:48:32.954Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-09T11:26:06.310Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-09T11:26:06.404Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-09T11:36:32.777Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-09T18:13:29.354Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (56 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Christmas is in 18 days and reindeer are a favorite of kids. It is a surprising, checkable fact (Wikipedia: Reindeer, tapetum lucidum changes from gold to blue in winter). It can be shown with two pictures: a golden eye and a blue eye.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 6.5,
+    "why": "Chủ đề đúng sự thật (lớp tapetum lucidum của tuần lộc đổi từ vàng-xanh sang xanh dương vào mùa đông) và rất hấp dẫn với trẻ, câu mở \"mắt đổi màu\" cuốn hút, nhưng kịch bản quá mơ hồ khi không nói rõ màu nào đổi sang màu nào, không giải thích vì sao (mô đen tối thu nhiều ánh sáng hơn, độ nhạy tăng nhưng ảnh mờ hơn), câu đùa \"đổi màu mũi\" của Hùng lạc đề và khó dựng, nên thiếu chiều sâu và hình ảnh cụ thể.",
+    "hash": "6f212b80853475fc"
+  },
+  "autoPicked": true,
+  "longJob": "why-is-it-that-reindeer-eyes-change-color-with-the-seasons-t",
+  "inspect": {
+    "at": "2026-12-09T11:36:32.775Z",
+    "perMinute": 1,
+    "byKind": {
+      "head-cut": {
+        "count": 1,
+        "seconds": 1.7
+      }
+    }
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-12-09T18:13:29.325Z",
+    "mtimeMs": 1796816188290.839,
+    "ok": true,
+    "problems": [],
+    "seconds": 56
+  },
+  "autoApproved": "2026-12-09T18:13:29.325Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Reindeer Eyes Change Color!",
+        "publishAt": "2026-12-15T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.179Z"
+      }
+    ]
+  }
+}

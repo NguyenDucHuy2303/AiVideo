@@ -1,0 +1,117 @@
+{
+  "castFile": "cast.json",
+  "duration": 7.03,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 4.92,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"90\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Tám cơ lưỡi</text><path d=\"M300 180 Q500 130 700 180 Q760 300 680 400 Q500 450 320 400 Q240 300 300 180 Z\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><path d=\"M370 230 L630 230\" stroke=\"#e53935\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"1.5\"/><path d=\"M370 270 L630 270\" stroke=\"#fb8c00\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"1.8\"/><path d=\"M370 310 L630 310\" stroke=\"#43a047\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"2.1\"/><path d=\"M370 350 L630 350\" stroke=\"#4aa3e0\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"2.4\"/><text x=\"500\" y=\"500\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"2.6\">4 cơ bên trong</text><path d=\"M100 400 L330 360\" stroke=\"#8e24aa\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"4\"/><path d=\"M100 450 L340 390\" stroke=\"#ffd23f\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"4.3\"/><path d=\"M900 400 L670 360\" stroke=\"#3a2a20\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"4.6\"/><path d=\"M900 450 L660 390\" stroke=\"#fb8c00\" stroke-width=\"14\" stroke-linecap=\"round\" data-in=\"4.9\"/><text x=\"500\" y=\"555\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5\">4 cơ bên ngoài</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 4.22
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

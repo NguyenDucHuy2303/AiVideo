@@ -1,0 +1,400 @@
+{
+  "narration": "Quân Nam Hán rối loạn, ngã rạp, rơi tõm xuống nước, tan tác bỏ chạy. Hoằng Tháo không thoát được và bị quân ta bắt. Cả đoàn quân xâm lược tan vỡ. Tướng sĩ (mừng rỡ): \"Thắng rồi! Ta thắng rồi!\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "hoang_thao",
+        "place": "left",
+        "enter": "none",
+        "act": "kneel",
+        "face": "sad",
+        "then": "kneel",
+        "thenFace": "sad"
+      }
+    ],
+    "crowd": {
+      "id": "tuong_si",
+      "count": 4,
+      "act": "march",
+      "then": "fall"
+    },
+    "fx": [
+      "pop"
+    ],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 11.466666666666667,
+  "time": "dusk",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "hoang_thao",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#c9c9c0",
+          "trim": "#b22222"
+        },
+        "headwear": "enemy_helmet",
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "thin",
+          "eyeScale": 1
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "tuong_si_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f4a6b",
+            "trim": "#1f2f45",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a3a",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2a1a10",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "tuong_si_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f4a6b",
+            "trim": "#1f2f45",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a3a",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2a1a10",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "tuong_si_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f4a6b",
+            "trim": "#1f2f45",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a3a",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2a1a10",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "tuong_si_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f4a6b",
+            "trim": "#1f2f45",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a3a",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2a1a10",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "hoang_thao",
+      "at": 0,
+      "do": "kneel",
+      "face": "sad"
+    },
+    {
+      "actor": "hoang_thao",
+      "at": 5.73,
+      "do": "kneel",
+      "face": "sad"
+    },
+    {
+      "actor": "tuong_si_1",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 11.466666666666667
+    },
+    {
+      "actor": "tuong_si_1",
+      "at": 5.73,
+      "do": "fall"
+    },
+    {
+      "actor": "tuong_si_2",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 11.466666666666667
+    },
+    {
+      "actor": "tuong_si_2",
+      "at": 6.08,
+      "do": "fall"
+    },
+    {
+      "actor": "tuong_si_3",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 11.466666666666667
+    },
+    {
+      "actor": "tuong_si_3",
+      "at": 6.43,
+      "do": "fall"
+    },
+    {
+      "actor": "tuong_si_4",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 11.466666666666667
+    },
+    {
+      "actor": "tuong_si_4",
+      "at": 6.78,
+      "do": "fall"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "impact",
+      "on": "tuong_si_1",
+      "at": 6.33,
+      "power": 0.3
+    },
+    {
+      "fx": "impact",
+      "on": "tuong_si_2",
+      "at": 6.68,
+      "power": 0.3
+    },
+    {
+      "fx": "impact",
+      "on": "tuong_si_3",
+      "at": 7.029999999999999,
+      "power": 0.3
+    },
+    {
+      "fx": "impact",
+      "on": "tuong_si_4",
+      "at": 7.38,
+      "power": 0.3
+    },
+    {
+      "fx": "pop",
+      "on": "hoang_thao",
+      "at": 5.73,
+      "dur": 6.88
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "hoang_thao"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.73,
+      "type": "full",
+      "on": [
+        "hoang_thao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

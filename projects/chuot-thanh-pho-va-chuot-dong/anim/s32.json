@@ -1,0 +1,72 @@
+{
+  "narration": "Các bạn có biết không, đây là một truyện ngụ ngôn rất xưa. Người ta kể rằng ông Ê-dốp, một người kể chuyện ở nước Hy Lạp từ hơn hai nghìn năm trước, đã để lại rất nhiều truyện ngụ ngôn về loài vật biết nói. Đến nay, trẻ em khắp nơi vẫn kể cho nhau nghe.",
+  "plan": {
+    "set": "field",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "rays"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 16.033333333333335,
+  "time": "dusk",
+  "mood": "majestic",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 0,
+      "scale": 0.9,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "worry",
+      "face": "happy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 16.033333333333335,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "chuot_pho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

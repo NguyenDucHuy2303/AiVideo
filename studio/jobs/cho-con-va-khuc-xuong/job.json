@@ -1,0 +1,32 @@
+{
+  "slug": "cho-con-va-khuc-xuong",
+  "topic": "Chó con và khúc xương",
+  "status": "review",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-10T10:38:34.042Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-10T10:43:52.052Z",
+      "status": "review"
+    }
+  ],
+  "kind": "ngụ ngôn",
+  "era": "co_tich_lang_que",
+  "summary": "Chú chó Vện xin được khúc xương to ở nhà bác hàng thịt, vui vẻ ngậm về nhà. Đi qua chiếc cầu ván bắc ngang ao, Vện nhìn xuống nước thấy một chú chó khác cũng ngậm khúc xương to hơn. Vì tham, Vện sủa lên đòi cướp, khúc xương rơi tõm xuống ao. Mèo Mướp và bạn bè chứng kiến, cùng an ủi và nhắc Vện: bóng dưới nước chính là mình. Vện hiểu ra bài học và biết chia sẻ phần còn lại.",
+  "by": "claude-opus",
+  "art": {
+    "style": "mau_nuoc",
+    "intro": "sach_truyen",
+    "outro": "dong_que",
+    "suggest": {
+      "style": "mau_nuoc",
+      "intro": "sach_truyen",
+      "outro": "dong_que",
+      "why": "Truyện thú vật nhẹ nhàng cho bé, nên màu nước mềm mại hợp nhất; mở bằng cuốn sách truyện và khép lại bằng cánh diều đồng quê.",
+      "by": "brain"
+    }
+  }
+}

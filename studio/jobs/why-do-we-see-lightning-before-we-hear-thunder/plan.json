@@ -1,0 +1,773 @@
+{
+  "title": "Why Do We See Lightning Before We Hear Thunder?",
+  "question": "Why do we see lightning before we hear thunder?",
+  "answer": "Lightning and thunder are made at the same moment. Light reaches us almost instantly, but sound moves much more slowly through the air, about 1 kilometre every 3 seconds. That is why the boom arrives after the flash. If you count the seconds between them and divide by three, you get roughly how many kilometres away the lightning was.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A cosy living room at night with rain on the window. A bright lightning flash lights up the room, and Bối and Beo jump on the sofa. Huy sits beside them and Hùng is holding a bowl of popcorn."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Whoa! A big flash! Where is the boom?"
+        },
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "Wait for it... Boom! Huy, why does the thunder always come late?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Great question, Bối. And here is a surprise. The flash and the boom are made at the very same moment."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "The same moment? But I heard it later!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiles at the camera. Small drawings of a storm cloud, an eye and an ear float beside him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Hi friends, welcome to Ask Huy! Today we will find out why we see lightning before we hear thunder. You will also learn a secret trick that tells you how far away a storm is, just by counting."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối holds up one finger with a big idea. Her thought bubble shows a cartoon eye racing ahead of a cartoon ear on a running track."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "I know! Our eyes are faster than our ears. Eyes see right away, but ears need time to think."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That is a smart guess, Bối. Eyes and ears really do work in different ways. But both of them work super quickly, in a tiny part of a second. So the waiting does not happen inside your head."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo giggles. His thought bubble shows a little grey thunder cloud sitting down to tie its shoes while a lightning bolt runs off ahead."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Maybe thunder is slow because it has to put its shoes on!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Ha! Thunder in sneakers. I love it, Beo. Guessing is how scientists start."
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Or maybe the lightning happens first, and the thunder happens a bit after?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lots of people think that. But no, they start together. The waiting happens on the trip from the storm to you. Let's find out why, one step at a time."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A dark storm cloud with three jagged lightning bolts. One flashes inside the cloud, one jumps to another cloud and one goes down to the ground. A label says a giant spark of electricity."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step one. What is lightning? Lightning is a giant spark of electricity in a thunderstorm. It can flash inside a cloud, jump from one cloud to another, or zap from a cloud down to the ground."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng, in socks, shuffles across a carpet and touches a metal door handle. A tiny blue spark snaps at his fingertip, he jumps and his hair stands up."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Ooh! A tiny spark jumped from my finger. It tickled!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That little snap is a tiny cousin of lightning. Lightning is the same kind of thing, but much, much bigger and far more powerful."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Hùng made baby lightning!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Two thermometers side by side. One stands next to the Sun and one next to a lightning bolt, and the lightning thermometer reads even higher."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lightning makes the air around it very, very hot. In a flash, that air can get hotter than the surface of the Sun!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Hotter than the Sun? Wow!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "A glowing lightning bolt with the air around it drawn as a tube. Big arrows push outward on every side, and the word BOOM is written in big letters."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When air heats up that fast, it pushes outward super quickly, almost like an explosion. That big push of air makes a huge noise, and that noise is thunder. It can sound like a crash, a boom or a long rumble."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So the lightning makes the thunder!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up a card showing a lightning bolt plus a BOOM bubble. A little clock shows that they both start at the same time."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Exactly! Here is our step one takeaway. Lightning and thunder are made at the same moment, in the same place."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng stands at the far end of a long hallway and switches on a torch. The beam reaches Bối at the other end right away."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Ready, Bối? Click!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The light got to me right away!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now, the flash and the boom both have to travel to you. Think of them as two runners in a race. Our first runner is light."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "count",
+        "what": "A big number, 300,000 kilometres, next to a stopwatch showing 1 second. A bright beam of light zooms past."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Light is the fastest thing there is. In just one second, light can zoom about three hundred thousand kilometres. That is a giant number!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "A bright beam of light loops around the Earth seven times. A stopwatch in the corner shows 1 second."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Light is so fast that it could go around the whole Earth about seven times in one second."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Seven times? I can't even run around my house in one second!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A storm cloud far away over hills, with a lightning bolt. A straight yellow line of light goes to a child's eye at a window and is labelled almost no waiting."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So when lightning flashes, even many kilometres away, its light reaches your eyes almost instantly. Instantly means with almost no waiting at all. Step two takeaway. The flash reaches you almost right away."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng kneels on the floor with a long, stretched-out spring toy. He pushes one end, and a bump of squeezed coils travels along to the other end."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Look! I push one end, and the bump runs all the way along my spring."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now for our second runner, sound. Sound is a vibration. A vibration is a quick little shake, back and forth. The shake travels along, just like the bump on Hùng's spring."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zooming into the air. Tiny round bits of air, drawn as dots in a row, each bump into the next one, with a small ear at the end of the row."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Air is made of tiny bits, much too small to see. When lightning shakes the air, one bit bumps the next bit, and that one bumps the next. Bump, bump, bump, all the way to your ear."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Like dominoes falling down!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Just like dominoes, Beo!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A row of football pitches side by side. A sound wave arrow stretches across a little more than three of them, and a stopwatch shows 1 second."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Sound is fast too. In air, it travels about three hundred and forty metres every second. That is like crossing more than three football pitches in one second!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "That's really fast!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A race track. A speedy rocket labelled light is already at the finish line, and a cute snail labelled sound is only just starting."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It is fast. But light is almost a million times faster! Next to light, sound is like a snail racing a rocket."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Go, little snail, go!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "A storm cloud on the left and a house on the right. A light arrow has already reached the house, but a sound wave arrow is only halfway across the fields."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So in a storm, the flash and the boom start out together. The flash arrives almost at once. But the boom is still on its way, bumping through the air."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "So thunder isn't really late. It's just a slower traveller!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Three bars show how fast sound travels. There is a short bar for air, a bar about four times longer for water and a very long bar for iron. Hùng stands beside the bars holding a glass of water and a metal spoon."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I brought water and a metal spoon. Does sound go at the same speed through them?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Good question, Hùng! Sound actually goes faster through water, about four times faster than through air. Through iron it is about fifteen times faster. But a storm's boom comes to us through the air."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy gives a thumbs up next to a little picture of a rocket and a snail."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step three takeaway. Light is super fast and sound is much slower, so the thunder always arrives after the flash."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Two pictures side by side. On one side a storm is close to a house, and the flash and a big BOOM arrive almost together. On the other the storm is far away, the flash comes first and a small rumble arrives much later."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four, the cool trick. The farther away the lightning is, the longer the boom has to travel, so the longer you wait. When lightning is close, the thunder comes very soon and very loud. When it is far away, you wait a few seconds, or even many seconds."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A road with three marks, one second, two seconds and three seconds, ending at a flag marked 1 kilometre. Ten little football pitches are drawn along the road."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Sound needs about three seconds to travel one kilometre. One kilometre is about as long as ten football pitches in a row."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Ten pitches! That's a lot of football!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối and Beo stand inside at a window with Huy. Bối counts on her fingers while a flash far away lights up the sky."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, from inside your home, watch for a flash. The moment you see it, start counting slowly, like this."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "One banana, two banana, three banana, four banana, five banana, six banana... Boom!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A big sum, 6 seconds divided by 3 equals 2 kilometres. A small storm cloud is on one side, the house is on the other and a 2 km arrow runs between them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Six seconds! Now we divide by three. Six divided by three is two. So that lightning was about two kilometres away."
+        },
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "I measured a storm with bananas!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "The whole family is safe indoors, looking out at the rain. On the wall, a friendly sign says When thunder roars, go indoors."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "One very important rule. If you can hear thunder, the storm is close enough to be dangerous. Go inside a building and stay there until the storm has passed. Always do your counting from indoors, with a grown-up."
+        },
+        {
+          "who": "Beo",
+          "how": "firmly",
+          "text": "Thunder roars, go indoors!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up a card showing four pictures in a row. A flash, a counting hand, a divided by 3 sign and a distance flag."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four takeaway. Count the seconds between the flash and the boom, then divide by three. That tells you about how many kilometres away the lightning is."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A sunny park with a football pitch. Hùng waves from the far end with a toy drum, while Huy, Bối and Beo stand at the other end. Hùng's drumstick slips out of his hand and rolls away on the grass."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Let's check this with no storm at all, on a sunny day. Hùng went to the far end of a football pitch with a drum."
+        },
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Ready? Watch my stick! Oops!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Wait, wait, my stick ran away. Got it!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "The view from the children's end of the pitch. Far away, Hùng's stick hits the drum, and a small sound wave is still travelling across the grass toward Bối and Beo."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "I saw the stick hit the drum first, and then I heard the bang just a tiny bit later!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes! The pitch is about one hundred metres long, so the sound needs about a third of a second to reach us. That is very short, but you can notice it."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "The bang was a little bit slow!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "diagram",
+        "what": "A dream bubble showing a storm. The flash and a BOOM reach a house together, drawn as two rockets side by side."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine if sound were as fast as light. Every flash would arrive with its boom at exactly the same time."
+        },
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "Then our counting trick would never work!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "A storm cloud and a child at a window. A rocket of light reaches the child first, and a snail-like sound wave follows behind. Labels say light first and sound later."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, why do we see lightning before we hear thunder? They are made at the same moment. But light zooms to us almost instantly, while sound travels much more slowly through the air. So the boom arrives later."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "count",
+        "what": "A cartoon Earth with lots of little lightning bolts popping up all over it. A counter shows 50 to 100 every second."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "And here is a fun fact. Around the world, lightning strikes the Earth about fifty to one hundred times every second!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Every second? What a busy sky!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "So right now, somebody is counting bananas!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo are waving. Hùng holds a drawing of a rainbow upside down, and a big red subscribe button says Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Next time we will ask a colourful question. Why is a rainbow shaped like a curve? Hùng, I think your rainbow is upside down!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Oops! Now it's a rainbow smile."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Subscribe to Ask Huy so you don't miss it. See you next time!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye, thunder!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Lightning is a very powerful electrical discharge, a giant spark of electricity made in a thunderstorm.",
+      "source": "Lightning"
+    },
+    {
+      "claim": "Lightning can happen inside a cloud, between clouds, or from a cloud to the ground.",
+      "source": "Lightning"
+    },
+    {
+      "claim": "A small static spark from a carpet and a door handle is a tiny version of the same kind of electrical spark.",
+      "source": "Basic school knowledge"
+    },
+    {
+      "claim": "Lightning can heat the air to temperatures hotter than the surface of the Sun.",
+      "source": "Lightning"
+    },
+    {
+      "claim": "The suddenly heated air expands very quickly, almost like an explosion, and this makes thunder.",
+      "source": "Lightning; Thunder"
+    },
+    {
+      "claim": "Thunder can sound like a boom, a crash or a rumble.",
+      "source": "Thunder"
+    },
+    {
+      "claim": "Thunder is made when lightning strikes, so they start at the same moment.",
+      "source": "Thunder"
+    },
+    {
+      "claim": "Light travels about 300,000 kilometres in one second (299,792,458 metres per second in a vacuum, only very slightly slower in air).",
+      "source": "Speed of light"
+    },
+    {
+      "claim": "Light could go around the Earth about seven times in one second (the Earth is about 40,000 km around).",
+      "source": "Speed of light; Basic school knowledge"
+    },
+    {
+      "claim": "Sound is a vibration that travels through a material such as air.",
+      "source": "Speed of sound"
+    },
+    {
+      "claim": "In air, sound travels about 340 metres per second (343 m/s at 20 °C).",
+      "source": "Speed of sound"
+    },
+    {
+      "claim": "Light is almost a million times faster than sound in air (about 300,000,000 compared with about 343 metres per second).",
+      "source": "Speed of light; Speed of sound"
+    },
+    {
+      "claim": "Sound travels about 4 times faster in water and about 15 times faster in iron than in air.",
+      "source": "Speed of sound"
+    },
+    {
+      "claim": "When lightning is close, thunder comes soon after the flash and is very loud. When it is farther away, the thunder comes a few seconds or many seconds later.",
+      "source": "Thunder"
+    },
+    {
+      "claim": "People can estimate how far away lightning is by counting the seconds between the flash and the thunder.",
+      "source": "Thunder"
+    },
+    {
+      "claim": "Sound takes about 3 seconds to travel 1 kilometre in air (1 km in 2.92 s).",
+      "source": "Speed of sound"
+    },
+    {
+      "claim": "A football pitch is about 100 metres long, so 1 kilometre is about 10 pitches.",
+      "source": "Basic school knowledge"
+    },
+    {
+      "claim": "Sound needs about a third of a second to travel about 100 metres (100 divided by 343 is about 0.3 s).",
+      "source": "Speed of sound"
+    },
+    {
+      "claim": "Lightning from cloud to ground can strike people. If you can hear thunder, go indoors and stay inside until the storm passes.",
+      "source": "Lightning; Basic weather safety knowledge"
+    },
+    {
+      "claim": "About 50 to 100 lightning bolts strike the Earth every second.",
+      "source": "Lightning"
+    }
+  ],
+  "shorts": [
+    1,
+    12,
+    30,
+    31
+  ],
+  "thumbnail": "Why Is Thunder LATE?",
+  "description": "Why do we see the flash of lightning before we hear the boom of thunder? Huy, Hùng, Bối and little Beo find out that both start at the same moment, but light travels almost a million times faster than sound, and they learn a counting trick to tell how far away a storm is. This video gives kids aged 6–12 a fun, simple science lesson, along with a clear safety rule to share with them: when thunder roars, go indoors.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

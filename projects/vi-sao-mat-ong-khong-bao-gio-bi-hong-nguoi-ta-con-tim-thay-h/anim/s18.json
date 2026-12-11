@@ -1,0 +1,128 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.23,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 7.16,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><icon name=\"pickle jar\" x=\"40\" y=\"150\" size=\"220\" data-in=\"1\"/><text x=\"150\" y=\"470\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"1.5\">Dưa muối</text><icon name=\"candied fruit tray\" x=\"390\" y=\"150\" size=\"220\" data-in=\"3.5\"/><text x=\"500\" y=\"470\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"4\">Mứt Tết</text><icon name=\"honey jar\" x=\"740\" y=\"150\" size=\"220\" data-in=\"6\"/><text x=\"850\" y=\"470\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"6.3\">Mật ong</text><text x=\"320\" y=\"300\" font-family=\"sans-serif\" font-size=\"60\" text-anchor=\"middle\" fill=\"#e53935\" class=\"pulse\" data-in=\"7\">=</text><text x=\"680\" y=\"300\" font-family=\"sans-serif\" font-size=\"60\" text-anchor=\"middle\" fill=\"#e53935\" class=\"pulse\" data-in=\"7\">=</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "pickle jar": {
+        "body": "<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"m22 5l-6-1.141L10 5v1l6 1.394L22 6z\"/><path fill=\"#aeddff\" d=\"M7.895 6C6.296 6 5 7.226 5 8.738v18.524C5 28.774 6.296 30 7.895 30h16.21C25.704 30 27 28.774 27 27.262V8.738C27 7.226 25.704 6 24.105 6z\"/><path fill=\"#bebebe\" d=\"M8 3.5A1.5 1.5 0 0 1 9.5 2h13a1.5 1.5 0 0 1 0 3h-13A1.5 1.5 0 0 1 8 3.5\"/><rect width=\"2\" height=\"20\" x=\"22\" y=\"8\" fill=\"#fff\" rx=\"1\"/><path fill=\"#9b9b9b\" d=\"M9.999 14A1 1 0 0 0 9 15v5a1 1 0 0 0 .999 1H22a1 1 0 0 0 1-1v-5a1 1 0 0 0-.999-1z\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "candied fruit tray": {
+        "body": "<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"M24.167 18.572H8.21A3.21 3.21 0 0 0 5 21.782v4.95c0 1.77 1.44 3.21 3.211 3.21h15.956c1.77 0 3.211-1.44 3.211-3.21v-4.95a3.214 3.214 0 0 0-3.211-3.21\"/><path fill=\"#e6e6e6\" d=\"M24.15 9.132H8.21c-1.77 0-3.21 1.44-3.21 3.21v10.33c0 1.77 1.44 3.21 3.21 3.21h3.35c.25 0 .49.12.63.32a4.87 4.87 0 0 0 4 2.09c1.66 0 3.12-.83 4-2.09c.14-.2.38-.32.63-.32h3.35c1.77 0 3.21-1.44 3.21-3.21v-10.33a3.237 3.237 0 0 0-3.23-3.21\"/><path fill=\"#00a6ed\" d=\"M22.32 11.683H10.04c-1.36 0-2.47 1.11-2.47 2.47v6.81c0 1.36 1.11 2.47 2.47 2.47h3.08c.36 0 .66.25.75.6c.27 1.03 1.2 1.79 2.31 1.79s2.05-.76 2.31-1.79c.09-.35.39-.6.75-.6h3.08c1.36 0 2.47-1.11 2.47-2.47v-6.81c0-1.36-1.1-2.47-2.47-2.47\"/><path fill=\"#f92f60\" d=\"M18.94 3.47v7.1c0 .16.13.28.28.28h.98c.62 0 .95.74.53 1.2l-4.01 4.41a.72.72 0 0 1-1.06 0l-4.02-4.41a.718.718 0 0 1 .53-1.2h.98c.16 0 .28-.13.28-.28v-7.1c0-.26.21-.47.47-.47h4.58c.25 0 .46.21.46.47\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "honey jar": {
+        "body": "<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"m22 5l-6-1.141L10 5v1l6 1.394L22 6z\"/><path fill=\"#aeddff\" d=\"M7.895 6C6.296 6 5 7.226 5 8.738v18.524C5 28.774 6.296 30 7.895 30h16.21C25.704 30 27 28.774 27 27.262V8.738C27 7.226 25.704 6 24.105 6z\"/><path fill=\"#bebebe\" d=\"M8 3.5A1.5 1.5 0 0 1 9.5 2h13a1.5 1.5 0 0 1 0 3h-13A1.5 1.5 0 0 1 8 3.5\"/><rect width=\"2\" height=\"20\" x=\"22\" y=\"8\" fill=\"#fff\" rx=\"1\"/><path fill=\"#9b9b9b\" d=\"M9.999 14A1 1 0 0 0 9 15v5a1 1 0 0 0 .999 1H22a1 1 0 0 0 1-1v-5a1 1 0 0 0-.999-1z\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 6.14
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

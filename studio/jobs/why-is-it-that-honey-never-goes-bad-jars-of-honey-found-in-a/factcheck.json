@@ -1,0 +1,16 @@
+{
+  "issues": [
+    {
+      "scene": 12,
+      "quote": "People have used this secret for thousands of years. They dried strips of fish and meat in the hot sun. They covered food with salt. And they cooked fruit with lots and lots of sugar to make jam.",
+      "problem": "The sources say drying fish and meat in the sun and salting are ancient methods, used for thousands of years. They don't say that making jam with lots of sugar is that old. The sentence puts jam in the same 'thousands of years' list without support.",
+      "fix": "People have used this secret for thousands of years. They dried strips of fish and meat in the hot sun. They covered food with salt. Today, we also cook fruit with lots and lots of sugar to make jam."
+    },
+    {
+      "scene": 23,
+      "quote": "The germ dries up like a tiny raisin. It cannot grow. It cannot make more of itself. And as time goes by, fewer and fewer germs are left.",
+      "problem": "This suggests honey kills every germ that lands in it. The source says low water activity is not a 'kill step'. Some germs can stay alive for a while at low water activity, but they never grow, and their numbers drop over time.",
+      "fix": "The germ loses water, like a tiny raisin. It cannot grow. It cannot make more of itself. Some germs may stay alive for a while, but as time goes by, fewer and fewer germs are left."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 18.33,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 12.83,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Hic stories worldwide</text><path d=\"M250 180 Q330 120 450 140 Q600 110 760 160 Q880 220 840 300 Q780 350 700 340 Q640 400 580 330 Q500 300 440 290 Q330 280 250 240 Z\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><path d=\"M400 340 Q500 320 580 360 Q620 440 560 520 Q500 560 460 500 Q400 420 400 340 Z\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.8\"/><g data-in=\"9\" class=\"pulse\"><ellipse cx=\"400\" cy=\"190\" rx=\"50\" ry=\"30\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text x=\"400\" y=\"202\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\">hic</text></g><text x=\"400\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#2a2a40\" data-in=\"9\">Germany</text><g data-in=\"10.3\" class=\"pulse\"><ellipse cx=\"560\" cy=\"150\" rx=\"50\" ry=\"30\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text x=\"560\" y=\"162\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\">hic</text></g><text x=\"600\" y=\"215\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#2a2a40\" data-in=\"10.3\">Turkey</text><g data-in=\"11.4\" class=\"pulse\"><ellipse cx=\"720\" cy=\"380\" rx=\"50\" ry=\"30\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text x=\"720\" y=\"392\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\">hic</text></g><text x=\"720\" y=\"440\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#2a2a40\" data-in=\"11.4\">India</text><g data-in=\"12.5\" class=\"pulse\"><ellipse cx=\"660\" cy=\"490\" rx=\"50\" ry=\"30\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text x=\"660\" y=\"502\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\">hic</text></g><text x=\"500\" y=\"500\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"28\" fill=\"#2a2a40\" data-in=\"12.5\">Kenya</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 11
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "narration": "Nghe vậy, bác Quạ vui hẳn lên. Quạ (mừng rỡ): \"Cảm ơn cháu Kiến nhé! Bác bay đến đó ngay.\" Ếch (lo lắng): \"Bác tìm được nước thì nhớ gọi bọn cháu với nhé!\" Quạ (cười): \"Nhất định rồi! Bác hứa đấy.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "left",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "fly",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ech",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "worried",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "kien",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium",
+    "crowd": {
+      "id": "hang_kien",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.066666666666666,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ech",
+      "type": "animal",
+      "look": {
+        "species": "frog",
+        "color": "#4f9a3c"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "kien",
+      "type": "animal",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": -520,
+      "scale": 0.5,
+      "facing": 1
+    },
+    {
+      "id": "hang_kien_1",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 900,
+      "scale": 0.4275,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_2",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 1220,
+      "scale": 0.459,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_3",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 1540,
+      "scale": 0.4275,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_4",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 1860,
+      "scale": 0.459,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "qua",
+      "at": 4.53,
+      "do": "fly",
+      "face": "happy",
+      "move": {
+        "toY": -2400,
+        "ease": "in"
+      },
+      "dur": 4.536666666666666
+    },
+    {
+      "actor": "ech",
+      "at": 0,
+      "do": "talk",
+      "face": "worried",
+      "talk": 1
+    },
+    {
+      "actor": "ech",
+      "at": 4.53,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "kien",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "hang_kien_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "hang_kien_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "hang_kien_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "hang_kien_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "qua",
+      "at": 2.7199999999999998,
+      "dur": 5.4399999999999995
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua",
+        "ech",
+        "kien"
+      ],
+      "push": 0.06
+    }
+  ]
+}

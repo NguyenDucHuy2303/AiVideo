@@ -1,0 +1,107 @@
+{
+  "narration": "Sáng hôm sau, hổ lại đến bìa rừng. Mèo đang nằm sưởi nắng bên gốc một cây cao. Hổ (cười): \"Thưa thầy, hôm nay con đến thăm thầy ạ.\" Mèo (vui vẻ): \"Ồ, con đến đấy à. Lại đây ngồi với thầy.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "lie",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.533333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": -3142.8,
+      "scale": 1.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "lie",
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -748.8000000000001,
+        "ease": "out"
+      },
+      "dur": 4.74,
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 4.74,
+      "do": "still",
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 5.27,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "meo",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 13.7,
+  "duration": 15.1,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -16,10 +16,24 @@
       "x": 0
     },
     {
-      "id": "mai",
+      "id": "hung",
       "type": "human",
-      "look": "mai",
-      "x": -140,
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
       "facing": 1
     }
   ],
@@ -31,21 +45,33 @@
       "face": "happy"
     },
     {
-      "actor": "huy",
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
       "at": 1.4,
       "do": "point",
       "face": "happy"
     },
     {
-      "actor": "huy",
-      "at": 9.59,
+      "actor": "hung",
+      "at": 10.57,
       "do": "talk",
       "face": "happy"
     },
     {
-      "actor": "mai",
+      "actor": "boi",
       "at": 0,
       "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
       "face": "happy"
     }
   ],
@@ -55,17 +81,22 @@
       "type": "full",
       "on": [
         "huy",
-        "mai"
+        "hung",
+        "boi",
+        "beo"
       ],
-      "dx": 0.33,
-      "share": 0.56,
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
       "gy": 0.9,
       "push": 0.05
     }
   ],
   "mood": "playful",
   "board": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Equinox: day equals night</text><rect x=\"60\" y=\"470\" width=\"880\" height=\"60\" rx=\"14\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><line x1=\"500\" y1=\"470\" x2=\"500\" y2=\"530\" stroke=\"#3a2a20\" stroke-width=\"4\"/><line x1=\"220\" y1=\"430\" x2=\"220\" y2=\"470\" stroke=\"#43a047\" stroke-width=\"5\" data-in=\"1\"/><text x=\"220\" y=\"425\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#43a047\" data-in=\"1\">20 March</text><line x1=\"720\" y1=\"430\" x2=\"720\" y2=\"470\" stroke=\"#fb8c00\" stroke-width=\"5\" data-in=\"2\"/><text x=\"720\" y=\"425\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#fb8c00\" data-in=\"2\">23 Sept</text><polygon points=\"500,300 450,400 550,400\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3.5\"/><line x1=\"500\" y1=\"170\" x2=\"500\" y2=\"300\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"3.5\"/><line x1=\"300\" y1=\"170\" x2=\"700\" y2=\"170\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"4\" class=\"pulse\"/><icon name=\"sun\" x=\"240\" y=\"90\" size=\"120\" data-in=\"5\"/><icon name=\"moon\" x=\"640\" y=\"90\" size=\"120\" data-in=\"6\"/><text x=\"500\" y=\"560\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"8\">spring and autumn</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">Equinoxes</text><rect x=\"60\" y=\"400\" width=\"880\" height=\"90\" rx=\"20\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"250\" y=\"458\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\">20 March</text><text x=\"750\" y=\"458\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\">23 September</text><line x1=\"250\" y1=\"230\" x2=\"250\" y2=\"390\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"2\"/><line x1=\"150\" y1=\"230\" x2=\"350\" y2=\"230\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"2\"/><icon name=\"sun\" x=\"120\" y=\"140\" size=\"90\" data-in=\"3\"/><icon name=\"moon\" x=\"290\" y=\"140\" size=\"90\" data-in=\"3\"/><line x1=\"750\" y1=\"230\" x2=\"750\" y2=\"390\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"5\"/><line x1=\"650\" y1=\"230\" x2=\"850\" y2=\"230\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"5\"/><icon name=\"sun\" x=\"620\" y=\"140\" size=\"90\" data-in=\"6\"/><icon name=\"moon\" x=\"790\" y=\"140\" size=\"90\" data-in=\"6\"/><text x=\"500\" y=\"200\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#43a047\" data-in=\"8\">equinox</text></svg>",
     "style": "grid",
     "icons": {
       "sun": {
@@ -78,7 +109,8 @@
         "width": 32,
         "height": 32
       }
-    }
+    },
+    "reveal": 9.06
   },
   "speakerShots": false,
   "backdrop": {

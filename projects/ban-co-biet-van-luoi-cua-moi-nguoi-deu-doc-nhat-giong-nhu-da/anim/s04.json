@@ -1,0 +1,106 @@
+{
+  "castFile": "cast.json",
+  "duration": 7.13,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Mặt lưỡi có nhú nhỏ</text><icon name=\"tongue\" x=\"50\" y=\"190\" size=\"280\" data-in=\"1\"/><icon name=\"tongue\" x=\"360\" y=\"190\" size=\"280\" data-in=\"2\"/><icon name=\"tongue\" x=\"670\" y=\"190\" size=\"280\" data-in=\"3\"/><text x=\"190\" y=\"190\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"2\" class=\"pulse\" data-in=\"1.5\">★</text><text x=\"500\" y=\"190\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"2\" class=\"pulse\" data-in=\"2.5\">★</text><text x=\"810\" y=\"190\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"2\" class=\"pulse\" data-in=\"3.5\">★</text><text x=\"500\" y=\"520\" font-family=\"sans-serif\" font-size=\"38\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"4.4\">Nhú nhỏ giúp nếm vị</text></svg>",
+    "style": "grid",
+    "icons": {
+      "tongue": {
+        "body": "<g fill=\"none\"><path fill=\"#89029C\" d=\"M30 7c0 7.73-6.27 14-14 14S2 14.73 2 7z\"/><path fill=\"#F92F60\" d=\"M19.313 12.063h-6.5c-1.079 0-4.797.593-4.797 2.906v7.969C8.016 25.344 10.063 30 16 30c5.938 0 8-4.656 8-7.062v-7.97c0-2.155-3.156-2.905-4.687-2.905\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 4.28
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

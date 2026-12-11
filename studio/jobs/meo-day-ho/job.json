@@ -1,0 +1,149 @@
+{
+  "slug": "meo-day-ho",
+  "topic": "Mèo dạy hổ",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-26T10:44:51.431Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-26T10:47:25.641Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-29T10:00:39.116Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-29T10:40:07.243Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-29T10:45:01.115Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-29T10:45:01.148Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-29T12:48:33.601Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-29T13:21:16.240Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-29T14:21:55.075Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (375 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-11-29T14:38:15.655Z",
+      "status": "done",
+      "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-11-29T17:20:02.043Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
+    }
+  ],
+  "kind": "ngụ ngôn",
+  "era": "co_tich_lang_que",
+  "summary": "Hổ nghe tiếng mèo là thầy giỏi nên xin học võ. Mèo chăm chỉ dạy cho hổ nhiều bài: vồ, nhảy, vút, rình mồi. Hổ học nhanh, ngày càng mạnh. Nhưng lòng hổ nảy ý xấu: muốn ăn thịt thầy để chẳng ai giỏi hơn mình. Mèo đã giữ lại một ngón nghề cuối là leo cây. Khi hổ vồ thầy, mèo phóng thoăn thoắt lên ngọn cây cao, hổ đành đứng dưới gốc nhìn theo. Từ đó hổ không biết trèo, còn mèo giỏi leo cây. Bài học: phải biết ơn thầy cô, người dạy mình, và sự tham lam, vô ơn sẽ bị thua thiệt.",
+  "by": "claude-opus",
+  "art": {
+    "style": "mau_nuoc",
+    "intro": "sach_truyen",
+    "outro": "sach_truyen",
+    "suggest": {
+      "style": "mau_nuoc",
+      "intro": "sach_truyen",
+      "outro": "sach_truyen",
+      "why": "Truyện ngụ ngôn nhẹ nhàng về thú vật và thiên nhiên rừng, làng quê nên màu nước mềm mại hợp nhất, còn cuốn sách truyện mở ra rất hợp với cổ tích ngụ ngôn.",
+      "by": "brain"
+    }
+  },
+  "score": {
+    "value": 8.3,
+    "why": "Điểm mạnh: truyện ngụ ngôn quen thuộc, nhiều người tìm, có mở đầu bằng câu hỏi hấp dẫn, cốt truyện rõ (học võ, phản bội, bài leo cây), bài học biết ơn dễ hiểu và nhiều cảnh hành động dễ dựng hoạt hình; điểm yếu: đoạn dạy võ (4 bài) hơi lặp và dài, phần kết có thông tin \"mèo là Mão\" không chuẩn vì trong dân gian Việt Nam mèo thay thỏ ở vị trí Mão chứ không phải mèo dạy hổ gắn với giáp, và cảnh hổ định ăn thịt thầy cần xử lý nhẹ nhàng cho trẻ 4 tuổi.",
+    "hash": "cf6edc96c0e9d567"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-29T12:48:33.599Z",
+    "perMinute": 8,
+    "byKind": {
+      "speaker-off": {
+        "count": 45,
+        "seconds": 120.1
+      },
+      "prop-face": {
+        "count": 4,
+        "seconds": 2
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-29T14:21:55.074Z",
+    "mtimeMs": 1795956499467.4182,
+    "ok": true,
+    "problems": [],
+    "seconds": 375
+  },
+  "autoApproved": "2026-11-29T14:21:55.074Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Mèo dạy hổ",
+      "publishAt": "2026-12-21T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.590Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Mèo dạy hổ",
+        "publishAt": "2026-12-23T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.597Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Mèo dạy hổ",
+        "publishAt": "2026-12-24T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.602Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Mèo dạy hổ",
+        "publishAt": "2026-12-24T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.604Z"
+      }
+    ],
+    "en": {
+      "dir": "/home/huynguyen/youtube/Mèo dạy hổ",
+      "publishAt": "2026-12-22T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.605Z"
+    }
+  },
+  "drive": {
+    "folder": "Mèo dạy hổ",
+    "mtime": 1795972806229.9124,
+    "at": "2026-11-29T17:22:52.181Z"
+  },
+  "english": "done"
+}

@@ -1,0 +1,246 @@
+{
+  "narration": "Ngày xưa, giặc Minh từ phương Bắc sang chiếm nước ta. Chúng bắt dân nộp thuế thật nặng, cấm cả muối mắm. Lính giặc (quát): \"Nộp thóc ngay! Không nộp thì đừng hòng yên thân!\" Dân làng (khóc): \"Trời ơi, nhà tôi chẳng còn hạt thóc nào nữa rồi.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [],
+    "crowd": {
+      "id": "le_loi",
+      "count": 3,
+      "act": "cheer",
+      "then": "none"
+    },
+    "fx": [],
+    "objects": [
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  "era": "le_so",
+  "duration": 12.833333333333334,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "le_loi_1",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "le_loi_2",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "le_loi_3",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "le_loi_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "le_loi_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "le_loi_3",
+      "at": 0,
+      "do": "cheer"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "le_loi_1",
+        "le_loi_3"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.42,
+      "type": "full",
+      "on": [
+        "le_loi_1"
+      ],
+      "push": 0.06
+    }
+  ]
+}

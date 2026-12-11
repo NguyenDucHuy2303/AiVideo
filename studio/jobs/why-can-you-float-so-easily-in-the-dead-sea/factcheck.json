@@ -1,0 +1,16 @@
+{
+  "issues": [
+    {
+      "scene": 32,
+      "quote": "And heavy water pushes you up much harder than your weight pulls you down.",
+      "problem": "Misleading. When you float, the push up and your weight are equal. They balance. If the push were much bigger, you would shoot upward. The salty water gives a big push using less of your body under water, so you sit higher.",
+      "fix": "And heavy water gives you a big push, so you only need to move a little of it aside to hold you up. The push and your weight balance, and you float high like a cork!"
+    },
+    {
+      "scene": 33,
+      "quote": "Almost half of it is gone!",
+      "problem": "Oversimplified and overstated. The drop from about 1,050 to about 600 square kilometres is about 40 percent, which is less than half. The source also gives the year as 1930, so it is not exactly a hundred years.",
+      "fix": "Now it covers only about 600. That means about two out of every five parts of it are gone!"
+    }
+  ]
+}

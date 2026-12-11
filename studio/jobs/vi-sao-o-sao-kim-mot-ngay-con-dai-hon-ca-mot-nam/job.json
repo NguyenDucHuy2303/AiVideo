@@ -181,37 +181,77 @@
     "seconds": 349
   },
   "autoApproved": "2026-11-16T19:31:52.742Z",
-  "exported": {
+  "exported": {},
+  "drive": {
+    "folder": "Vì sao ở sao Kim, một ngày còn dài hơn cả một năm",
+    "mtime": 1795073183177.919,
+    "at": "2026-11-19T07:27:50.360Z"
+  },
+  "published": {
     "long": {
-      "dir": "/home/huynguyen/youtube/Vì sao ở sao Kim, một ngày còn dài hơn cả một năm",
+      "videoId": "GiyFovqfXsA",
+      "url": "https://youtu.be/GiyFovqfXsA",
       "publishAt": "2026-11-20T12:30:00.000Z",
       "channel": "huy-ke-chuyen",
-      "at": "2026-11-16T19:31:52.797Z"
+      "at": "2026-11-19T07:23:20.270Z",
+      "manual": true
     },
     "shorts": [
       {
-        "dir": "/home/huynguyen/youtube/Vì sao ở sao Kim, một ngày còn dài hơn cả một năm",
+        "videoId": "9Pz7S3TaUdU",
+        "url": "https://youtube.com/shorts/9Pz7S3TaUdU",
         "publishAt": "2026-11-22T00:30:00.000Z",
         "channel": "huy-ke-chuyen",
-        "at": "2026-11-16T19:31:52.799Z"
+        "at": "2026-11-19T07:24:17.012Z",
+        "manual": true
       },
       {
-        "dir": "/home/huynguyen/youtube/Vì sao ở sao Kim, một ngày còn dài hơn cả một năm",
+        "videoId": "0J2f7F8vyp0",
+        "url": "https://youtube.com/shorts/0J2f7F8vyp0",
         "publishAt": "2026-11-22T05:00:00.000Z",
         "channel": "huy-ke-chuyen",
-        "at": "2026-11-16T19:31:52.800Z"
+        "at": "2026-11-19T07:25:15.590Z",
+        "manual": true
       },
       {
-        "dir": "/home/huynguyen/youtube/Vì sao ở sao Kim, một ngày còn dài hơn cả một năm",
+        "videoId": "vVjsesfVq4g",
+        "url": "https://youtube.com/shorts/vVjsesfVq4g",
         "publishAt": "2026-11-22T10:00:00.000Z",
         "channel": "huy-ke-chuyen",
-        "at": "2026-11-16T19:31:52.801Z"
+        "at": "2026-11-19T07:26:23.152Z",
+        "manual": true
       }
     ]
   },
-  "drive": {
-    "folder": "Vì sao ở sao Kim, một ngày còn dài hơn cả một năm",
-    "mtime": 1794857512806.2126,
-    "at": "2026-11-17T01:44:46.965Z"
+  "social": {
+    "facebook:short:0": "2026-11-22T00:30:30.902Z",
+    "facebook:short:1": "2026-11-22T05:00:35.050Z",
+    "facebook:short:2": "2026-11-22T10:00:15.166Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1797902818175013",
+      "postId": "122107225857549373",
+      "url": "https://www.facebook.com/reel/1797902818175013/",
+      "at": "2026-11-22T00:30:30.902Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1608755597965432",
+      "postId": "122107382283549373",
+      "url": "https://www.facebook.com/reel/1608755597965432/",
+      "at": "2026-11-22T05:00:35.050Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1924747125571302",
+      "postId": "122107672005549373",
+      "url": "https://www.facebook.com/reel/1924747125571302/",
+      "at": "2026-11-22T10:00:15.166Z"
+    }
+  },
+  "pruned": {
+    "video.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/1.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/2.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/3.mp4": "2026-12-11T04:36:37.013Z"
   }
 }

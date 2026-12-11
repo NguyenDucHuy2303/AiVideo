@@ -1,0 +1,740 @@
+{
+  "title": "Why Is Your Fingerprint Different From Everyone Else's?",
+  "question": "Why do we have fingerprints, and why is every person's different?",
+  "answer": "Tiny bumps under your skin push the top layer of skin up into ridges, and scientists think these ridges help our hands and feet grip. Your genes and the way your body grows shape the small details of the pattern. That's why each person's fingerprints are their own, and they stay the same your whole life.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A sunny kitchen. Bối and Beo press their fingertips on a window and leave little swirly marks. Huy smiles behind them."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, look! I touched the window and left little swirly stamps!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "I made stamps too! Lots and lots!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Those stamps are fingerprints. And here is a surprise. There are about eight billion people on Earth, and not one of them has fingerprints just like yours."
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to the camera, holding up one finger. A big cartoon fingerprint floats beside him with a question mark."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Today we will find out three things. Why we have fingerprints, how your skin makes them, and why every person's are different. Let's go!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "A bathroom. Bối shows her wrinkly fingers after a bath. A rubber duck sits on the side of the tub."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I think fingerprints are wrinkles. Like when my fingers go all wrinkly in the bath."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good guess, Bối! They are both lines on your fingers. But bath wrinkles go away after you dry off. Fingerprints stay with you every day, your whole life. So they must be something else."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "The living room. Beo wiggles his fingers to tickle Hùng's arm, and Hùng giggles."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "I know! Fingerprints are for tickling!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Your fingertips are very good at feeling things, Beo. That part is true! But those little lines have another job too. Let's look closer."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng walks in carrying a magnifying glass almost as big as he is. He can't see over it and nearly bumps into the sofa."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I found the biggest magnifying glass in the whole house!"
+        },
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Oops. It's so big I can't see where I'm going."
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Careful, Hùng! Bring it here, and let's look at Bối's finger."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "A close-up of a fingertip under the magnifying glass. The skin looks like rows of tiny mountains with valleys between them, labelled ridge and valley."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Look! Up close, a fingertip looks like a land of tiny mountains and valleys. The raised lines are called ridges. A ridge is a long, thin hill. The low lines between them are like little valleys."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A drawing of a hand and a foot with ridge patterns shown. Labels say fingertips, palm, toes, sole."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ridges are not only on your fingertips. They cover your palms, your toes, and the bottoms of your feet too. We call the bottoms of your feet soles."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "My toes have fingerprints?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Toe prints! Yes, they do."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Side by side, a close-up of an arm with tiny hairs, and a close-up of a palm with ridges and no hair."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now look at your arm. It has tiny hairs. Then look at your palm. No hair at all, but lots of ridges. Ridges grow in the places where hair usually doesn't."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up his hand toward the camera. Glowing lines show the ridges on his fingers and palm."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So here is step one. Fingerprints are tiny ridges, like mountains and valleys, on the skin of our hands and feet."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng tries to pick up a wet bar of soap over a sink. The soap shoots out of his hand into the air."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Whoa! It jumped right out of my hand!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Slippery things are hard to hold! Scientists think the ridges help us grip. Grip means holding on tight, like when you pick up a cup or a pencil."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Two sneakers turned upside down. One has a smooth flat sole, the other has a bumpy, lined sole."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Like the bumpy bottoms of my sneakers! They stop me from slipping on the playground."
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "That's a great way to think about it, Bối. Bumps and lines can help things hold on instead of sliding."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Beo walks barefoot across a wooden floor, toes spread wide, looking very pleased with himself."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Scientists think the ridges on your soles help you grip too, when you walk barefoot."
+        },
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "My feet are holding the floor!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Exactly. Scientists are still learning how much the ridges help, but grip is their best idea."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a cup with his fingertips. Small arrows show his ridges pressing on the cup."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step two. Scientists think our ridges help our hands and feet hold on without slipping."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "A cut-away drawing of skin, like a slice of layer cake. The top layer is labelled epidermis, the layer underneath is labelled dermis."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So how does your skin make ridges? Let's look inside. Skin is the biggest organ in your body. An organ is a body part with a job, like your heart. Skin has layers, like a sandwich. The top layer is called the epidermis. Under it is the dermis."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zooming in on where the two layers meet. The top of the dermis has rows of tiny finger-shaped bumps poking up, labelled papillae."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Look at the top of the dermis. It has tiny bumps poking up, like little fingers. Scientists call them papillae. Say it with me. Pa-pill-ee."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Pa-pill-ee! That's a funny word!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng lays a thin blanket over a row of toy blocks on the floor. The blanket shows bumps and lines. One block rolls away under the sofa."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Watch this. Blocks underneath, blanket on top."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The blanket has bumps and lines now!"
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "And one block just rolled under the sofa. I'll get it later."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "The skin drawing again. Arrows show the bumps of the dermis pushing the epidermis up into ridges. A small picture beside it shows two hands with fingers laced together."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Your skin works just like that. In your fingers, palms and soles, the bumps underneath push the top skin up into ridges. The bumps also hold the two layers tightly together, like two hands with their fingers laced together."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "A skin slice with tiny round cells starting deep in the epidermis. Arrows show them moving up to the top and flaking off, while the bumps below stay the same."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "worried",
+          "text": "Do my lines wear off when I play?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good question, Beo! Skin is made of cells, tiny building blocks too small to see. New cells grow deep down, slowly move up, and old ones flake off the top. But the bumps underneath stay put, so the same ridges keep coming back."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy next to a big simple drawing of bumps pushing up a skin layer into ridges."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step three. Tiny bumps under your skin push the top skin up into ridges."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A little glowing book labelled genes inside a cartoon body. Arrows lead to it from a mum and a dad."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now the big question. Why is everyone's pattern different? Part of the answer is genes. Genes are like an instruction book inside your body. You get them from your mum and dad. Your genes help decide your fingerprint pattern."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối and Beo hold up their hands next to each other, palm to palm, comparing them."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "But Beo and I have the same mum and dad. Will our fingerprints match?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Smart thinking! People in a family can have similar kinds of patterns. But scientists think the tiny details also depend on how each body grows. Every body grows a little bit differently, so the details come out different."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "labels",
+        "what": "Three big fingerprint drawings labelled loop, whorl and arch. A hairpin, a snail shell and a small hill are drawn next to them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Fingerprints come in three main shapes. A loop curves around and comes back, like a hairpin. A whorl goes round and round, like a snail shell. An arch rises up like a little hill."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Bối's loop and Beo's loop side by side. Small circles show the places where lines end or split, and they are in different spots on each one."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Even two loops are different up close. Look at where each line stops, or splits into two. The lines are a little different in every person, so no two people have the same fingerprints."
+        },
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "So my fingerprint is the only one like mine!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A timeline with three stops. 1823, a scientist with a magnifying glass. 1858, a man in India looking at a handprint. 1892, a book titled Fingerprints."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "People found this out long ago. In 1823, a scientist named Jan Purkyně began studying skin ridges. In 1858, William Herschel, working in India, saw that fingerprints could tell people apart. In 1892, Francis Galton wrote a book that showed fingerprints stay the same all through life."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng presses his elbow on a phone's fingerprint button, looking confused. Bối points and laughs."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "tired",
+          "text": "Why won't my phone open?"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Hùng, that's your elbow!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Use your finger, Hùng! Lots of phones have fingerprint scanners. They became common about twenty years ago. Forensic scientists use fingerprints too. They are people who use science to find out who was somewhere."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up his thumb. Behind him, his thumbprint glows next to a gold star that says only you."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four. Your genes and the way your body grew made a pattern that belongs only to you."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "On a table, a paper with a dark pencil scribble patch, a roll of clear sticky tape and a white card. Hùng shows each step with numbers 1 to 4."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Want to see your own fingerprint? Ask a grown-up first. One, scribble with a pencil until you get a dark patch. Two, rub your fingertip on it. Three, press clear sticky tape on your fingertip and peel it off. Four, stick the tape on white paper."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "zoom",
+        "what": "Three tape prints on white cards, one loop for Bối and one whorl for Beo. Hùng has a strip of tape stuck on his nose."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "I have a loop!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Mine goes round and round!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That's a whorl, Beo! And Hùng, where's yours?"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Stuck on my nose. Remember to wash the pencil off your hands after, everyone!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "compare",
+        "what": "A crowd of cartoon people all holding up exactly the same fingerprint, and one confused phone with a big question mark."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine if everyone had the very same fingerprint."
+        },
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "Then anyone could open my phone!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Even Hùng's elbow!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands next to a simple drawing showing bumps under the skin, ridges on top, and a hand holding a cup."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, we have fingerprints because tiny bumps under our skin push the top skin into ridges, and scientists think those ridges help us grip. Every person's are different because genes and the way each body grows shape the tiny details."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "labels",
+        "what": "The long word dermatoglyphics split into two parts. Derma has a picture of skin, glyph has a picture of a little stone carving."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here's a fun fact. The study of skin ridges has a long name, dermatoglyphics. It comes from old Greek words that mean skin carving. So you carry tiny carvings on your fingertips!"
+        },
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "I'm a carving!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "The whole family waving by the bathtub with the rubber duck. A big sign says Subscribe to Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we'll answer Bối's guess from today. Why do our fingers go wrinkly in the bath?"
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "Yes! I want to know!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Subscribe to Ask Huy so you don't miss it. See you soon!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A fingerprint is a mark a finger leaves on a surface.",
+      "source": "Fingerprint"
+    },
+    {
+      "claim": "Fingers have tiny ridges, like mountains and valleys.",
+      "source": "Fingerprint"
+    },
+    {
+      "claim": "Fingerprints are different in every person and can be used to tell people apart.",
+      "source": "Fingerprint"
+    },
+    {
+      "claim": "There are about eight billion people on Earth.",
+      "source": "Basic school knowledge"
+    },
+    {
+      "claim": "Ridges are found on the palms, fingers, soles and toes, where hair usually does not grow.",
+      "source": "Dermatoglyphics"
+    },
+    {
+      "claim": "The ridges help us grip when we pick things up or walk barefoot.",
+      "source": "Dermatoglyphics"
+    },
+    {
+      "claim": "Fingertips are good at feeling things. The skin has many nerve endings for touch.",
+      "source": "Human skin"
+    },
+    {
+      "claim": "Skin is the largest organ in the human body.",
+      "source": "Skin"
+    },
+    {
+      "claim": "Skin has layers. The epidermis is on the outside, and the dermis is underneath it.",
+      "source": "Human skin"
+    },
+    {
+      "claim": "The top of the dermis has finger-like bumps called papillae. They push up into the epidermis and hold the two layers together.",
+      "source": "Human skin"
+    },
+    {
+      "claim": "On the palms, fingers, soles and toes, the papillae shape the skin's surface into ridges.",
+      "source": "Human skin"
+    },
+    {
+      "claim": "New skin cells form deep in the epidermis, move upward and flake off at the surface.",
+      "source": "Human skin"
+    },
+    {
+      "claim": "Ridge patterns are set by genes and by other factors as the body grows, so they are unique to each person.",
+      "source": "Human skin"
+    },
+    {
+      "claim": "Fingerprint patterns include loops, whorls and arches.",
+      "source": "Dermatoglyphics"
+    },
+    {
+      "claim": "In 1823, Jan Evangelista Purkyně began the scientific study of the ridges on hands and feet.",
+      "source": "Dermatoglyphics"
+    },
+    {
+      "claim": "In 1858, William Herschel, working in India, saw that fingerprints could be used to identify people.",
+      "source": "Dermatoglyphics"
+    },
+    {
+      "claim": "Francis Galton's 1892 book Fingerprints showed that fingerprints stay the same over time.",
+      "source": "Dermatoglyphics"
+    },
+    {
+      "claim": "Electronic fingerprint scanners became common in the early 21st century.",
+      "source": "Fingerprint"
+    },
+    {
+      "claim": "Forensic scientists use fingerprints to identify people.",
+      "source": "Fingerprint"
+    },
+    {
+      "claim": "The word dermatoglyphics comes from Ancient Greek words meaning skin and carving.",
+      "source": "Dermatoglyphics"
+    }
+  ],
+  "shorts": [
+    1,
+    6,
+    17,
+    21,
+    23,
+    31
+  ],
+  "thumbnail": "Nobody Has Your Fingerprint!",
+  "description": "Why do we have fingerprints, and why does nobody else have yours? Huy, Hùng, Bối and Beo look at the tiny ridges on our skin, learn how bumps under the skin make them, and find out why genes and growing make every pattern different. There's also a safe pencil-and-tape activity so children can look at their own fingerprints with a grown-up.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

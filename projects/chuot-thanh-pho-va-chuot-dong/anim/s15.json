@@ -1,0 +1,116 @@
+{
+  "narration": "Chuột Đồng rón rén trèo lên mâm. Chú ôm miếng bánh dày trắng mềm, gặm một miếng nhỏ. Chuột Đồng (vui vẻ): \"Ngon quá! Mềm và dẻo ơi là dẻo!\"",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "eat",
+        "face": "joy",
+        "then": "eat",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "bowls",
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.033333333333333,
+  "time": "night",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      },
+      {
+        "type": "rice",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": 0,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "eat",
+      "face": "joy"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 4.02,
+      "do": "eat",
+      "face": "happy"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "chuot_dong",
+      "at": 2.4099999999999997,
+      "dur": 4.819999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chuot_dong",
+        "chuot_pho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

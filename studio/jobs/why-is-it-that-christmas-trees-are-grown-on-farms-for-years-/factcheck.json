@@ -1,0 +1,10 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "A tree like this often grew on a farm for about 7 to 10 years before it came to your home.",
+      "problem": "The sources don't give this number. They only say plantation trees are cut after 10 to 60 years, and fast-wood plantations after as little as 5 to 15 years. The script repeats \"7 to 10 years\" as a fixed fact in scenes 22, 24, 28 and 32. Real growing time depends on the tree type and the size wanted.",
+      "fix": "A tree like this often grew on a farm for about 7 years or more before it came to your home. Some take a bit less and some take longer."
+    }
+  ]
+}

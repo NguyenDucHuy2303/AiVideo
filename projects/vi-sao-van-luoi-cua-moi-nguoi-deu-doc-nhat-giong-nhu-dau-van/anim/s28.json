@@ -1,0 +1,105 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.3,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"85\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Gầy đi thì dài ra</text><ellipse cx=\"230\" cy=\"340\" rx=\"130\" ry=\"110\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><rect x=\"500\" y=\"300\" width=\"440\" height=\"70\" rx=\"35\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\"/><path d=\"M390 340 L480 340\" stroke=\"#43a047\" stroke-width=\"10\" fill=\"none\" class=\"flow\" stroke-dasharray=\"20 12\" data-in=\"2.5\"/><polygon points=\"470 310 520 340 470 370\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2.5\"/><text x=\"230\" y=\"520\" font-family=\"sans-serif\" font-size=\"48\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"4\">Cục tròn</text><text x=\"720\" y=\"480\" font-family=\"sans-serif\" font-size=\"48\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5\">Sợi dài</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 6.18
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "narration": "Một hôm, có tiếng gõ khẽ ngoài cửa hang. Chuột Đồng thò đầu ra. Thì ra là Chuột Phố, người bạn cũ, sống trong nhà phú ông trên phố huyện. Chuột Phố (vui vẻ): \"Chuột Đồng ơi! Tớ về thăm cậu đây!\" Chuột Đồng (mừng rỡ): \"Ôi, Chuột Phố! Lâu lắm rồi mới gặp cậu. Vào nhà đi, vào đi!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "joy",
+        "then": "talk",
+        "thenFace": "joy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 15.1,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 2420,
+      "scale": 0.9,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "wave",
+      "face": "joy"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 7.55,
+      "do": "talk",
+      "face": "joy",
+      "talk": 1
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 520,
+        "ease": "out"
+      },
+      "dur": 6.8,
+      "face": "happy"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 6.8,
+      "do": "still",
+      "face": "happy"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 7.55,
+      "do": "wave",
+      "face": "happy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "pop",
+      "on": "chuot_dong",
+      "at": 7.55,
+      "dur": 9.059999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chuot_dong",
+        "chuot_pho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "narration": "Các bạn nhỏ ơi, theo các bạn, người chạy nhanh nhất có phải lúc nào cũng về đích đầu tiên không? Hôm nay, Huy Kể Chuyện sẽ kể cho các bạn nghe câu chuyện Rùa và Thỏ, một cuộc chạy thi thật đặc biệt.",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "rua",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.366666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "rua",
+      "at": 6.18,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "tho",
+      "at": 6.18,
+      "do": "idle",
+      "face": "proud"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "rua",
+      "at": 3.71,
+      "dur": 7.42
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "rua",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

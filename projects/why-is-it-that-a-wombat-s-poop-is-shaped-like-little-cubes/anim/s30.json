@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 13.87,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 9.71,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Why Cubes?</text><rect x=\"40\" y=\"130\" width=\"270\" height=\"380\" rx=\"24\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2\"/><icon name=\"wombat\" x=\"90\" y=\"190\" size=\"170\" data-in=\"2.5\"/><icon name=\"grass\" x=\"130\" y=\"340\" size=\"90\" data-in=\"3\"/><text x=\"175\" y=\"480\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"3\">Eat grass</text><line x1=\"320\" y1=\"320\" x2=\"380\" y2=\"320\" stroke=\"#3a2a20\" stroke-width=\"8\" stroke-dasharray=\"14 8\" class=\"flow\" data-in=\"4.5\"/><rect x=\"365\" y=\"130\" width=\"270\" height=\"380\" rx=\"24\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5\"/><path d=\"M400 250 Q500 200 600 250 Q500 330 400 330\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"30\" data-in=\"5.5\"/><icon name=\"water drop\" x=\"440\" y=\"370\" size=\"50\" class=\"float\" data-in=\"6.5\"/><icon name=\"water drop\" x=\"540\" y=\"370\" size=\"50\" class=\"float\" data-in=\"7\"/><text x=\"500\" y=\"480\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"6.5\">Dries out</text><line x1=\"645\" y1=\"320\" x2=\"705\" y2=\"320\" stroke=\"#3a2a20\" stroke-width=\"8\" stroke-dasharray=\"14 8\" class=\"flow\" data-in=\"8.2\"/><rect x=\"690\" y=\"130\" width=\"270\" height=\"380\" rx=\"24\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"8.8\"/><path d=\"M720 260 L800 260\" stroke=\"#fb8c00\" stroke-width=\"30\" data-in=\"9\"/><polygon points=\"800,230 860,230 860,290 800,290\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"9.2\"/><path d=\"M760 190 L780 225 M880 190 L860 225\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"9.4\"/><text x=\"825\" y=\"480\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"9.4\">Squeeze!</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "water drop": {
+        "body": "<path fill=\"#26c9fc\" d=\"M18.27 3.388c-.991-1.85-3.663-1.85-4.643 0l-6.273 11.8c-3.842 6.58.95 14.81 8.614 14.81h.21c7.554 0 12.266-8.1 8.494-14.58z\"/>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 8.32
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

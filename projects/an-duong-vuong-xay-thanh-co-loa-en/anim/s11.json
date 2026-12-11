@@ -1,0 +1,275 @@
+{
+  "narration": "Rùa Vàng nhìn quanh chân thành, rồi chậm rãi nói. Rùa Vàng (dõng dạc): \"Thành đổ là do yêu quái Bạch Kê Tinh phá đấy. Nó là con gà trắng tu luyện nghìn năm thành tinh.\" An Dương Vương (ngạc nhiên): \"Yêu quái ư? Thảo nào thành cứ đổ mãi!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "rua_vang",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "an_duong_vuong",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "bach_ke_tinh",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "medium"
+  },
+  "era": "au_lac",
+  "duration": 10.8,
+  "time": "dawn",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "rua_vang",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#e0b432",
+            "trim": "#fff0a8",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#c99a20",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#fff0a8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#f0e6b8"
+        },
+        "beard": "#f0e6b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy",
+          "iris": "#4a3020",
+          "eyeScale": 1
+        },
+        "bracelets": true
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "bach_ke_tinh",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#fafafa",
+            "trim": "#d42a2a",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#eeeeee",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#d42a2a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#ffffff"
+        },
+        "beard": "#ffffff",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "round",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "thick",
+          "iris": "#d42a2a",
+          "eyeScale": 1.2
+        },
+        "headwear": "feather_band"
+      },
+      "x": -998.4,
+      "scale": 2.4,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua_vang",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "rua_vang",
+      "at": 5.4,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 5.4,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    },
+    {
+      "actor": "bach_ke_tinh",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "rua_vang",
+        "an_duong_vuong",
+        "bach_ke_tinh"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 3.89,
+      "type": "close",
+      "on": [
+        "rua_vang"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 7.34,
+      "type": "close",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.05
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "narration": "Phía trước là đồn Ngọc Hồi, đồn lớn nhất của giặc. Giặc có súng bắn ra như mưa. Vua Quang Trung nghĩ ra một kế rất hay. Quang Trung (dõng dạc): \"Hãy lấy ván gỗ ghép thành những tấm mộc thật lớn, bọc rơm rồi nhúng nước cho thật ướt!\" Lính Tây Sơn (ngạc nhiên): \"Thưa bệ hạ, rơm ướt để làm gì ạ?\" Quang Trung (cười): \"Rơm ướt sẽ chặn được đạn và lửa của giặc. Cứ mười người khiêng một tấm mà tiến lên!\"",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "voi_chien",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 3,
+      "act": "carry",
+      "then": "carry"
+    },
+    "fx": [],
+    "objects": [
+      "armor",
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  "era": "tay_son",
+  "duration": 18.766666666666666,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "armor",
+        "x": 300
+      },
+      {
+        "type": "rice",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "quang_trung",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#8b1a2a",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a1a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#1a1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#b22222"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 1.15
+        }
+      },
+      "x": -520,
+      "scale": 1.05,
+      "facing": 1
+    },
+    {
+      "id": "linh_tay_son",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#b03a2a",
+            "trim": "#5a4028",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2e22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4028",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#c0392b"
+        },
+        "headwear": "non_chop",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "voi_chien",
+      "type": "animal",
+      "look": {
+        "species": "elephant",
+        "color": "#8a8580"
+      },
+      "x": -832,
+      "scale": 2,
+      "facing": 1
+    },
+    {
+      "id": "linh_thanh",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "quan_tay_son_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a5a3a",
+            "trim": "#5a4028",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2e22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4028",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#c0392b"
+        },
+        "headwear": "non_chop",
+        "props": [
+          {
+            "type": "flag"
+          }
+        ],
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "quan_tay_son_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a5a3a",
+            "trim": "#5a4028",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2e22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4028",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#c0392b"
+        },
+        "headwear": "non_chop",
+        "props": [
+          {
+            "type": "flag"
+          }
+        ],
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "quan_tay_son_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a5a3a",
+            "trim": "#5a4028",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2e22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4028",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#c0392b"
+        },
+        "headwear": "non_chop",
+        "props": [
+          {
+            "type": "flag"
+          }
+        ],
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "quang_trung",
+      "at": 0,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "quang_trung",
+      "at": 9.38,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "linh_tay_son",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "linh_tay_son",
+      "at": 9.38,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    },
+    {
+      "actor": "voi_chien",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "linh_thanh",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "quan_tay_son_1",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 18.766666666666666
+    },
+    {
+      "actor": "quan_tay_son_1",
+      "at": 9.38,
+      "do": "carry"
+    },
+    {
+      "actor": "quan_tay_son_2",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 18.766666666666666
+    },
+    {
+      "actor": "quan_tay_son_2",
+      "at": 9.73,
+      "do": "carry"
+    },
+    {
+      "actor": "quan_tay_son_3",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 18.766666666666666
+    },
+    {
+      "actor": "quan_tay_son_3",
+      "at": 10.08,
+      "do": "carry"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "quang_trung",
+        "linh_tay_son",
+        "voi_chien",
+        "linh_thanh"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 9.38,
+      "type": "full",
+      "on": [
+        "quang_trung"
+      ],
+      "push": 0.06
+    }
+  ]
+}

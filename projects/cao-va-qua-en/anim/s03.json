@@ -1,0 +1,69 @@
+{
+  "narration": "Trên cành cây đa có chị Quạ đen. Lông chị đen bóng, mỏ to và khỏe. Quạ (vui vẻ): \"Quạ quạ! Sáng nay trời đẹp quá! Mình đi kiếm cái ăn thôi!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "stretch",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.4,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "qua",
+      "at": 4.7,
+      "do": "stretch",
+      "face": "joy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

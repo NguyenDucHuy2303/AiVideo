@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 9.9,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 6.93,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect x=\"40\" y=\"100\" width=\"440\" height=\"430\" rx=\"24\" fill=\"#b3e5fc\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><rect x=\"520\" y=\"100\" width=\"440\" height=\"430\" rx=\"24\" fill=\"#d7b98e\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><icon name=\"lungfish\" x=\"100\" y=\"220\" size=\"320\" class=\"float\" data-in=\"1.5\"/><icon name=\"mudskipper\" x=\"600\" y=\"240\" size=\"280\" data-in=\"4\"/><g data-in=\"5\"><ellipse cx=\"880\" cy=\"440\" rx=\"60\" ry=\"40\" fill=\"#5d4037\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"880\" y=\"500\" font-family=\"sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#2a2a40\">hang</text></g><text x=\"260\" y=\"170\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"2\">Cá phổi</text><text x=\"740\" y=\"170\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"4\">Cá thòi lòi</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 5.94
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

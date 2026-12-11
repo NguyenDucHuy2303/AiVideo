@@ -1,0 +1,129 @@
+{
+  "narration": "Các bạn nhỏ ơi, từ những bông lau nhỏ bé, cậu bé chăn trâu đã học cách đoàn kết bạn bè, sống tốt với mọi người và dám làm việc lớn. Các bạn hãy chăm ngoan, thương yêu bạn bè, nuôi chí lớn từ hôm nay nhé. Nếu thích câu chuyện này, các bạn hãy đăng ký kênh Huy Kể Chuyện để nghe thêm nhiều truyện hay về lịch sử nước mình nhé. Hẹn gặp lại các bạn!",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "dinh_tien_hoang",
+        "place": "center",
+        "enter": "none",
+        "act": "still",
+        "face": "proud",
+        "then": "none",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "sparkle",
+      "rays"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 21.466666666666665,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "dinh_tien_hoang",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a1f1f",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1010",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 0,
+      "do": "still",
+      "face": "proud"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "dinh_tien_hoang",
+      "at": 6.4399999999999995,
+      "dur": 12.879999999999999
+    },
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 21.466666666666665,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "dinh_tien_hoang"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 10.73,
+      "type": "close",
+      "on": [
+        "dinh_tien_hoang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

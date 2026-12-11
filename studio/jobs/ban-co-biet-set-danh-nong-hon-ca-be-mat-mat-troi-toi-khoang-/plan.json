@@ -1,0 +1,168 @@
+{
+  "title": "Sét nóng gấp 5 lần Mặt Trời!",
+  "question": "Bạn có biết sét đánh nóng hơn cả bề mặt Mặt Trời, tới khoảng 30.000 độ C?",
+  "answer": "Không khí quanh tia sét nóng tới khoảng 30.000 độ C, gấp khoảng 5 lần nhiệt độ bề mặt Mặt Trời.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Bầu trời tối, một tia sét lớn đánh xuống cánh đồng lúa. Mặt Trời nhỏ cười ngạc nhiên ở góc tranh. Bối và Beo đứng trong hiên nhà nhìn ra."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "ngạc nhiên",
+          "text": "Các bạn có biết không? Sét còn nóng hơn cả bề mặt Mặt Trời đấy!"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Ôi, nóng hơn Mặt Trời luôn hả anh?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "Quả cầu Mặt Trời màu cam, bên cạnh một nhiệt kế lớn chỉ mức khoảng 5.500 độ C. Hùng đứng cạnh, lau mồ hôi bằng chiếc khăn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Bề mặt Mặt Trời nóng khoảng 5.500 độ C. Nghe đã rất nóng rồi."
+        },
+        {
+          "who": "Hùng",
+          "how": "mệt",
+          "text": "Anh ơi, em toát mồ hôi rồi!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai nhiệt kế cạnh nhau. Bên trái là Mặt Trời với cột đỏ thấp, bên phải là tia sét với cột đỏ cao gấp khoảng 5 lần, ghi khoảng 30.000 độ C."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Nhưng không khí quanh tia sét nóng tới khoảng 30.000 độ C."
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Gấp khoảng 5 lần bề mặt Mặt Trời ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Đúng rồi!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Từ đám mây dông, mũi tên điện màu vàng lao nhanh xuống qua không khí, không khí quanh đường đi đổi dần sang màu đỏ rực."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Dòng điện khổng lồ lao qua không khí trong chớp mắt, làm nó nóng lên thật nhanh."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "zoom",
+        "what": "Cận cảnh không khí quanh tia sét phồng to ra như quả bóng, phát ra sóng tròn và chữ ĐÙNG. Beo bịt tai."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Không khí nóng vội nở ra, tạo sóng mạnh. Đó chính là tiếng sấm."
+        },
+        {
+          "who": "Beo",
+          "how": "sợ hãi",
+          "text": "Hù em giật mình!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy mỉm cười giơ ngón cái, phía sau là bầu trời có tia sét và Mặt Trời nhỏ. Hiện logo trống đồng của kênh Huy Kể Chuyện cùng nút theo dõi."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "tự hào",
+          "text": "Tia sét chớp nhoáng mà không khí quanh nó nóng gấp khoảng 5 lần bề mặt Mặt Trời. Thật kỳ diệu! Hãy theo dõi kênh Huy Kể Chuyện để biết thêm nhiều điều lạ nhé!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Không khí quanh tia sét nóng lên tới khoảng 30.000 độ C.",
+      "source": "Lightning (Wikipedia)"
+    },
+    {
+      "claim": "Sét có thể đạt trên 30.000 K, khoảng 5 lần nhiệt độ bề mặt Mặt Trời (5.778 K, tức khoảng 5.500 độ C).",
+      "source": "Tia sét (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "Tiếng sấm là âm thanh của sóng xung kích khi không khí gần nơi phóng điện giãn nở mạnh do nóng lên đột ngột.",
+      "source": "Tia sét (Wikipedia tiếng Việt)"
+    }
+  ],
+  "description": "Sét nóng tới khoảng 30.000 độ C, gấp khoảng 5 lần bề mặt Mặt Trời. Cùng xem vì sao sét lại nóng như vậy và tiếng sấm từ đâu ra nhé!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

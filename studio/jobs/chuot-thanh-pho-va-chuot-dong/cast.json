@@ -1,0 +1,228 @@
+[
+  {
+    "id": "chuot_dong",
+    "name": "Chuột Đồng",
+    "kind": "animal",
+    "look": {
+      "species": "mouse",
+      "color": "#8a6a4a"
+    },
+    "scale": 0.9,
+    "group": false,
+    "speaks": [
+      "Chuột Đồng"
+    ],
+    "role": "Chuột nâu đất, mập tròn, mắt to hiền, sống trong hang dưới bờ ruộng; giản dị, yêu đồng quê.",
+    "designed": true
+  },
+  {
+    "id": "chuot_pho",
+    "name": "Chuột Phố",
+    "kind": "animal",
+    "look": {
+      "species": "mouse",
+      "color": "#b8bcc4"
+    },
+    "scale": 0.9,
+    "group": false,
+    "speaks": [
+      "Chuột Phố"
+    ],
+    "role": "Chuột lông xám bạc bóng mượt, con nhà khá giả ở nhà phú ông; hay khoe nhưng tốt bụng.",
+    "designed": true
+  },
+  {
+    "id": "meo",
+    "name": "Mèo",
+    "kind": "animal",
+    "look": {
+      "species": "cat",
+      "color": "#8c7b68"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Mèo"
+    ],
+    "role": "Chị Mèo Mướp vằn xám nâu, mắt xanh lè, không mặc đồ, canh bếp nhà phú ông và hay vồ hụt.",
+    "designed": true
+  },
+  {
+    "id": "cho",
+    "name": "Chó",
+    "kind": "animal",
+    "look": {
+      "species": "dog",
+      "color": "#d8a640"
+    },
+    "scale": 1.1,
+    "group": false,
+    "speaks": [
+      "Chó"
+    ],
+    "role": "Anh Chó Vện vàng sọc nâu, to, tai cụp, vẻ ngốc nghếch dễ thương, giữ nhà phú ông.",
+    "designed": true
+  },
+  {
+    "id": "co_chu",
+    "name": "Cô chủ",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#8b3a2f",
+          "trim": "#5a2018",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#e0a0a0"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#e8b923",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_van",
+      "earrings": true,
+      "face": {
+        "shape": "oval",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.1
+      },
+      "prop": {
+        "type": "bowl"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Cô chủ"
+    ],
+    "role": "Thiếu nữ nhà phú ông, áo tứ thân nâu đỏ khoác ngoài yếm, váy đen dài, thắt lưng bao, khăn vấn, tay cầm đĩa đèn dầu.",
+    "designed": true
+  },
+  {
+    "id": "bac_nong_dan",
+    "name": "Bác nông dân",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5a3a20",
+          "length": "shin"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "nonla",
+      "props": [
+        {
+          "type": "basket"
+        }
+      ],
+      "face": {
+        "shape": "square",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [],
+    "role": "Bác nông dân áo cánh nâu, quần xắn gối, nón lá, chân đất, gánh thúng rau đi chợ.",
+    "designed": true
+  },
+  {
+    "id": "tre_con",
+    "name": "Trẻ con thả diều",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8d6e63",
+          "trim": "#5d4037",
+          "length": "waist",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5d4037",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.15
+      }
+    },
+    "scale": 0.8,
+    "group": true,
+    "speaks": [],
+    "role": "Đám trẻ con tóc chỏm, áo cánh nâu quần ngố, thả diều trên đê.",
+    "designed": true
+  },
+  {
+    "id": "trau",
+    "name": "Trâu",
+    "kind": "animal",
+    "look": {
+      "species": "buffalo",
+      "color": "#4a4a50"
+    },
+    "scale": 1.2,
+    "group": false,
+    "speaks": [],
+    "role": "Con trâu đen hiền lành được bác nông dân dắt về qua cánh đồng.",
+    "designed": true
+  }
+]

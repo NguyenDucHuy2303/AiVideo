@@ -1,7 +1,7 @@
 {
   "slug": "vi-sao-mat-ong-khong-bao-gio-bi-hong-nguoi-ta-con-tim-thay-h",
   "topic": "Vì sao mật ong không bao giờ bị hỏng, người ta còn tìm thấy hũ mật ong trong lăng mộ Ai Cập hơn 3.000 năm tuổi mà vẫn ăn được?",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -51,6 +51,40 @@
     {
       "at": "2026-11-18T06:41:59.718Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-18T10:00:23.028Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-11-18T20:18:11.009Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-18T20:31:51.408Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-18T20:31:51.486Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-18T21:13:26.613Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-18T21:30:33.026Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-18T22:45:14.818Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (352 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "qa-vi",
@@ -58,5 +92,70 @@
   "wanted": true,
   "fromShort": "ban-co-biet-mat-ong-khong-bao-gio-bi-hong-nguoi-ta-con-tim-t",
   "by": "claude-opus",
-  "autoPicked": true
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-18T21:13:26.611Z",
+    "perMinute": 0.3,
+    "byKind": {
+      "still": {
+        "count": 2,
+        "seconds": 11.2
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-18T22:45:14.817Z",
+    "mtimeMs": 1795036396085.9617,
+    "ok": true,
+    "problems": [],
+    "seconds": 352
+  },
+  "autoApproved": "2026-11-18T22:45:14.817Z",
+  "exported": {},
+  "drive": {
+    "folder": "Vì sao mật ong để được rất lâu mà không hỏng Hũ mật ong Ai Cập 3.000 năm tuổi có",
+    "mtime": 1795041914891.6345,
+    "at": "2026-11-18T22:47:43.362Z"
+  },
+  "published": {
+    "long": {
+      "videoId": "kaYTt5-2nb0",
+      "url": "https://youtu.be/kaYTt5-2nb0",
+      "publishAt": "2026-12-12T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:44:34.080Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "rzuOptKkIQ0",
+        "url": "https://youtube.com/shorts/rzuOptKkIQ0",
+        "publishAt": "2026-12-13T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:48:35.262Z",
+        "manual": true
+      },
+      {
+        "videoId": "LTgUrzTS1Ro",
+        "url": "https://youtube.com/shorts/LTgUrzTS1Ro",
+        "publishAt": "2026-12-14T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:50:16.548Z",
+        "manual": true
+      },
+      {
+        "videoId": "zlex5V904Dw",
+        "url": "https://youtube.com/shorts/zlex5V904Dw",
+        "publishAt": "2026-12-14T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:51:29.752Z",
+        "manual": true
+      }
+    ]
+  }
 }

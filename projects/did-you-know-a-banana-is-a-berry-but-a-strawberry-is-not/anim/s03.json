@@ -1,0 +1,100 @@
+{
+  "castFile": "cast.json",
+  "duration": 13.47,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "joy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" text-anchor=\"middle\" data-in=\"0.3\">Banana cut across</text><circle cx=\"380\" cy=\"340\" r=\"200\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"1\"/><circle cx=\"380\" cy=\"340\" r=\"160\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"2\"/><circle cx=\"380\" cy=\"340\" r=\"14\" fill=\"#8d6e63\" data-in=\"3\"/><circle cx=\"350\" cy=\"310\" r=\"6\" fill=\"#8d6e63\" data-in=\"3.2\"/><circle cx=\"410\" cy=\"370\" r=\"6\" fill=\"#8d6e63\" data-in=\"3.4\"/><path d=\"M830 220 L590 300\" stroke=\"#e53935\" stroke-width=\"6\" fill=\"none\" class=\"flow\" data-in=\"5\"/><text x=\"600\" y=\"200\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"5\">soft flesh</text><path d=\"M830 480 L580 400\" stroke=\"#e53935\" stroke-width=\"6\" fill=\"none\" class=\"flow\" data-in=\"7\"/><text x=\"620\" y=\"530\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"7\">flower tip</text><text x=\"740\" y=\"160\" font-family=\"sans-serif\" font-size=\"1\" fill=\"#fffaf0\"> </text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 8.08
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

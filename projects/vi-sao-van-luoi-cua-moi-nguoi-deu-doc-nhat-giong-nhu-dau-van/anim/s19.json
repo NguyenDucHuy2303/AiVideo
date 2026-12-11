@@ -1,0 +1,117 @@
+{
+  "castFile": "cast.json",
+  "duration": 9.5,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 6.65,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"85\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" fill=\"#2a2a40\" data-in=\"0.3\">Cơ bên trong</text><g data-in=\"1\"><path d=\"M60 270 Q140 300 220 260 Q265 235 275 180 L315 190 Q315 270 240 310 Q140 330 60 300 Z\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path class=\"flow\" d=\"M370 290 L370 180 M348 210 L370 175 L392 210\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"16 8\" stroke-linecap=\"round\"/><text x=\"60\" y=\"350\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Cong lên</text></g><g data-in=\"2.8\"><path d=\"M540 180 Q620 170 700 200 Q745 220 755 280 L715 290 Q690 250 620 230 Q570 225 540 215 Z\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path class=\"flow\" d=\"M850 180 L850 290 M828 260 L850 295 L872 260\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"16 8\" stroke-linecap=\"round\"/><text x=\"540\" y=\"350\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Cong xuống</text></g><g data-in=\"4.6\"><rect x=\"60\" y=\"430\" width=\"250\" height=\"46\" rx=\"23\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path class=\"flow\" d=\"M340 453 L440 453 M412 431 L444 453 L412 475\" fill=\"none\" stroke=\"#43a047\" stroke-width=\"8\" stroke-dasharray=\"16 8\" stroke-linecap=\"round\"/><text x=\"60\" y=\"555\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Dài, hẹp</text></g><g data-in=\"6.2\"><ellipse cx=\"680\" cy=\"455\" rx=\"140\" ry=\"32\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path class=\"flow\" d=\"M680 370 L680 415 M658 395 L680 420 L702 395 M680 540 L680 495 M658 515 L680 490 L702 515\" fill=\"none\" stroke=\"#8e24aa\" stroke-width=\"8\" stroke-dasharray=\"10 6\" stroke-linecap=\"round\"/><text x=\"540\" y=\"590\" font-family=\"sans-serif\" font-size=\"1\" fill=\"none\"> </text></g></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 5.7
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

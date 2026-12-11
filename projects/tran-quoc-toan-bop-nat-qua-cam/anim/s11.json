@@ -1,0 +1,484 @@
+{
+  "narration": "Bên trong, vua và các quan bàn bạc rất lâu. Vua trao quyền chỉ huy toàn quân cho Hưng Đạo Vương Trần Quốc Tuấn. Vua (dõng dạc): \"Hưng Đạo Vương, ta giao cho khanh thống lĩnh toàn quân!\" Hưng Đạo Vương (quyết tâm): \"Thần xin dốc lòng đánh giặc, giữ yên bờ cõi!\" Còn Trần Khánh Dư được phong làm Phó đô tướng quân.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "vua_nhan_tong",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "give",
+        "thenFace": "proud"
+      },
+      {
+        "id": "hung_dao",
+        "place": "center",
+        "enter": "none",
+        "act": "bow",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "determined"
+      },
+      {
+        "id": "khanh_du",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "proud",
+        "then": "bow",
+        "thenFace": "proud"
+      },
+      {
+        "id": "quoc_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide",
+    "crowd": {
+      "id": "linh_giac",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "ly_tran",
+  "duration": 15.833333333333334,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "vua_nhan_tong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#f0d98a",
+            "trim": "#b8860b",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#7a4a12",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#8b1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "round",
+          "brows": "thin",
+          "mustache": "thin"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "hung_dao",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "color": "#5a5a5a",
+          "skirt": "#8b1a1a",
+          "trim": "#c9a227",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a1f1f",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#1a1a1a"
+        },
+        "headwear": "helmet",
+        "cape": false,
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "thick"
+        }
+      },
+      "x": 0,
+      "scale": 1.05,
+      "facing": -1
+    },
+    {
+      "id": "khanh_du",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c99560",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#6b4a2a",
+            "trim": "#4a3b2a",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3b2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "prop": {
+          "type": "basket"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy",
+          "mustache": "thick"
+        },
+        "beard": "#2b2b2b"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 520,
+      "scale": 0.92,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_1",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_2",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_3",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_4",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "vua_nhan_tong",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "vua_nhan_tong",
+      "at": 7.92,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "hung_dao",
+      "at": 0,
+      "do": "bow",
+      "face": "determined"
+    },
+    {
+      "actor": "hung_dao",
+      "at": 7.92,
+      "do": "heroic",
+      "face": "determined"
+    },
+    {
+      "actor": "khanh_du",
+      "at": 0,
+      "do": "idle",
+      "face": "proud"
+    },
+    {
+      "actor": "khanh_du",
+      "at": 7.92,
+      "do": "bow",
+      "face": "proud"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "linh_giac_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "vua_nhan_tong",
+        "hung_dao",
+        "khanh_du",
+        "quoc_toan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.92,
+      "type": "full",
+      "on": [
+        "vua_nhan_tong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 7.3,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 5.11,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><polygon points=\"500,200 590,250 590,350 500,400 410,350 410,250\" fill=\"#cdeefc\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"0.5\" class=\"pulse\"/><path d=\"M150 120 L400 240\" stroke=\"#4aa3e0\" stroke-width=\"8\" stroke-dasharray=\"16 14\" class=\"flow\" data-in=\"2\"/><path d=\"M850 120 L600 240\" stroke=\"#4aa3e0\" stroke-width=\"8\" stroke-dasharray=\"16 14\" class=\"flow\" data-in=\"2.5\"/><path d=\"M150 500 L400 370\" stroke=\"#4aa3e0\" stroke-width=\"8\" stroke-dasharray=\"16 14\" class=\"flow\" data-in=\"3\"/><path d=\"M850 500 L600 370\" stroke=\"#4aa3e0\" stroke-width=\"8\" stroke-dasharray=\"16 14\" class=\"flow\" data-in=\"3.5\"/><text x=\"500\" y=\"520\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"4\">vapor sticks on</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 4.38
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

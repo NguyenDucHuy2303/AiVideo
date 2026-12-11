@@ -30,13 +30,13 @@ export const hasIcons = () => !!set("flat");
 
 /** Words people use for things the set names otherwise. */
 const SYNONYMS: Record<string, string> = {
-  bee: "honeybee", sun: "sun", moon: "full-moon", star: "star", earth: "globe-showing-asia-australia", world: "globe-showing-asia-australia",
+  bee: "honeybee", grandmother: "old-woman", granny: "old-woman", grandfather: "old-man", dice: "game-die", die: "game-die", padlock: "locked", lock: "locked", wheat: "sheaf-of-rice", chimpanzee: "monkey", chimp: "monkey", kitten: "cat", kitty: "cat", grass: "herb", torch: "flashlight", toast: "bread", tarantula: "spider", "tree-stump": "wood", stump: "wood", faucet: "potable-water", tap: "potable-water", raven: "blackbird", magpie: "blackbird", jackdaw: "blackbird", sun: "sun", moon: "full-moon", star: "star", earth: "globe-showing-asia-australia", world: "globe-showing-asia-australia",
   apple: "red-apple", car: "automobile", plane: "airplane", boat: "sailboat", ship: "ship", house: "house", school: "school", tree: "deciduous-tree",
   flower: "blossom", water: "droplet", drop: "droplet", raindrop: "droplet", rain: "cloud-with-rain", cloud: "cloud", snow: "snowflake", fire: "fire",
   book: "open-book", pencil: "pencil", teacher: "teacher", kid: "child", boy: "boy", girl: "girl", mom: "woman", mother: "woman", dad: "man", father: "man",
   grandma: "old-woman", grandpa: "old-man", baby: "baby", family: "family", heart: "red-heart", eye: "eye", brain: "brain", tooth: "tooth", bone: "bone",
   rocket: "rocket", magnet: "magnet", light: "light-bulb", bulb: "light-bulb", battery: "battery", phone: "mobile-phone", computer: "laptop",
-  rice: "cooked-rice", noodle: "steaming-bowl", pho: "steaming-bowl", fish: "fish", frog: "frog", crow: "black-bird", bird: "bird", chicken: "chicken",
+  rice: "cooked-rice", noodle: "steaming-bowl", pho: "steaming-bowl", fish: "fish", frog: "frog", crow: "blackbird", bird: "bird", chicken: "chicken",
   mouse: "mouse", ant: "ant", honey: "honey-pot", mountain: "mountain", volcano: "volcano", ocean: "water-wave", sea: "water-wave", wave: "water-wave",
   rainbow: "rainbow", thermometer: "thermometer", "water-drop": "droplet", straw: "cup-with-straw", child: "child", kids: "children-crossing", "school-bag": "backpack", schoolbag: "backpack", bag: "backpack", "glass-of-water": "cup-with-straw", juice: "beverage-box", clock: "alarm-clock", money: "money-bag", gift: "wrapped-gift", lantern: "red-paper-lantern",
   // (children's vocabulary the word match got wrong: "ball" was a rice ball, "two" two hearts)

@@ -1,0 +1,83 @@
+{
+  "narration": "Bác bay qua con đê dài, qua những đồi cây xa xa. Mặt trời càng lúc càng gắt. Đôi cánh bác nặng dần, nặng dần. Quạ (mệt): \"Cánh mỏi quá rồi. Nhưng bác chưa bỏ cuộc đâu!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "fly",
+        "face": "sad",
+        "then": "fly",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [
+      "rays"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.9,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "fly",
+      "face": "sad"
+    },
+    {
+      "actor": "qua",
+      "at": 5.45,
+      "do": "fly",
+      "face": "determined",
+      "move": {
+        "toY": -2400,
+        "ease": "in"
+      },
+      "dur": 5.45
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 10.9,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

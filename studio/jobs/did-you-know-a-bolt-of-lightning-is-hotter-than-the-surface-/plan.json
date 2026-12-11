@@ -1,0 +1,176 @@
+{
+  "title": "Lightning is hotter than the Sun's surface!",
+  "question": "Did you know a bolt of lightning is hotter than the surface of the Sun?",
+  "answer": "A bolt of lightning can reach temperatures hotter than the surface of the Sun, because a huge rush of electricity heats the air around it.",
+  "description": "A bolt of lightning can be hotter than the surface of the Sun! Find out why in under a minute.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "compare",
+        "what": "Split picture. On the left, a big smiling cartoon Sun. On the right, a bright zigzag lightning bolt from a dark cloud. A big question mark floats between them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Did you know a bolt of lightning can be hotter than the surface of the Sun?"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Hotter than the Sun? No way!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "The Sun with a label on its glowing edge saying about 5,500 degrees Celsius. A small oven in the corner with a label saying about 200 degrees."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "The Sun's surface is very hot, about 5,500 degrees Celsius. A hot oven is only about 200."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "A big dark storm cloud crackling with little sparks inside. A label says up to 100 million volts."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "In a storm, a cloud can hold up to 100 million volts of electricity. That is a giant push."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Where does it go?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "A lightning bolt zigzags from the cloud down to the ground. The air around the bolt glows orange and yellow. Arrows point at the glowing air."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "It rushes through the air as a spark. The air can get hotter than the Sun's surface!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "My balloon spark was tiny. Ouch!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "The hot air around a lightning bolt swells outward like a balloon. Sound waves drawn as rings with a big BOOM word."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Hot air swells very fast. It pushes the air around it, and we hear thunder."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Boom!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy with Bối, Hùng and Beo in front of a stormy sky. A Sun and a lightning bolt sit side by side behind them. A subscribe button with the words Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "A bolt of lightning can be hotter than the Sun's surface, but only for a tiny flash!"
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "Wow! Follow Ask Huy for more surprising facts!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A bolt of lightning can reach temperatures hotter than the surface of the Sun.",
+      "source": "Lightning (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Electric current makes the air very hot, and suddenly heated air expands very quickly, which causes thunder.",
+      "source": "Lightning (Simple English Wikipedia)"
+    },
+    {
+      "claim": "In a thunderstorm, the lower cloud can have as many as 100 million volts of electricity.",
+      "source": "Lightning (Simple English Wikipedia)"
+    },
+    {
+      "claim": "The Sun's photosphere (its visible surface) has an effective temperature of about 5,772 K, which is about 5,500 degrees Celsius.",
+      "source": "Photosphere (Wikipedia)"
+    },
+    {
+      "claim": "A hot kitchen oven is about 200 degrees Celsius (basic everyday knowledge).",
+      "source": "Basic school knowledge"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

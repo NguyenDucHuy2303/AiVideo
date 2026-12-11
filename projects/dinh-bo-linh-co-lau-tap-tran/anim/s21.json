@@ -1,0 +1,202 @@
+{
+  "narration": "Trần Minh Công giao cho Bộ Lĩnh coi quân. Chàng dẫn quân đi đánh các hùng trưởng khác, trận nào cũng thắng. Trần Minh Công (tự hào): \"Con ta thật giỏi, đánh đâu thắng đấy!\"",
+  "plan": {
+    "set": "palace",
+    "time": "dusk",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "tran_minh_cong",
+        "place": "left",
+        "enter": "none",
+        "act": "cheer",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "dinh_tien_hoang",
+        "place": "right",
+        "enter": "none",
+        "act": "charge",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 8.833333333333334,
+  "time": "dusk",
+  "mood": "battle",
+  "set": {
+    "name": "palace",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "tran_minh_cong",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4a5a52",
+            "trim": "#c9b37e",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2e3a34",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e0e0e0"
+        },
+        "beard": "#e8e8e8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "dinh_tien_hoang",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a1f1f",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1010",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tran_minh_cong",
+      "at": 0,
+      "do": "cheer",
+      "face": "proud"
+    },
+    {
+      "actor": "tran_minh_cong",
+      "at": 4.42,
+      "do": "talk",
+      "face": "proud",
+      "talk": 1
+    },
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 0,
+      "do": "charge",
+      "face": "determined",
+      "move": {
+        "by": -600,
+        "ease": "linear"
+      },
+      "dur": 8.833333333333334
+    },
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 4.42,
+      "do": "heroic",
+      "face": "proud"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "tran_minh_cong",
+        "dinh_tien_hoang"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 3.18,
+      "type": "close",
+      "on": [
+        "tran_minh_cong"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 6.01,
+      "type": "close",
+      "on": [
+        "dinh_tien_hoang"
+      ],
+      "push": 0.05
+    }
+  ]
+}

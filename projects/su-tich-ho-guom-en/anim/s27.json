@@ -1,0 +1,201 @@
+{
+  "narration": "Vua nâng gươm hướng về phía Rùa Vàng. Nhanh như cắt, Rùa há miệng đớp lấy thanh gươm, rồi lặn xuống nước. Dưới đáy hồ, một vệt sáng xanh le lói rồi tắt dần. Vị quan (sửng sốt): \"Gươm... gươm đã về với Long Quân rồi!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 2,
+      "act": "worry",
+      "then": "cheer"
+    },
+    "fx": [
+      "flash",
+      "glow"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "le_so",
+  "duration": 13.066666666666666,
+  "time": "dawn",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "nghia_quan_1",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "nghia_quan_2",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "nghia_quan_1",
+      "at": 0,
+      "do": "worry"
+    },
+    {
+      "actor": "nghia_quan_1",
+      "at": 6.53,
+      "do": "cheer"
+    },
+    {
+      "actor": "nghia_quan_2",
+      "at": 0,
+      "do": "worry"
+    },
+    {
+      "actor": "nghia_quan_2",
+      "at": 6.88,
+      "do": "cheer"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "flash",
+      "at": 6.53,
+      "power": 0.5
+    },
+    {
+      "fx": "glow",
+      "on": "nghia_quan_1",
+      "at": 3.92,
+      "dur": 7.84
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "nghia_quan_1",
+        "nghia_quan_2"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.53,
+      "type": "full",
+      "on": [
+        "nghia_quan_1"
+      ],
+      "push": 0.06
+    }
+  ]
+}

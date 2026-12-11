@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 14.5,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 10.15,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "raise",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Polaris stays put</text><rect x=\"40\" y=\"100\" width=\"920\" height=\"380\" rx=\"30\" fill=\"#3a2a20\" data-in=\"0.3\"/><path d=\"M500 250 m-80 0 a80 80 0 1 1 160 0\" fill=\"none\" stroke=\"#fff3b0\" stroke-width=\"6\" stroke-dasharray=\"20 12\" class=\"flow\" data-in=\"2\"/><path d=\"M500 250 m-160 0 a160 160 0 1 1 320 0\" fill=\"none\" stroke=\"#fff3b0\" stroke-width=\"6\" stroke-dasharray=\"20 12\" class=\"flow\" data-in=\"3\"/><path d=\"M500 250 m-240 0 a240 240 0 1 1 480 0\" fill=\"none\" stroke=\"#fff3b0\" stroke-width=\"6\" stroke-dasharray=\"20 12\" class=\"flow\" data-in=\"4\"/><polygon points=\"500,215 510,242 538,242 515,258 523,285 500,269 477,285 485,258 462,242 490,242\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"5\"/><text x=\"500\" y=\"170\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#ffd23f\" data-in=\"5.5\">North Star</text><path d=\"M500 300 L500 410\" stroke=\"#e53935\" stroke-width=\"10\" class=\"draw\" data-in=\"7\"/><polygon points=\"480,400 520,400 500,440\" fill=\"#e53935\" data-in=\"8\"/><rect x=\"40\" y=\"450\" width=\"920\" height=\"30\" fill=\"#43a047\" data-in=\"0.3\"/><text x=\"500\" y=\"548\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"8.5\">north</text></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 8.7
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

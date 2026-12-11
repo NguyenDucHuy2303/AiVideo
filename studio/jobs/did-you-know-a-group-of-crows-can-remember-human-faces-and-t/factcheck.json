@@ -1,0 +1,34 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "Did you know a crow can remember your face? And it can warn its friends about you!",
+      "problem": "The sources say nothing about crows remembering faces or warning other crows. They only say crows are very intelligent and have keen eyesight. This is also stated as plain fact, not as what scientists think.",
+      "fix": "Did you know scientists think crows can remember a face? They may even pass the news on to other crows! (Add a source on the crow mask study first.)"
+    },
+    {
+      "scene": 3,
+      "quote": "Scientists once wore a mask near some crows. They gently held the crows for a short time, then let them go.",
+      "problem": "The mask experiment isn't in the sources, and it isn't basic school knowledge. The details (the mask, catching the crows, \"gently\") can't be checked against the sources. Catching wild birds is also a real scientific procedure, so the script shouldn't make it sound casual.",
+      "fix": "Only keep this if a source on the crow mask study is added. Then say: \"Scientists once wore a scary mask while they caught some crows to study them. Then they let the crows go.\""
+    },
+    {
+      "scene": 4,
+      "quote": "Later, the crows shouted at anyone wearing that mask. Some did it for years!",
+      "problem": "Nothing in the sources says crows shouted at the mask or for how long. The \"for years\" claim is a specific result with no support.",
+      "fix": "Only keep this if a source is added. Then say: \"Later, the crows scolded people wearing that mask. Some still did it years later, scientists say.\""
+    },
+    {
+      "scene": 5,
+      "quote": "Even crows that were never caught shouted at the mask! Scientists think they learned by watching and listening to their friends.",
+      "problem": "The sources don't mention crows that were never caught. They only say that in animals, observational learning (for example mobbing in birds) can happen by watching others. The first sentence is an unsupported result.",
+      "fix": "Only keep this if a source is added. Then say: \"Even crows that were never caught scolded the mask! Scientists think they learned by watching other crows. Learning by watching others is called observational learning.\""
+    },
+    {
+      "scene": 6,
+      "quote": "Crows remember faces and teach their friends!",
+      "problem": "This overclaims. It states as settled fact something the sources don't support. \"Teach\" is also stronger than what scientists think: that other crows learned by watching.",
+      "fix": "Scientists think crows can remember faces, and other crows may learn by watching them!"
+    }
+  ]
+}

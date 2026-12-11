@@ -1,0 +1,111 @@
+{
+  "narration": "Chuột Phố vểnh râu, kể về những bữa ăn ở nhà phú ông. Chuột Phố (tự hào): \"Cậu ơi, ở trên phố, tớ ăn xôi gấc, bánh dày, cá kho, chè đậu xanh. Toàn cao lương mỹ vị!\" Chuột Đồng (ngạc nhiên): \"Thật thế ư? Tớ chưa được ăn mấy món ấy bao giờ.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "raise",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.466666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 6.23,
+      "do": "talk",
+      "face": "proud",
+      "talk": 1
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "raise",
+      "face": "surprised"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 6.23,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "chuot_pho",
+      "at": 3.7399999999999998,
+      "dur": 7.4799999999999995
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chuot_pho",
+        "chuot_dong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

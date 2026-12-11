@@ -1,0 +1,265 @@
+[
+  {
+    "id": "ven",
+    "name": "Vện",
+    "kind": "animal",
+    "look": {
+      "species": "dog",
+      "color": "#6b4a2b"
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [
+      "Vện"
+    ],
+    "role": "Chú chó con lông vằn nâu sẫm xen vàng, tai hơi cụp, đuôi cong, mắt to tròn, không vòng cổ; nhân vật chính.",
+    "designed": true
+  },
+  {
+    "id": "meo_muop",
+    "name": "Mèo Mướp",
+    "kind": "animal",
+    "look": {
+      "species": "cat",
+      "color": "#8c8c88"
+    },
+    "scale": 0.75,
+    "group": false,
+    "speaks": [
+      "Mèo Mướp"
+    ],
+    "role": "Cô mèo mướp xám vằn, mắt xanh vàng, dáng thon, hiền; giải thích cái bóng cho Vện.",
+    "designed": true
+  },
+  {
+    "id": "vit_bau",
+    "name": "Vịt Bầu",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#ffffff"
+    },
+    "scale": 0.75,
+    "group": false,
+    "speaks": [
+      "Vịt Bầu"
+    ],
+    "role": "Bạn vịt bầu trắng, mỏ vàng, mình tròn (thư viện chưa có vịt nên dùng dáng gà trắng gần nhất).",
+    "designed": true
+  },
+  {
+    "id": "ga_trong",
+    "name": "Gà Trống",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#d9622b"
+    },
+    "scale": 0.85,
+    "group": false,
+    "speaks": [
+      "Gà Trống"
+    ],
+    "role": "Gà ta lông đỏ cam, đuôi đen xanh, mào đỏ; bạn vui tính hay nhắc Vện.",
+    "designed": true
+  },
+  {
+    "id": "ba",
+    "name": "Bà",
+    "kind": "human",
+    "look": {
+      "body": "elder",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#6d4a2f",
+          "trim": "#3e2723",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#b89a72"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#8d6e63",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#e6e6e6"
+      },
+      "headwear": "khan_van",
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "droopy",
+        "nose": "round",
+        "brows": "thin",
+        "wrinkles": true
+      }
+    },
+    "scale": 0.95,
+    "group": false,
+    "speaks": [
+      "Bà"
+    ],
+    "role": "Bà chủ nhà hiền hậu, tóc bạc, áo tứ thân nâu mặc ngoài yếm, váy đen dài, thắt lưng bao buông hai đầu, khăn vấn, chân đất.",
+    "designed": true
+  },
+  {
+    "id": "bac_hang_thit",
+    "name": "Bác hàng thịt",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "heavy",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#d8c9a8",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "props": [],
+      "face": {
+        "shape": "jowl",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Bác hàng thịt"
+    ],
+    "role": "Bác bán thịt trung niên, áo cánh ngắn nâu, quần ống rộng xắn gối, khăn chít đầu, chân đất.",
+    "designed": true
+  },
+  {
+    "id": "nguoi_cho_nu",
+    "name": "Người đi chợ (nữ)",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "average",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#8b5a2b",
+          "trim": "#5a3a20",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#d9a36a"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#6b8e23",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "nonla",
+      "prop": {
+        "type": "basket"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "almond",
+        "nose": "button",
+        "brows": "thin"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Các bà, các chị đi chợ áo tứ thân, váy đen, khăn mỏ quạ, nón lá, gánh thúng rau, đội mủng gạo.",
+    "designed": true
+  },
+  {
+    "id": "nguoi_cho_nam",
+    "name": "Người đi chợ (nam)",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5a3a20",
+          "length": "shin"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "props": [
+        {
+          "type": "basket"
+        }
+      ],
+      "face": {
+        "shape": "square",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Những người đàn ông đi chợ áo cánh nâu, quần xắn, khăn chít đầu, mang giỏ tre.",
+    "designed": true
+  }
+]

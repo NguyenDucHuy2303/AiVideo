@@ -1,0 +1,32 @@
+{
+  "slug": "thach-sanh",
+  "topic": "Thạch Sanh",
+  "status": "review",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-10T09:30:07.966Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-10T09:33:46.041Z",
+      "status": "review"
+    }
+  ],
+  "kind": "cổ tích",
+  "era": "co_tich_lang_que",
+  "summary": "Chàng Thạch Sanh mồ côi sống dưới gốc đa, được Bụt dạy võ và phép thuật. Bị Lý Thông lừa đi canh miếu thay mình, Thạch Sanh diệt chằn tinh, bắn đại bàng cứu công chúa, rồi bị hãm hại. Nhờ cây đàn thần, chàng được minh oan, niêu cơm thần nhỏ bé đãi cả quân mười tám nước chư hầu ăn mãi không hết, cuối cùng cưới công chúa.",
+  "by": "claude-opus",
+  "art": {
+    "style": "dong_ho",
+    "intro": "sach_truyen",
+    "outro": "sach_truyen",
+    "suggest": {
+      "style": "dong_ho",
+      "intro": "sach_truyen",
+      "outro": "sach_truyen",
+      "why": "Đây là truyện cổ tích làng quê Bắc Bộ nên hợp nhất với tranh Đông Hồ, còn cuốn sách mở ra làm phần mở đầu và kết thúc rất hợp với truyện cổ tích.",
+      "by": "brain"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "narration": "Cả nhóm cùng bắt tay vào làm. Gà dùng chân bới sỏi, Ếch đẩy sỏi lại gần, Kiến khiêng những hạt sỏi bé xíu. Kiến (quyết tâm): \"Sỏi của cháu nhỏ thôi, nhưng cháu cũng góp sức được ạ!\" Gà (cười): \"Mỗi bạn một tay, nhanh hơn hẳn!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ga",
+        "place": "left",
+        "enter": "none",
+        "act": "swing",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "ech",
+        "place": "center",
+        "enter": "none",
+        "act": "carry",
+        "face": "determined",
+        "then": "carry",
+        "thenFace": "happy"
+      },
+      {
+        "id": "kien",
+        "place": "right",
+        "enter": "none",
+        "act": "carry",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "hang_kien",
+      "count": 3,
+      "act": "carry",
+      "then": "give"
+    },
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.466666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "ga",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#c9964a"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    },
+    {
+      "id": "ech",
+      "type": "animal",
+      "look": {
+        "species": "frog",
+        "color": "#4f9a3c"
+      },
+      "x": 0,
+      "scale": 0.7,
+      "facing": 1
+    },
+    {
+      "id": "kien",
+      "type": "animal",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 520,
+      "scale": 0.5,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_1",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 900,
+      "scale": 0.4275,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_2",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 1220,
+      "scale": 0.459,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_3",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 1540,
+      "scale": 0.4275,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ga",
+      "at": 0,
+      "do": "swing",
+      "face": "happy"
+    },
+    {
+      "actor": "ga",
+      "at": 6.23,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "ech",
+      "at": 0,
+      "do": "carry",
+      "face": "determined",
+      "move": {
+        "by": 420,
+        "ease": "linear"
+      },
+      "dur": 12.466666666666667
+    },
+    {
+      "actor": "ech",
+      "at": 6.23,
+      "do": "carry",
+      "face": "happy",
+      "move": {
+        "by": 489.99999999999994,
+        "ease": "in"
+      },
+      "dur": 6.236666666666666
+    },
+    {
+      "actor": "kien",
+      "at": 0,
+      "do": "carry",
+      "face": "determined",
+      "move": {
+        "by": -300,
+        "ease": "linear"
+      },
+      "dur": 12.466666666666667
+    },
+    {
+      "actor": "kien",
+      "at": 6.23,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "hang_kien_1",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.466666666666667
+    },
+    {
+      "actor": "hang_kien_1",
+      "at": 6.23,
+      "do": "give"
+    },
+    {
+      "actor": "hang_kien_2",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.466666666666667
+    },
+    {
+      "actor": "hang_kien_2",
+      "at": 6.58,
+      "do": "give"
+    },
+    {
+      "actor": "hang_kien_3",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.466666666666667
+    },
+    {
+      "actor": "hang_kien_3",
+      "at": 6.93,
+      "do": "give"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "ga",
+        "ech",
+        "kien"
+      ],
+      "push": 0.06
+    }
+  ]
+}

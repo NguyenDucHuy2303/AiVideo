@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-a-wombat-s-poop-is-shaped-like-little-cubes",
   "topic": "Did you know a wombat's poop is shaped like little cubes?",
-  "status": "review",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T10:05:14.813Z",
@@ -60,17 +60,91 @@
     {
       "at": "2026-11-13T01:45:13.507Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-18T10:00:37.887Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.2/10)"
+    },
+    {
+      "at": "2026-11-18T19:36:23.436Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-18T19:47:30.201Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-18T19:47:30.228Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-18T19:55:06.070Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-18T21:31:08.702Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (64 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "fact",
   "summary": "Wombats are the only known animal that makes cube-shaped droppings, and scientists have studied how their intestines shape them. It's a silly fact kids love to repeat. It's easy to show with a cute wombat and a stack of cube-shaped blocks, and it's on Wikipedia's Wombat page.",
   "by": "claude-sonnet",
   "score": {
-    "value": 7.8,
-    "why": "Mở đầu \"phân hình khối vuông\" rất hấp dẫn với trẻ, đúng sự thật (phân wombat hình khối, ruột già hút nước, đã được nghiên cứu), dễ dựng và có tiềm năng lan tỏa; nhưng phần giải thích hơi ngắn và thiếu lý do sâu hơn (ruột co giãn không đều, wombat dùng phân đánh dấu lãnh thổ), lời thoại bằng tiếng Anh còn khá đều, và câu \"người ta biết wombat ở gần\" hơi yếu so với ý chính.",
-    "hash": "c61cda0b1c53f7d7"
+    "value": 8.2,
+    "why": "Câu mở đầu gây tò mò, chủ đề nổi tiếng nhiều người tìm, đúng sự thật (wombat là loài duy nhất biết có phân hình khối, khoa học vẫn đang nghiên cứu cơ chế ở ruột già), nhân vật phụ hài hước và dễ dựng thành hình; điểm yếu là giải thích cơ chế hơi mơ hồ (không nói ruột co giãn khác nhau tạo khối), phân đoạn \"ích lợi\" hơi mỏng, và nhiều thoại ngắn nên nhịp có thể đều.",
+    "hash": "9c8fe0386a3c7d6f"
   },
   "autoPicked": true,
+  "retryAt": "2026-11-12T11:23:47.044Z",
+  "longJob": "why-is-it-that-a-wombat-s-poop-is-shaped-like-little-cubes",
+  "inspect": {
+    "at": "2026-11-18T19:55:06.068Z",
+    "perMinute": 1,
+    "byKind": {
+      "head-cut": {
+        "count": 1,
+        "seconds": 0.7
+      }
+    }
+  },
   "shorts": [],
-  "retryAt": "2026-11-12T11:23:47.044Z"
+  "autoCheck": {
+    "at": "2026-11-18T21:31:08.681Z",
+    "mtimeMs": 1795031704098.3625,
+    "ok": true,
+    "problems": [],
+    "seconds": 64
+  },
+  "autoApproved": "2026-11-18T21:31:08.681Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Wombat poop is shaped like cubes!",
+        "publishAt": "2026-12-21T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.336Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Wombat poop is shaped like cubes!",
+    "mtime": 1795037473709.1494,
+    "at": "2026-11-18T21:37:50.403Z"
+  },
+  "social": {
+    "facebook:short:0": "2026-12-09T13:18:02.243Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1163232916636205",
+      "postId": "122113929843556851",
+      "url": "https://www.facebook.com/reel/1163232916636205/",
+      "at": "2026-12-09T13:18:02.243Z"
+    }
+  }
 }

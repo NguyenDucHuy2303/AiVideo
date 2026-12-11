@@ -1,0 +1,10 @@
+{
+  "issues": [
+    {
+      "scene": 9,
+      "quote": "Who does this? Mostly mammals.",
+      "problem": "The source says only mammals hibernate. \"Mostly\" is wrong. A few birds, like hummingbirds, do something similar, but that is torpor, not hibernation.",
+      "fix": "Who does this? Only mammals. Those are furry animals that feed their babies milk."
+    }
+  ]
+}

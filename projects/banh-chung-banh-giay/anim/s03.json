@@ -1,0 +1,461 @@
+{
+  "narration": "Vua có hai mươi hai người con trai, gọi là các lang. Vua sai người thổi tù và vang khắp kinh đô Phong Châu. Sứ giả (hô to): \"Các lang ơi! Vua cha truyền gọi! Mau về nhà sàn lớn!\"",
+  "plan": {
+    "set": "palace",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "su_gia",
+        "place": "center",
+        "enter": "from_left",
+        "act": "call",
+        "face": "shout",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "lang_lieu",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "vua_hung",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "lang_ca",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "cac_lang",
+      "count": 4,
+      "act": "run",
+      "then": "walk"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "van_lang",
+  "duration": 10.666666666666666,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "palace",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "su_gia",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "outfit": {
+          "type": "loincloth",
+          "color": "#6a4a2a",
+          "skirt": "#6a4a2a",
+          "trim": "#c9902a"
+        },
+        "hair": {
+          "style": "short",
+          "color": "#2a1a12"
+        },
+        "headwear": "feather_band",
+        "bracelets": true,
+        "prop": {
+          "type": "horn"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        },
+        "build": "average",
+        "skin": "#d8a070",
+        "bareChest": true
+      },
+      "x": -1900,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "lang_lieu",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#6a4a2a",
+          "trim": "#a87a3a",
+          "color": "#8a6a42"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "bowl"
+          }
+        ],
+        "build": "slim",
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "vua_hung",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "plume",
+          "color": "#8a3a22",
+          "skirt": "#6a4a2a",
+          "trim": "#c9902a"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#ece8e0"
+        },
+        "headwear": "feather",
+        "beard": "#ece8e0",
+        "bracelets": true,
+        "earrings": true,
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick",
+          "wrinkles": true
+        },
+        "build": "average"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "lang_ca",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "skin": "#d8a070",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#6a4a2a",
+          "trim": "#c9902a",
+          "color": "#a0442a"
+        },
+        "bareChest": true,
+        "tattoo": true,
+        "headwear": "feather_band",
+        "bracelets": true,
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        },
+        "build": "heavy",
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        }
+      },
+      "x": 520,
+      "scale": 1.05,
+      "facing": -1
+    },
+    {
+      "id": "cac_lang_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#5a4a32",
+          "trim": "#c9902a",
+          "color": "#b8863a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "headwear": "feather_band"
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "cac_lang_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#5a4a32",
+          "trim": "#c9902a",
+          "color": "#b8863a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "headwear": "feather_band"
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "cac_lang_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#5a4a32",
+          "trim": "#c9902a",
+          "color": "#b8863a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "headwear": "feather_band"
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "cac_lang_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#5a4a32",
+          "trim": "#c9902a",
+          "color": "#b8863a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "headwear": "feather_band"
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "su_gia",
+      "at": 0,
+      "do": "call",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 4.8,
+      "face": "shout"
+    },
+    {
+      "actor": "su_gia",
+      "at": 4.8,
+      "do": "still",
+      "face": "shout"
+    },
+    {
+      "actor": "su_gia",
+      "at": 5.33,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 5.336666666666666
+    },
+    {
+      "actor": "lang_lieu",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "vua_hung",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "lang_ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "cac_lang_1",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.666666666666666
+    },
+    {
+      "actor": "cac_lang_1",
+      "at": 5.33,
+      "do": "walk"
+    },
+    {
+      "actor": "cac_lang_2",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.666666666666666
+    },
+    {
+      "actor": "cac_lang_2",
+      "at": 5.68,
+      "do": "walk"
+    },
+    {
+      "actor": "cac_lang_3",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.666666666666666
+    },
+    {
+      "actor": "cac_lang_3",
+      "at": 6.03,
+      "do": "walk"
+    },
+    {
+      "actor": "cac_lang_4",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.666666666666666
+    },
+    {
+      "actor": "cac_lang_4",
+      "at": 6.38,
+      "do": "walk"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "su_gia",
+        "lang_lieu",
+        "vua_hung",
+        "lang_ca"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.33,
+      "type": "full",
+      "on": [
+        "su_gia"
+      ],
+      "push": 0.06
+    }
+  ]
+}

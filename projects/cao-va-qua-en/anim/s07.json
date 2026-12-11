@@ -1,0 +1,79 @@
+{
+  "narration": "Lúc ấy, từ bụi rậm, một con Cáo bước ra. Cáo có bộ lông nâu vàng, mõm dài, tai nhọn, cái đuôi rậm có chóp trắng. Bụng Cáo kêu ục ục. Cáo (mệt): \"Ôi, đói quá! Từ sáng tới giờ chưa có gì bỏ bụng.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.133333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": 1900,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 5.91,
+      "face": "sad"
+    },
+    {
+      "actor": "cao",
+      "at": 5.91,
+      "do": "still",
+      "face": "sad"
+    },
+    {
+      "actor": "cao",
+      "at": 6.57,
+      "do": "worry",
+      "face": "sad"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

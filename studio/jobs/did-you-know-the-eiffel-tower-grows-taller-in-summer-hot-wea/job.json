@@ -1,0 +1,53 @@
+{
+  "slug": "did-you-know-the-eiffel-tower-grows-taller-in-summer-hot-wea",
+  "topic": "Did you know the Eiffel Tower grows taller in summer? Hot weather makes the iron expand by about 15 centimetres!",
+  "status": "failed",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-18T22:50:22.971Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-18T22:51:33.631Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-27T10:00:30.881Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-27T12:31:20.582Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-27T12:36:10.428Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-27T12:36:10.450Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-27T12:36:10.468Z",
+      "status": "failed",
+      "info": "no scene script covers storyboard scene(s) 3, 4, 5, 6"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Heat makes the iron expand, so the tower can be up to about 15 cm taller on hot days. The Wikipedia article on the Eiffel Tower mentions it. It can be shown with a tower in the cold and the same tower in the sun, with a small height marker.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 8.3,
+    "why": "Điểm mạnh: câu mở \"tháp Eiffel cao hơn vào mùa hè\" gây tò mò ngay, thông tin đúng (tháp ~330 m gồm cả ăng-ten, thép giãn nở vì nhiệt, tăng tới ~15 cm), giải thích nguyên tử dao động dễ hiểu, có hài hước và hình ảnh dễ dựng, chủ đề được tìm nhiều; điểm yếu: số liệu \"khoảng 300 m, ba sân bóng\" hơi làm tròn, dùng \"iron\" thay vì thép (wrought iron/puddled iron thì đúng nhưng nên nói rõ), thiếu ví dụ đời thường như đường ray hay nắp lọ để củng cố, và đoạn kết hơi vội.",
+    "hash": "7ad6ac852e55686c"
+  },
+  "autoPicked": true,
+  "longJob": "why-is-it-that-the-eiffel-tower-grows-taller-in-summer-hot-w",
+  "stage": "ready",
+  "error": "no scene script covers storyboard scene(s) 3, 4, 5, 6"
+}

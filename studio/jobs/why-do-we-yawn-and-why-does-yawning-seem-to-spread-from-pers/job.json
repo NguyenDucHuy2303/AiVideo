@@ -1,0 +1,129 @@
+{
+  "slug": "why-do-we-yawn-and-why-does-yawning-seem-to-spread-from-pers",
+  "topic": "Why do we yawn, and why does yawning seem to spread from person to person?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-03T15:20:44.608Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-03T15:23:45.241Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-04T10:00:27.403Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.4/10)"
+    },
+    {
+      "at": "2026-12-04T13:16:17.517Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-04T13:44:13.177Z",
+      "status": "failed",
+      "info": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Like this! Rrrrip!\" (Hùng) nghe ra \"Like this R-R-R-Rip.\"; \"Oh no... aaaah!\" (Bối) nghe ra \"Oh no, Agatas.\"; \"I am the yawn starter! Ready? Aaaaaah!\" (Hùng) nghe ra \"I am the yawn starter. Ready?\""
+    },
+    {
+      "at": "2026-12-09T04:55:04.647Z",
+      "status": "approved",
+      "info": "làm lại: bước soát tiếng Anh đã bỏ báo nhầm (tiếng kêu, từ bịa, tên riêng)"
+    },
+    {
+      "at": "2026-12-10T03:00:00.910Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-10T03:30:30.762Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-10T06:13:57.111Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-10T07:11:51.172Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-10T09:19:28.900Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (491 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-10T16:34:17.970Z",
+      "status": "done",
+      "info": "3 shorts"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Kids will probably yawn while watching, and they'll want to know why a yawn spreads, so they stay to the end.",
+  "by": "claude-opus",
+  "score": {
+    "value": 8.4,
+    "why": "Mở đầu cực hấp dẫn (cả nhóm ngáp lây, người xem ngáp theo), chủ đề nhiều người tìm, giải thích trung thực rằng khoa học chưa chắc chắn, có thí nghiệm tại nhà và cấu trúc 4 bước mạch lạc; điểm yếu là hơi dài và nhiều khái niệm (pandiculation, mirror neurons, emotional contagion, empathy) so với trẻ 6–12, đoạn khỉ macaque khó dựng thành hình, và có vài chi tiết cần kiểm chứng (màng nhĩ căng khi ngáp, gà lây cảm xúc, tách Erasmus 1508).",
+    "hash": "5bd531edfbfefee6"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-10T07:11:51.170Z",
+    "perMinute": 1.9,
+    "byKind": {
+      "still": {
+        "count": 10,
+        "seconds": 65.7
+      },
+      "head-cut": {
+        "count": 5,
+        "seconds": 6.4
+      }
+    }
+  },
+  "autoCheck": {
+    "at": "2026-12-10T09:19:28.852Z",
+    "mtimeMs": 1796886700981.4758,
+    "ok": true,
+    "problems": [],
+    "seconds": 491
+  },
+  "autoApproved": "2026-12-10T09:19:28.852Z",
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Do We Yawn, and Why Are Yawns Catching",
+      "publishAt": "2026-12-30T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.938Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Yawn, and Why Are Yawns Catching",
+        "publishAt": "2027-01-14T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.939Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Yawn, and Why Are Yawns Catching",
+        "publishAt": "2027-01-15T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.939Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Yawn, and Why Are Yawns Catching",
+        "publishAt": "2027-01-15T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.940Z"
+      }
+    ]
+  }
+}

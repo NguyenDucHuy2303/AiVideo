@@ -1,0 +1,276 @@
+{
+  "narration": "Trong rừng ấy còn có một bác Hổ to lớn, lông vàng cam, sọc đen vằn vện. Muông thú gọi Hổ là chúa sơn lâm, còn người làng thì gọi là ông ba mươi. Ai nghe tiếng Hổ gầm cũng run sợ. Hổ (quát): \"Grừ! Khu rừng này là của ta!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "angry",
+        "then": "call",
+        "thenFace": "shout"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium",
+    "crowd": {
+      "id": "tre_con",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "co_tich_lang_que",
+  "duration": 14.6,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8923a"
+      },
+      "x": 0,
+      "scale": 2,
+      "facing": 1
+    },
+    {
+      "id": "tre_con_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_con_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_con_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_con_4",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1860,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "heroic",
+      "face": "angry"
+    },
+    {
+      "actor": "ho",
+      "at": 7.3,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": 1400,
+        "ease": "in"
+      },
+      "dur": 7.3
+    },
+    {
+      "actor": "tre_con_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_con_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_con_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_con_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "shake",
+      "at": 7.3,
+      "power": 0.5
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

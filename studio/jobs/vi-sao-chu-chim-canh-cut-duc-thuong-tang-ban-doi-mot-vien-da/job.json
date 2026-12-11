@@ -1,0 +1,132 @@
+{
+  "slug": "vi-sao-chu-chim-canh-cut-duc-thuong-tang-ban-doi-mot-vien-da",
+  "topic": "Vì sao chú chim cánh cụt đực thường tặng bạn đời một viên đá nhỏ đẹp để \"tỏ tình\"?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-03T10:00:11.700Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-03T15:20:40.980Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-05T10:00:23.916Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-12-05T10:00:23.953Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-05T10:01:03.252Z",
+      "status": "failed",
+      "info": "/home/huynguyen/.nvm/versions/node/v22.23.3/bin/node exited with 1"
+    },
+    {
+      "at": "2026-12-09T01:38:31.527Z",
+      "status": "approved",
+      "info": "làm lại: bộ đọc VieNeu đã sửa (ghim bản mô hình đã thử)"
+    },
+    {
+      "at": "2026-12-09T03:18:05.525Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-09T04:55:01.519Z",
+      "status": "approved",
+      "info": "dừng giữa chừng, sẽ làm tiếp"
+    },
+    {
+      "at": "2026-12-10T02:26:16.169Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-10T02:59:09.064Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-10T05:32:10.339Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-10T06:13:56.836Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-10T09:18:58.496Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (362 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-10T16:18:58.147Z",
+      "status": "done",
+      "info": "3 shorts"
+    }
+  ],
+  "kind": "qa-vi",
+  "summary": "Bản dài của Short \"Bạn có biết chú chim cánh cụt đực thường tặng bạn đời một viên đá nhỏ đẹp để \"tỏ tình\"?\"",
+  "wanted": true,
+  "fromShort": "ban-co-biet-chu-chim-canh-cut-duc-thuong-tang-ban-doi-mot-vi",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-10T06:13:56.833Z",
+    "perMinute": 0.2,
+    "byKind": {
+      "head-cut": {
+        "count": 1,
+        "seconds": 2
+      }
+    }
+  },
+  "autoCheck": {
+    "at": "2026-12-10T09:18:58.446Z",
+    "mtimeMs": 1796883226548.5745,
+    "ok": true,
+    "problems": [],
+    "seconds": 362
+  },
+  "autoApproved": "2026-12-10T09:18:58.446Z",
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Vì sao chim cánh cụt tặng đá để tỏ tình",
+      "publishAt": "2026-12-27T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.800Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Vì sao chim cánh cụt tặng đá để tỏ tình",
+        "publishAt": "2026-12-30T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.800Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Vì sao chim cánh cụt tặng đá để tỏ tình",
+        "publishAt": "2026-12-30T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.801Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Vì sao chim cánh cụt tặng đá để tỏ tình",
+        "publishAt": "2026-12-31T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.802Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "narration": "Rùa Vàng bơi về phía thuyền vua, rồi cất tiếng nói. Rùa Vàng (dõng dạc): \"Xin bệ hạ hoàn gươm lại cho Long Quân!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium",
+    "crowd": {
+      "id": "rua_vang",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "le_so",
+  "duration": 6.1,
+  "time": "dawn",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua_vang_1",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang_2",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang_3",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang_4",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua_vang_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "rua_vang_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "rua_vang_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "rua_vang_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "rua_vang_1",
+      "at": 1.8299999999999998,
+      "dur": 3.6599999999999997
+    },
+    {
+      "fx": "sparkle",
+      "on": "rua_vang_1",
+      "at": 1.8299999999999998,
+      "dur": 3.6599999999999997
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "rua_vang_1",
+        "rua_vang_4"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 3.05,
+      "type": "full",
+      "on": [
+        "rua_vang_1"
+      ],
+      "push": 0.06
+    }
+  ]
+}

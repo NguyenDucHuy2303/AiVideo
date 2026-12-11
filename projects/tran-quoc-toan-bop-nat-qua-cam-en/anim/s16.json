@@ -1,0 +1,591 @@
+{
+  "narration": "Tin lan khắp nơi. Chẳng bao lâu, hơn một nghìn gia nô và người thân thuộc đã tụ về dưới trướng Quốc Toản. Ông lão (tự hào): \"Già này tuy yếu, cũng xin rèn giáo cho cậu!\" Trần Quốc Toản (mừng rỡ): \"Cảm ơn ông! Có mọi người, ta chẳng sợ gì nữa!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "ong_lao",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "proud",
+        "then": "raise",
+        "thenFace": "proud"
+      },
+      {
+        "id": "quoc_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "joy",
+        "then": "bow",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "left",
+        "enter": "none",
+        "act": "still",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "gia_no",
+      "count": 6,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ly_tran",
+  "duration": 12.333333333333334,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ong_lao",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#6b4a2a",
+            "trim": "#2b2b2b",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#6b4f2a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": -520,
+      "scale": 0.95,
+      "facing": 1
+    },
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 520,
+      "scale": 0.92,
+      "facing": -1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "gia_no_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#2f4a6b",
+            "trim": "#1f1f1f",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3b2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "gia_no_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#2f4a6b",
+            "trim": "#1f1f1f",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3b2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "gia_no_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#2f4a6b",
+            "trim": "#1f1f1f",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3b2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "gia_no_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#2f4a6b",
+            "trim": "#1f1f1f",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3b2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "gia_no_5",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#2f4a6b",
+            "trim": "#1f1f1f",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3b2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 2180,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "gia_no_6",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#2f4a6b",
+            "trim": "#1f1f1f",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3b2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 2500,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ong_lao",
+      "at": 0,
+      "do": "talk",
+      "face": "proud",
+      "talk": 1
+    },
+    {
+      "actor": "ong_lao",
+      "at": 6.17,
+      "do": "raise",
+      "face": "proud"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "talk",
+      "face": "joy",
+      "talk": 1
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 6.17,
+      "do": "bow",
+      "face": "happy"
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    },
+    {
+      "actor": "gia_no_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_1",
+      "at": 6.17,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_2",
+      "at": 6.52,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_3",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_3",
+      "at": 6.87,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_4",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_4",
+      "at": 7.22,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_5",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_5",
+      "at": 7.57,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_6",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "gia_no_6",
+      "at": 7.92,
+      "do": "cheer"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "ong_lao",
+        "quoc_toan",
+        "ngua_toan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.17,
+      "type": "full",
+      "on": [
+        "ong_lao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

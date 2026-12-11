@@ -1,0 +1,456 @@
+{
+  "narration": "Rùa Vàng liền xông ra chặn trước mặt yêu quái. Rùa Vàng (quát): \"Yêu quái kia, không được quấy phá dân lành!\" Rùa thần ra tay, Bạch Kê Tinh ngã lăn ra, lông trắng bay tứ tung. Bạch Kê Tinh (hoảng hốt): \"Ối ối! Thôi ta chạy đây!\" Yêu quái biến mất, từ đó không bao giờ dám quay lại nữa.",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "rua_vang",
+        "place": "left",
+        "enter": "none",
+        "act": "charge",
+        "face": "angry",
+        "then": "heroic",
+        "thenFace": "determined"
+      },
+      {
+        "id": "bach_ke_tinh",
+        "place": "right",
+        "enter": "none",
+        "act": "flap",
+        "face": "angry",
+        "then": "run",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "flash",
+      "pop"
+    ],
+    "objects": [],
+    "shot": "wide",
+    "crowd": {
+      "id": "dan_lang",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "au_lac",
+  "duration": 15.633333333333333,
+  "time": "dawn",
+  "mood": "battle",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua_vang",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#e0b432",
+            "trim": "#fff0a8",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#c99a20",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#fff0a8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#f0e6b8"
+        },
+        "beard": "#f0e6b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy",
+          "iris": "#4a3020",
+          "eyeScale": 1
+        },
+        "bracelets": true
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "bach_ke_tinh",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#fafafa",
+            "trim": "#d42a2a",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#eeeeee",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#d42a2a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#ffffff"
+        },
+        "beard": "#ffffff",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "round",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "thick",
+          "iris": "#d42a2a",
+          "eyeScale": 1.2
+        },
+        "headwear": "feather_band"
+      },
+      "x": 998.4,
+      "scale": 2.4,
+      "facing": -1
+    },
+    {
+      "id": "dan_lang_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a5e34",
+            "trim": "#6b4a2b",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#5a3e26",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "stick"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "dan_lang_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a5e34",
+            "trim": "#6b4a2b",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#5a3e26",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "stick"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "dan_lang_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a5e34",
+            "trim": "#6b4a2b",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#5a3e26",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "stick"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "dan_lang_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a5e34",
+            "trim": "#6b4a2b",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#5a3e26",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "stick"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua_vang",
+      "at": 0,
+      "do": "charge",
+      "face": "angry",
+      "move": {
+        "by": 600,
+        "ease": "linear"
+      },
+      "dur": 15.633333333333333
+    },
+    {
+      "actor": "rua_vang",
+      "at": 7.82,
+      "do": "heroic",
+      "face": "determined"
+    },
+    {
+      "actor": "bach_ke_tinh",
+      "at": 0,
+      "do": "flap",
+      "face": "angry"
+    },
+    {
+      "actor": "bach_ke_tinh",
+      "at": 7.82,
+      "do": "run",
+      "face": "surprised",
+      "move": {
+        "by": -1680,
+        "ease": "in"
+      },
+      "dur": 7.813333333333333
+    },
+    {
+      "actor": "dan_lang_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "dan_lang_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "dan_lang_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "dan_lang_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "flash",
+      "at": 7.82,
+      "power": 0.5
+    },
+    {
+      "fx": "pop",
+      "on": "rua_vang",
+      "at": 7.82,
+      "dur": 9.379999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "rua_vang",
+        "bach_ke_tinh"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.82,
+      "type": "full",
+      "on": [
+        "rua_vang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

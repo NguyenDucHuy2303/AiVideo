@@ -1,0 +1,245 @@
+{
+  "narration": "Thỏ vội chạy đi tìm chị Hươu và bác Gà Trống. Thỏ (hớn hở): \"Chị Hươu ơi, bác Gà ơi, em hiểu ra rồi! Cáo chỉ mượn oai của bác Hổ thôi!\" Hươu (sửng sốt): \"Đúng rồi! Hôm ấy chị cũng chỉ nhìn thấy bác Hổ!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "from_left",
+        "act": "run",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "joy"
+      },
+      {
+        "id": "huou",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "cao",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium",
+    "crowd": {
+      "id": "ga_con",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11.133333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#ffffff"
+      },
+      "x": -1900,
+      "scale": 0.6,
+      "facing": 1
+    },
+    {
+      "id": "huou",
+      "type": "animal",
+      "look": {
+        "species": "deer",
+        "color": "#b8803f"
+      },
+      "x": 520,
+      "scale": 1.1,
+      "facing": -1
+    },
+    {
+      "id": "ga_trong",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#d9541e"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_1",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 900,
+      "scale": 0.38,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_2",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1220,
+      "scale": 0.40800000000000003,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_3",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1540,
+      "scale": 0.38,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_4",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1860,
+      "scale": 0.40800000000000003,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 5.01,
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 5.01,
+      "do": "still",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 5.57,
+      "do": "talk",
+      "face": "joy",
+      "talk": 1
+    },
+    {
+      "actor": "huou",
+      "at": 0,
+      "do": "sit",
+      "face": "surprised"
+    },
+    {
+      "actor": "huou",
+      "at": 5.57,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    },
+    {
+      "actor": "ga_trong",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "ga_trong",
+      "at": 5.57,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ga_con_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "ga_con_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "ga_con_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "ga_con_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "tho",
+        "huou",
+        "ga_trong",
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

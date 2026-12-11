@@ -1,0 +1,238 @@
+{
+  "narration": "Lưu Cung phong cho con trai là Lưu Hoằng Tháo làm Giao Vương, cầm hai vạn quân cùng rất nhiều chiến thuyền to lớn, sắp vượt biển sang nước ta. Hoằng Tháo (tự hào): \"Thưa phụ vương, con sẽ chiếm đất ấy dễ như trở bàn tay!\"",
+  "plan": {
+    "set": "palace",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "luu_cung",
+        "place": "left",
+        "enter": "none",
+        "act": "give",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "proud"
+      },
+      {
+        "id": "hoang_thao",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ngo_vuong",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 11.933333333333334,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "palace",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "luu_cung",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#7a1a2a",
+            "trim": "#c9a040",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a0e16",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#2a2a2a",
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "hoang_thao",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#c9c9c0",
+          "trim": "#b22222"
+        },
+        "headwear": "enemy_helmet",
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "thin",
+          "eyeScale": 1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngo_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a3a1a",
+            "trim": "#d4a017",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1e12",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#2a2a2a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "luu_cung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "luu_cung",
+      "at": 5.97,
+      "do": "idle",
+      "face": "proud"
+    },
+    {
+      "actor": "hoang_thao",
+      "at": 0,
+      "do": "bow",
+      "face": "proud"
+    },
+    {
+      "actor": "hoang_thao",
+      "at": 5.97,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "ngo_vuong",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "luu_cung",
+        "hoang_thao",
+        "ngo_vuong"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.3,
+      "type": "close",
+      "on": [
+        "luu_cung"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 8.11,
+      "type": "close",
+      "on": [
+        "hoang_thao"
+      ],
+      "push": 0.05
+    }
+  ]
+}

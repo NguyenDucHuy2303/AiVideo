@@ -12,7 +12,7 @@ import { buildProject } from "./storyboard/build.ts";
 import { listVoices, say } from "./commands/tts.ts";
 import { writeScript } from "./commands/script.ts";
 import { addToLibrary, listLibrary } from "./commands/library.ts";
-import { sdTurbo } from "./imagegen/sd.ts";
+import { bestImageGen } from "./imagegen/sd.ts";
 import { writeStory } from "./commands/story.ts";
 import { killAllChildren, wasInterrupted } from "./utils/process.ts";
 
@@ -170,7 +170,7 @@ async function main(): Promise<number> {
 
     case "imagine": {
       if (!file) throw new TimelineError('imagine needs a prompt, e.g. imagine "a cozy bedroom at night"');
-      const gen = await sdTurbo();
+      const gen = await bestImageGen();
       if (!gen) throw new TimelineError("the image generator is not installed — run: bash scripts/setup-imagegen.sh");
       const started = Date.now();
       const out = await gen.generate(file, path.join(os.tmpdir(), "wata-imagine"));

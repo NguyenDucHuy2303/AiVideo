@@ -1,0 +1,46 @@
+{
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "co_tich_lang_que",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Country Mouse": "am_michael",
+    "City Mouse": {
+      "voice": "am_puck"
+    },
+    "Cat": "af_nicole",
+    "Dog": "am_fenrir",
+    "Lady of the House": "af_heart"
+  },
+  "speakers": {
+    "Country Mouse": [
+      "chuot_dong"
+    ],
+    "City Mouse": [
+      "chuot_pho"
+    ],
+    "Cat": [
+      "meo"
+    ],
+    "Dog": [
+      "cho"
+    ],
+    "Lady of the House": [
+      "co_chu"
+    ]
+  },
+  "thumbnail": {
+    "title": "The City Mouse and the Country Mouse",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "mau_nuoc",
+  "brand": {
+    "intro": "sach_truyen",
+    "outro": "sach_truyen"
+  }
+}

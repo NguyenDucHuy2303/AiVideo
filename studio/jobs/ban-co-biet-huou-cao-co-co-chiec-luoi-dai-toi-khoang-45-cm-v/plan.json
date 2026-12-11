@@ -1,0 +1,167 @@
+{
+  "title": "Lưỡi hươu cao cổ dài 45 cm và màu tím đen!",
+  "question": "Bạn có biết hươu cao cổ có chiếc lưỡi dài khoảng 45 cm và màu tím đen để không bị cháy nắng khi ăn lá cây không?",
+  "answer": "Hươu cao cổ có lưỡi dài khoảng 45 cm, màu tím đen, và các nhà khoa học nghĩ màu sẫm giúp lưỡi đỡ bị cháy nắng khi nó ăn lá cây ngoài trời.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "zoom",
+        "what": "Cận cảnh đầu một chú hươu cao cổ trên thảo nguyên đang thè chiếc lưỡi dài màu tím đen ra, nền trời nắng vàng, dấu hỏi lớn nhấp nháy bên cạnh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "ngạc nhiên",
+          "text": "Các bạn có biết hươu cao cổ là con vật cao nhất trên cạn, và nó ăn lá cây keo ở rất cao không?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Thảo nguyên châu Phi, một chú hươu cao cổ vươn cổ lên ăn lá trên ngọn cây keo cao, những con vật nhỏ hơn đứng dưới gốc nhìn lên."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Hươu cao cổ là con vật cao nhất trên cạn. Nó ăn lá cây keo ở trên cao, nơi nhiều con vật khác không với tới."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Cao quá trời!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Hùng cầm hai chiếc thước, một thước ngắn bằng khoảng mười xăng-ti-mét đặt cạnh lưỡi người, một thước dài hơn bốn lần đặt cạnh lưỡi hươu. Hùng le lưỡi trông rất buồn cười."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "cười",
+          "text": "Anh Huy ơi, lưỡi em chỉ dài khoảng mười xăng-ti-mét thôi!"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Lưỡi hươu dài hơn lưỡi người tới bốn lần đó em."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "Cận cảnh chiếc lưỡi hươu màu tím đen dưới mặt trời to, những tia nắng vàng chiếu xuống nhưng trượt đi trên mặt lưỡi."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Sao hươu cao cổ lại ăn được lá ở cao thế ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Vì hươu cao cổ là con vật cao nhất trên cạn đó Bối. Nó với tới những chiếc lá mà nhiều con vật khác không với tới."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Chiếc lưỡi dài của hươu cuốn quanh một cành keo, kéo mấy chiếc lá xanh vào miệng, vài chiếc gai nhỏ trên cành."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "tự hào",
+          "text": "Hươu cao cổ gặm lá cây keo ở trên cao, nơi nhiều con vật khác không với tới."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy, Hùng, Bối và Beo đứng cạnh nhau trước nền thảo nguyên, Beo le chiếc lưỡi nhỏ, hiện biểu tượng chuông đăng ký kênh Huy Kể Chuyện."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Lưỡi hươu ngầu quá!"
+        },
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Thật kỳ diệu! Các bạn nhớ theo dõi kênh Huy Kể Chuyện để biết thêm nhiều điều thú vị nhé!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Hươu cao cổ là động vật cao nhất trên cạn.",
+      "source": "Hươu cao cổ (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "Thức ăn chính của hươu cao cổ là lá cây keo, chúng gặm ở độ cao mà hầu hết động vật ăn cỏ khác không thể với tới.",
+      "source": "Hươu cao cổ (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "Lưỡi người trung bình dài khoảng 10 cm, dùng để so sánh với lưỡi hươu.",
+      "source": "Tongue (Wikipedia)"
+    },
+    {
+      "claim": "Lưỡi hươu cao cổ dài khoảng 45 cm, màu tím đen, cuốn được cành cây. Các nhà khoa học nghĩ màu sẫm giúp tránh cháy nắng, đây là giả thuyết. Ý này không có trong các nguồn được cung cấp, chỉ là kiến thức phổ thông về hươu cao cổ.",
+      "source": "Kiến thức phổ thông, không có trong các nguồn được cung cấp"
+    }
+  ],
+  "description": "Hươu cao cổ có chiếc lưỡi dài khoảng 45 cm và màu tím đen. Cùng xem vì sao lưỡi của nó lại đặc biệt như vậy nhé!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

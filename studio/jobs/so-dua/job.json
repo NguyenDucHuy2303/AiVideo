@@ -1,0 +1,32 @@
+{
+  "slug": "so-dua",
+  "topic": "Sọ Dừa",
+  "status": "review",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-10T09:30:07.967Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-10T09:37:10.282Z",
+      "status": "review"
+    }
+  ],
+  "kind": "cổ tích",
+  "era": "co_tich_lang_que",
+  "summary": "Một bà mẹ uống nước ở cái sọ dừa rồi sinh ra cậu bé tròn như quả dừa, không chân không tay. Sọ Dừa chăn bò giỏi cho nhà phú ông, chỉ cô út hiền lành thấy được con người thật của chàng. Sau khi hóa thành chàng trai tuấn tú, đỗ trạng nguyên, Sọ Dừa đoàn tụ cùng vợ hiền, còn hai cô chị ác bị bài học nhớ đời.",
+  "by": "claude-opus",
+  "art": {
+    "style": "dong_ho",
+    "intro": "sach_truyen",
+    "outro": "sach_truyen",
+    "suggest": {
+      "style": "dong_ho",
+      "intro": "sach_truyen",
+      "outro": "sach_truyen",
+      "why": "Cổ tích làng quê Bắc Bộ hợp nhất với nét tranh Đông Hồ dân gian, còn cuốn sách mở ra làm mở đầu và kết thúc rất hợp một truyện cổ tích.",
+      "by": "brain"
+    }
+  }
+}

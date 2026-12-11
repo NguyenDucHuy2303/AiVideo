@@ -1,0 +1,100 @@
+{
+  "castFile": "cast.json",
+  "duration": 6.13,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><icon name=\"wombat\" x=\"60\" y=\"200\" size=\"300\" data-in=\"0.3\"/><text x=\"190\" y=\"170\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#8e24aa\" class=\"pulse\" data-in=\"0.6\">?</text><line x1=\"380\" y1=\"350\" x2=\"500\" y2=\"350\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-dasharray=\"14 10\" class=\"flow\" data-in=\"1.5\"/><circle cx=\"730\" cy=\"330\" r=\"200\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"2\"/><rect x=\"600\" y=\"340\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2.6\"/><rect x=\"720\" y=\"300\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3.1\"/><rect x=\"690\" y=\"420\" width=\"80\" height=\"80\" rx=\"12\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3.6\"/><polygon points=\"820,200 835,245 880,260 835,275 820,320 805,275 760,260 805,245\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"4\"/><text x=\"560\" y=\"110\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#2a2a40\" data-in=\"1.8\">Cube poop?!</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 3.68
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

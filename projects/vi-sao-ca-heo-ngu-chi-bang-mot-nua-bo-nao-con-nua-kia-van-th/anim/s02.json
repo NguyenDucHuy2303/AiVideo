@@ -1,0 +1,100 @@
+{
+  "castFile": "cast.json",
+  "duration": 11.8,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"90\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Não chia đôi</text><ellipse cx=\"500\" cy=\"320\" rx=\"340\" ry=\"200\" fill=\"#ffb3c1\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><path d=\"M500 120V520\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" data-in=\"2\"/><path d=\"M500 120A340 200 0 0 1 500 520Z\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"4\"/><text x=\"330\" y=\"340\" font-family=\"sans-serif\" font-size=\"48\" text-anchor=\"middle\" fill=\"#8e24aa\" class=\"float\" data-in=\"3\">Z Z Z</text><text x=\"670\" y=\"340\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5\">Thức</text><circle cx=\"670\" cy=\"230\" r=\"40\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"5\"/></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 7.08
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

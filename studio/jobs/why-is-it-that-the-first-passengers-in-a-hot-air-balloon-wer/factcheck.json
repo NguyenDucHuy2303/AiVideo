@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 16,
+      "quote": "So scientists think the brothers decided to test with animals first, before they sent a person up.",
+      "problem": "None of the sources say why animals went first or that the brothers chose this to test safety. Scene 2 promises an answer, but this is a reasonable guess, not a sourced fact. The follow-up \"it helped keep the first human flyers safer later\" is also stated as fact without support.",
+      "fix": "Historians think the brothers sent animals up first because nobody knew if the high air was safe for a living creature. The old records don't say for sure."
+    },
+    {
+      "scene": 19,
+      "quote": "Animals went first as a test, because nobody knew yet if flying was safe for living things.",
+      "problem": "This states the reason as certain. Scene 16 hedges, and the sources never give the reason. Scene 18 even says the records don't explain the animal choice, so the script is inconsistent and overclaims.",
+      "fix": "Animals went first, and historians think it was as a test, because nobody knew yet if flying was safe for living things."
+    },
+    {
+      "scene": 28,
+      "quote": "Nobody had ever flown before, so the brothers tested their hot-air balloon with animals first.",
+      "problem": "It presents the motive as settled fact, but the sources give none. The script should keep the \"we think\" wording used in scene 16.",
+      "fix": "Nobody had ever flown before, so historians think the brothers tested their hot-air balloon with animals first. Then came people."
+    }
+  ]
+}

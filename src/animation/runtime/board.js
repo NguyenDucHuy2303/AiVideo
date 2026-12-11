@@ -82,14 +82,14 @@
     inner.setAttribute("overflow", "hidden");
     root.appendChild(inner);
     if (style === "sketch") sketch(inner);
-    // Whatever was drawn past the edges of its viewBox is brought back in: the view grows to
-    // hold all of it (with a margin), the picture keeps its proportions.
+    // The view fits the drawing: whatever was drawn past the edges is brought back in, and a
+    // picture drawn small in a corner of the card fills it (up to 1.5 times as big): the boards
+    // came out two icons in a lot of empty cream (10/12/2026). Proportions are kept.
     try {
-      const vb = inner.getAttribute("viewBox").split(/[\s,]+/).map(Number), bb = inner.getBBox(), m = 20;
-      const x0 = Math.min(vb[0], bb.x - m), y0 = Math.min(vb[1], bb.y - m);
-      const x1 = Math.max(vb[0] + vb[2], bb.x + bb.width + m), y1 = Math.max(vb[1] + vb[3], bb.y + bb.height + m);
-      if (x0 < vb[0] || y0 < vb[1] || x1 > vb[0] + vb[2] || y1 > vb[1] + vb[3]) inner.setAttribute("viewBox", `${f2(x0)} ${f2(y0)} ${f2(x1 - x0)} ${f2(y1 - y0)}`);
+      const vb = inner.getAttribute("viewBox").split(/[\s,]+/).map(Number), bb = inner.getBBox(), m = 26;
+      if (bb.width > 0 && bb.height > 0) inner.setAttribute("viewBox", fitView(vb, [bb.x - m, bb.y - m, bb.width + 2 * m, bb.height + 2 * m], (w - 2 * pad) / (h - 2 * pad)).map(f2).join(" "));
     } catch { /* not laid out */ }
+    legible(inner, (w - 2 * pad), tall ? 40 : 30);
     // Wrap every animated element so the animation does not replace its own transform.
     const items = [];
     for (const n of [...inner.querySelectorAll("[data-in], [data-out], .float, .spin, .pulse, .flow, .draw")]) {
@@ -105,6 +105,35 @@
       items.push(item);
     }
     return { root, items };
+  }
+
+  /**
+   * Words big enough to read (11/12/2026): a label the brain wrote at font-size 26 came out ~24 px
+   * high in a Short, too small on a phone. Any text under `minPx` on screen grows towards it, at most
+   * 1.4 times (more would run into the drawing), anchored where it was written.
+   */
+  function legible(inner, panelW, minPx) {
+    const vb = (inner.getAttribute("viewBox") || "0 0 1000 600").split(/[\s,]+/).map(Number);
+    const k = panelW / (vb[2] || 1000);
+    for (const t of inner.querySelectorAll("text")) {
+      const fs = parseFloat(getComputedStyle(t).fontSize) || parseFloat(t.getAttribute("font-size") || "") || 16;
+      if (fs * k >= minPx) continue;
+      const grown = Math.min(minPx / k, fs * 1.4);
+      t.setAttribute("font-size", f2(grown));
+      t.style.fontSize = "";
+    }
+  }
+
+  /**
+   * The view [x, y, w, h] that shows the drawing's box whole, as big as the panel (of that aspect)
+   * allows, but never more than `most` times the drawn size; centred on the drawing.
+   */
+  function fitView(vb, box, aspect, most = 1.5) {
+    let w = Math.max(box[2], box[3] * aspect, vb[2] / most), h = w / aspect;
+    if (h < box[3]) { h = box[3]; w = h * aspect; }
+    if (h < vb[3] / most) { h = vb[3] / most; w = Math.max(w, h * aspect); }
+    const cx = box[0] + box[2] / 2, cy = box[1] + box[3] / 2;
+    return [cx - w / 2, cy - h / 2, w, h];
   }
 
   /** <icon name="…"> → the icon's SVG at its place (ids made unique: one icon may appear twice). */

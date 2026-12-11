@@ -1,0 +1,348 @@
+[
+  {
+    "id": "an_tiem",
+    "name": "Mai An Tiêm",
+    "kind": "human",
+    "look": {
+      "body": "strong",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "dongson",
+        "skirt": "#6a4a2a",
+        "trim": "#8a3a22",
+        "color": "#c9a46a"
+      },
+      "bareChest": false,
+      "tattoo": true,
+      "hair": {
+        "style": "bun",
+        "color": "#2a1a12"
+      },
+      "bracelets": true,
+      "props": [],
+      "build": "average",
+      "face": {
+        "shape": "square",
+        "eyes": "almond",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "An Tiêm"
+    ],
+    "role": "Thanh niên khỏe mạnh, tóc búi, áo ngắn chui đầu màu nâu cát, khố nâu, xăm nhẹ cánh tay, vòng đồng cổ tay; trên đảo cởi trần khi làm lụng.",
+    "designed": true
+  },
+  {
+    "id": "nang_ba",
+    "name": "Nàng Ba",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "dongson",
+        "color": "#b5523a",
+        "skirt": "#3a2a22",
+        "trim": "#c9902a"
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#2a1a12"
+      },
+      "earrings": true,
+      "bracelets": true,
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "button",
+        "brows": "thin"
+      },
+      "build": "slim",
+      "props": []
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Nàng Ba"
+    ],
+    "role": "Con gái vua Hùng, áo ngắn chui đầu màu đỏ đất kín đáo, váy dài tới bắp chân, tóc búi, khuyên tai và vòng tay đồng; trên đảo ăn mặc giản dị hơn.",
+    "designed": true
+  },
+  {
+    "id": "vua_hung",
+    "name": "Vua Hùng",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "skin": "#e0aa74",
+      "outfit": {
+        "type": "plume",
+        "color": "#8a3a22",
+        "skirt": "#6a4a2a",
+        "trim": "#c9902a"
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#9a948a"
+      },
+      "headwear": "feather",
+      "beard": "#ece8e0",
+      "bracelets": true,
+      "earrings": true,
+      "face": {
+        "shape": "square",
+        "eyes": "almond",
+        "nose": "round",
+        "brows": "thick",
+        "mustache": "thick",
+        "wrinkles": true
+      },
+      "build": "heavy"
+    },
+    "scale": 1.05,
+    "group": false,
+    "speaks": [
+      "Vua Hùng"
+    ],
+    "role": "Vua Hùng thứ mười bảy, già, râu bạc dài, mũ lông chim, áo đính mảnh đồng; dáng uy nghi, đáng kính, ngồi trên nhà sàn lớn.",
+    "designed": true
+  },
+  {
+    "id": "con",
+    "name": "Con của An Tiêm",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "outfit": {
+        "type": "dongson",
+        "color": "#d9b45a",
+        "trim": "#8a3a22",
+        "skirt": "#7a4a2a"
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#2a1a12"
+      },
+      "bracelets": true,
+      "props": [],
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin"
+      },
+      "skin": "#e0aa74"
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [
+      "Con"
+    ],
+    "role": "Bé trai khoảng 5 tuổi, tóc để chỏm, áo ngắn chui đầu màu vàng nghệ và khố nhỏ.",
+    "designed": true
+  },
+  {
+    "id": "lac_hau",
+    "name": "Lạc hầu",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "outfit": {
+        "type": "dongson",
+        "color": "#2f5a4a",
+        "skirt": "#4a3a2a",
+        "trim": "#c9902a"
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#2a1a12"
+      },
+      "headwear": "feather_band",
+      "bracelets": true,
+      "prop": {
+        "type": "horn"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "narrow",
+        "nose": "long",
+        "brows": "thick",
+        "mustache": "thin"
+      },
+      "build": "slim",
+      "skin": "#d9a06c",
+      "props": []
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Lạc hầu"
+    ],
+    "role": "Vị quan tóc búi, áo xanh lục đính ít đồng, một dải lông chim nhỏ trên đầu; dáng khúm núm, nhanh nhảu.",
+    "designed": true
+  },
+  {
+    "id": "nguoi_di_bien",
+    "name": "Người đi biển",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "skin": "#c8935f",
+      "outfit": {
+        "type": "dongson",
+        "skirt": "#5a4a32",
+        "trim": "#a87a3a",
+        "color": "#4a6a7a"
+      },
+      "bareChest": false,
+      "tattoo": true,
+      "hair": {
+        "style": "short",
+        "color": "#2a1a12"
+      },
+      "bracelets": true,
+      "props": [],
+      "build": "average",
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Người đi biển"
+    ],
+    "role": "Người đi thuyền rám nắng, tóc ngắn, áo ngắn chui đầu màu xanh chàm, đóng khố, xăm mình.",
+    "designed": true
+  },
+  {
+    "id": "su_gia",
+    "name": "Sứ giả",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "skin": "#d8a070",
+      "outfit": {
+        "type": "dongson",
+        "skirt": "#6a4a2a",
+        "trim": "#c9902a",
+        "color": "#a8452e"
+      },
+      "bareChest": false,
+      "tattoo": false,
+      "headwear": "feather_band",
+      "bracelets": true,
+      "prop": {
+        "type": "horn"
+      },
+      "face": {
+        "shape": "square",
+        "eyes": "almond",
+        "nose": "round",
+        "brows": "thick"
+      },
+      "build": "average",
+      "props": []
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Sứ giả"
+    ],
+    "role": "Sứ giả của vua, dải lông chim trên đầu, áo đỏ gạch, cầm tù và bằng sừng, đứng trên thuyền; không cầm giấy.",
+    "designed": true
+  },
+  {
+    "id": "dan_lang",
+    "name": "Dân làng",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "outfit": {
+        "type": "dongson",
+        "color": "#8a7a4a",
+        "skirt": "#5a4a32",
+        "trim": "#a87a3a"
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#2a1a12"
+      },
+      "earrings": true,
+      "props": [
+        {
+          "type": "basket"
+        }
+      ],
+      "build": "average",
+      "skin": "#d0a070",
+      "bracelets": true
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [
+      "Dân làng"
+    ],
+    "role": "Đám đông bà con đóng khố, áo ngắn chui đầu màu đất, tóc búi hoặc ngắn, mang giỏ nhận hạt dưa.",
+    "designed": true
+  },
+  {
+    "id": "quan_linh",
+    "name": "Quân lính",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "skin": "#d8a070",
+      "outfit": {
+        "type": "dongson",
+        "skirt": "#6a4a2a",
+        "trim": "#c9902a"
+      },
+      "bareChest": true,
+      "tattoo": true,
+      "headwear": "feather_band",
+      "bracelets": true,
+      "prop": {
+        "type": "spear"
+      },
+      "face": {
+        "shape": "square",
+        "eyes": "narrow",
+        "nose": "round",
+        "brows": "thick"
+      },
+      "build": "average",
+      "props": [
+        {
+          "type": "shield"
+        }
+      ]
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Quân lính vua Hùng, ở trần xăm mình, dải lông chim trên đầu, giáo đồng và khiên đồng; áp giải và chèo thuyền đưa gia đình ra đảo.",
+    "designed": true
+  },
+  {
+    "id": "dan_chim",
+    "name": "Đàn chim",
+    "kind": "animal",
+    "look": {
+      "species": "crow",
+      "color": "#5a4a42"
+    },
+    "scale": 0.6,
+    "group": true,
+    "speaks": [],
+    "role": "Đàn chim từ phía tây bay tới, sà xuống bãi cát mổ và nhả ra những hạt dưa đen.",
+    "designed": true
+  }
+]

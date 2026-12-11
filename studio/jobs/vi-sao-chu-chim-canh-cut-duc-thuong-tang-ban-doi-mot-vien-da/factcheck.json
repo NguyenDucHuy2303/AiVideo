@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "scene": 19,
+      "quote": "Một chú chim chăm tha đá cũng cho thấy nó khỏe mạnh và chăm chỉ.",
+      "problem": "The sources do not say that carrying stones shows a bird is healthy or hard-working. It is an unsupported claim, stated as fact.",
+      "fix": "Các nhà khoa học cho rằng một chú chim chăm tha đá có thể cho thấy nó biết lo cho tổ."
+    },
+    {
+      "scene": 25,
+      "quote": "Chuyện đó cho thấy với chim cánh cụt, việc xây tổ và giữ tổ quan trọng biết bao.",
+      "problem": "The sources only report that the male pairs in zoos built nests and put stones in them in place of eggs. They do not say what this proves about penguins in general. The conclusion goes beyond the sources.",
+      "fix": "Đúng vậy. Chuyện đó cho thấy chim cánh cụt rất thích xây tổ, ngay cả khi chưa có trứng."
+    },
+    {
+      "scene": 30,
+      "quote": "Chim đực tặng đá vì đó là gạch xây nhà cho quả trứng, và là lời hứa sẽ cùng nhau chăm con.",
+      "problem": "Earlier (scene 18) the \"promise\" idea was only what scientists think. Here it is stated as certain fact, which is misleading.",
+      "fix": "Chim đực tặng đá vì đó là gạch xây nhà cho quả trứng, và các nhà khoa học cho rằng đó còn như một lời hứa sẽ cùng nhau chăm con."
+    },
+    {
+      "scene": 12,
+      "quote": "Càng nhiều đá thì tổ càng cao, càng chắc.",
+      "problem": "The sources do not say that more stones make the nest sturdier. Only the height idea is reasoned, and it is hedged in scene 13.",
+      "fix": "Càng nhiều đá thì tổ càng cao."
+    }
+  ]
+}

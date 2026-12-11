@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 6.27,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 4.39,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect x=\"180\" y=\"40\" width=\"640\" height=\"100\" rx=\"20\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"0.5\"/><text x=\"500\" y=\"105\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.5\">Berry in name only</text><icon name=\"raspberry\" x=\"90\" y=\"220\" size=\"200\" data-in=\"1.5\"/><icon name=\"blackberry\" x=\"400\" y=\"220\" size=\"200\" data-in=\"2.5\"/><icon name=\"strawberry\" x=\"710\" y=\"220\" size=\"200\" data-in=\"3.5\"/><path class=\"pulse\" d=\"M150 370 q20 -25 40 0 q20 -25 40 0 q-20 25 -40 5 q-20 20 -40 -5 z\" fill=\"#3a2a20\" data-in=\"4\"/><path class=\"pulse\" d=\"M460 370 q20 -25 40 0 q20 -25 40 0 q-20 25 -40 5 q-20 20 -40 -5 z\" fill=\"#3a2a20\" data-in=\"4\"/><path class=\"pulse\" d=\"M770 370 q20 -25 40 0 q20 -25 40 0 q-20 25 -40 5 q-20 20 -40 -5 z\" fill=\"#3a2a20\" data-in=\"4\"/></svg>",
+    "style": "chalk",
+    "icons": {
+      "strawberry": {
+        "body": "<g fill=\"none\"><path fill=\"#008463\" d=\"M15.98 2a1 1 0 0 1 1 1v4.41a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1\"/><path fill=\"#f8312f\" d=\"m18.18 29.01l5.27-5.97c5.67-6.43 1.11-16.55-7.47-16.55S2.84 16.61 8.51 23.04l5.27 5.97a2.94 2.94 0 0 0 4.4 0\"/><path fill=\"#1c1c1c\" d=\"M9.62 13.24c-.51 0-.93.42-.93.93v.93c0 .51.42.93.93.93s.93-.42.93-.93v-.93c0-.52-.42-.93-.93-.93m2.25 5.83c0-.51.42-.93.93-.93c.52 0 .93.42.93.93V20c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm6.37 0c0-.51.42-.93.93-.93c.52 0 .93.42.93.93V20c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm-3.18-4.9c0-.51.42-.93.93-.93s.93.41.93.93v.93c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm.93 8.52c-.51 0-.93.42-.93.93v.93c0 .51.42.93.93.93s.93-.42.93-.93v-.93c0-.51-.42-.93-.93-.93m5.45-8.52c0-.51.42-.93.93-.93s.93.41.93.93v.93c0 .51-.42.93-.93.93s-.93-.42-.93-.93z\"/><path fill=\"#00d26a\" d=\"M6.14 11.44h5.54a5.43 5.43 0 0 0 4.296-2.103a5.43 5.43 0 0 0 4.293 2.103h5.54c0-3-2.43-5.44-5.44-5.44h-8.79c-3 0-5.44 2.44-5.44 5.44\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 3.76
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

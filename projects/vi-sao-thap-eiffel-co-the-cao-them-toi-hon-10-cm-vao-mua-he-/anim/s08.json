@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 13.17,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 9.22,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect x=\"40\" y=\"100\" width=\"430\" height=\"420\" rx=\"30\" fill=\"#bfe3f7\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><rect x=\"530\" y=\"100\" width=\"430\" height=\"420\" rx=\"30\" fill=\"#ffc9c4\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"4.5\"/><text x=\"255\" y=\"170\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.8\">Lạnh</text><text x=\"745\" y=\"170\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#e53935\" data-in=\"4.8\">Nóng</text><g data-in=\"1.5\" class=\"pulse\"><circle cx=\"150\" cy=\"290\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"255\" cy=\"290\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"290\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"150\" cy=\"420\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"255\" cy=\"420\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"420\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><path d=\"M114 290 l-10 0 M186 290 l10 0 M219 290 l-10 0 M291 290 l10 0 M324 290 l-10 0 M396 290 l10 0 M114 420 l-10 0 M186 420 l10 0 M219 420 l-10 0 M291 420 l10 0 M324 420 l-10 0 M396 420 l10 0\" stroke=\"#4aa3e0\" stroke-width=\"4\" fill=\"none\"/></g><g data-in=\"5.5\" class=\"pulse\"><circle cx=\"640\" cy=\"290\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"745\" cy=\"290\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"850\" cy=\"290\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"640\" cy=\"420\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"745\" cy=\"420\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"850\" cy=\"420\" r=\"28\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><path d=\"M600 280 l-14 -8 M600 300 l-14 8 M690 280 l14 -8 M690 300 l14 8 M640 250 l0 -14 M705 280 l-14 -8 M705 300 l-14 8 M795 280 l14 -8 M795 300 l14 8 M745 250 l0 -14 M810 280 l-14 -8 M810 300 l-14 8 M900 280 l14 -8 M900 300 l14 8 M850 250 l0 -14 M600 410 l-14 -8 M600 430 l-14 8 M690 410 l14 -8 M690 430 l14 8 M705 410 l-14 -8 M705 430 l-14 8 M795 410 l14 -8 M795 430 l14 8 M810 410 l-14 -8 M810 430 l-14 8 M900 410 l14 -8 M900 430 l14 8\" stroke=\"#e53935\" stroke-width=\"4\" fill=\"none\"/></g></svg>",
+    "style": "sketch",
+    "icons": {},
+    "reveal": 7.9
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

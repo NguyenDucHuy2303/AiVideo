@@ -1,0 +1,313 @@
+{
+  "narration": "Có một vị quan tên là Tiêu Ích khuyên vua Nam Hán phải thận trọng. Tiêu Ích (lo lắng): \"Tâu bệ hạ, mưa dầm đã mấy tuần, đường biển xa xôi nguy hiểm. Ngô Quyền lại là người tài giỏi, không thể coi thường được!\" Lưu Cung (quát): \"Ta không cần nghe! Cứ tiến quân!\"",
+  "plan": {
+    "set": "palace",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "tieu_ich",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "luu_cung",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "angry",
+        "then": "point",
+        "thenFace": "angry"
+      },
+      {
+        "id": "ngo_quyen",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "ngo_man",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 11.733333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "palace",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tieu_ich",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#2e6b4a",
+            "trim": "#c9b37e",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#1c3f2c",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#c8c8c8"
+        },
+        "beard": "#d8d8d8",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "wrinkles": true
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "luu_cung",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#7a1a2a",
+            "trim": "#c9a040",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a0e16",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#2a2a2a",
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngo_quyen",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a4a32",
+            "trim": "#4a2e20",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a3a28",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ngo_man",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3b4f6b",
+            "trim": "#24344a",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a3444",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a5040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#9a9a9a"
+        },
+        "beard": "#b8b8b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true,
+          "mustache": "thick"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tieu_ich",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "tieu_ich",
+      "at": 5.87,
+      "do": "talk",
+      "face": "worried",
+      "talk": 1
+    },
+    {
+      "actor": "luu_cung",
+      "at": 0,
+      "do": "talk",
+      "face": "angry",
+      "talk": 1
+    },
+    {
+      "actor": "luu_cung",
+      "at": 5.87,
+      "do": "point",
+      "face": "angry"
+    },
+    {
+      "actor": "ngo_quyen",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ngo_man",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "tieu_ich",
+        "luu_cung",
+        "ngo_quyen",
+        "ngo_man"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.22,
+      "type": "close",
+      "on": [
+        "tieu_ich"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 7.98,
+      "type": "close",
+      "on": [
+        "luu_cung"
+      ],
+      "push": 0.05
+    }
+  ]
+}

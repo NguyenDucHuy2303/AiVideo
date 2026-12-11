@@ -1,0 +1,107 @@
+{
+  "narration": "Đúng lúc ấy, Thỏ nhảy tung tăng đi qua. Thỏ có đôi chân dài, đôi tai vểnh, chạy nhanh nhất khu rừng. Thấy Rùa tập chạy, Thỏ phá lên cười. Thỏ (cười): \"Ha ha! Rùa ơi, cậu thôi cái việc vô ích ấy đi!\" Thỏ (cười): \"Khắp khu rừng này, ai chả biết họ nhà cậu chậm chạp nhất.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "rua",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "sad",
+        "then": "none",
+        "thenFace": "sad"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "hop",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "laugh"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 15.9,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": 2420,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "idle",
+      "face": "sad"
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 520,
+        "ease": "out"
+      },
+      "dur": 7.16,
+      "face": "laugh"
+    },
+    {
+      "actor": "tho",
+      "at": 7.16,
+      "do": "hop",
+      "face": "laugh"
+    },
+    {
+      "actor": "tho",
+      "at": 7.95,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "rua",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

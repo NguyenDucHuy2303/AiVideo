@@ -1,0 +1,362 @@
+{
+  "narration": "Các bạn nhỏ ơi, Lang Liêu chăm chỉ, hiếu thảo và biết quý hạt gạo. Món quà quý nhất chính là món quà làm bằng đôi tay và tấm lòng yêu thương. Các bạn nhớ quý từng hạt cơm và biết ơn ông bà, cha mẹ nhé! Nếu thích câu chuyện này, các bạn hãy đăng ký kênh Huy Kể Chuyện để nghe thêm thật nhiều truyện hay nhé. Hẹn gặp lại các bạn!",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "lang_lieu",
+        "place": "right",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "lang_ca",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "lang_hai",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "tre_em",
+      "count": 3,
+      "act": "cheer",
+      "then": "wave"
+    },
+    "fx": [
+      "sparkle",
+      "glow"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "wide"
+  },
+  "era": "van_lang",
+  "duration": 20.633333333333333,
+  "time": "night",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "lang_lieu",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#6a4a2a",
+          "trim": "#a87a3a",
+          "color": "#8a6a42"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "bowl"
+          }
+        ],
+        "build": "slim",
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "lang_ca",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "skin": "#d8a070",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#6a4a2a",
+          "trim": "#c9902a",
+          "color": "#a0442a"
+        },
+        "bareChest": true,
+        "tattoo": true,
+        "headwear": "feather_band",
+        "bracelets": true,
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        },
+        "build": "heavy",
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        }
+      },
+      "x": 520,
+      "scale": 1.05,
+      "facing": -1
+    },
+    {
+      "id": "lang_hai",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#c99a68",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#4a3a2a",
+          "trim": "#c9902a",
+          "color": "#2f5a7a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "headwear": "feather_band",
+        "bracelets": true,
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "eyeScale": 0.95
+        },
+        "build": "slim",
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "tre_em_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "lang_lieu",
+      "at": 0,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "lang_lieu",
+      "at": 10.32,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "lang_ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "lang_hai",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "tre_em_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_em_1",
+      "at": 10.32,
+      "do": "wave"
+    },
+    {
+      "actor": "tre_em_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_em_2",
+      "at": 10.67,
+      "do": "wave"
+    },
+    {
+      "actor": "tre_em_3",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_em_3",
+      "at": 11.02,
+      "do": "wave"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "lang_lieu",
+      "at": 6.1899999999999995,
+      "dur": 12.379999999999999
+    },
+    {
+      "fx": "glow",
+      "on": "lang_lieu",
+      "at": 6.1899999999999995,
+      "dur": 12.379999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "lang_lieu",
+        "lang_ca",
+        "lang_hai"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 10.32,
+      "type": "full",
+      "on": [
+        "lang_lieu"
+      ],
+      "push": 0.06
+    }
+  ]
+}

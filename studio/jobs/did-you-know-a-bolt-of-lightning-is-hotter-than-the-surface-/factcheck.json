@@ -1,0 +1,16 @@
+{
+  "issues": [
+    {
+      "scene": 4,
+      "quote": "The air gets hotter than the Sun's surface!",
+      "problem": "The source says a bolt of lightning CAN reach temperatures hotter than the Sun's surface. It does not say it always does. This line states it as always true, and scene 1 says \"can\".",
+      "fix": "The air can get hotter than the Sun's surface!"
+    },
+    {
+      "scene": 6,
+      "quote": "Lightning is hotter than the Sun's surface, but only for a tiny flash.",
+      "problem": "This overstates the source, which says a bolt \"can reach\" these temperatures. The source also gives no length of time, so \"only for a tiny flash\" is not supported by it, although a flash lasting a fraction of a second is basic school knowledge.",
+      "fix": "A bolt of lightning can be hotter than the Sun's surface, but only for a tiny flash!"
+    }
+  ]
+}

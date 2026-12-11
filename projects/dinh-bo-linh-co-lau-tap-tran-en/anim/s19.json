@@ -1,0 +1,406 @@
+{
+  "narration": "Bấy giờ, vua Ngô Quyền đã mất. Triều đình rối ren, đất nước chia thành mười hai vùng, mỗi vùng có một sứ quân chiếm giữ. Người ta gọi là loạn mười hai sứ quân. Bác nông dân (lo lắng): \"Các sứ quân đánh nhau mãi, ruộng đồng bỏ hoang, dân mình khổ quá!\"",
+  "plan": {
+    "set": "palace",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "bac_nong_dan",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "crowd": {
+      "id": "linh_su_quan",
+      "count": 4,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 14.233333333333333,
+  "time": "dusk",
+  "mood": "tense",
+  "set": {
+    "name": "palace",
+    "objects": [
+      {
+        "type": "nong",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "bac_nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c08850",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a7050",
+            "trim": "#5a4a30",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a3a28",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4a30",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#2a2a2a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "linh_su_quan_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e4a6b",
+            "trim": "#1a2a3e",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#22262e",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#1a1a22",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          },
+          {
+            "type": "horn"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_su_quan_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e4a6b",
+            "trim": "#1a2a3e",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#22262e",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#1a1a22",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          },
+          {
+            "type": "horn"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_su_quan_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e4a6b",
+            "trim": "#1a2a3e",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#22262e",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#1a1a22",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          },
+          {
+            "type": "horn"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_su_quan_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e4a6b",
+            "trim": "#1a2a3e",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#22262e",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#1a1a22",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          },
+          {
+            "type": "horn"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy"
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "bac_nong_dan",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 7.12,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    },
+    {
+      "actor": "linh_su_quan_1",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 14.233333333333333
+    },
+    {
+      "actor": "linh_su_quan_1",
+      "at": 7.12,
+      "do": "charge"
+    },
+    {
+      "actor": "linh_su_quan_2",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 14.233333333333333
+    },
+    {
+      "actor": "linh_su_quan_2",
+      "at": 7.47,
+      "do": "charge"
+    },
+    {
+      "actor": "linh_su_quan_3",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 14.233333333333333
+    },
+    {
+      "actor": "linh_su_quan_3",
+      "at": 7.82,
+      "do": "charge"
+    },
+    {
+      "actor": "linh_su_quan_4",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 14.233333333333333
+    },
+    {
+      "actor": "linh_su_quan_4",
+      "at": 8.17,
+      "do": "charge"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 16.233333333333334
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.12,
+      "type": "full",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

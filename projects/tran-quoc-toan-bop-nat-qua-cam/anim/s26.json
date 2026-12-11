@@ -1,0 +1,403 @@
+{
+  "narration": "Thuyền ta từ khắp nơi ào tới như nước vỡ bờ. Quân giặc ngã rạp, tan tác bỏ chạy. Thoát Hoan phải vội vàng rút chạy qua sông Lô. Thoát Hoan (sợ hãi): \"Quân Đại Việt mạnh quá! Rút mau, rút mau!\"",
+  "plan": {
+    "set": "palace",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "thoat_hoan",
+        "place": "center",
+        "enter": "none",
+        "act": "run",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "linh_giac",
+      "count": 6,
+      "act": "fall",
+      "then": "run"
+    },
+    "fx": [
+      "smoke",
+      "embers"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "ly_tran",
+  "duration": 11.433333333333334,
+  "time": "day",
+  "mood": "battle",
+  "set": {
+    "name": "palace",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "thoat_hoan",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "heavy",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#5a3a1a",
+          "skirt": "#3b3b3b",
+          "trim": "#b8962e"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 0,
+      "scale": 1.1,
+      "facing": 1
+    },
+    {
+      "id": "linh_giac_1",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_2",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_3",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_4",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_5",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 2180,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_6",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 2500,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "thoat_hoan",
+      "at": 0,
+      "do": "run",
+      "face": "surprised",
+      "move": {
+        "by": 660,
+        "ease": "linear"
+      },
+      "dur": 11.433333333333334
+    },
+    {
+      "actor": "thoat_hoan",
+      "at": 5.72,
+      "do": "run",
+      "face": "worried",
+      "move": {
+        "by": 770.0000000000001,
+        "ease": "in"
+      },
+      "dur": 5.713333333333334
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 5.72,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 6.07,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 6.42,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_4",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_4",
+      "at": 6.77,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_5",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_5",
+      "at": 7.12,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_6",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_6",
+      "at": 7.47,
+      "do": "run"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 13.433333333333334
+    },
+    {
+      "fx": "embers",
+      "x": 600,
+      "at": 0,
+      "dur": 11.433333333333334,
+      "width": 2600
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "thoat_hoan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.72,
+      "type": "full",
+      "on": [
+        "thoat_hoan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

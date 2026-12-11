@@ -633,8 +633,8 @@
   "summary": "Câu hỏi kinh điển của trẻ em, có thể giải thích bằng hình vẽ cánh máy bay và luồng gió, cuối video có thể thử làm máy bay giấy.",
   "by": "claude-opus",
   "score": {
-    "value": 8.4,
-    "why": "Điểm mạnh: mở đầu bằng câu hỏi gần gũi và so sánh \"hàng trăm xe máy\", chủ đề rất nhiều người tìm, giải thích đúng (có lưu ý lực nâng phức tạp, tránh lỗi \"đường đi dài hơn\"), có bốn bước ghi nhớ, thí nghiệm máy bay giấy và nhiều cảnh dễ dựng; điểm yếu: hơi dài và nặng khái niệm (áp suất, góc tấn, bốn lực, cánh tà, đuôi) nên dễ loãng với trẻ 6–12 tuổi, và có vài chỗ nhỏ chưa chặt (giải thích áp suất chưa liên kết rõ, lời \"nặng hàng nghìn xe máy\" hơi mơ hồ).",
-    "hash": "3e419dace58485f4"
+    "value": 8.3,
+    "why": "Điểm mạnh: chủ đề rất nhiều người tìm, mở đầu có hình ảnh gợi tò mò (máy bay nặng bằng hàng trăm xe máy), giải thích bằng 4 bước rõ ràng, sửa quan niệm sai (bóng bay, tên lửa), có thí nghiệm máy bay giấy và nói rõ lực nâng thật ra phức tạp nên đúng khoa học; điểm yếu: hơi dài và nhiều khái niệm (áp suất, góc tấn, bốn lực, cánh tà, đuôi) với trẻ 6–12 tuổi, phần lịch sử Cayley/Wright và đuôi/cánh tà làm loãng mạch, câu \"áp suất dưới mạnh hơn, trên yếu hơn\" còn đơn giản hóa, còn lỗi nhỏ như câu quảng cáo kênh \"Huy Kể Chuyện\" so với kênh Ask Huy và phần \"bóng anh đang cầm\" khó dựng.",
+    "hash": "34a8cf2b3828cb95"
   }
 }

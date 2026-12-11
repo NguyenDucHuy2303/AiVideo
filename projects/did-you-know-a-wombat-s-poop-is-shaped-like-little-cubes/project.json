@@ -9,9 +9,14 @@
   ],
   "channel": "Ask Huy",
   "voices": {
-    "Huy": "am_liam",
-    "Mai": {
-      "voice": "af_nova",
+    "Huy": "bm_lewis",
+    "Hùng": "am_puck",
+    "Bối": {
+      "voice": "af_heart",
+      "pitch": 3
+    },
+    "Beo": {
+      "voice": "af_bella",
       "pitch": 3
     }
   },
@@ -19,7 +24,17 @@
     "Huy": [
       "huy"
     ],
+    "Hùng": [
+      "hung"
+    ],
+    "Bối": [
+      "boi"
+    ],
+    "Beo": [
+      "beo"
+    ],
     "Mai": [
+      "boi",
       "mai"
     ]
   },
@@ -28,6 +43,6 @@
   "thumbnail": {
     "title": "",
     "subtitle": "Ask Huy",
-    "at": 2.3
+    "at": 3.68
   }
 }

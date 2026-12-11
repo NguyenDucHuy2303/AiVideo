@@ -1,7 +1,7 @@
 {
   "slug": "why-do-we-have-seasons",
   "topic": "Why do we have seasons?",
-  "status": "review",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-13T08:00:51.444Z",
@@ -595,6 +595,40 @@
     {
       "at": "2026-11-16T02:06:35.119Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-18T10:00:23.025Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-18T17:52:20.835Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-18T18:20:28.296Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-18T18:20:28.409Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-18T19:20:39.196Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-18T19:36:23.390Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-18T21:31:04.114Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (487 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "qa",
@@ -604,5 +638,98 @@
     "value": 8.3,
     "why": "Điểm mạnh: chủ đề nhiều người tìm, mở bài có cú twist (Trái Đất gần Mặt Trời nhất vào tháng 1 mà vẫn là mùa đông ở Bắc bán cầu), phá được quan niệm sai về khoảng cách, số liệu đúng (23°, 940 triệu km, 30 km/s, Uranus 98°), có thí nghiệm đèn pin làm tại nhà và dễ dựng bằng sơ đồ quỹ đạo; điểm yếu: hơi dài và dày đặc (nhiều bước, nhiều thuật ngữ như solstice, equinox, hemisphere, midnight sun, polar night) khiến trẻ 6–12 dễ rối, một số câu đùa của Hùng và Beo hơi gượng, và câu mở đầu về quần áo còn chung chung.",
     "hash": "7bb80e6440989910"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-18T19:20:39.193Z",
+    "perMinute": 1,
+    "byKind": {
+      "head-cut": {
+        "count": 4,
+        "seconds": 4
+      },
+      "still": {
+        "count": 4,
+        "seconds": 41.7
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-18T21:31:04.112Z",
+    "mtimeMs": 1795029627325.0066,
+    "ok": true,
+    "problems": [],
+    "seconds": 487
+  },
+  "autoApproved": "2026-11-18T21:31:04.112Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Have Seasons",
+        "publishAt": "2026-12-18T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.272Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Have Seasons",
+        "publishAt": "2026-12-19T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.272Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Have Seasons",
+        "publishAt": "2026-12-19T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.273Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Why Do We Have Seasons",
+    "mtime": 1795074041509.366,
+    "at": "2026-11-19T07:42:37.056Z"
+  },
+  "published": {
+    "long": {
+      "videoId": "3qxQvlae0Jw",
+      "url": "https://youtu.be/3qxQvlae0Jw",
+      "publishAt": "2026-11-21T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-11-19T07:40:41.372Z",
+      "manual": true
+    }
+  },
+  "social": {
+    "facebook:short:0": "2026-11-24T08:01:08.796Z",
+    "facebook:short:1": "2026-11-25T02:00:16.940Z",
+    "facebook:short:2": "2026-11-25T08:00:14.254Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "2591067001393434",
+      "postId": "122102265285556851",
+      "url": "https://www.facebook.com/reel/2591067001393434/",
+      "at": "2026-11-24T08:01:08.796Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1365560008936203",
+      "postId": "122103065163556851",
+      "url": "https://www.facebook.com/reel/1365560008936203/",
+      "at": "2026-11-25T02:00:16.940Z"
+    },
+    "facebook:short:2": {
+      "videoId": "2890484028002535",
+      "postId": "122103329127556851",
+      "url": "https://www.facebook.com/reel/2890484028002535/",
+      "at": "2026-11-25T08:00:14.254Z"
+    }
+  },
+  "pruned": {
+    "video.mp4": "2026-12-11T04:36:37.013Z"
   }
 }

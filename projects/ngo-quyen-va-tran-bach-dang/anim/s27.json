@@ -1,0 +1,371 @@
+{
+  "narration": "Vua Lưu Cung đang đóng quân ngoài cửa biển chờ tiếp ứng, nghe tin thì kinh hoàng mà không làm gì được. Lưu Cung (khóc): \"Hoằng Tháo ơi! Giá ta nghe lời Tiêu Ích thì đâu đến nỗi này!\" Lưu Cung đành thu nhặt quân lính còn sót lại, lặng lẽ rút về. Từ đó, Nam Hán bỏ hẳn mộng xâm lược nước ta.",
+  "plan": {
+    "set": "palace",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "luu_cung",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "walk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "hoang_thao",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "tieu_ich",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "linh_giac",
+      "count": 3,
+      "act": "march",
+      "then": "walk"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 17.2,
+  "time": "dusk",
+  "mood": "tense",
+  "set": {
+    "name": "palace",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "luu_cung",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#7a1a2a",
+            "trim": "#c9a040",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a0e16",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#2a2a2a",
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "hoang_thao",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#c9c9c0",
+          "trim": "#b22222"
+        },
+        "headwear": "enemy_helmet",
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "thin",
+          "eyeScale": 1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "tieu_ich",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#2e6b4a",
+            "trim": "#c9b37e",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#1c3f2c",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#6b4a2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#c8c8c8"
+        },
+        "beard": "#d8d8d8",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "wrinkles": true
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "linh_giac_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "luu_cung",
+      "at": 0,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "luu_cung",
+      "at": 8.6,
+      "do": "walk",
+      "face": "sad",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 8.6
+    },
+    {
+      "actor": "hoang_thao",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "tieu_ich",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 17.2
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 8.6,
+      "do": "walk"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 17.2
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 8.95,
+      "do": "walk"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 17.2
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 9.3,
+      "do": "walk"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 19.2
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "luu_cung",
+        "hoang_thao",
+        "tieu_ich"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 8.6,
+      "type": "full",
+      "on": [
+        "luu_cung"
+      ],
+      "push": 0.06
+    }
+  ]
+}

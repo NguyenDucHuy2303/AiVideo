@@ -1,0 +1,145 @@
+{
+  "narration": "Thỏ co cẳng chạy biến vào bụi rậm, chỉ còn thấy cái đuôi trắng thấp thoáng. Cáo (tự hào): \"Đấy! Ngươi thấy chưa? Thỏ vừa nhìn thấy ta đã chạy mất rồi!\" Hổ (ngạc nhiên): \"Ồ, lạ thật!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "shout",
+        "then": "run",
+        "thenFace": "worried"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "proud",
+        "then": "point",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.166666666666666,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.6,
+      "facing": 1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": 0,
+      "scale": 0.7,
+      "facing": 1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8923a"
+      },
+      "x": 832,
+      "scale": 2,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "run",
+      "face": "shout",
+      "move": {
+        "by": 360,
+        "ease": "linear"
+      },
+      "dur": 9.166666666666666
+    },
+    {
+      "actor": "tho",
+      "at": 4.58,
+      "do": "run",
+      "face": "worried",
+      "move": {
+        "by": 420,
+        "ease": "in"
+      },
+      "dur": 4.586666666666666
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "talk",
+      "face": "proud",
+      "talk": 1
+    },
+    {
+      "actor": "cao",
+      "at": 4.58,
+      "do": "point",
+      "face": "proud"
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "ho",
+      "at": 4.58,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "tho",
+        "cao",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

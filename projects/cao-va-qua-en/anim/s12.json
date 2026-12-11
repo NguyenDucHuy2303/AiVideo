@@ -1,0 +1,141 @@
+{
+  "narration": "Cáo (hớn hở): \"Còn đôi mắt chị nữa, sáng long lanh như sao trên trời!\" Quạ sướng quá, lắc lư cái đầu, chân nhún nhún trên cành. Gà (lo lắng): \"Trời ơi, Cáo lại khen nữa kìa!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "joy"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "joy",
+        "then": "hop",
+        "thenFace": "joy"
+      },
+      {
+        "id": "ga",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "call",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "full"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.1,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ga",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#b8863b"
+      },
+      "x": 0,
+      "scale": 0.7,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "cao",
+      "at": 4.55,
+      "do": "point",
+      "face": "joy"
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "joy"
+    },
+    {
+      "actor": "qua",
+      "at": 4.55,
+      "do": "hop",
+      "face": "joy"
+    },
+    {
+      "actor": "ga",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "ga",
+      "at": 4.55,
+      "do": "call",
+      "face": "worried",
+      "talk": 1,
+      "move": {
+        "by": 489.99999999999994,
+        "ease": "in"
+      },
+      "dur": 4.55
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao",
+        "qua",
+        "ga"
+      ],
+      "push": 0.06
+    }
+  ]
+}

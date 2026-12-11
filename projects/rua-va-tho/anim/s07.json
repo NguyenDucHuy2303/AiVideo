@@ -1,0 +1,96 @@
+{
+  "narration": "Rùa thấy Thỏ ngạo mạn quá thì bực mình lắm. Rùa nhìn thẳng vào Thỏ. Rùa (tức giận): \"Nếu vậy, tôi với cậu thử chạy thi xem ai về đích trước!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "rua",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "angry",
+        "then": "point",
+        "thenFace": "determined"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "none",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.233333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "talk",
+      "face": "angry",
+      "talk": 1
+    },
+    {
+      "actor": "rua",
+      "at": 4.12,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "rua",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

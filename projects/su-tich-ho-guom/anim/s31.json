@@ -1,0 +1,126 @@
+{
+  "narration": "Các bạn nhỏ ơi, câu chuyện dạy chúng ta biết yêu quê hương, đoàn kết cùng nhau. Và khi mượn của ai, chúng ta nhớ trả lại và nói lời cảm ơn nhé. Nếu các bạn thích truyện này, hãy đăng ký kênh Huy Kể Chuyện để nghe thêm thật nhiều truyện hay nữa nhé!",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "le_so",
+  "duration": 15,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "le_loi",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "le_loi",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "le_loi",
+      "at": 4.5,
+      "dur": 9
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "le_loi"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.5,
+      "type": "close",
+      "on": [
+        "le_loi"
+      ],
+      "push": 0.06
+    }
+  ]
+}

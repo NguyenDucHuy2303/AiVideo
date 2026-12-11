@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 14.47,
+  "duration": 17.63,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -14,6 +14,27 @@
       "type": "human",
       "look": "huy",
       "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
     }
   ],
   "actions": [
@@ -31,8 +52,26 @@
     },
     {
       "actor": "huy",
-      "at": 10.13,
+      "at": 12.34,
       "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
       "face": "happy"
     }
   ],
@@ -41,17 +80,23 @@
       "at": 0,
       "type": "full",
       "on": [
-        "huy"
+        "huy",
+        "hung",
+        "boi",
+        "beo"
       ],
-      "dx": 0.33,
-      "share": 0.56,
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
       "gy": 0.9,
       "push": 0.05
     }
   ],
   "mood": "playful",
   "board": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Longest and shortest day</text><rect x=\"60\" y=\"430\" width=\"880\" height=\"70\" rx=\"14\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><line x1=\"500\" y1=\"430\" x2=\"500\" y2=\"500\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"1\"/><text x=\"110\" y=\"475\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#2a2a40\" data-in=\"1\">Jan</text><text x=\"850\" y=\"475\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#2a2a40\" data-in=\"1\">Dec</text><icon name=\"sun\" x=\"170\" y=\"160\" size=\"200\" class=\"pulse\" data-in=\"3\"/><line x1=\"270\" y1=\"365\" x2=\"270\" y2=\"430\" stroke=\"#e53935\" stroke-width=\"5\" data-in=\"4\"/><text x=\"270\" y=\"405\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#e53935\" data-in=\"4\">21 June</text><text x=\"270\" y=\"550\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"4.5\">longest day</text><icon name=\"sun\" x=\"700\" y=\"260\" size=\"90\" data-in=\"7\"/><line x1=\"745\" y1=\"365\" x2=\"745\" y2=\"430\" stroke=\"#8e24aa\" stroke-width=\"5\" data-in=\"8\"/><text x=\"745\" y=\"405\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#8e24aa\" data-in=\"8\">21 Dec</text><text x=\"745\" y=\"550\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"8.5\">shortest day</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">Solstices</text><rect x=\"60\" y=\"250\" width=\"880\" height=\"90\" rx=\"20\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><line x1=\"500\" y1=\"250\" x2=\"500\" y2=\"340\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"1\"/><text x=\"150\" y=\"305\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"1\">21 June</text><text x=\"640\" y=\"305\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"1\">21 December</text><polygon class=\"pulse\" points=\"200,130 215,170 258,172 224,198 236,240 200,216 164,240 176,198 142,172 185,170\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\"/><text x=\"200\" y=\"400\" font-family=\"sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"4\">Longest day</text><text x=\"200\" y=\"440\" font-family=\"sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#e53935\" data-in=\"4\">Summer solstice</text><polygon class=\"pulse\" points=\"750,130 765,170 808,172 774,198 786,240 750,216 714,240 726,198 692,172 735,170\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"7\"/><text x=\"750\" y=\"400\" font-family=\"sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"8\">Shortest day</text><text x=\"750\" y=\"440\" font-family=\"sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#4aa3e0\" data-in=\"8\">Winter solstice</text><icon name=\"sun\" x=\"430\" y=\"440\" size=\"120\" data-in=\"12\"/></svg>",
     "style": "grid",
     "icons": {
       "sun": {
@@ -59,7 +104,8 @@
         "width": 32,
         "height": 32
       }
-    }
+    },
+    "reveal": 10.58
   },
   "speakerShots": false,
   "backdrop": {

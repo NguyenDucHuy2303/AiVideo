@@ -1,0 +1,787 @@
+{
+  "title": "Why Can You Float So Easily in the Dead Sea?",
+  "question": "Why can you float so easily in the Dead Sea?",
+  "answer": "The Dead Sea is packed with salt, which makes its water very dense and heavy. When you get in, the water you push aside is so heavy that it pushes you up much harder than your weight pulls you down, so you float high, like a cork.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Bối and Beo look at a tablet showing a sunny, very salty lake where a man lies on his back on the water reading a book, not sinking at all."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Look at this! A man is lying on the water and reading a book. He is not swimming. He is not on a boat. He is just floating!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "How does he not sink? When I lie in the pool, my legs go down."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Maybe he is a duck."
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to the camera next to a big picture of the floating man with a giant question mark above him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "This lake is called the Dead Sea. It is so easy to float in that it feels like lying on a soft bed. Today we will find out why. We will learn what pushes you up in water, and why this water is so very special."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối thinks hard, with a thought bubble showing a person puffed up and light like a balloon, drifting on the water."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "I think people get lighter there. Maybe the hot sun makes them light, like balloons."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good guess, Bối! Guessing is how scientists start. But the man weighs the same as he does at home. Something else is going on."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo's thought bubble shows smiling fish holding a man up from under the water; next to it, the real Dead Sea with clear empty water and no fish."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "I know! Big fish hold him up from underneath."
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "That would be fun! But here is a surprise. Almost nothing lives in the Dead Sea. So fish are not the answer."
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Then the secret must be the water!"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Yes! Let's find it, step by step."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng pushes a rubber ball down into a bowl filled to the very top with water; water spills over the edge onto the table."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I have a bowl of water, full to the top, and a ball. Watch me push the ball in."
+        },
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Whoa, it pushes back on my hand! And now the table is all wet."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "A ball held in water with a big blue arrow pointing up from underneath it, labelled buoyancy, the float push."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When you push something into water, it moves some water out of the way. And the water pushes back up. This upward push has a name, buoyancy. Say it with me. Boy-un-see. It means the float push."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Boy-un-see!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A child in water, and beside her a blue blob shape showing the water she pushed aside, sitting on a weighing scale, with an up arrow the same size as the scale reading."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is the clever part. The push up is as strong as the weight of the water you moved out of the way. Move lots of heavy water, and you get a big push."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "A child floating with a red arrow pointing down labelled weight and a blue arrow pointing up labelled water push, like a tug of war."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So there are always two things. Your weight pulls you down. The water pushes you up. If the push up wins, you float. If your weight wins, you sink."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "It is like tug of war, but up and down!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up one finger next to a small picture of the blue up arrow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step one. Water pushes up on anything in it, and that push is called buoyancy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Hùng holds two bags of the same size, one full of feathers in one hand and one full of sand in the other; he wobbles because the sand bag is so heavy."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "tired",
+          "text": "These two bags are the same size. So why is this one so heavy?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The sand bag has much more stuff packed inside. Scientists call this density. Density means how much stuff is squeezed into a space."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "A zoom into both bags: the feather bag shows fluffy feathers with lots of empty air gaps; the sand bag shows tiny grains packed tightly together."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Inside the feather bag there is lots of empty air. Inside the sand bag, the grains are packed close together. Same size, but more stuff. So the sand has a higher density."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng drops a pebble and a cork into a glass tank of water; the pebble rests on the bottom, the cork bobs on top."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A pebble has more stuff packed in than the same amount of water. It is denser than water, so it sinks. Things that are less dense than water float, like this cork."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "The pebble is shy. It hides at the bottom."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "A big steel ship cut open to show its inside, with labels steel walls and lots of air inside."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "But ships are made of heavy steel. Why don't they sink?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Great question! A ship holds lots of air inside. The steel and the air together are less dense than water. So the ship floats."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A child floating in a swimming pool with only her face just above the water and her legs drooping down, with a label saying almost the same density as water."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now what about you? Your body is about as dense as water, just a little bit less. That is why in a pool you can only just float. Your face stays at the top, and your legs like to sink."
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "That is exactly what happens to me!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up two fingers next to small pictures of a sinking pebble and a floating cork."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step two. Things that are less dense than the water float, and in a pool you are only a tiny bit less dense."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng pours a spoon of salt into a clear jug of water and stirs; the salt swirls and disappears."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Hey, where did the salt go? It vanished!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It did not vanish. It dissolved. That means it broke into bits too tiny to see and mixed into the water. The salt is still there, hiding."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "A zoom into the salty water showing tiny round water bits with even tinier salt bits squeezed in between them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When salt hides in water, it adds more stuff into the same space. And more stuff in the same space means..."
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "Higher density!"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Exactly!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Three buckets of water side by side with a pile of salt in front of each: river water with almost no salt, ocean water with a small pile, Dead Sea water with a huge pile."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "River water has almost no salt. Ocean water has some. But the Dead Sea is almost ten times saltier than the ocean! In a bucket of its water, about one third of the weight is salt."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "That is super salty soup!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Hùng sets two same-size one-litre bottles on two scales: tap water shows about 1 kg, Dead Sea water shows about 1.24 kg."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Same size bottles. This one is tap water, this one is Dead Sea water. Ooh, the Dead Sea one is heavier!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A litre of tap water weighs about one kilogram. A litre of Dead Sea water weighs about one and a quarter kilograms."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Two children side by side, one in a pool with a small blue up arrow and one in the Dead Sea with a giant blue up arrow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Remember step one? The push up is as strong as the weight of the water you move. In the Dead Sea, that water is much heavier. So the push up is much bigger."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Super push!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "A man floats high on the Dead Sea like a cork, sitting back as if in an armchair, with his feet and hands sticking out of the water."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now your body is much less dense than the water around you. So you float high, like a cork. Swimming there feels a lot like just floating."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "You could almost sit on the water like a chair!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up three fingers next to a small picture of a salt pile and a big up arrow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step three. All that salt makes the Dead Sea water very dense, so it pushes you up extra hard."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "map",
+        "what": "A simple map showing the Dead Sea as a long lake, with Jordan on the right, Israel and the West Bank on the left, and the Jordan River flowing in from the top."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But why is it so salty? The Dead Sea is really a salty lake. It sits between Jordan on one side and Israel and the West Bank on the other. The Jordan River flows into it."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Arrows show river water flowing into the lake, a crossed-out arrow where no river flows out, and a big hot sun lifting wavy water lines up into the air while white salt stays in the lake."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is the trick. Water flows in, but no river flows out. The hot sun dries up the water, and it rises into the air. But the salt cannot go with it. The salt stays behind."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So year after year, the salt piles up!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng shows a saucer on a sunny windowsill: first with a little salty water, then a few days later dry, with a white crust of salt."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I left a little salty water in a saucer by the sunny window. A few days later, look! The water is gone, but the salt is still here."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "The water ran away!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A tall side view with a line for the level of the ocean at the top and the Dead Sea shore far below it, marked about 440 metres down, next to four football pitches stood on their ends."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The Dead Sea also sits very, very low. Its shore is the lowest land on Earth, about 440 metres below the level of the ocean. That is more than four football pitches stood on their ends! It is like the bottom of a giant bowl."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "A quiet shore with white salt crystals on the rocks and clear, still water with no fish or plants."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Why is it called dead?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Because the water is so salty that plants and animals cannot really live in it. Its oldest name is the Sea of Salt, which is a pretty good name too."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up four fingers next to a small picture of a sun drying water and leaving salt behind."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step four. Water flows into the Dead Sea but not out, so the sun dries it up and leaves the salt behind, again and again."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng at a kitchen table with a glass of plain water, an egg on a spoon, and a bag of salt; the egg rests at the bottom of the glass."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Want to make a tiny Dead Sea at home? Ask a grown-up first. You need a glass of water, an egg, and lots of salt."
+        },
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "First, the egg goes into plain water. Plop! It sinks right to the bottom."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng stirs many spoons of salt into a second glass of water, and a little salt has landed on Beo's head."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Now I stir lots and lots of salt into a new glass. Spoon after spoon."
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Oops! Some salt landed on Beo's head."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "I am a salty Beo!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Two glasses side by side: in plain water the egg sits at the bottom, in very salty water the egg floats near the top."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The egg is floating! It is a tiny Dead Sea!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "The salty water is now denser than the egg, so it pushes the egg up, just like the Dead Sea pushes people up. Just don't drink that salty water!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "compare",
+        "what": "A child just barely floating in a pool next to a child floating high and happy in the Dead Sea, with a big salt pile under the Dead Sea side."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "So why can you float so easily in the Dead Sea? Because its water is packed with salt. That makes it very dense, which means lots of stuff is squeezed into it, so it is heavy. And heavy water gives you a big push, so you only need to move a little of it aside to hold you up. The push and your weight balance, and you float high like a cork!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "count",
+        "what": "Two outlines of the Dead Sea: a big one labelled 1930, about 1,050 square kilometres, and a smaller one labelled today, about 600 square kilometres."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Here is a fun fact. The Dead Sea is shrinking! In 1930 it covered about 1,050 square kilometres. Now it covers only about 600. That means about two out of every five parts of it are gone!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Who drank it?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Nobody drank it, Beo! People are thinking up plans to bring it more water."
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo wave beside a big wave of the blue ocean, with a sign that says Subscribe to Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, a new puzzle. Why is the ocean salty in the first place?"
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "I really want to know!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then subscribe to Ask Huy so you don't miss it. See you next time!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye, salty friends!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The Dead Sea is a salt lake bordered by Jordan to the east and Israel and the West Bank to the west.",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "The Jordan River is the main river flowing into the Dead Sea.",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "No rivers flow out of the Dead Sea (it is endorheic, with no outlet streams).",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "The Dead Sea is so salty that plants and animals cannot flourish there, which is where its name comes from.",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "Its oldest known name is the Sea of Salt.",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "The Dead Sea is almost ten times saltier than the ocean (about 9.6 times).",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "About one third of the weight of Dead Sea water is salt (salinity about 342 g/kg, 34.2%, in 2011).",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "Ocean water has some salt, about 35 grams per kilogram; river water usually has very little.",
+      "source": "Salinity"
+    },
+    {
+      "claim": "Dead Sea water has a density of about 1.24 kg per litre, which makes swimming similar to floating.",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "A litre of ordinary (fresh) water weighs about one kilogram; fresh water is used as the standard for comparing density.",
+      "source": "Density"
+    },
+    {
+      "claim": "The Dead Sea shore is the lowest land on Earth, about 440 metres below sea level.",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "The Dead Sea has shrunk from about 1,050 square kilometres in 1930 to about 605 square kilometres today, and canal and pipeline plans have been proposed to slow this.",
+      "source": "Dead Sea"
+    },
+    {
+      "claim": "Buoyancy is an upward force from the liquid an object is in; the word comes from the Spanish word for float.",
+      "source": "Buoyancy"
+    },
+    {
+      "claim": "The upward buoyancy push equals the weight of the liquid the object pushes aside.",
+      "source": "Buoyancy"
+    },
+    {
+      "claim": "Objects less dense than the liquid float; objects denser than the liquid sink, which is why pebbles sink.",
+      "source": "Buoyancy"
+    },
+    {
+      "claim": "A steel ship floats because it encloses air, making its average density less than water.",
+      "source": "Buoyancy"
+    },
+    {
+      "claim": "Density is how much matter is packed into a certain volume (mass divided by volume).",
+      "source": "Density"
+    },
+    {
+      "claim": "Salinity is the amount of salt dissolved in water, and it affects the water's density.",
+      "source": "Salinity"
+    },
+    {
+      "claim": "The human body is about as dense as water, a little less, so people only just float in fresh water.",
+      "source": "Buoyancy (basic school knowledge applied to the density rule)"
+    },
+    {
+      "claim": "When salty water dries up in the sun, the water goes into the air and the salt is left behind; an egg sinks in plain water but floats in very salty water.",
+      "source": "Basic school knowledge (supported by Salinity and Buoyancy)"
+    }
+  ],
+  "shorts": [
+    1,
+    32,
+    33
+  ],
+  "thumbnail": "Why Can't You Sink Here?",
+  "description": "Why do people float like corks in the Dead Sea? Huy, Hùng, Bối and Beo look at buoyancy and density, and at how all that salt makes the water push you up extra hard. There is also a safe egg-in-salt-water test to try at home with a grown-up. Made for curious kids aged 6–12 and the grown-ups who answer their questions.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

@@ -1,0 +1,496 @@
+{
+  "narration": "Cùng lúc ấy, một cánh quân khác của ta do Đô đốc Long chỉ huy đánh thẳng vào đồn Khương Thượng ở Đống Đa. Đô đốc Long (hô to): \"Anh em ơi, tiến vào Đống Đa!\" Tướng giặc Sầm Nghi Đống không chống nổi. Quân giặc chạy tán loạn. Lính Thanh (hoảng hốt): \"Thua rồi! Chạy về nước thôi!\"",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "do_doc_long",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "charge",
+        "thenFace": "shout"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "run",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "do_doc_tuyet",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "ngua_tuyet",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "quan_thanh",
+      "count": 4,
+      "act": "idle",
+      "then": "fall"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  "era": "tay_son",
+  "duration": 15.2,
+  "time": "day",
+  "mood": "battle",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "do_doc_long",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "heavy",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#7a1a1a",
+            "trim": "#c9a227",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a1a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#1a1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#c0392b"
+        },
+        "headwear": "helmet",
+        "beard": "#1a1a1a",
+        "cape": false,
+        "props": [
+          {
+            "type": "sword"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "round",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2b1a0e",
+          "eyeScale": 1
+        }
+      },
+      "x": -520,
+      "scale": 1.05,
+      "facing": 1
+    },
+    {
+      "id": "linh_thanh",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "do_doc_tuyet",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#2a3f7a",
+            "trim": "#c9a227",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2e2a24",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#2a3f7a"
+        },
+        "headwear": "helmet",
+        "beard": "#1a1a1a",
+        "cape": false,
+        "props": [
+          {
+            "type": "sword"
+          }
+        ],
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 1.05
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ngua_tuyet",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#6b4a2e",
+        "mane": "#1a1a1a",
+        "saddle": "#8b1a1a"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "quan_thanh_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "quan_thanh_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "quan_thanh_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "quan_thanh_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "do_doc_long",
+      "at": 0,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": 630,
+        "ease": "linear"
+      },
+      "dur": 15.2
+    },
+    {
+      "actor": "do_doc_long",
+      "at": 7.6,
+      "do": "charge",
+      "face": "shout",
+      "move": {
+        "by": 735,
+        "ease": "in"
+      },
+      "dur": 7.6
+    },
+    {
+      "actor": "linh_thanh",
+      "at": 0,
+      "do": "run",
+      "face": "surprised",
+      "move": {
+        "by": -600,
+        "ease": "linear"
+      },
+      "dur": 15.2
+    },
+    {
+      "actor": "linh_thanh",
+      "at": 7.6,
+      "do": "run",
+      "face": "surprised",
+      "move": {
+        "by": -700,
+        "ease": "in"
+      },
+      "dur": 7.6
+    },
+    {
+      "actor": "do_doc_tuyet",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ngua_tuyet",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    },
+    {
+      "actor": "quan_thanh_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "quan_thanh_1",
+      "at": 7.6,
+      "do": "fall"
+    },
+    {
+      "actor": "quan_thanh_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "quan_thanh_2",
+      "at": 7.95,
+      "do": "fall"
+    },
+    {
+      "actor": "quan_thanh_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "quan_thanh_3",
+      "at": 8.3,
+      "do": "fall"
+    },
+    {
+      "actor": "quan_thanh_4",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "quan_thanh_4",
+      "at": 8.65,
+      "do": "fall"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "impact",
+      "on": "quan_thanh_1",
+      "at": 8.2,
+      "power": 0.3
+    },
+    {
+      "fx": "impact",
+      "on": "quan_thanh_2",
+      "at": 8.55,
+      "power": 0.3
+    },
+    {
+      "fx": "impact",
+      "on": "quan_thanh_3",
+      "at": 8.9,
+      "power": 0.3
+    },
+    {
+      "fx": "impact",
+      "on": "quan_thanh_4",
+      "at": 9.25,
+      "power": 0.3
+    },
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 17.2
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "do_doc_long",
+        "linh_thanh",
+        "do_doc_tuyet",
+        "ngua_tuyet"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.6,
+      "type": "full",
+      "on": [
+        "do_doc_long"
+      ],
+      "push": 0.06
+    }
+  ]
+}

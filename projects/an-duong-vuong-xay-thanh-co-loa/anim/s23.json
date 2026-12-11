@@ -1,0 +1,484 @@
+{
+  "narration": "Đánh không được, Triệu Đà bèn nghĩ ra một mưu kế. Triệu Đà (cười): \"Trọng Thủy, con hãy sang Âu Lạc cầu hôn công chúa Mỵ Châu, rồi tìm hiểu bí mật nỏ thần.\" Trọng Thủy (vui vẻ): \"Con xin vâng lời cha.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "trieu_da",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "point",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "trong_thuy",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "my_chau",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium",
+    "crowd": {
+      "id": "quan_au_lac",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "au_lac",
+  "duration": 9.766666666666667,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "trieu_da",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#6b1a1f",
+            "trim": "#2a2a2a",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a1416",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#2a2a2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#2a2a2a"
+        },
+        "beard": "#2a2a2a",
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "trong_thuy",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#1e1e24",
+            "trim": "#9a2a2a",
+            "length": "shin",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#14141a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#9a2a2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "iris": "#2a1a10",
+          "eyeScale": 1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "my_chau",
+      "type": "human",
+      "look": {
+        "body": "woman",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#ecd98f",
+            "trim": "#c8553d",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#7a4a2a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8c15a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "earrings": true,
+        "bracelets": true,
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1.15
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "quan_au_lac_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8a6a3a",
+            "trim": "#5a3e1e",
+            "length": "waist",
+            "sleeves": "none",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#4a3320",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a3e1e",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather_band",
+        "tattoo": true,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#2e1c10",
+          "eyeScale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "quan_au_lac_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8a6a3a",
+            "trim": "#5a3e1e",
+            "length": "waist",
+            "sleeves": "none",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#4a3320",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a3e1e",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather_band",
+        "tattoo": true,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#2e1c10",
+          "eyeScale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "quan_au_lac_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8a6a3a",
+            "trim": "#5a3e1e",
+            "length": "waist",
+            "sleeves": "none",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#4a3320",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a3e1e",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather_band",
+        "tattoo": true,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#2e1c10",
+          "eyeScale": 1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "quan_au_lac_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8a6a3a",
+            "trim": "#5a3e1e",
+            "length": "waist",
+            "sleeves": "none",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "loincloth",
+            "color": "#4a3320",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a3e1e",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "short",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather_band",
+        "tattoo": true,
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "iris": "#2e1c10",
+          "eyeScale": 1
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "trieu_da",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "trieu_da",
+      "at": 4.88,
+      "do": "point",
+      "face": "laugh"
+    },
+    {
+      "actor": "trong_thuy",
+      "at": 0,
+      "do": "bow",
+      "face": "happy"
+    },
+    {
+      "actor": "trong_thuy",
+      "at": 4.88,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "my_chau",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "quan_au_lac_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "quan_au_lac_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "quan_au_lac_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "quan_au_lac_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "trieu_da",
+        "trong_thuy",
+        "my_chau"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.88,
+      "type": "full",
+      "on": [
+        "trieu_da"
+      ],
+      "push": 0.06
+    }
+  ]
+}

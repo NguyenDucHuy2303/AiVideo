@@ -1,0 +1,100 @@
+{
+  "castFile": "cast.json",
+  "duration": 16.7,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"60\" y=\"80\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"0.5\">Seismograph</text><rect x=\"80\" y=\"150\" width=\"340\" height=\"330\" rx=\"20\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><rect x=\"130\" y=\"200\" width=\"240\" height=\"20\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"2\"/><path d=\"M250 220 L250 300\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2\"/><path d=\"M110 400 L160 400 L180 340 L210 460 L240 350 L270 440 L300 390 L340 400 L390 400\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"6\" class=\"draw\" data-in=\"4\"/><circle cx=\"720\" cy=\"320\" r=\"190\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"7\"/><path d=\"M620 230 L700 210 L720 290 L650 330 Z M740 340 L820 360 L790 440 L740 410 Z\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"7\"/><circle cx=\"640\" cy=\"200\" r=\"13\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"3\" class=\"pulse\" data-in=\"8\"/><circle cx=\"780\" cy=\"230\" r=\"13\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"3\" class=\"pulse\" data-in=\"8.5\"/><circle cx=\"700\" cy=\"380\" r=\"13\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"3\" class=\"pulse\" data-in=\"9\"/><circle cx=\"600\" cy=\"340\" r=\"13\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"3\" class=\"pulse\" data-in=\"9.5\"/><circle cx=\"830\" cy=\"320\" r=\"13\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"3\" class=\"pulse\" data-in=\"10\"/><text x=\"600\" y=\"560\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"10.5\">Stations</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 10.02
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

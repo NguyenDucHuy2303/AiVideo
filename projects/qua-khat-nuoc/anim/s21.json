@@ -1,0 +1,89 @@
+{
+  "narration": "Viên thứ mười, viên thứ hai mươi. Nước trong bình cứ dâng lên, dâng lên dần dần. Quạ (hớn hở): \"Nước lên rồi! Gần tới miệng bình rồi!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "carry",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.8,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "carry",
+      "face": "happy",
+      "move": {
+        "by": 600,
+        "ease": "linear"
+      },
+      "dur": 7.8
+    },
+    {
+      "actor": "qua",
+      "at": 3.9,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "qua",
+      "at": 2.34,
+      "dur": 4.68
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

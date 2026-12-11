@@ -1,0 +1,123 @@
+{
+  "castFile": "cast.json",
+  "duration": 18.9,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 13.23,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Zooming into sand</text><icon name=\"sand pile\" x=\"50\" y=\"340\" size=\"240\" data-in=\"1\"/><text x=\"50\" y=\"560\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"1.5\">a pinch of sand</text><line x1=\"290\" y1=\"400\" x2=\"390\" y2=\"360\" stroke=\"#fb8c00\" stroke-width=\"6\" stroke-dasharray=\"16 12\" class=\"flow\" data-in=\"2.5\"/><circle cx=\"600\" cy=\"330\" r=\"210\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"3\"/><line x1=\"750\" y1=\"480\" x2=\"890\" y2=\"560\" stroke=\"#3a2a20\" stroke-width=\"22\" stroke-linecap=\"round\" data-in=\"3\"/><g data-in=\"5\"><polygon points=\"480,200 540,190 560,240 500,260\" fill=\"#e0f4ff\" stroke=\"#3a2a20\" stroke-width=\"4\"/><polygon points=\"620,250 690,260 700,320 630,330\" fill=\"#f4a6b8\" stroke=\"#3a2a20\" stroke-width=\"4\"/><polygon points=\"430,300 500,290 520,350 450,370\" fill=\"#b0b0b8\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><g data-in=\"6.5\"><polygon points=\"560,330 630,350 620,420 550,410\" fill=\"#e0f4ff\" stroke=\"#3a2a20\" stroke-width=\"4\"/><polygon points=\"660,380 720,400 700,450 650,440\" fill=\"#e8b84a\" stroke=\"#3a2a20\" stroke-width=\"4\"/><polygon points=\"460,420 520,430 510,490 450,480\" fill=\"#f4a6b8\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><g data-in=\"8\"><polygon points=\"570,230 620,210 640,260 590,280\" fill=\"#b0b0b8\" stroke=\"#3a2a20\" stroke-width=\"4\"/><polygon points=\"530,280 580,290 570,330 520,320\" fill=\"#e8b84a\" stroke=\"#3a2a20\" stroke-width=\"4\"/><polygon points=\"670,310 720,330 700,370 660,350\" fill=\"#e0f4ff\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><icon name=\"rock\" x=\"50\" y=\"130\" size=\"130\" data-in=\"10\"/><text x=\"200\" y=\"215\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"11\">rock → tiny bits</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "sand pile": {
+        "body": "<g fill=\"none\"><path fill=\"#b35f47\" d=\"M22.072 6.66c.126 1.058-.063 1.734-.309 2.133c2.029.56 3.879 1.974 4.743 3.82c.625 1.532.66 3.359.192 5.027C29.18 18.847 31 21.547 31 24.429c0 3.722-2.723 6.399-6.574 6.624v.016H9.03v-.004C4.26 30.95 2 27.75 2 24.023c0-2.494 2.149-5.47 4.549-6.49c-.002-.22.02-.387.056-.512c-.929-1.88.021-3.78.618-4.5l.227-.294l.01-.013c.83-1.083 1.331-1.736 4.895-3.279c3.887-1.683 5.269-3.336 5.8-4.006c.146-.184.281-.425.42-.672c.366-.652.763-1.358 1.478-1.245c.987.156 1.761 1.465 2.02 3.647\"/><path fill=\"#f92f60\" d=\"M12.625 25.159h7.906c0 2.379-1.77 3.918-3.953 3.918s-3.953-1.476-3.953-3.918\"/><path fill=\"#fff\" fill-rule=\"evenodd\" d=\"M15.585 19.619a4.485 4.485 0 1 1-8.97 0a4.485 4.485 0 0 1 8.97 0m10.9 0a4.485 4.485 0 1 1-8.97 0a4.485 4.485 0 0 1 8.97 0\" clip-rule=\"evenodd\"/><path fill=\"#402a32\" fill-rule=\"evenodd\" d=\"M12.015 22.131a2.483 2.483 0 1 0 0-4.967a2.483 2.483 0 0 0 0 4.967m9.011 0a2.483 2.483 0 1 0 0-4.967a2.483 2.483 0 0 0 0 4.967\" clip-rule=\"evenodd\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "rock": {
+        "body": "<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"m10.38 29.104l12.9.99a3.4 3.4 0 0 0 2.74-1.38l3.18-4.3c.56-.77.78-1.74.59-2.67l-.505-2.563l-1.165-.837l-.335-2.7l.696-.543l-.031-.157c-.16-.82-.61-1.55-1.28-2.05l-3.79-3.37l-2.38-4.4l-2.9-.16l-5.06-1.84l-6.66 7.04l-1.61 3.61l-.26.58l-1.66 3.07c-.17.3.02 3.08-.04 3.42c0 0 6.95 8.26 7.57 8.26\"/><path fill=\"#e6e6e6\" d=\"m20 10.104l-4.05 11.14l9.71 2.7l3.63-4.77l-.81-4.07z\"/><path fill=\"#636363\" d=\"M2.51 18.394L2 22.104h3l.79-3.13c.13-.56.48-1.03.97-1.33l4.24-2.54l-3.05-6.66l-1.38 1.51c-.13.14-.23.3-.31.48l-1.75 3.93l-1.66 3.07c-.17.3-.28.62-.34.96\"/><path fill=\"#d3d3d3\" d=\"m11.51 20.614l4.49 4.49l9.66-1.16l-7.48-3.4c-.66-.3-1-1.05-.79-1.75l2.61-8.69l1-4.98c-.84-1.34-1.23-1.72-2.67-2.19c-.96-.34-1.79-.63-1.79-.63s-.54-.23-1.12-.29c-.73-.06-1.2.07-1.82.54L11 15.104v4.28c0 .46.18.9.51 1.23\"/><path fill=\"#636363\" d=\"M2 22.104h3l11 3v4.99l-4.25.01c-1.15 0-2.28-.26-3.31-.78l-1.37-.68a7.2 7.2 0 0 1-1.91-1.38l-.93-.93a7.3 7.3 0 0 1-1.78-2.88z\"/><path fill=\"#9b9b9b\" d=\"M29.98 22.914c.12.66-.06 1.34-.51 1.85l-3.97 4.52c-.41.47-1.17.81-1.79.82H16v-5l9.66-1.16l3.62-4.77zM17.51 4.434l-1.11-1.57a1.883 1.883 0 0 0-2.89-.22l-6.76 7.04c-.65.68-.53 1.79.25 2.31l4 3.11l4.63-4.21c.55-.5.95-1.14 1.16-1.86l.95-3.25c.13-.46.05-.96-.23-1.35\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 11.34
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

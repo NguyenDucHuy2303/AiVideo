@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "scene": 8,
+      "quote": "The Sun's surface is about 5,500 degrees. That is more than 50 times hotter than boiling water!",
+      "problem": "The \"times hotter\" comparison is misleading. Celsius zero is not a true zero, so the ratio changes with the scale. The unit is also missing, because the source gives about 5,500 °C. 5,500 ÷ 100 is not a real \"times hotter\".",
+      "fix": "The Sun's surface is about 5,500 degrees Celsius. That is far, far hotter than boiling water!"
+    },
+    {
+      "scene": 14,
+      "quote": "Same idea, just millions of times smaller.",
+      "problem": "The sources give no number for this. \"Millions of times smaller\" is an invented, exaggerated figure.",
+      "fix": "Same idea, just much, much smaller."
+    },
+    {
+      "scene": 18,
+      "quote": "Lightning bumps the air bits millions of times harder.",
+      "problem": "The sources give no number for this. Rubbing hands makes heat by friction, but lightning heats air with a huge electric current, so the comparison needs care.",
+      "fix": "Lightning pushes the air bits far, far harder, so the air gets much hotter than your hands."
+    },
+    {
+      "scene": 33,
+      "quote": "The thin, wispy air around the Sun, called the corona",
+      "problem": "The Sun's corona is not air. It is the outer layer of the Sun's atmosphere, made of very thin, very hot gas (plasma).",
+      "fix": "The thin, wispy outer layer around the Sun, called the corona, is much hotter than the Sun's surface."
+    }
+  ]
+}

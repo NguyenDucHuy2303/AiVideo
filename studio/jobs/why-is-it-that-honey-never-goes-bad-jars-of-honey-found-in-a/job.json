@@ -1,0 +1,117 @@
+{
+  "slug": "why-is-it-that-honey-never-goes-bad-jars-of-honey-found-in-a",
+  "topic": "Why is it that honey never goes bad? Jars of honey found in ancient Egyptian tombs were still safe to eat after thousands of years?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-29T10:00:50.498Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-29T13:32:24.109Z",
+      "status": "review",
+      "info": "1 vấn đề còn lại: The Short (scenes 2, 18, 19, 22, 23, 31, 32) has 266 words: it needs about 120–160."
+    },
+    {
+      "at": "2026-11-30T10:00:21.828Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-11-30T10:00:21.898Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-30T10:40:40.022Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-30T10:45:56.812Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-30T11:34:57.128Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-30T11:54:17.969Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-30T12:54:58.056Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (422 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Bản dài của Short \"Did you know honey never goes bad? Jars of honey found in ancient Egyptian tombs were still safe to eat after thousands of years!\"",
+  "wanted": true,
+  "fromShort": "did-you-know-honey-never-goes-bad-jars-of-honey-found-in-anc",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-30T11:34:57.128Z",
+    "perMinute": 0.7,
+    "byKind": {
+      "still": {
+        "count": 4,
+        "seconds": 32
+      },
+      "head-cut": {
+        "count": 1,
+        "seconds": 0.5
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-30T12:54:58.055Z",
+    "mtimeMs": 1796038486602.7036,
+    "ok": true,
+    "problems": [],
+    "seconds": 422
+  },
+  "autoApproved": "2026-11-30T12:54:58.055Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Does Honey Never Go Bad",
+      "publishAt": "2026-12-19T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.513Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Does Honey Never Go Bad",
+        "publishAt": "2026-12-27T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.514Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Does Honey Never Go Bad",
+        "publishAt": "2026-12-27T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.515Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Does Honey Never Go Bad",
+        "publishAt": "2026-12-28T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.515Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Why Does Honey Never Go Bad",
+    "mtime": 1796043298245.4849,
+    "at": "2026-11-30T12:57:57.224Z"
+  }
+}

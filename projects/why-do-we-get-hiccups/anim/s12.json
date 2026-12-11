@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 19.4,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 13.58,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.5\">Hic! Air Meets the Door</text><rect x=\"80\" y=\"110\" width=\"260\" height=\"400\" rx=\"40\" fill=\"#f4a58a\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><polygon points=\"80,220 210,235 210,275 80,290\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"2\"/><polygon points=\"340,220 210,235 210,275 340,290\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"2\"/><path d=\"M140 480 V335 M118 360 L140 330 L162 360\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"4\"/><path d=\"M210 480 V335 M188 360 L210 330 L232 360\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"4.3\"/><path d=\"M280 480 V335 M258 360 L280 330 L302 360\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"4.6\"/><text x=\"210\" y=\"550\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"3\">Shut door</text><polygon points=\"630,230 576,262 575,325 520,295 465,325 464,262 410,230 464,198 465,135 520,165 575,135 576,198\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" class=\"pulse\" data-in=\"7\"/><text x=\"520\" y=\"245\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#e53935\" data-in=\"7.5\">HIC!</text><icon name=\"stopwatch\" x=\"700\" y=\"130\" size=\"200\" data-in=\"10\"/><text x=\"800\" y=\"410\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"11\">0.035 seconds</text><text x=\"800\" y=\"470\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#e53935\" data-in=\"13\">Super fast!</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "stopwatch": {
+        "body": "<g fill=\"none\"><path fill=\"#d3d3d3\" d=\"m18.015 6l-2-1l-2 1v3h4zm-7.37 5.19l-2.45 2.45c-.5.5-1.3.5-1.79 0l-1.03-1.03c-.5-.5-.5-1.3 0-1.79l2.45-2.45c.5-.5 1.3-.5 1.79 0l1.04 1.04c.49.48.49 1.29-.01 1.78m13.18 2.45l-2.45-2.45c-.5-.49-.5-1.3 0-1.79l1.04-1.04c.49-.5 1.29-.5 1.79 0l2.45 2.45c.5.49.5 1.29 0 1.79l-1.04 1.04c-.49.5-1.29.5-1.79 0\"/><path fill=\"#636363\" d=\"M13.275 6h5.47c.7 0 1.27-.57 1.26-1.27V3.27c0-.7-.57-1.27-1.27-1.27h-5.46c-.7 0-1.26.57-1.27 1.27v1.46c0 .7.57 1.27 1.27 1.27m13.74 13c0 6.075-4.925 11-11 11s-11-4.925-11-11s4.925-11 11-11s11 4.925 11 11\"/><path fill=\"#fff\" d=\"M16.015 28a9 9 0 1 0 0-18a9 9 0 0 0 0 18\"/><path fill=\"#9b9b9b\" d=\"m19.545 14.05l.71-.71a.996.996 0 1 1 1.41 1.41l-.71.71a.996.996 0 1 1-1.41-1.41\"/><path fill=\"#d3d3d3\" d=\"M15.015 13v-1c0-.55.45-1 1-1s1 .45 1 1v1c0 .55-.45 1-1 1c-.56 0-1-.45-1-1m0 13v-1c0-.55.45-1 1-1s1 .45 1 1v1c0 .55-.45 1-1 1c-.56 0-1-.45-1-1m8-8h-1c-.56 0-1 .45-1 1s.45 1 1 1h1c.55 0 1-.45 1-1s-.45-1-1-1m-14 0h1c.55 0 1 .45 1 1s-.45 1-1 1h-1c-.55 0-1-.45-1-1s.44-1 1-1m12.66 5.25l-.71-.71a.996.996 0 1 0-1.41 1.41l.71.71a.996.996 0 1 0 1.41-1.41m-9.91-9.9l.71.71a.996.996 0 1 1-1.41 1.41l-.71-.71a.996.996 0 0 1 0-1.41c.39-.4 1.02-.4 1.41 0m-.7 9.18l-.71.71a.996.996 0 1 0 1.41 1.41l.71-.71a.996.996 0 1 0-1.41-1.41\"/><path fill=\"#f8312f\" d=\"M15.305 19.71a.996.996 0 0 1 0-1.41l4.95-4.95a.996.996 0 1 1 1.41 1.41l-4.95 4.95a.996.996 0 0 1-1.41 0\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 11.64
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

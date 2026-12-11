@@ -1,7 +1,7 @@
 {
   "slug": "vi-sao-ca-heo-va-ca-voi-tho-bang-phoi-ma-van-song-duoi-bien-",
   "topic": "Vì sao cá heo và cá voi thở bằng phổi mà vẫn sống dưới biển, trong khi cá thì không?",
-  "status": "review",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.294Z",
@@ -631,14 +631,116 @@
     {
       "at": "2026-11-16T02:15:48.812Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-01T10:00:55.642Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-12-01T12:27:01.214Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-01T12:52:06.209Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-01T12:52:06.238Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-01T13:36:20.383Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-01T13:48:32.209Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-01T15:30:44.603Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (402 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "qa-vi",
   "summary": "Bất ngờ khi biết cá heo không phải là cá; có sơ đồ so sánh phổi và mang, cùng cá heo trắng ở vùng biển Việt Nam để gần gũi.",
   "by": "claude-opus",
   "score": {
-    "value": 8.4,
-    "why": "Mở bài hay (cá heo không phải cá), kiến thức chính xác, giải thích theo từng bước có nhắc lại và có thí nghiệm đếm nhịp thở an toàn, chủ đề được nhiều người tìm và dễ dựng hình; điểm yếu là kịch bản khá dài và dày (bốn bước, nhiều số liệu, đoạn cá mập voi và đoạn bong bóng cá hơi lan man) nên dễ vượt 8 phút và làm trẻ 6–7 tuổi mất tập trung.",
-    "hash": "a54ac58cd25f9372"
+    "value": 8.3,
+    "why": "Điểm mạnh: mở đầu bằng cảnh cá heo nhảy và \"cá heo không phải cá\" gây tò mò, giải thích theo từng bước rõ ràng, đúng khoa học, có ví dụ đời thường (đường tan, ba chai nước, hơi thở mùa đông), chủ đề nhiều người tìm; điểm yếu: hơi dài và nhiều ý (mang, phân loại, phổi, tiến hóa, bong bóng cá), vài chỗ lạc nhịp như cá mập voi, bong bóng cá ở cuối và nhiều cảnh phụ của Hùng khó dựng, chi tiết \"phổi người lớn 6 lít\" là dung tích tối đa nên cần nói rõ.",
+    "hash": "669a0033227521ae"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-01T13:36:20.382Z",
+    "perMinute": 0.3,
+    "byKind": {
+      "still": {
+        "count": 2,
+        "seconds": 10.2
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-01T15:30:44.602Z",
+    "mtimeMs": 1796132171138.919,
+    "ok": true,
+    "problems": [],
+    "seconds": 402
+  },
+  "autoApproved": "2026-12-01T15:30:44.602Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Vì sao cá heo thở bằng phổi mà vẫn sống dưới biển",
+      "publishAt": "2026-12-23T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.658Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Vì sao cá heo thở bằng phổi mà vẫn sống dưới biển",
+        "publishAt": "2026-12-25T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.659Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Vì sao cá heo thở bằng phổi mà vẫn sống dưới biển",
+        "publishAt": "2026-12-26T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.663Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Vì sao cá heo thở bằng phổi mà vẫn sống dưới biển",
+        "publishAt": "2026-12-26T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.664Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Vì sao cá heo thở bằng phổi mà vẫn sống dưới biển",
+    "mtime": 1796139044655.2087,
+    "at": "2026-12-01T15:32:46.449Z"
+  },
+  "social": {
+    "facebook:short:0": "2026-12-11T03:00:53.502Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1595951009102885",
+      "postId": "122118619197549373",
+      "url": "https://www.facebook.com/reel/1595951009102885/",
+      "at": "2026-12-11T03:00:53.502Z"
+    }
   }
 }

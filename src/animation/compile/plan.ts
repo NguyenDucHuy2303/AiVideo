@@ -113,7 +113,8 @@ export async function planChapter(parsed: ParsedStory, cast: CastMember[], index
         "  Motions: walk run talk call (shout while walking) point wave cheer bow kneel sit lie sit_up stretch heroic raise worry eat give carry march charge swing fall fly ride undress.",
         "- crowd: an army or villagers (a group character) with count 0 if none, what they do, then.",
         "- fx: transform (magic growth), sparkle, glow, fire (from a horse), smoke, embers, flash, shake, rays (light from the sky), pop.",
-        "- objects in the set, and the shot: wide, full, medium, or track (following a run or gallop).",
+        "- set: river is a wooden wharf on the water (for boats and riverbanks).",
+        "- objects in the set (on the river: boat, royal_boat = the king's roofed boat, war_boats = a fleet, boat_deck = the characters stand in a boat), and the shot: wide, full, medium, or track (following a run or gallop).",
         "Show exactly what the sentence says; keep each character in the same form until the story changes it.",
       ].join("\n"),
     },
@@ -135,26 +136,93 @@ export function onStage(narration: string): string {
   return narration.normalize("NFC")
     .replace(/(vào )?đời\s+[^,.;]+/giu, " ")
     .replace(/(để|mong|muốn)[^,.;]*đánh giặc/giu, " ")
+    // talking of the enemy is not the enemy on stage ("họp bàn đánh giặc", "kế đánh giặc")
+    .replace(/(bàn|họp|kế|cách|chuyện|việc|tin)\s[^,.;]*giặc/giu, " ")
     .replace(/(làng|xã|núi|sông|chân núi|đỉnh núi)\s+\p{Lu}\p{L}*(\s+\p{Lu}\p{L}*)?/gu, " ")
     .replace(/(không|chưa|chẳng)\s+(biết\s+|hề\s+)?\p{L}+/giu, " ");
 }
 
+/** Names that start with what the character is ("Ngựa của Quốc Toản"): that word must be said. */
+const KINDS = new Set(["ngựa", "chó", "mèo", "trâu", "bò", "voi", "rồng", "chim", "gà", "lợn", "heo", "cá", "rùa", "hổ", "cọp", "khỉ", "dê", "vịt", "ngỗng", "chuột", "thỏ", "rắn", "cáo", "sói", "gấu", "hươu", "nai", "ếch", "cóc"]);
+
 /** The sentence speaks of this character: at least half of the telling words of its name. */
 export function mentions(narration: string, name: string): boolean {
-  const have = new Set(tokensOf(onStage(narration))), want = tokensOf(name).filter((w) => !GENERIC.has(w));
+  const have = new Set(tokensOf(onStage(narration))), all = tokensOf(name), want = all.filter((w) => !GENERIC.has(w));
+  // (10/12/2026: "Ngựa của Quốc Toản" was on screen whenever Quốc Toản was named)
+  if (all[0] && KINDS.has(all[0]) && !have.has(all[0])) return false;
   if (!want.length) return tokensOf(name).every((w) => have.has(w));
   return want.filter((w) => have.has(w)).length >= Math.ceil(want.length / 2);
 }
 
+/** Royal houses and dynasties ("nhà vua", "nhà Trần") are not houses: they put nobody in a village. */
+const DYNASTIES = /(họ\s+)?nhà\s+(vua|trần|lý|lê|nguyễn|hồ|mạc|đinh|ngô|triệu|tây sơn|tiền lê|hậu lê|nguyên|tống|minh|thanh|hán|đường)(?![\p{L}])/giu;
+/** Words of a boat on the water: the river set (10/12/2026: "ngự thuyền ra bến" was drawn in a village). */
+const RIVER = "thuyền|bến|bến sông|bờ sông|dòng sông|trên sông|bãi sông|mặt sông|ven sông|đò|chèo";
+
+/**
+ * The sentence speaks of this character, among the others: a word its name shares with another
+ * name ("lính" in "Lính gác", "Lính giặc") does not name it on its own (10/12/2026: the enemy
+ * crowd came on whenever the guard was named).
+ */
+export function mentionsAmong(narration: string, c: { id: string; name: string }, cast: { id: string; name: string }[]): boolean {
+  if (!mentions(narration, c.name)) return false;
+  // (names made from this one, "Ngựa của Quốc Toản", "Quốc Toản ra trận", share nothing with it)
+  const core = tokensOf(c.name).slice(-2).join(" "), lower = (n: string) => tokensOf(n).join(" ");
+  const shared = new Set(cast.filter((o) => o.id !== c.id && !lower(o.name).includes(core) && !lower(c.name).includes(lower(o.name))).flatMap((o) => tokensOf(o.name)));
+  const own = tokensOf(c.name).filter((w) => !GENERIC.has(w) && !shared.has(w));
+  if (!own.length) return true;
+  const have = new Set(tokensOf(onStage(narration)));
+  return own.some((w) => have.has(w));
+}
+
 /** Where the words put the scene; undefined when they don't say. */
 export function setFromWords(narration: string): ScenePlan["set"] | undefined {
+  narration = narration.normalize("NFC").replace(DYNASTIES, " ");
   if (says(narration, "bay về trời|bay thẳng lên trời|cõi bất tử|trở về cõi")) return says(narration, "núi") ? "mountain" : "sky";
+  if (says(narration, RIVER)) return "river";
   if (says(narration, "núi|đỉnh núi|chân núi")) return "mountain";
   if (says(narration, "cung|triều đình|kinh đô")) return "palace";
   if (says(narration, "bụi tre|rừng tre|nhổ tre")) return "bamboo";
   if (says(narration, "ra đồng|cánh đồng|ruộng|đồng lúa")) return "field";
   if (says(narration, "làng|nhà|xóm")) return "village";
   return undefined;
+}
+
+/**
+ * Objects the words name, for the set the scene is in: the king's boat, a fleet, a small boat,
+ * people standing in a boat, a banner. Pure.
+ */
+export function thingsFromWords(words: string, set: ScenePlan["set"]): ScenePlan["objects"] {
+  const out: ScenePlan["objects"] = [];
+  if (set === "river") {
+    if (says(words, "mũi thuyền|đứng trên thuyền|ngồi trên thuyền|trên mạn thuyền|chèo thuyền|thuyền lướt|xuống thuyền|trên thuyền")) out.push("boat_deck");
+    if (says(words, "ngự thuyền|thuyền vua|thuyền rồng|thuyền ngự")) out.push("royal_boat");
+    if (says(words, "thuyền giặc|chiến thuyền|đoàn thuyền|thuyền ta|thuyền bè|đông nghịt thuyền|thuyền chiến")) out.push("war_boats");
+    if (!out.length && says(words, "thuyền|đò")) out.push("boat");
+  }
+  if (says(words.replace(/tình cờ|cờ tướng|cờ vua|đánh cờ/giu, " "), "cờ") && set !== "sky") out.push("banner");
+  return out.slice(0, 3);
+}
+
+/** A small thing in hand the words name (an emoji picture's name), or undefined. */
+export function heldFromWords(words: string): string | undefined {
+  if (says(words, "quả cam|trái cam")) return "tangerine";
+  return undefined;
+}
+
+/**
+ * What the words name that the scene does not show (10/12/2026: "the picture matches the
+ * telling"): for the studio's log and the tests. Empty when everything named is drawn.
+ */
+export function visualGaps(narration: string, scene: { set?: { name?: string; objects?: { type: string }[] }; items?: { icon?: unknown }[]; cast?: { type?: string }[] }): string[] {
+  const words = onStage(narration), gaps: string[] = [];
+  const set = scene.set?.name, objects = new Set((scene.set?.objects ?? []).map((o) => o.type));
+  if (setFromWords(narration) === "river" && set !== "river") gaps.push("sông, bến");
+  if (says(words, "thuyền|đò") && ![...objects].some((o) => /boat/.test(o))) gaps.push("thuyền");
+  if (says(words, "quả cam|trái cam") && !(scene.items ?? []).length) gaps.push("quả cam");
+  if (says(words, "ngựa") && says(words, "cưỡi|phi ngựa|lên ngựa|nhảy lên") && !(scene.cast ?? []).some((c) => c.type === "horse")) gaps.push("ngựa");
+  if (says(words, "cung điện|triều đình|kinh đô") && set !== "palace") gaps.push("cung điện");
+  return gaps;
 }
 
 /**
@@ -239,14 +307,14 @@ export function completeCast(cast: CastMember[], parsed: ParsedStory, era?: stri
  */
 export function fixPlan(
   plan: ScenePlan, narration: string, cast: CastMember[], formFrom: Map<string, string>, isTransformation: boolean,
-  previous?: ScenePlan, current: Map<string, string> = new Map(),
+  previous?: ScenePlan, current: Map<string, string> = new Map(), owners: Map<string, string> = new Map(),
 ): { plan: ScenePlan; transform?: { from: string; to: string } } {
   const p: ScenePlan = JSON.parse(JSON.stringify(plan));
   const byId = new Map(cast.map((c) => [c.id, c]));
   // Characters already changed (the boy is now the warrior) are drawn in their new form.
   const now = (id: string) => (isTransformation ? id : current.get(id) ?? id);
   for (const a of p.actors) a.id = now(a.id);
-  const named = [...new Set(cast.filter((c) => mentions(narration, c.name)).map((c) => now(c.id)))];
+  const named = [...new Set(cast.filter((c) => mentionsAmong(narration, c, cast)).map((c) => now(c.id)))];
   // On screen: who the sentence names. Nobody named ("Cậu bé lên ba tuổi…"): the last scene's lead.
   const keep = new Set(named);
   if (!named.some((id) => !byId.get(id)?.group) && previous?.actors[0]) keep.add(previous.actors[0].id);
@@ -273,6 +341,8 @@ export function fixPlan(
       p.actors.push({ id, place: p.actors.length % 2 ? "right" : "left", enter: "none", act: "idle", face: "neutral", then: "none", thenFace: "neutral" });
     }
   }
+  // One person in one form at a time: the later form ("ra trận") stands for the earlier one.
+  p.actors = p.actors.filter((a) => !p.actors.some((o) => o !== a && byId.get(o.id)?.formOf === a.id));
   // Groups the model put on stage as one person go to the crowd instead.
   for (const a of p.actors) if (byId.get(a.id)?.group && !p.crowd) p.crowd = { id: a.id, count: 4, act: a.act, then: a.then };
   const seen = new Set<string>();
@@ -282,7 +352,9 @@ export function fixPlan(
     if (main && !pred(main.act) && !(main.then !== "none" && pred(main.then as Motion))) { main.then = then; if (face) main.thenFace = face; }
   };
   const words = onStage(narration);
-  const flies = says(words, "bay") && says(words, "trời|lên");
+  // (a banner "tung bay" flaps; it does not take anyone up into the sky)
+  const airborne = words.replace(/tung bay|bay phấp phới|bay phần phật|phấp phới|phần phật/giu, " ");
+  const flies = says(airborne, "bay") && says(airborne, "trời|lên");
   // Lying, flying, sitting up only when the words say so.
   for (const a of p.actors) {
     if (a.act === "lie" && !says(words, "nằm|nằm ngửa")) a.act = "idle";
@@ -317,6 +389,11 @@ export function fixPlan(
       rider.act = "ride";
     }
   }
+  // Someone riding needs a horse under him (the story's horse when it names no other).
+  if (p.actors.some((a) => a.act === "ride" && byId.get(a.id)?.kind === "human") && !p.actors.some((a) => byId.get(a.id)?.kind === "horse")) {
+    const horse = cast.find((c) => c.kind === "horse");
+    if (horse) p.actors.push({ id: horse.id, place: "center", enter: "none", act: says(words, "phi|xông|lao|chạy") ? "run" : "still", face: "neutral", then: "none", thenFace: "neutral" });
+  }
   // A giant beside the horse rides it; a horse nobody rides stands (it is only spoken of).
   const horseNow = p.actors.find((a) => byId.get(a.id)?.kind === "horse");
   const giant = p.actors.find((a) => byId.get(a.id)?.kind === "human" && !byId.get(a.id)?.group && ((byId.get(a.id)!.scale ?? 1) >= 2 || byId.get(a.id)!.formOf));
@@ -336,6 +413,18 @@ export function fixPlan(
     horseA.then = "fly";
     if (horseA.act === "fly") horseA.act = "walk";
     for (const a of p.actors) if (a !== horseA && byId.get(a.id)?.kind === "human" && !byId.get(a.id)?.group && (byId.get(a.id)!.formOf || byId.get(a.id)!.scale >= 2 || a.act === "ride" || a.then === "fly")) { a.act = "ride"; a.then = "none"; }
+  }
+  // Things the words name are in the picture (10/12/2026): boats on the river, a banner, what is in hand.
+  for (const o of thingsFromWords(words, p.set)) if (!p.objects.includes(o)) p.objects.push(o);
+  const held = heldFromWords(words);
+  if (held) {
+    // (held by the one the sentence names, else the lead; a person, not a horse or a crowd)
+    // (the one who first held it keeps it: "Vị quan chỉ vào tay Quốc Toản… quả cam" is still Quốc Toản's)
+    const base = (id: string) => byId.get(id)?.formOf ?? id;
+    const owner = owners.get(held), person = (a: (typeof p.actors)[number]) => byId.get(a.id)?.kind === "human" && a.act !== "ride";
+    const holder = (owner ? p.actors.find((a) => person(a) && base(a.id) === owner) : undefined)
+      ?? p.actors.find((a) => named.includes(a.id) && person(a)) ?? p.actors.find(person);
+    if (holder) { p.held = [{ actor: holder.id, icon: held }]; if (!owner) owners.set(held, base(holder.id)); }
   }
   // A form change named by the story.
   let transform: { from: string; to: string } | undefined;

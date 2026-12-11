@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-bach-tuoc-co-toi-3-trai-tim-va-mau-mau-xanh",
   "topic": "Bạn có biết bạch tuộc có tới 3 trái tim và máu màu xanh?",
-  "status": "review",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T10:05:14.837Z",
@@ -60,6 +60,75 @@
     {
       "at": "2026-11-13T01:47:06.607Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-19T10:03:31.281Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (chưa chấm được điểm, chờ lâu nhất)"
+    },
+    {
+      "at": "2026-11-19T10:15:26.106Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T10:17:11.521Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-19T10:52:13.363Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T10:53:17.879Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-19T11:23:42.548Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T11:24:46.703Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-19T11:55:17.266Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T11:56:21.339Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-19T16:18:47.766Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T16:21:54.445Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-19T16:21:54.461Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-19T16:26:09.603Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-19T20:23:58.007Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (40 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "fact-vi",
@@ -71,6 +140,35 @@
     "hash": "08d7bfb9670ebb19"
   },
   "autoPicked": true,
+  "retryAt": "2026-11-19T12:26:21.339Z",
+  "longJob": "vi-sao-bach-tuoc-co-toi-3-trai-tim-va-mau-mau-xanh",
+  "inspect": {
+    "at": "2026-11-19T16:26:09.602Z",
+    "perMinute": 0,
+    "byKind": {}
+  },
   "shorts": [],
-  "retryAt": "2026-11-12T11:30:15.997Z"
+  "autoCheck": {
+    "at": "2026-11-19T20:23:58.006Z",
+    "mtimeMs": 1795105568238.1782,
+    "ok": true,
+    "problems": [],
+    "seconds": 40
+  },
+  "autoApproved": "2026-11-19T20:23:58.006Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Bạch tuộc có 3 trái tim và máu màu xanh!",
+        "publishAt": "2026-12-17T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.400Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Bạch tuộc có 3 trái tim và máu màu xanh!",
+    "mtime": 1795119838094.8616,
+    "at": "2026-11-19T21:49:51.393Z"
+  }
 }

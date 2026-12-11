@@ -1,0 +1,166 @@
+{
+  "title": "Tháp Eiffel cao thêm vào mùa hè!",
+  "question": "Bạn có biết tháp Eiffel có thể cao thêm hơn 10 cm vào mùa hè không?",
+  "answer": "Tháp Eiffel làm bằng sắt, và sắt nở ra khi nóng, nên vào ngày hè nóng tháp có thể cao thêm hơn 10 cm.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Tháp Eiffel dưới nắng hè rực rỡ, mặt trời cười to. Một vạch đo màu đỏ bên cạnh đỉnh tháp có mũi tên nhỏ chỉ lên, dấu hỏi lớn bay lơ lửng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "ngạc nhiên",
+          "text": "Các bạn có biết không? Tháp Eiffel ở Pháp cao lên một chút vào mùa hè, vì sắt gặp nóng thì nở ra!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối, Beo và Hùng đứng trước một mô hình tháp Eiffel bằng sắt trên bàn. Beo chỉ tay lên tháp, mắt tròn xoe. Huy chỉ vào chữ SẮT trên tháp."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Tháp lớn lên như em hả?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Không phải lớn đâu Beo. Tháp làm bằng sắt, mà sắt gặp nóng thì nở ra."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "Phóng to một thanh sắt. Bên trái, vài hạt tròn nhỏ xếp sát nhau, màu xanh mát, đứng yên. Bên phải, các hạt màu cam rung rinh và đứng xa nhau hơn, thanh sắt dài ra một chút."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Sắt được làm bằng những hạt rất nhỏ. Khi nóng, các hạt rung mạnh hơn và giãn ra xa nhau."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Tháp Eiffel rất cao, bên cạnh vẽ chú thích khoảng 300 mét. Từng đoạn một mét trên thân tháp đều nở ra một chút xíu, các đoạn nhỏ cộng lại thành một khoảng lớn ở đỉnh."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Tháp cao khoảng ba trăm mét, mỗi mét nở một tí là cộng lại thành nhiều!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai tháp Eiffel cạnh nhau. Bên trái, mùa hè nắng nóng, tháp cao hơn, vạch đo đỏ nhích lên. Bên phải, mùa đông có tuyết rơi, tháp thấp xuống. Hùng đứng dưới, gãi đầu nhìn lên."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "lo lắng",
+          "text": "Em nhìn mãi mà chẳng thấy tháp cao lên!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Nở ít lắm, mắt mình khó thấy đâu. Mùa đông thì sắt co lại, tháp thấp xuống."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy dang tay vui vẻ, phía sau là tháp Eiffel dưới nắng. Bối và Beo giơ tay reo hò, Hùng vẫy tay. Có nút đăng ký kênh Huy Kể Chuyện bên cạnh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Thật tuyệt vời! Tháp sắt cũng biết cao lên mùa hè. Theo dõi kênh Huy Kể Chuyện để biết thêm nhé!"
+        },
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Oa, em thích quá!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Khi bị nung nóng, vật chất thường nở ra, các hạt rung và chuyển động nhiều hơn nên thường cách xa nhau hơn.",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Vật rắn đổi kích thước khi nhiệt độ đổi, và chiều dài tăng theo nhiệt độ. Khi nhiệt độ giảm, vật thường co lại.",
+      "source": "Độ giãn nở nhiệt"
+    },
+    {
+      "claim": "Một khối thép nở ra khoảng 0,2% thể tích khi nhiệt độ tăng khoảng 50 độ, một ví dụ cho thấy thép giãn nở khi nóng.",
+      "source": "Độ giãn nở nhiệt"
+    },
+    {
+      "claim": "Thép là hợp kim của sắt với một ít carbon và là kim loại công nghiệp rất phổ biến.",
+      "source": "Sắt"
+    },
+    {
+      "claim": "Tháp Eiffel có thể cao thêm hơn 10 cm vào mùa hè vì sắt nở ra khi nóng. Con số này lấy từ thông tin của đề bài và kiến thức phổ thông, nguồn đã cho không nhắc riêng đến tháp Eiffel. Tháp cao khoảng 300 mét cũng là kiến thức phổ thông.",
+      "source": "Thông tin đề bài, kết hợp Thermal expansion"
+    }
+  ],
+  "description": "Vì sao tháp Eiffel cao thêm hơn 10 cm vào mùa hè? Vì sắt nở ra khi nóng và co lại khi lạnh. Cùng Huy, Hùng, Bối và Beo khám phá nhé!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

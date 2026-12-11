@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 13,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 9.1,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"90\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">Hexagonal Ice</text><g data-in=\"1.5\" fill=\"#d6ecfa\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\"><polygon points=\"376,190 419,215 419,265 376,290 333,265 333,215\"/><polygon points=\"376,340 419,365 419,415 376,440 333,415 333,365\"/><polygon points=\"332,265 375,290 375,340 332,365 289,340 289,290\"/><polygon points=\"332,415 375,440 375,490 332,515 289,490 289,440\"/></g><g data-in=\"3\" fill=\"#9fd3f5\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\"><polygon points=\"160,160 203,185 203,235 160,260 117,235 117,185\"/><polygon points=\"248,160 291,185 291,235 248,260 205,235 205,185\"/><polygon points=\"336,160 379,185 379,235 336,260 293,235 293,185\"/><polygon points=\"204,235 247,260 247,310 204,335 161,310 161,260\"/><polygon points=\"292,235 335,260 335,310 292,335 249,310 249,260\"/><polygon points=\"160,310 203,335 203,385 160,410 117,385 117,335\"/><polygon points=\"248,310 291,335 291,385 248,410 205,385 205,335\"/><polygon points=\"336,310 379,335 379,385 336,410 293,385 293,335\"/><polygon points=\"204,385 247,410 247,460 204,485 161,460 161,410\"/><polygon points=\"292,385 335,410 335,460 292,485 249,460 249,410\"/></g><text x=\"520\" y=\"300\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#2a2a40\" data-in=\"6\">hexagonal ice</text><text x=\"520\" y=\"370\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#e53935\" data-in=\"8\">most ice on Earth</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 7.8
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

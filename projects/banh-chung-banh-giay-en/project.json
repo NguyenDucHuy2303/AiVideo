@@ -1,0 +1,55 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_lewis",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "van_lang",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Lang Lieu": "am_michael",
+    "King Hung": "bm_lewis",
+    "The Spirit": "bm_george",
+    "Lang Ca": "am_adam",
+    "Lang Hai": "am_puck",
+    "The Messenger": {
+      "voice": "am_michael",
+      "pitch": -2
+    },
+    "Grandma": "af_heart"
+  },
+  "speakers": {
+    "Lang Lieu": [
+      "lang_lieu"
+    ],
+    "King Hung": [
+      "vua_hung"
+    ],
+    "The Spirit": [
+      "than"
+    ],
+    "Lang Ca": [
+      "lang_ca"
+    ],
+    "Lang Hai": [
+      "lang_hai"
+    ],
+    "The Messenger": [
+      "su_gia"
+    ],
+    "Grandma": [
+      "ba_cu"
+    ]
+  },
+  "thumbnail": {
+    "title": "Banh Chung and Banh Giay",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "dong_ho",
+  "brand": {
+    "intro": "trong_dong",
+    "outro": "trong_dong"
+  }
+}

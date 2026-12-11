@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "Các bạn có biết lưỡi của mỗi người đều có vân riêng, giống như dấu vân tay không?",
+      "problem": "The sources say nothing about tongue prints. They only say fingerprints are \"gần như độc đáo\" (almost unique). Saying every tongue has its own print is unsupported, and it is stated as fact.",
+      "fix": "Các bạn có biết dấu vân tay của mỗi người gần như không giống ai không? Thế còn cái lưỡi thì sao nhỉ?"
+    },
+    {
+      "scene": 4,
+      "quote": "Nhiều nhà khoa học nghĩ rằng lưỡi của mỗi người một khác. Lưỡi bạn là của riêng bạn!",
+      "problem": "No source says scientists think each person's tongue is different. The hedge \"nhiều nhà khoa học nghĩ\" credits scientists with a belief the sources don't support. The claim that each tongue is unique is also unsupported.",
+      "fix": "Lưỡi thì không có vân như đầu ngón tay đâu. Nhưng mặt trên của lưỡi có rất nhiều nhú nhỏ, giúp chúng ta nếm được vị của thức ăn!"
+    },
+    {
+      "scene": 7,
+      "quote": "Lưỡi vừa là khối cơ không xương, vừa độc nhất vô nhị.",
+      "problem": "\"Độc nhất vô nhị\" (one of a kind) repeats the unsupported claim that each person's tongue is unique. The sources don't support it.",
+      "fix": "Lưỡi là một khối cơ không có xương bên trong, giúp ta nếm vị và nhai thật khéo. Tuyệt quá! Theo dõi kênh Huy Kể Chuyện để biết thêm nhé!"
+    }
+  ]
+}

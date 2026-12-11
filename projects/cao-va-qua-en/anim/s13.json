@@ -1,0 +1,113 @@
+{
+  "narration": "Thỏ đứng dưới gốc, gọi khẽ lên. Thỏ (lo lắng): \"Chị Quạ ơi, chị cẩn thận đấy ạ!\" Nhưng Quạ mải nghe khen, chẳng nghe thấy gì cả.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "worried",
+        "then": "call",
+        "thenFace": "worried"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "proud",
+        "then": "sit",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.866666666666666,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#fafafa"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "call",
+      "face": "worried",
+      "talk": 1,
+      "move": {
+        "by": 480,
+        "ease": "linear"
+      },
+      "dur": 7.866666666666666
+    },
+    {
+      "actor": "tho",
+      "at": 3.93,
+      "do": "call",
+      "face": "worried",
+      "talk": 1,
+      "move": {
+        "by": 560,
+        "ease": "in"
+      },
+      "dur": 3.936666666666666
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "proud"
+    },
+    {
+      "actor": "qua",
+      "at": 3.93,
+      "do": "sit",
+      "face": "happy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "tho",
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

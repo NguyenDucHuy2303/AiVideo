@@ -1,0 +1,68 @@
+{
+  "narration": "Nhưng trên đường về rừng, hổ cứ nghĩ mãi. Hổ đứng bên bờ suối, ngắm bóng mình to lớn dưới làn nước. Hổ (tự hào): \"Trong rừng này, ta mạnh nhất rồi.\" Rồi hổ chợt nhíu mày.",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "proud",
+        "then": "worry",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.233333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": 0,
+      "scale": 1.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "idle",
+      "face": "proud"
+    },
+    {
+      "actor": "ho",
+      "at": 5.12,
+      "do": "worry",
+      "face": "worried"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

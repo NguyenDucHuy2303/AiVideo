@@ -1,0 +1,182 @@
+{
+  "narration": "Hai chuột nhảy phắt khỏi mâm, chạy vụt qua chân chum. Mèo vồ một cái, nhưng chỉ vồ trúng cái rá rỗng. Cái rá úp chụp lên đầu Mèo, lăn lộc cộc. Mèo (tức giận): \"Ối! Cái rá này ở đâu ra thế?\"",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "worried"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "run",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "worried"
+      },
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "fall",
+        "face": "angry",
+        "then": "fall",
+        "thenFace": "angry"
+      }
+    ],
+    "fx": [
+      "shake",
+      "pop"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.4,
+  "time": "night",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": 0,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8c7b68"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "run",
+      "face": "worried",
+      "move": {
+        "by": 540,
+        "ease": "linear"
+      },
+      "dur": 12.4
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 6.2,
+      "do": "run",
+      "face": "worried",
+      "move": {
+        "by": 630,
+        "ease": "in"
+      },
+      "dur": 6.2
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "run",
+      "face": "worried",
+      "move": {
+        "by": 540,
+        "ease": "linear"
+      },
+      "dur": 12.4
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 6.2,
+      "do": "run",
+      "face": "worried",
+      "move": {
+        "by": 630,
+        "ease": "in"
+      },
+      "dur": 6.2
+    },
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "fall",
+      "face": "angry"
+    },
+    {
+      "actor": "meo",
+      "at": 6.2,
+      "do": "fall",
+      "face": "angry"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "impact",
+      "on": "meo",
+      "at": 6.8,
+      "power": 0.3
+    },
+    {
+      "fx": "shake",
+      "at": 6.2,
+      "power": 0.5
+    },
+    {
+      "fx": "pop",
+      "on": "chuot_pho",
+      "at": 6.2,
+      "dur": 7.4399999999999995
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "chuot_pho",
+        "chuot_dong",
+        "meo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

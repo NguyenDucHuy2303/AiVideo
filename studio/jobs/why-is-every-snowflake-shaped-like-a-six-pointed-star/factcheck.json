@@ -1,0 +1,16 @@
+{
+  "issues": [
+    {
+      "scene": 14,
+      "quote": "And rings like that fit together very neatly, with no gaps.",
+      "problem": "The source says ice is an open structure. The big six-sided rings leave almost enough room for another water molecule inside. That is why ice is lighter than liquid water. So \"no gaps\" is wrong.",
+      "fix": "Huy: And rings like that fit together in a neat, repeating pattern. They even leave little empty spaces inside."
+    },
+    {
+      "scene": 11,
+      "quote": "It works a bit like tiny magnets.",
+      "problem": "A hydrogen bond comes from the pull between positive and negative electric charges. It is not magnetism. Children could think water molecules are magnetic.",
+      "fix": "It works a bit like tiny sticky spots. One side of a molecule has a little positive charge, and another side has a little negative charge. Opposites pull on each other."
+    }
+  ]
+}

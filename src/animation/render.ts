@@ -10,10 +10,11 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { renderSoundtrack, type MusicSection, type SfxEvent } from "../audio/soundtrack.ts";
-import { AUDIO_SAMPLE_RATE, FFMPEG, FONTS_DIR, ROOT } from "../config.ts";
+import { AUDIO_SAMPLE_RATE, FFMPEG, FONTS_DIR, ROOT, TO_BT709 } from "../config.ts";
 import { run } from "../utils/process.ts";
 import { withBackdrop } from "./backdrops.ts";
 import { styleOf } from "./styles.ts";
+import { resolveIcon } from "./icons.ts";
 import { capture } from "./capture.ts";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -109,6 +110,9 @@ export async function loadScene(sceneFile: string): Promise<Scene> {
     try { st.style = JSON.parse(await fs.readFile(path.resolve(path.dirname(sceneFile), "..", "project.json"), "utf8")).style; } catch {}
   }
   if (st.style && st.styleLook === undefined) st.styleLook = styleOf(st.style).look;
+  // Things named by a word (a story's "quả cam" → "tangerine"): their emoji picture.
+  const its = (scene as { items?: { icon?: unknown }[] }).items;
+  if (its) for (const it of its) if (typeof it.icon === "string") it.icon = resolveIcon(it.icon) ?? {};
   return scene;
 }
 
@@ -151,7 +155,7 @@ export async function renderScene(sceneFile: string, opts: RenderOptions = {}): 
     "-hide_banner", "-nostdin", "-y", "-v", "error", "-i", picture, "-i", voice, "-i", bed,
     "-filter_complex",
     [
-      `[0:v]subtitles='${esc(subs)}':fontsdir='${esc(FONTS_DIR)}'[v]`,
+      `[0:v]subtitles='${esc(subs)}':fontsdir='${esc(FONTS_DIR)}',${TO_BT709}[v]`,
       "[1:a]apad,asplit=2[voice][key]",
       "[2:a]volume=0.55[bedq]",
       "[bedq][key]sidechaincompress=threshold=0.015:ratio=6:attack=20:release=450[ducked]",

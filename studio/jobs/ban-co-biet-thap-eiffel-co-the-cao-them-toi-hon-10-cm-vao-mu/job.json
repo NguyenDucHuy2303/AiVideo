@@ -1,0 +1,89 @@
+{
+  "slug": "ban-co-biet-thap-eiffel-co-the-cao-them-toi-hon-10-cm-vao-mu",
+  "topic": "Bạn có biết tháp Eiffel có thể cao thêm tới hơn 10 cm vào mùa hè vì sắt nở ra khi trời nóng?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-21T11:18:47.797Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-21T11:19:44.450Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-26T10:00:38.553Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 7.3/10)"
+    },
+    {
+      "at": "2026-11-26T10:00:38.648Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-26T10:15:47.047Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-26T10:15:47.098Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-26T10:20:07.386Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-26T15:08:05.489Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (40 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact-vi",
+  "summary": "Đúng và kiểm chứng được trên Wikipedia (giãn nở nhiệt của tháp Eiffel). Dễ minh họa bằng hai hình: tháp mùa đông và tháp mùa hè với mặt trời. Trẻ em thích kể lại cho bạn bè và có thể hiểu vì sao vật nóng thì nở ra.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 7.3,
+    "why": "Điểm mạnh: câu mở \"tháp cao lên vào mùa hè\" bất ngờ, đúng sự thật (tháp cao thêm khoảng 15 cm), có hình ảnh dễ dựng và chủ đề nhiều người tìm; điểm yếu: không nêu con số cụ thể (khoảng 15 cm), phần giải thích hạt giãn ra hơi vội, câu Hùng \"nhìn mãi chẳng thấy\" và lời Bối hơi gượng, kết bài nhạt và nhắc \"Huy Kể Chuyện\" sai kênh (phải là Ask Huy).",
+    "hash": "9d275281f5d0c40c"
+  },
+  "autoPicked": true,
+  "longJob": "vi-sao-thap-eiffel-co-the-cao-them-toi-hon-10-cm-vao-mua-he-",
+  "inspect": {
+    "at": "2026-11-26T10:20:07.386Z",
+    "perMinute": 1,
+    "byKind": {
+      "head-cut": {
+        "count": 1,
+        "seconds": 4.5
+      }
+    }
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-11-26T15:08:05.459Z",
+    "mtimeMs": 1795688406039.4429,
+    "ok": true,
+    "problems": [],
+    "seconds": 40
+  },
+  "autoApproved": "2026-11-26T15:08:05.459Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Tháp Eiffel cao thêm vào mùa hè!",
+        "publishAt": "2026-12-22T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.549Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Tháp Eiffel cao thêm vào mùa hè!",
+    "mtime": 1795705685526.3271,
+    "at": "2026-11-26T15:11:45.597Z"
+  }
+}

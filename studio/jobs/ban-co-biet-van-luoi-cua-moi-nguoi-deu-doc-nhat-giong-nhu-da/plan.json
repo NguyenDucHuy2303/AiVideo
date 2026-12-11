@@ -1,0 +1,176 @@
+{
+  "title": "Lưỡi bạn có vân riêng như vân tay!",
+  "question": "Bạn có biết lưỡi của mỗi người có vân riêng giống như dấu vân tay, và lưỡi là một khối cơ không có xương?",
+  "answer": "Lưỡi là một khối cơ không có xương bên trong, và nhiều nhà khoa học nghĩ rằng lưỡi của mỗi người một khác, giống như dấu vân tay.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "zoom",
+        "what": "Cận cảnh chiếc lưỡi hồng đang thè ra, trên lưỡi hiện những đường vân lấp lánh, bên cạnh là một ngón tay có vân tay, dấu hỏi to bay lên."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "ngạc nhiên",
+          "text": "Các bạn có biết dấu vân tay của mỗi người gần như không giống ai không? Thế còn cái lưỡi thì sao nhỉ?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "Đầu ngón tay phóng to, các đường vân cong tròn như vòng nước, vài ngón tay có hình vân khác nhau."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Dấu vân tay là những đường vân nhỏ trên đầu ngón tay. Gần như không ai có vân giống bạn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối và Beo đứng trước gương nhà tắm, Beo thè lưỡi ra soi, Bối nghiêng đầu nhìn tò mò."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Vậy lưỡi cũng có vân ạ?"
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Em thè lưỡi soi gương nha!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Ba chiếc lưỡi hoạt hình cạnh nhau, mỗi chiếc có hình dạng và đường vân khác nhau, dấu sao nhỏ trên mỗi chiếc."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Lưỡi thì không có vân như đầu ngón tay đâu. Nhưng mặt trên của lưỡi có rất nhiều nhú nhỏ, giúp chúng ta nếm được vị của thức ăn!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Hình cắt đơn giản cái lưỡi hồng bên trong miệng, toàn là các thớ cơ đỏ hồng, không có que xương nào, Hùng cầm que chỉ."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "ngạc nhiên",
+          "text": "Anh ơi, trong lưỡi có xương không?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Không đâu em. Lưỡi là một khối cơ, bên trong không có xương."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "scene",
+        "what": "Cái lưỡi dễ thương cong lên cong xuống, đẩy một viên cơm tròn tới hàm răng để nhai, bát cơm bên cạnh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Nhờ vậy lưỡi cong lên cong xuống, đưa cơm tới răng để nhai rất khéo."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy cười tươi giơ ngón cái, Hùng, Bối và Beo thè lưỡi vui đằng sau, chữ Huy Kể Chuyện và nút theo dõi hiện lên."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Lưỡi là một khối cơ không có xương bên trong, giúp ta nếm vị và nhai thật khéo. Tuyệt quá! Theo dõi kênh Huy Kể Chuyện để biết thêm nhé!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Lưỡi là một khối cơ vân chắc trong miệng, cơ quan chính của vị giác.",
+      "source": "Lưỡi (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "Lưỡi có bốn cơ bên trong làm đổi hình dạng lưỡi và không gắn vào xương, nên lưỡi mềm và uốn được.",
+      "source": "Tongue (Wikipedia tiếng Anh)"
+    },
+    {
+      "claim": "Khi ăn, lưỡi đưa thức ăn tới răng để nhai bằng các chuyển động cong lên cong xuống.",
+      "source": "Lưỡi (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "Vân tay của con người rất chi tiết, gần như độc nhất và bền suốt đời.",
+      "source": "Vân tay (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "Việc lưỡi mỗi người có vân riêng giống vân tay chưa được các nguồn trên nêu rõ, nên video chỉ nói là nhiều nhà khoa học nghĩ như vậy.",
+      "source": "Tongue (Wikipedia tiếng Anh) và Vân tay (Wikipedia tiếng Việt), chưa đủ để khẳng định"
+    }
+  ],
+  "description": "Lưỡi là một khối cơ không có xương bên trong, và nhiều nhà khoa học nghĩ lưỡi mỗi người một khác, giống như dấu vân tay. Cùng Huy, Hùng, Bối và Beo khám phá nhé!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

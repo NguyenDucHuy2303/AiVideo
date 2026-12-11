@@ -1,0 +1,123 @@
+{
+  "narration": "Cô chim sáo bay về, đậu bên cạnh mèo trên cành cao. Chim Sáo (mừng rỡ): \"Bác mèo ơi, may quá bác không sao!\" Mèo (cười): \"Cảm ơn cháu. Bác vẫn bình an đây.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chim_sao",
+        "place": "left",
+        "enter": "from_left",
+        "act": "idle",
+        "face": "joy",
+        "then": "talk",
+        "thenFace": "joy"
+      },
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.033333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chim_sao",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1a1a1a"
+      },
+      "x": -2420,
+      "scale": 0.4,
+      "facing": 1
+    },
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chim_sao",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -520,
+        "ease": "out"
+      },
+      "dur": 3.62,
+      "face": "joy"
+    },
+    {
+      "actor": "chim_sao",
+      "at": 3.62,
+      "do": "idle",
+      "face": "joy"
+    },
+    {
+      "actor": "chim_sao",
+      "at": 4.02,
+      "do": "talk",
+      "face": "joy",
+      "talk": 1
+    },
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "sit",
+      "face": "happy"
+    },
+    {
+      "actor": "meo",
+      "at": 4.02,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "chim_sao",
+      "at": 2.4099999999999997,
+      "dur": 4.819999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chim_sao",
+        "meo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

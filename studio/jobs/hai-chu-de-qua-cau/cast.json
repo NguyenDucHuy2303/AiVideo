@@ -1,0 +1,237 @@
+[
+  {
+    "id": "de_trang",
+    "name": "Dê Trắng",
+    "kind": "animal",
+    "look": {
+      "species": "goat",
+      "color": "#ffffff"
+    },
+    "scale": 0.85,
+    "group": false,
+    "speaks": [
+      "Dê Trắng"
+    ],
+    "role": "Dê lông trắng, râu dài nhất, sừng cong màu ngà; bướng bỉnh nhưng biết hối lỗi.",
+    "designed": true
+  },
+  {
+    "id": "de_den",
+    "name": "Dê Đen",
+    "kind": "animal",
+    "look": {
+      "species": "goat",
+      "color": "#1f1f24"
+    },
+    "scale": 0.85,
+    "group": false,
+    "speaks": [
+      "Dê Đen"
+    ],
+    "role": "Dê lông đen bóng, sừng ngắn hơi chĩa trước; cứng đầu, sau quyết tâm sửa đổi.",
+    "designed": true
+  },
+  {
+    "id": "de_vang",
+    "name": "Dê Vàng",
+    "kind": "animal",
+    "look": {
+      "species": "goat",
+      "color": "#f1d27a"
+    },
+    "scale": 0.85,
+    "group": false,
+    "speaks": [
+      "Dê Vàng"
+    ],
+    "role": "Dê lông vàng nhạt, mặt tròn hiền, sừng nhỏ; biết lùi lại nhường bạn.",
+    "designed": true
+  },
+  {
+    "id": "de_nau",
+    "name": "Dê Nâu",
+    "kind": "animal",
+    "look": {
+      "species": "goat",
+      "color": "#8a5a36"
+    },
+    "scale": 0.85,
+    "group": false,
+    "speaks": [
+      "Dê Nâu"
+    ],
+    "role": "Dê lông nâu đất, dáng nhanh nhẹn, tai vểnh; biết cảm ơn và hứa nhường lại.",
+    "designed": true
+  },
+  {
+    "id": "ca_con",
+    "name": "Đàn cá con",
+    "kind": "animal",
+    "look": {
+      "species": "fish",
+      "color": "#e8a24a"
+    },
+    "scale": 0.6,
+    "group": true,
+    "speaks": [],
+    "role": "Đàn cá con trong suối, ngóc đầu xem rồi giật mình bơi tán loạn.",
+    "designed": true
+  },
+  {
+    "id": "trau",
+    "name": "Trâu",
+    "kind": "animal",
+    "look": {
+      "species": "buffalo",
+      "color": "#5a5a60"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [],
+    "role": "Con trâu hiền ở xa trên bờ đê, có em bé cưỡi trên lưng.",
+    "designed": true
+  },
+  {
+    "id": "be_chan_trau",
+    "name": "Em bé chăn trâu",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8d6e63",
+          "trim": "#5d4037",
+          "length": "waist",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5d4037",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.15
+      },
+      "props": []
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [],
+    "role": "Em bé tóc để chỏm, áo cánh ngắn quần lửng, cưỡi trâu ở xa.",
+    "designed": true
+  },
+  {
+    "id": "tre_em_lang",
+    "name": "Trẻ em làng",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "waist",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5d4037",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.15
+      },
+      "props": []
+    },
+    "scale": 0.8,
+    "group": true,
+    "speaks": [],
+    "role": "Các bạn nhỏ để chỏm, áo cánh nâu, quần lửng, chân đất, chơi bịt mắt bắt dê ở sân đình.",
+    "designed": true
+  },
+  {
+    "id": "be_gai_lang",
+    "name": "Bé gái làng",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#a0522d",
+          "trim": "#6b3a1e",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#e57373"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "shin"
+        },
+        "belt": {
+          "color": "#e8b923",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "earrings": false,
+      "face": {
+        "shape": "oval",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.1
+      },
+      "props": []
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [],
+    "role": "Bé gái áo tứ thân ngắn ngoài yếm đỏ, váy đen, đi chân đất, chơi ở sân đình.",
+    "designed": true
+  }
+]

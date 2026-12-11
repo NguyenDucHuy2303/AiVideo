@@ -1,0 +1,126 @@
+{
+  "narration": "Ngày nay ở Ninh Bình vẫn còn cánh đồng Rộc Xéo, nơi tương truyền cậu bé tập trận cờ lau. Gần đó có đồng Trống là nơi đánh trống, đồng Quân là nơi hội quân, và bến Vội là nơi cậu vội chạy qua khi bị chú đuổi. Đền Long Viên, đình Mỹ Hạ và động Hoa Lư, còn gọi là thung Lau, vẫn ghi dấu tuổi thơ của vua.",
+  "plan": {
+    "set": "field",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chu_du",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "footprint",
+      "stone"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 19.9,
+  "time": "dusk",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "footprint",
+        "x": 260
+      },
+      {
+        "type": "stone",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "chu_du",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3a2f33",
+            "trim": "#2a2024",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a2a2e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#5a2a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chu_du",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "chu_du",
+      "at": 5.97,
+      "dur": 11.94
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "chu_du"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 9.95,
+      "type": "close",
+      "on": [
+        "chu_du"
+      ],
+      "push": 0.06
+    }
+  ]
+}

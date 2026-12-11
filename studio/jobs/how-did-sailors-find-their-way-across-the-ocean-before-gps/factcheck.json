@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 15,
+      "quote": "The stars told sailors where north was and how far north they had sailed.",
+      "problem": "Misleading. The North Star's height gives latitude, which is how far a ship is from the equator. It does not say how far the ship has sailed. This also mixes up the idea with distance travelled, which is dead reckoning.",
+      "fix": "The stars told sailors where north was and how far they were from the equator."
+    },
+    {
+      "scene": 18,
+      "quote": "Sailors counted how many knots slid out over the side. More knots meant a faster ship.",
+      "problem": "Oversimplified. The knots only show speed if they are counted over a set amount of time. The script never says that. A child could think any knot count means a speed.",
+      "fix": "Sailors counted how many knots slid out over the side in a set amount of time. More knots in that time meant a faster ship."
+    },
+    {
+      "scene": 27,
+      "quote": "A good clock solved east and west, and much later, satellites solved everything at once.",
+      "problem": "Overstated. GPS does not solve everything. It needs satellites and electronics, and the script says in scene 32 that sailors still learn the stars as a back-up. The sources also say GPS \"pretty much replaced\" star navigation, not that it solved every problem.",
+      "fix": "A good clock solved east and west, and much later, satellites made it easy to find where you are almost anywhere on Earth."
+    }
+  ]
+}

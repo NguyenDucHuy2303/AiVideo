@@ -1,0 +1,16 @@
+{
+  "issues": [
+    {
+      "scene": 9,
+      "quote": "nên lúc nào cũng phải nổi lên mặt nước để lấy không khí.",
+      "problem": "Misleading. \"Lúc nào cũng nổi lên\" sounds like the dolphin stays at the surface all the time. The script itself says it surfaces to breathe, then dives again.",
+      "fix": "Cá heo thở bằng phổi, nên cứ một lúc lại phải nổi lên mặt nước để lấy không khí."
+    },
+    {
+      "scene": 23,
+      "quote": "Nếu có gì lạ đến gần, cá heo nhận ra và cả bầy bơi đi chỗ khác.",
+      "problem": "Not supported by the sources. They say nothing about the awake half-brain guarding the pod or the whole pod swimming away. It is stated as fact.",
+      "fix": "Nửa não thức vẫn để ý xung quanh, nên cá heo vẫn nhận ra nếu có gì lạ đến gần."
+    }
+  ]
+}

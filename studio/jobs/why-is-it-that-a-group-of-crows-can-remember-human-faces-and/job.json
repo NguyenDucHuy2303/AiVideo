@@ -1,0 +1,73 @@
+{
+  "slug": "why-is-it-that-a-group-of-crows-can-remember-human-faces-and",
+  "topic": "Why is it that a group of crows can remember human faces, and they can even teach their friends who to be careful of?",
+  "status": "producing",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-04T10:00:32.130Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-04T13:47:06.835Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-05T10:00:23.916Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-12-05T10:01:03.290Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-05T10:24:37.547Z",
+      "status": "failed",
+      "info": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Ooh!\" (Bối) nghe ra \"Oh, no.\""
+    },
+    {
+      "at": "2026-12-09T04:55:04.652Z",
+      "status": "approved",
+      "info": "làm lại: bước soát tiếng Anh đã bỏ báo nhầm (tiếng kêu, từ bịa, tên riêng)"
+    },
+    {
+      "at": "2026-12-10T03:30:30.867Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-10T04:24:18.393Z",
+      "status": "approved",
+      "info": "dừng giữa chừng, sẽ làm tiếp"
+    },
+    {
+      "at": "2026-12-10T04:24:22.046Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-10T05:01:25.562Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-10T07:43:50.013Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-11T05:49:40.169Z",
+      "status": "producing",
+      "info": "đang render"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Bản dài của Short \"Did you know a group of crows can remember human faces, and they can even teach their friends who to be careful of?\"",
+  "wanted": true,
+  "fromShort": "did-you-know-a-group-of-crows-can-remember-human-faces-and-t",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "stage": "rendering"
+}

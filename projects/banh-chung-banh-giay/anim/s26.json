@@ -1,0 +1,115 @@
+{
+  "narration": "Vua Hùng bóc bánh chưng, nếm thử, rồi nếm bánh giầy. Bánh dẻo thơm, bùi béo, vừa miệng vô cùng. Vua Hùng (vui vẻ): \"Ngon lắm! Ăn mãi mà không chán.\"",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "vua_hung",
+        "place": "center",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  "era": "van_lang",
+  "duration": 9.066666666666666,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "vua_hung",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "plume",
+          "color": "#8a3a22",
+          "skirt": "#6a4a2a",
+          "trim": "#c9902a"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#ece8e0"
+        },
+        "headwear": "feather",
+        "beard": "#ece8e0",
+        "bracelets": true,
+        "earrings": true,
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick",
+          "wrinkles": true
+        },
+        "build": "average"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "vua_hung",
+      "at": 0,
+      "do": "eat",
+      "face": "happy"
+    },
+    {
+      "actor": "vua_hung",
+      "at": 4.53,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "vua_hung",
+      "at": 2.7199999999999998,
+      "dur": 5.4399999999999995
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "vua_hung"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.53,
+      "type": "close",
+      "on": [
+        "vua_hung"
+      ],
+      "push": 0.06
+    }
+  ]
+}

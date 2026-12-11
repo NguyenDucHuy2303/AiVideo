@@ -1,7 +1,7 @@
 {
   "slug": "ngo-quyen-va-tran-bach-dang",
   "topic": "Ngô Quyền và trận Bạch Đằng",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,40 @@
     {
       "at": "2026-11-09T04:07:10.861Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-01T10:00:55.660Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-12-01T10:00:55.692Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-01T10:42:01.246Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-01T10:42:01.309Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-01T12:04:07.026Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-01T12:27:01.107Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-01T13:49:10.175Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (441 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "lịch sử",
@@ -21,5 +55,96 @@
     "value": 8.3,
     "why": "Mở đầu bằng câu hỏi bí ẩn rất cuốn, cốt truyện mưu kế (cọc ngầm, nhử giặc, nước triều) rõ ràng, trực quan, đúng sử liệu chính, bài học hay và chủ đề rất được tìm; điểm yếu là phần giữa dài với nhiều tên riêng (Dương Đình Nghệ, Kiều Công Tiễn, Lưu Hoằng Tháo, Tiêu Ích) và chính trị phức tạp với trẻ 4–10 tuổi, đoạn cuối về đền thờ và so sánh với năm 1288 làm chậm nhịp, còn vài chi tiết như Lưu Cung đóng quân ngoài cửa biển hay việc gả con gái cần đối chiếu lại tư liệu.",
     "hash": "b3f3d8d9fcc59ff6"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-01T12:04:07.025Z",
+    "perMinute": 4.9,
+    "byKind": {
+      "head-cut": {
+        "count": 23,
+        "seconds": 28.9
+      },
+      "faces-overlap": {
+        "count": 10,
+        "seconds": 21.8
+      },
+      "still": {
+        "count": 2,
+        "seconds": 13
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-01T13:49:10.172Z",
+    "mtimeMs": 1796126626975.6191,
+    "ok": true,
+    "problems": [],
+    "seconds": 441
+  },
+  "autoApproved": "2026-12-01T13:49:10.172Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Ngô Quyền và trận Bạch Đằng",
+      "publishAt": "2026-12-22T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.637Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Ngô Quyền và trận Bạch Đằng",
+        "publishAt": "2026-12-24T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.639Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Ngô Quyền và trận Bạch Đằng",
+        "publishAt": "2026-12-25T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.640Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Ngô Quyền và trận Bạch Đằng",
+        "publishAt": "2026-12-25T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.643Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Ngô Quyền và trận Bạch Đằng",
+    "mtime": 1796132950232.229,
+    "at": "2026-12-01T13:52:50.317Z"
+  },
+  "english": "failed: tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Long live King Ngo!\" (Soldiers) nghe ra \"Long live king and go.\"",
+  "social": {
+    "facebook:short:0": "2026-12-10T02:59:25.987Z",
+    "facebook:short:1": "2026-12-10T05:01:37.827Z",
+    "facebook:short:2": "2026-12-10T07:12:02.003Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "4706076119681454",
+      "postId": "122118227271549373",
+      "url": "https://www.facebook.com/reel/4706076119681454/",
+      "at": "2026-12-10T02:59:25.987Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1937055467648740",
+      "postId": "122118265497549373",
+      "url": "https://www.facebook.com/reel/1937055467648740/",
+      "at": "2026-12-10T05:01:37.827Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1561686012514127",
+      "postId": "122118304065549373",
+      "url": "https://www.facebook.com/reel/1561686012514127/",
+      "at": "2026-12-10T07:12:02.003Z"
+    }
   }
 }

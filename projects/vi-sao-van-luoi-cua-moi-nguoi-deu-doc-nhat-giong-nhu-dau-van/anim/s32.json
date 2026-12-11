@@ -1,0 +1,154 @@
+{
+  "castFile": "cast.json",
+  "duration": 13.4,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "walk",
+      "set": {
+        "facing": 1
+      },
+      "move": {
+        "to": 0
+      },
+      "dur": 1.15
+    },
+    {
+      "actor": "huy",
+      "at": 1.15,
+      "do": "talk",
+      "face": "happy",
+      "set": {
+        "facing": 1
+      }
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 9.38,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "walk",
+      "set": {
+        "facing": -1
+      },
+      "move": {
+        "to": -300
+      },
+      "dur": 1.15
+    },
+    {
+      "actor": "hung",
+      "at": 1.15,
+      "do": "give",
+      "face": "happy",
+      "set": {
+        "facing": 1
+      }
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05,
+      "hold": 1.15
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2a2a40\">Bản đồ lưỡi</text><line x1=\"500\" y1=\"130\" x2=\"500\" y2=\"560\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-dasharray=\"16 12\"/><text x=\"60\" y=\"170\" font-family=\"sans-serif\" font-size=\"46\" font-weight=\"bold\" fill=\"#2a2a40\" data-in=\"0.5\">Ngày xưa</text><icon name=\"tongue\" x=\"80\" y=\"200\" size=\"300\" data-in=\"1\"/><text x=\"60\" y=\"540\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"3\">Ngọt → Đắng</text><line x1=\"80\" y1=\"210\" x2=\"390\" y2=\"500\" stroke=\"#e53935\" stroke-width=\"16\" stroke-linecap=\"round\" class=\"draw\" data-in=\"5\"/><line x1=\"390\" y1=\"210\" x2=\"80\" y2=\"500\" stroke=\"#e53935\" stroke-width=\"16\" stroke-linecap=\"round\" class=\"draw\" data-in=\"5.8\"/><text x=\"540\" y=\"170\" font-family=\"sans-serif\" font-size=\"46\" font-weight=\"bold\" fill=\"#2a2a40\" data-in=\"7\">Bây giờ</text><icon name=\"tongue\" x=\"560\" y=\"200\" size=\"300\" data-in=\"7.5\"/><circle cx=\"660\" cy=\"310\" r=\"22\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"8.5\"/><circle cx=\"770\" cy=\"310\" r=\"22\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"9\"/><circle cx=\"670\" cy=\"420\" r=\"22\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"9.5\"/><circle cx=\"770\" cy=\"420\" r=\"22\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"10\"/><text x=\"540\" y=\"540\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"10.5\">Đủ bốn vị</text></svg>",
+    "style": "card",
+    "icons": {
+      "tongue": {
+        "body": "<g fill=\"none\"><path fill=\"#89029C\" d=\"M30 7c0 7.73-6.27 14-14 14S2 14.73 2 7z\"/><path fill=\"#F92F60\" d=\"M19.313 12.063h-6.5c-1.079 0-4.797.593-4.797 2.906v7.969C8.016 25.344 10.063 30 16 30c5.938 0 8-4.656 8-7.062v-7.97c0-2.155-3.156-2.905-4.687-2.905\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 8.04
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

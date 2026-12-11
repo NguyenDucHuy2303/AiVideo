@@ -1,0 +1,106 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.27,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "cheer",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "laugh"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"46\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2a2a40\">The Dotty Banana</text><g data-in=\"0.5\" class=\"float\"><icon name=\"banana\" x=\"250\" y=\"140\" size=\"500\"/></g><g data-in=\"3\"><circle cx=\"400\" cy=\"330\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"480\" cy=\"380\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"560\" cy=\"400\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"640\" cy=\"370\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"440\" cy=\"310\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"530\" cy=\"340\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"600\" cy=\"320\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"680\" cy=\"290\" r=\"14\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text data-in=\"6\" x=\"500\" y=\"540\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#e53935\">Tiny fruits outside!</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "banana": {
+        "body": "<g fill=\"none\"><path fill=\"#f3ad61\" d=\"M2 26.431c0-.73.592-1.321 1.322-1.321h.99a1.322 1.322 0 0 1 0 2.643h-.99c-.73 0-1.322-.592-1.322-1.322\"/><path fill=\"#f9c23c\" d=\"M19.783 18h9.435c.695 0 1.045-.876.55-1.392l-2.178-2.272a4.244 4.244 0 0 0-6.181 0l-2.179 2.272c-.492.514-.142 1.392.553 1.392m-15 0h9.434c.695 0 1.045-.878.553-1.392l-2.18-2.272a4.243 4.243 0 0 0-6.182 0L4.23 16.608c-.492.514-.142 1.392.553 1.392\"/><path fill=\"#feefc2\" d=\"M16.7 2.029c4.92-.708 7.96 11.897 5.745 16.99c-2.215 5.094-6.997 6.21-12.07 8.204a4.7 4.7 0 0 1-1.705.325c-1.924 0-2.97 1.582-3.7-.375c-.942-2.535.293-5.376 2.76-6.344c2.684-1.053 4.111-3.077 5.185-5.818c1.096-2.795 1.17-3.941 1.166-6.988c-.005-2.437-.165-5.594 2.619-5.994\"/><path fill=\"#fcd53f\" d=\"m22.445 19.02l-9.46-4.344c-1.086 2.498-3.053 4.411-5.54 5.39c-2.881 1.132-4.807 4.23-3.23 7.386c3.151 6.304 18.23-.066 18.23-8.433\"/><path fill=\"#f9c23c\" fill-rule=\"evenodd\" d=\"M18.24 16.482a.75.75 0 0 1 .486.942c-1.98 6.201-7.756 9.065-12.918 9.33a.75.75 0 0 1-.077-1.498c4.738-.243 9.83-2.852 11.566-8.288a.75.75 0 0 1 .943-.486\" clip-rule=\"evenodd\"/><path fill=\"#fff478\" d=\"m23.24 26.467l-10.197-11.78h9.004c2.126.107 3.794 1.91 3.794 4.097v7.552c0 1.33-1.197 1.736-2.6.131\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 6.16
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

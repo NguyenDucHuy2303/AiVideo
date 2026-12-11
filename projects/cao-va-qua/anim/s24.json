@@ -1,0 +1,293 @@
+{
+  "narration": "Quạ bay xuống, đậu bên cạnh các bạn nhỏ. Quạ (quyết tâm): \"Từ nay, chị sẽ không để lời khen ngọt làm mình quên mất điều mình đang có nữa!\" Thỏ (vui vẻ): \"Hay quá! Chúng em tin chị!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "full",
+    "crowd": {
+      "id": "tre_nho",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.033333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#fafafa"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    },
+    {
+      "id": "tre_nho_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_nho_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_nho_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_nho_4",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1860,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "heroic",
+      "face": "determined"
+    },
+    {
+      "actor": "qua",
+      "at": 4.52,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 4.52,
+      "do": "cheer",
+      "face": "happy"
+    },
+    {
+      "actor": "tre_nho_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_nho_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_nho_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_nho_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "qua",
+      "at": 2.71,
+      "dur": 5.42
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

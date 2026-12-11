@@ -1,0 +1,119 @@
+{
+  "slug": "why-do-we-see-lightning-before-we-hear-thunder",
+  "topic": "Why do we see lightning before we hear thunder?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-30T10:40:43.730Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-30T10:43:55.931Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-01T10:00:19.532Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.6/10)"
+    },
+    {
+      "at": "2026-12-01T13:49:10.300Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-01T14:21:07.883Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-01T14:21:07.963Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-01T15:16:24.928Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-01T15:30:21.792Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-01T16:31:16.390Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (475 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Kids can test it themselves in a storm by counting seconds, and a simple race between light and sound makes the answer click.",
+  "by": "claude-opus",
+  "score": {
+    "value": 8.6,
+    "why": "Mở đầu bằng cú hook có hình ảnh (chớp sáng rồi mới nổ), kiến thức chính xác (3 giây/km, ~340 m/s, ánh sáng ~300.000 km/s, quy tắc an toàn trong nhà), có thí nghiệm và mẹo đếm \"one banana\" rất dễ nhớ, dễ dựng và chủ đề nhiều người tìm; điểm yếu là hơi dài, nhiều số và nhiều nhân vật, đoạn thí nghiệm nước/sắt và trống ở sân bóng làm loãng mạch, vài chi tiết cần chỉnh như \"gần một triệu lần\" (thực tế khoảng 900.000 lần, nên nói \"gần một triệu\" thì ổn) và \"Mặt Trời nóng hơn\" (nên nói nóng hơn bề mặt Mặt Trời là đúng nhưng cần minh họa dễ hiểu).",
+    "hash": "ad3a65dfe5a1b78d"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-01T15:16:24.927Z",
+    "perMinute": 0.4,
+    "byKind": {
+      "still": {
+        "count": 2,
+        "seconds": 14
+      },
+      "head-cut": {
+        "count": 1,
+        "seconds": 2
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-01T16:31:16.389Z",
+    "mtimeMs": 1796138175103.1597,
+    "ok": true,
+    "problems": [],
+    "seconds": 475
+  },
+  "autoApproved": "2026-12-01T16:31:16.389Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Do We See Lightning Before We Hear Thunder",
+      "publishAt": "2026-12-20T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.553Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We See Lightning Before We Hear Thunder",
+        "publishAt": "2026-12-28T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.554Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We See Lightning Before We Hear Thunder",
+        "publishAt": "2026-12-29T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.555Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We See Lightning Before We Hear Thunder",
+        "publishAt": "2026-12-29T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.555Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Why Do We See Lightning Before We Hear Thunder",
+    "mtime": 1796142676475.2378,
+    "at": "2026-12-01T16:57:51.765Z"
+  }
+}

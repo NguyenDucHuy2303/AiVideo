@@ -1,0 +1,153 @@
+{
+  "slug": "chuot-thanh-pho-va-chuot-dong",
+  "topic": "Chuột thành phố và chuột đồng",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-24T20:06:59.445Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-24T20:09:33.838Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-26T10:00:33.831Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 7.3/10)"
+    },
+    {
+      "at": "2026-11-26T10:20:07.418Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-26T10:41:08.829Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-26T11:00:17.986Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-26T14:35:13.460Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-26T15:08:02.787Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-26T16:08:56.640Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (404 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-11-26T16:43:11.800Z",
+      "status": "done",
+      "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-11-26T19:39:23.554Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
+    }
+  ],
+  "kind": "ngụ ngôn",
+  "era": "co_tich_lang_que",
+  "summary": "Chuột Đồng sống trong ruộng quê, ngày nào cũng ăn hạt thóc, củ khoai giản dị nhưng vui vẻ. Một hôm chuột Phố ở nhà giàu trên phố huyện về thăm, chê ruộng đồng nghèo nàn và rủ bạn lên phố ăn cao lương mỹ vị. Chuột Đồng theo lên, thấy bàn tiệc thơm ngon. Nhưng vừa gặm miếng bánh thì mèo xuất hiện, rồi tiếng chó sủa, hai chuột hoảng hốt chạy trốn mấy lần. Chuột Đồng run rẩy nói: 'Bữa ăn của cậu ngon thật, nhưng tớ chỉ cần được bình yên'. Cậu quay về ruộng quê, còn chuột Phố nghĩ lại và biết ơn ruộng đồng. Bài học: bình yên và giản dị quý hơn giàu sang mà lúc nào cũng lo sợ. Nhân vật: chuột Đồng, chuột Phố, mèo, chó, có thể thêm cô chủ nhà. Tất cả đều vẽ được. Hợp trẻ 3–7 tuổi, nhiều lời thoại, có tình huống hồi hộp vui nhộn, không bạo lực.",
+  "by": "claude-opus",
+  "art": {
+    "style": "mau_nuoc",
+    "intro": "sach_truyen",
+    "outro": "sach_truyen",
+    "suggest": {
+      "style": "mau_nuoc",
+      "intro": "sach_truyen",
+      "outro": "sach_truyen",
+      "why": "Đây là truyện ngụ ngôn nhẹ nhàng về loài vật và đồng quê nên màu nước mềm mại hợp nhất, còn cuốn sách mở ra hợp với truyện ngụ ngôn.",
+      "by": "brain"
+    }
+  },
+  "score": {
+    "value": 7.3,
+    "why": "Điểm mạnh: mở đầu bằng câu hỏi lựa chọn gợi tò mò, cốt truyện rõ ràng, nhiều hành động vui mắt (mèo bị rá úp đầu, chó sủa), bối cảnh Việt hóa đẹp (lũy tre, xôi gấc, bánh dày, gánh rau), bài học đơn giản và chủ đề ngụ ngôn quen thuộc nhiều người tìm; điểm yếu: đây là truyện Ê-dốp (không phải cổ tích hay truyền thuyết Việt) nên ít bản sắc, đoạn giữa lặp lại (mèo rồi chó, cùng kiểu hoảng sợ), lời thoại hơi dài và thiếu cao trào bất ngờ, phần kết có thêm giải thích đạo lý hơi rập khuôn.",
+    "hash": "8283d88245b8dd0a"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-26T14:35:13.456Z",
+    "perMinute": 7.3,
+    "byKind": {
+      "speaker-off": {
+        "count": 46,
+        "seconds": 123.7
+      },
+      "prop-face": {
+        "count": 1,
+        "seconds": 0.5
+      },
+      "head-cut": {
+        "count": 1,
+        "seconds": 0.7
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-26T16:08:56.639Z",
+    "mtimeMs": 1795703697767.6814,
+    "ok": true,
+    "problems": [],
+    "seconds": 404
+  },
+  "autoApproved": "2026-11-26T16:08:56.639Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Chuột Phố và Chuột Đồng",
+      "publishAt": "2026-12-18T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.494Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Chuột Phố và Chuột Đồng",
+        "publishAt": "2026-12-20T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.496Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Chuột Phố và Chuột Đồng",
+        "publishAt": "2026-12-20T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.497Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Chuột Phố và Chuột Đồng",
+        "publishAt": "2026-12-21T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.498Z"
+      }
+    ],
+    "en": {
+      "dir": "/home/huynguyen/youtube/Chuột Phố và Chuột Đồng",
+      "publishAt": "2026-12-19T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.499Z"
+    }
+  },
+  "drive": {
+    "folder": "Chuột Phố và Chuột Đồng",
+    "mtime": 1795721963714.9893,
+    "at": "2026-11-26T19:41:53.661Z"
+  },
+  "english": "done"
+}

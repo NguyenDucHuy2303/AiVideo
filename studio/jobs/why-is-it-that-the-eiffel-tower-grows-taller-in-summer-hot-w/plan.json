@@ -1,0 +1,681 @@
+{
+  "title": "Does the Eiffel Tower Really Grow in Summer?",
+  "question": "Why is it that the Eiffel Tower grows taller in summer? Hot weather makes the iron expand by about 15 centimetres?",
+  "answer": "Yes, it really does grow a little. The Eiffel Tower is made of iron. On hot days, the tiny particles inside the iron move faster and spread a bit further apart, so the iron expands, which means it gets a little bigger. Each piece only grows a tiny bit, but the tower is about 330 metres tall, so all those tiny bits add up to a few centimetres. People often say it is about 15 centimetres. Our sources don't give an exact number, and it depends on how hot the day is. When it cools down, the tower shrinks back again.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A cosy living room. Bối holds a picture book open to a page with the Eiffel Tower. Beo stands on a chair beside her, stretching up tall. Huy leans in, surprised."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, look! My book says the Eiffel Tower gets taller in summer. Is that really true?"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Does it grow like me? I am getting big!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Ha! Great question, you two. And the surprising answer is yes. It really does grow a little bit."
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to the camera. Behind him, a cartoon Eiffel Tower wears sunglasses under a big smiling sun."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The Eiffel Tower is not alive. Nobody climbs up and adds new pieces. But on hot summer days, it really does get a little taller. Today we will find out how a giant tower can grow, and why it shrinks back again."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối points at a drawing of the tower with roots under it, like a tree. Huy nods, listening carefully."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "I know! The sun makes it grow, like a tree. Trees get bigger in the sun."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good thinking, Bối. Trees do grow in the sun. But trees are alive. They drink water, use sunlight to make their own food, and grow new wood. The tower is made of metal. It cannot make food or grow new parts. So that is not the whole story."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo stands on tiptoe with arms up. Hùng copies him on tiptoe, wobbling and about to fall over. Bối giggles."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Maybe it stands on tiptoe!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Like this? Whoa, whoa, wobble!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Careful, Hùng! That is a fun idea, Beo. The tower does have four big legs. But its feet stay fixed to the ground. It can't stand on tiptoe."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối holds a paintbrush, imagining painters adding thick layers on top of the tower. Huy holds up a finger, thinking."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Then maybe people paint it, and the paint makes it taller?"
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Paint is very, very thin, Bối. And the tower gets shorter again every winter. Paint can't do that. So something else must change, something inside the tower itself."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A big simple drawing of the Eiffel Tower with labels. Height about 330 metres, four legs, square base 125 metres on each side, made of iron. A small building with 81 floors stands beside it for comparison."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "First, let's meet the tower. It is in Paris, a big city in France. It is about 330 metres tall. That is about as tall as a building with 81 floors. It stands on four big legs, and its base is a square about 125 metres on each side. That's bigger than a football pitch!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "count",
+        "what": "A simple timeline from 1887 to 1889 with workers fitting iron pieces together, ending with the finished tower and a sign saying Iron Lady."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It was built from 1887 to 1889 by the company of an engineer called Gustave Eiffel. An engineer is a person who designs and builds things. The tower is made of a kind of iron called wrought iron. In Paris, people call it the Iron Lady."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng proudly carries in a short grey iron bar on a little cushion. Bối taps it with her knuckle. Beo tries to bite it."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Ta-da! I brought a piece of iron, just like the tower."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "It's so hard. It can't change size, can it?"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "It's not a cookie."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "No biting the iron, Beo!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds the iron bar up next to a small cartoon Eiffel Tower with a big IRON sticker on it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Iron feels hard and still. But to find our answer, we need to look inside it. So here's step one. The Eiffel Tower is a giant tower made of iron."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "A magnifying glass zooms into the iron bar. Inside, rows of tiny round dots, the particles, each one jiggling on the spot."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Let's zoom in, closer and closer, far smaller than a grain of sand. Everything is made of super tiny bits called particles. Iron is made of particles too. And here is the secret. They are never really still. They are always jiggling a little."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A big sun shines on a beam of iron. Wavy arrows go from the sun into the iron. Labels say hot and cooler."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Heat is a kind of energy. It always moves from hot things to cooler things. On a summer day, the hot sun and the warm air give heat to the iron. The iron gets hotter."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Two boxes side by side. Left box labelled cool, with particles close together and jiggling slowly. Right box labelled hot, with the same particles jiggling fast and a little further apart, so the box is slightly wider."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When the iron gets hotter, its particles jiggle faster. Fast jiggling particles push each other a little further apart. So the whole piece of iron gets a tiny bit bigger. Scientists call this expanding. To expand means to get bigger. Heat making things expand is called thermal expansion."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng, Bối and Beo stand close together in a line, then dance wildly with arms out, taking up more space. Beo bumps into Hùng."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Let's be particles! Stand still and close. Now the sun comes out. Dance faster!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "We need more room when we dance!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Oops! I bumped you!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Exactly! Dancing particles need more space, just like you."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "An iron beam with arrows pointing outward under a sun icon, and the same beam with arrows pointing inward under a snowflake icon."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And when the iron cools down, the particles slow down and move closer again. The iron shrinks back. So here is step two. Heat makes iron's particles jiggle faster and spread out, so the iron gets a little bigger."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "One small iron piece shown cool and hot side by side. The hot one is longer by a difference so tiny that a magnifying glass is needed to see it."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "But my iron bar didn't get bigger when I held it in the sun."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It did, Bối! Just by a very, very tiny bit, too small for your eyes to see. One small piece of iron only grows a teeny amount."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng builds a tall tower of toy blocks. Each block has a tiny yellow strip added on top. The strips stack up into a bigger yellow part at the top of the tower."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Watch this. Every block grows just a tiny yellow bit. One bit is nothing. But look when I stack lots of them!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "The tiny bits got big!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "The Eiffel Tower drawn as a stack of many small iron pieces. Each piece has a tiny up arrow, and they add up to one bigger arrow at the very top."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The Eiffel Tower is made of thousands of iron pieces, all joined from the ground to the top. Every piece grows a teeny bit in the heat. Add them all up over 330 metres, and the whole tower grows a few centimetres taller."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "The top of the tower with a small gap, and a pencil next to the gap to show about 15 centimetres. A question mark floats beside the pencil."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "My book says about 15 centimetres. Is that right?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lots of people say that. It's about as long as a pencil. The books we checked today don't give an exact number. And it depends on how hot the day is. So let's just say a few centimetres, maybe up to about 15. Not much for such a giant tower!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A child next to the tower. The child's height grows by a tiny amount, shown next to a grain of rice, which is bigger than the growth."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here's a way to picture it. If you grew as much as the tower does, you would grow less than the thickness of a grain of rice. So here is step three. Each piece grows only a tiny bit, but a huge tower adds up lots of tiny bits."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối and Beo at a railway crossing fence, safely far back, watching a train go by on a hot sunny day. Huy stands with them."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Wait. If iron grows in the heat, do other metal things grow too?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes! Almost everything grows a little when it gets hot. Train rails are a good example. They are long lines of metal."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Two drawings of a railway track. Left, straight rails on a mild day. Right, rails bent sideways in a wiggle on a very hot day, labelled buckle."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "On very hot days, rails get longer. If they have nowhere to go, they can buckle. Buckle means bend out of shape, like a wiggly snake. That can be a problem for trains."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "labels",
+        "what": "A railway track with labels. Rails painted white to reflect sunlight, a small monitor box beside the track, and a train slowing down."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So railway workers have clever tricks. Some parts of rails are painted white. White reflects the sun's hot rays, which means it bounces them away, so the rails stay cooler. There are also monitors that warn if the rails get too hot, so trains can slow down."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "The train wears a white shirt!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A thermometer in two pictures. Cold, with the red liquid low in the tube. Warm, with the red liquid higher up the tube. Arrows show it rising."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Some things use expansion on purpose. A thermometer has a liquid inside a thin tube. When it gets warmer, the liquid expands. It can only move one way, along the tube, so it rises up. That's how it shows the temperature."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands between three small pictures. The Eiffel Tower, a railway track and a thermometer, each with a little sun above it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So here is step four. Heat makes lots of things expand, from towers to train rails to thermometers. People who build things always plan for it."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "In a kitchen, Hùng holds a glass jar with a tight metal lid under a running tap of warm water. A grown-up hand checks the water. A sign says warm, not hot."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Here is a check you can try at home with a grown-up. Take a jar with a stuck metal lid. Run warm tap water over just the lid. Warm, not hot!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Why does that help?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The warm water heats the metal lid. The lid expands a tiny bit, just like the tower. Then it's a little looser."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng twists the lid with a big pulling face. It comes off super easily, and he tumbles back onto a soft cushion holding the lid high. Beo claps."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "I'll pull really hard. Ready? Whoa!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Hùng fell down!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "It was so easy, I didn't need to pull hard at all!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "count",
+        "what": "The Eiffel Tower shown through a year. A sunny summer picture where it is a little taller, then a snowy winter picture where it is a little shorter, with a dotted line showing the difference."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine you could watch the Eiffel Tower all year. In summer, it stretches up a little. In winter, it shrinks back down. Up and down, every year, a little like slow breathing."
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "The Iron Lady grows every summer, just like us on holiday!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "The Eiffel Tower under a sun, with a zoom bubble showing fast jiggling iron particles spreading apart, and an arrow at the top saying a few centimetres taller."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So why does the Eiffel Tower grow in summer? It is made of iron. Heat makes the iron's tiny particles jiggle faster and spread apart, so every piece gets a little bigger. Over the whole tall tower, that adds up to a few centimetres. When it cools, it shrinks back."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "count",
+        "what": "A staircase climbing the tower with a counter showing 300 steps to the first level and 600 steps to the second level. Beo looks tired at the bottom."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here's a fun fact. If you take the stairs to the second level of the Eiffel Tower, you climb about 600 steps!"
+        },
+        {
+          "who": "Beo",
+          "how": "tired",
+          "text": "My legs are tired just hearing it."
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo wave goodbye. Behind them, a picture of a long bridge with a small gap in the road. A big red subscribe button says Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, why do some bridges have little gaps in the road?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Ooh, that's our next question! If you want to find out, subscribe to Ask Huy. See you next time!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Bye bye!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The Eiffel Tower is in Paris, France.",
+      "source": "Eiffel Tower"
+    },
+    {
+      "claim": "The tower is about 330 metres tall, about the same height as an 81-storey building.",
+      "source": "Eiffel Tower"
+    },
+    {
+      "claim": "Its base is square, about 125 metres on each side.",
+      "source": "Eiffel Tower"
+    },
+    {
+      "claim": "It was built from 1887 to 1889 by the company of engineer Gustave Eiffel.",
+      "source": "Eiffel Tower"
+    },
+    {
+      "claim": "It is made of wrought iron and is nicknamed the Iron Lady.",
+      "source": "Eiffel Tower"
+    },
+    {
+      "claim": "The design has four lattice legs standing apart at the base and coming together at the top.",
+      "source": "Eiffel Tower"
+    },
+    {
+      "claim": "Climbing to the first level is over 300 steps, and to the second level about 600 steps.",
+      "source": "Eiffel Tower"
+    },
+    {
+      "claim": "Heat is energy, and on its own it moves from hot things to cooler things.",
+      "source": "Heat"
+    },
+    {
+      "claim": "Temperature is a measure of how fast the particles in something are moving, and adding heat raises temperature.",
+      "source": "Heat"
+    },
+    {
+      "claim": "When a substance is heated, its particles move faster and spread further apart, so it expands. This is called thermal expansion.",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Materials that shrink when heated are very uncommon, so almost everything grows a little when hot.",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Things shrink back when they cool down.",
+      "source": "Thermal expansion (basic school knowledge)"
+    },
+    {
+      "claim": "Rails can buckle in the heat. Monitors warn when rails get too hot so trains can slow down, and some parts of rails are painted white to reflect the sun's rays.",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "A thermometer contains a liquid that can only move along the tube when it expands with temperature.",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Everything, including iron, is made of tiny particles.",
+      "source": "Heat (basic school knowledge)"
+    },
+    {
+      "claim": "Running warm water over a tight metal lid helps loosen it because the metal expands.",
+      "source": "Thermal expansion (basic school knowledge)"
+    },
+    {
+      "claim": "The tower grows a few centimetres in summer. The often-quoted figure of about 15 centimetres is not given in our sources, so the script says this honestly.",
+      "source": "Thermal expansion (worked out from the idea; exact figure not in sources)"
+    }
+  ],
+  "shorts": [
+    1,
+    12,
+    18,
+    19,
+    29
+  ],
+  "thumbnail": "The Tower GROWS in Summer?!",
+  "description": "Does the Eiffel Tower really get taller in summer? Huy, Hùng, Bối and Beo zoom inside iron to find out how heat makes tiny particles spread apart, so a giant tower grows a few centimetres. Kids also learn why train rails can bend in the heat, how a thermometer works, and a safe jar-lid trick to try at home with a grown-up.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

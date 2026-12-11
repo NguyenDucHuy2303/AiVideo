@@ -1,0 +1,162 @@
+{
+  "narration": "Dưới gốc cây, bạn Thỏ, bạn Hươu và bạn Gà đang chơi đùa. Thấy Quạ, Thỏ khoanh tay chào. Thỏ (vui vẻ): \"Chúng em chào chị Quạ ạ! Chị kiếm được cá to quá!\" Quạ đang ngậm cá nên chỉ gật gật đầu, đôi mắt sáng lên vui sướng.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "bow",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "huou",
+        "place": "center",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ga",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 14.2,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#fafafa"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    },
+    {
+      "id": "huou",
+      "type": "animal",
+      "look": {
+        "species": "deer",
+        "color": "#a8744a"
+      },
+      "x": 0,
+      "scale": 0.85,
+      "facing": -1
+    },
+    {
+      "id": "ga",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#b8863b"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "bow",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 7.1,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "huou",
+      "at": 0,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "huou",
+      "at": 7.1,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "ga",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "ga",
+      "at": 7.1,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "tho",
+        "huou",
+        "ga",
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "narration": "Từ núi rừng Thanh Hóa, nghĩa quân tiến vào Nghệ An, rồi kéo ra Bắc. Dân làng khắp nơi mang cơm nước ra đón. Dân làng (hớn hở): \"Nghĩa quân đến rồi! Mời các anh ăn bát cơm, uống bát nước cho lại sức!\" Nghĩa quân (cười): \"Cảm ơn bà con! Có bà con, chúng tôi càng thêm vững lòng.\"",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "calm",
+    "actors": [],
+    "crowd": {
+      "id": "le_loi",
+      "count": 3,
+      "act": "carry",
+      "then": "give"
+    },
+    "fx": [],
+    "objects": [
+      "bowls",
+      "rice"
+    ],
+    "shot": "track"
+  },
+  "era": "le_so",
+  "duration": 14.533333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      },
+      {
+        "type": "rice",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "le_loi_1",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "le_loi_2",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "le_loi_3",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "le_loi_1",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 14.533333333333333
+    },
+    {
+      "actor": "le_loi_1",
+      "at": 7.27,
+      "do": "give"
+    },
+    {
+      "actor": "le_loi_2",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 14.533333333333333
+    },
+    {
+      "actor": "le_loi_2",
+      "at": 7.62,
+      "do": "give"
+    },
+    {
+      "actor": "le_loi_3",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 14.533333333333333
+    },
+    {
+      "actor": "le_loi_3",
+      "at": 7.97,
+      "do": "give"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "le_loi_1",
+        "le_loi_3"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.27,
+      "type": "full",
+      "on": [
+        "le_loi_1"
+      ],
+      "push": 0.06
+    }
+  ]
+}

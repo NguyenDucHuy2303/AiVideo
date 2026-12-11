@@ -1,0 +1,283 @@
+[
+  {
+    "id": "qua",
+    "name": "Quạ",
+    "kind": "animal",
+    "look": {
+      "species": "crow",
+      "color": "#1b2230"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Quạ"
+    ],
+    "role": "Bác Quạ lông đen nhánh ánh xanh, mắt tròn sáng, dáng người lớn hiền hậu, thông minh, bình tĩnh thả sỏi lấy nước",
+    "designed": true
+  },
+  {
+    "id": "ga",
+    "name": "Gà",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#c9964a"
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [
+      "Gà"
+    ],
+    "role": "Bạn Gà mái con lông vàng nâu, mào đỏ nhỏ, ở sân nhà tranh, chỉ đường ra ao làng",
+    "designed": true
+  },
+  {
+    "id": "ech",
+    "name": "Ếch",
+    "kind": "animal",
+    "look": {
+      "species": "frog",
+      "color": "#4f9a3c"
+    },
+    "scale": 0.7,
+    "group": false,
+    "speaks": [
+      "Ếch"
+    ],
+    "role": "Bạn Ếch xanh lục, mắt to, ngồi buồn trên lá sen héo ở ao cạn, nhắc Quạ gọi các bạn",
+    "designed": true
+  },
+  {
+    "id": "kien",
+    "name": "Kiến",
+    "kind": "animal",
+    "look": {
+      "species": "ant",
+      "color": "#8a3f22"
+    },
+    "scale": 0.5,
+    "group": false,
+    "speaks": [
+      "Kiến"
+    ],
+    "role": "Bạn Kiến nâu đỏ nhỏ xíu đi đầu hàng kiến, báo tin về chiếc bình sành ở gốc đa",
+    "designed": true
+  },
+  {
+    "id": "hang_kien",
+    "name": "Đàn kiến",
+    "kind": "animal",
+    "look": {
+      "species": "ant",
+      "color": "#8a3f22"
+    },
+    "scale": 0.45,
+    "group": true,
+    "speaks": [],
+    "role": "Hàng kiến nâu đỏ nhỏ xíu bò theo bạn Kiến, khiêng hạt sỏi bé xíu",
+    "designed": true
+  },
+  {
+    "id": "trau",
+    "name": "Trâu",
+    "kind": "animal",
+    "look": {
+      "species": "buffalo",
+      "color": "#5b5550"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [],
+    "role": "Con trâu của bác nông dân, nằm thở phì phò dưới bóng râm rồi được dắt ra đồng",
+    "designed": true
+  },
+  {
+    "id": "nong_dan",
+    "name": "Bác nông dân",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5a3a20",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "nonla",
+      "props": [],
+      "face": {
+        "shape": "square",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [],
+    "role": "Bác nông dân thấy từ xa: áo cánh ngắn nâu, quần ống rộng xắn gối, nón lá, chân đất, dắt trâu ra đồng",
+    "designed": true
+  },
+  {
+    "id": "ong",
+    "name": "Ông",
+    "kind": "human",
+    "look": {
+      "body": "elder",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#6b4a2e",
+          "trim": "#4e342e",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#efe6d2",
+          "length": "ankle"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#d9d9d9"
+      },
+      "headwear": "khan_chit",
+      "beard": "#e6e6e6",
+      "prop": {
+        "type": "stick"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "droopy",
+        "nose": "long",
+        "brows": "bushy",
+        "wrinkles": true,
+        "mustache": "droopy"
+      }
+    },
+    "scale": 0.95,
+    "group": false,
+    "speaks": [],
+    "role": "Ông kể chuyện bên hiên nhà tranh: áo cánh nâu, quần trắng ngà, khăn chít, râu bạc hiền hậu",
+    "designed": true
+  },
+  {
+    "id": "ba",
+    "name": "Bà",
+    "kind": "human",
+    "look": {
+      "body": "elder",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#6b4a2e",
+          "trim": "#4e342e",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#a1887f"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#5d4037",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#cfcfcf"
+      },
+      "headwear": "khan_mo_qua",
+      "prop": {
+        "type": "stick"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "droopy",
+        "nose": "round",
+        "brows": "thin",
+        "wrinkles": true
+      }
+    },
+    "scale": 0.95,
+    "group": false,
+    "speaks": [],
+    "role": "Bà kể chuyện: áo tứ thân nâu ngoài yếm, váy đen dài, khăn mỏ quạ, tóc bạc",
+    "designed": true
+  },
+  {
+    "id": "tre_em",
+    "name": "Các bạn nhỏ",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8d6e63",
+          "trim": "#5d4037",
+          "length": "waist",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5d4037",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.15
+      }
+    },
+    "scale": 0.8,
+    "group": true,
+    "speaks": [],
+    "role": "Đám trẻ em tóc để chỏm, áo cánh ngắn, quần lửng, ngồi trên chiếu cói nghe ông bà kể chuyện",
+    "designed": true
+  }
+]

@@ -5,7 +5,7 @@
  * and shots for the cartoon runtime. Pure: the same plan always gives the same script.
  */
 
-export const SETS = ["village", "field", "bamboo", "palace", "mountain", "sky"] as const;
+export const SETS = ["village", "field", "bamboo", "palace", "mountain", "sky", "river"] as const;
 export const TIMES = ["dawn", "day", "dusk", "night"] as const;
 export const MOODS = ["calm", "tense", "battle", "majestic"] as const;
 export const PLACES = ["left", "center", "right"] as const;
@@ -18,7 +18,11 @@ export const MOTIONS = [
 ] as const;
 export const FACES = ["neutral", "happy", "joy", "laugh", "sad", "worried", "angry", "determined", "surprised", "shout", "proud"] as const;
 export const EFFECTS = ["transform", "sparkle", "glow", "fire", "smoke", "embers", "flash", "shake", "rays", "pop"] as const;
-export const OBJECTS = ["footprint", "mat", "rice", "nong", "bowls", "armor", "banner", "stumps", "stone", "fire_pit"] as const;
+export const OBJECTS = [
+  "footprint", "mat", "rice", "nong", "bowls", "armor", "banner", "stumps", "stone", "fire_pit",
+  // on the river (scenery.js): a small boat moored, the king's roofed boat, a fleet, the boat everyone stands in
+  "boat", "royal_boat", "war_boats", "boat_deck",
+] as const;
 export const SHOTS = ["wide", "full", "medium", "track"] as const;
 
 export type Motion = (typeof MOTIONS)[number];
@@ -43,6 +47,8 @@ export interface ScenePlan {
   shot: (typeof SHOTS)[number];
   /** The lead grows in steps during the scene ("lớn nhanh như thổi"); set by the rules. */
   grow?: boolean;
+  /** Small things held in front of the chest (an emoji picture, items.js): "quả cam" → tangerine. */
+  held?: { actor: string; icon: string; size?: number }[];
 }
 
 export interface CastMember {
@@ -178,8 +184,11 @@ export function compileScene(plan: ScenePlan, ctx: CompileContext): Record<strin
     else if (main && (e === "sparkle" || e === "glow" || e === "pop" || e === "transform")) fx.push({ fx: e === "transform" ? "glow" : e, on: main, at: e === "pop" ? mid : D * 0.3, dur: D * 0.6 });
   }
 
-  // Objects behind the action.
-  const objects = plan.objects.map((o, i) => ({ type: o, x: o === "footprint" || o === "mat" ? 260 : 300 + i * 220, ...(o === "banner" ? { x: 1500 + i * 700, color: "#3a1a1a" } : {}) }));
+  // Objects behind the action (boats on the water behind the wharf, the deck in front of everyone).
+  const BOAT_X: Partial<Record<(typeof OBJECTS)[number], number>> = { boat: -900, royal_boat: 650, war_boats: 1500, boat_deck: 0 };
+  const objects = plan.objects.map((o, i) => ({ type: o, x: BOAT_X[o] ?? (o === "footprint" || o === "mat" ? 260 : 300 + i * 220), ...(o === "banner" ? { x: 1500 + i * 700, color: "#3a1a1a" } : {}) }));
+  // Small things in hand (resolved to emoji pictures when the scene is loaded, render.ts).
+  const items = (plan.held ?? []).filter((h) => ids.includes(h.actor)).map((h, i) => ({ id: `held_${i + 1}`, icon: h.icon, size: h.size ?? 46, x: 0, carry: { by: h.actor, from: 0, until: D + 1, dy: 0.42, palm: true } }));
 
   // Shots: the whole scene first, then closer on the main character for the second half.
   const tracked = horse && actions.some((a) => a.actor === horse.id && (a.move as { speed?: number })?.speed);
@@ -187,7 +196,8 @@ export function compileScene(plan: ScenePlan, ctx: CompileContext): Record<strin
   if (!shots.length) shots.push({ at: 0, type: tracked ? "track" : plan.shot === "track" ? "track" : plan.shot === "medium" ? "full" : plan.shot, on: onAll, push: 0.06 });
   // Like a TV cartoon: establish everyone, then cut close to the one acting and to the one
   // reacting, every two or three seconds.
-  const people = ids.filter((id) => byId.get(id)?.kind === "human" || cast.find((c) => c.id === id && c.type === "human"));
+  // (not a rider: in a close-up of him the horse's head and the spear cover the face)
+  const people = ids.filter((id) => (byId.get(id)?.kind === "human" || cast.find((c) => c.id === id && c.type === "human")) && !riders.some((r) => r.id === id));
   if (!tracked && main && !tf && !plan.grow && D > 4) {
     if (people.length >= 2 && !plan.crowd) {
       shots.push({ at: Math.round(D * 0.36 * 100) / 100, type: "close", on: [people[0]], push: 0.05 });
@@ -196,7 +206,7 @@ export function compileScene(plan: ScenePlan, ctx: CompileContext): Record<strin
   }
   if (tf) shots.splice(0, shots.length, { at: 0, type: "full", on: [tf.from], share: 0.45, sizeLag: 0.5 }, { at: D * 0.3 + 1.5, type: "wide", on: [tf.to], push: 0.06 });
 
-  return { duration: D, time: plan.time, mood: plan.mood, set: { name: plan.set, objects }, cast, actions, fx, shots };
+  return { duration: D, time: plan.time, mood: plan.mood, set: { name: plan.set, objects }, cast, actions, fx, shots, ...(items.length ? { items } : {}) };
 }
 
 /** Horse versions of the human motion names. */

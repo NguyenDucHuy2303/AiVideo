@@ -1,0 +1,71 @@
+{
+  "narration": "Ngày xửa ngày xưa, ở một làng quê có lũy tre xanh bao quanh, có một con suối nhỏ chảy róc rách qua cánh đồng. Bắc ngang con suối là một chiếc cầu gỗ nhỏ xíu. Cầu chỉ có mấy tấm ván ghép lại, hẹp đến nỗi mỗi lần chỉ vừa cho một chú dê đi qua.",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 15.9,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": 0,
+      "scale": 0.85,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "de_trang",
+      "at": 4.77,
+      "dur": 9.54
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "de_trang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

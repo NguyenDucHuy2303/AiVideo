@@ -1,0 +1,146 @@
+{
+  "slug": "how-did-sailors-find-their-way-across-the-ocean-before-gps",
+  "topic": "How did sailors find their way across the ocean before GPS?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-24T19:53:47.537Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-24T20:01:09.090Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-08T10:00:27.064Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-12-08T10:00:38.622Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-08T10:15:21.449Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 6:30pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-12-08T10:45:47.583Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-08T10:46:52.327Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 6:30pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-12-08T11:17:02.268Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-08T11:18:06.984Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 6:30pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-12-08T11:48:20.514Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-08T12:23:38.408Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-08T12:23:38.664Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-08T13:26:13.295Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-08T13:42:56.972Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-08T14:43:57.017Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (499 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "It's like a real treasure-hunt mystery: sailors had only stars, the Sun, a compass and clever tools, and kids want to know how they didn't get lost.",
+  "by": "claude-opus",
+  "score": {
+    "value": 8.3,
+    "why": "Mở đầu cuốn hút (tàu gỗ giữa biển, sợi dây thắt nút), cấu trúc 4 bước rõ ràng, kiến thức chính xác, có thí nghiệm dead reckoning ở nhà và chủ đề nhiều người tìm; điểm yếu là hơi dài và dày khái niệm (latitude, longitude, sextant, chronometer) so với trẻ 6–12 tuổi, đoạn kinh độ giải thích hơi vội, và nhiều cảnh phải dựng nên tốn công.",
+    "hash": "1c53ab7c30a120c5"
+  },
+  "autoPicked": true,
+  "retryAt": "2026-12-08T11:48:06.983Z",
+  "inspect": {
+    "at": "2026-12-08T13:26:13.295Z",
+    "perMinute": 0.2,
+    "byKind": {
+      "still": {
+        "count": 2,
+        "seconds": 12.8
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-08T14:43:57.016Z",
+    "mtimeMs": 1796736360630.416,
+    "ok": true,
+    "problems": [],
+    "seconds": 499
+  },
+  "autoApproved": "2026-12-08T14:43:57.016Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/How Did Sailors Find Their Way Before GPS",
+      "publishAt": "2026-12-23T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.726Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/How Did Sailors Find Their Way Before GPS",
+        "publishAt": "2027-01-03T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.727Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/How Did Sailors Find Their Way Before GPS",
+        "publishAt": "2027-01-03T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.728Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/How Did Sailors Find Their Way Before GPS",
+        "publishAt": "2027-01-04T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.728Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "How Did Sailors Find Their Way Before GPS",
+    "mtime": 1796741037086.6504,
+    "at": "2026-12-08T14:45:49.882Z"
+  }
+}

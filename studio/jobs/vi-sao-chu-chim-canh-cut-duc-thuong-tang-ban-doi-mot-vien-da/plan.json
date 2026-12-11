@@ -1,0 +1,704 @@
+{
+  "title": "Vì sao chim cánh cụt tặng đá để tỏ tình?",
+  "question": "Vì sao chú chim cánh cụt đực thường tặng bạn đời một viên đá nhỏ đẹp để tỏ tình?",
+  "answer": "Chim cánh cụt Adélie sống ở Nam Cực. Ở đó gần như không có cỏ cây, nên chúng xây tổ bằng những viên đá nhỏ trên bãi đá khô. Vì thế viên đá chim đực mang về không phải là đồ trang sức. Nó là viên gạch để xây nhà cho quả trứng. Các nhà khoa học cho rằng món quà ấy cũng là một lời hứa sẽ cùng xây tổ và cùng chăm con.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Một bãi đá ven biển Nam Cực có tuyết xung quanh. Một chú chim cánh cụt đen trắng ngậm viên sỏi nhỏ trong mỏ, lạch bạch đi về phía một cô chim cánh cụt khác. Bối và Beo xem trên màn hình máy tính bảng."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Anh Huy ơi, em xem phim thấy một chú chim cánh cụt ngậm viên đá nhỏ, mang tới tặng cô chim cánh cụt. Chú ấy đang tỏ tình hả anh?"
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Tặng đá á? Sao không tặng kẹo?"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng cười, tay cầm một viên sỏi tròn và một viên gạch đồ chơi nhỏ, giơ cả hai lên cạnh nhau."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Câu hỏi hay quá. Các bạn biết không, viên đá ấy không phải đồ trang sức đâu. Nó giống một viên gạch để xây nhà hơn. Hôm nay mình cùng tìm hiểu vì sao một viên đá nhỏ lại quan trọng với chim cánh cụt đến thế nhé."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Hai bong bóng suy nghĩ. Bên Bối, viên sỏi lấp lánh như chiếc nhẫn kim cương. Bên Beo, một chú chim cánh cụt đang nhai viên đá như nhai kẹo."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Em đoán là vì viên đá lấp lánh, giống chiếc nhẫn chú rể tặng cô dâu."
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Em đoán cô chim thích ăn đá, rộp rộp!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "host",
+        "what": "Huy ngồi xổm cạnh Bối và Beo, gật đầu. Phía sau là hình chim cánh cụt đang ngậm một con tôm nhỏ li ti và một con cá."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Hai bạn đoán đều có lý do cả. Đúng là nhìn giống quà tỏ tình thật. Nhưng chim cánh cụt không đeo nhẫn, và cũng không ăn đá đâu Beo. Chúng ăn cá và những con tôm li ti gọi là krill. Muốn hiểu viên đá, mình phải xem chúng sống ở đâu đã."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "map",
+        "what": "Quả địa cầu có đường xích đạo. Nửa phía nam có nhiều hình chim cánh cụt nhỏ. Châu Nam Cực ở dưới cùng tô trắng, viền bờ biển có các chấm chim Adélie."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Chim cánh cụt là loài chim không biết bay. Gần như tất cả sống ở nửa phía nam của Trái Đất. Chú chim tặng đá mà Bối thấy thường là chim cánh cụt Adélie, đọc là A đê li. Loài này sống dọc khắp bờ biển châu Nam Cực, nơi lạnh nhất thế giới."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "Hình một chú chim cánh cụt Adélie đứng thẳng, có nhãn chỉ vào lưng đen, bụng trắng, đôi cánh thành mái chèo để bơi, và chiếc đuôi lông cứng chạm đất."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đây là chim cánh cụt Adélie. Lưng đen, bụng trắng. Đôi cánh không bay được mà thành mái chèo để bơi. Đuôi nó có lông cứng, khi đi cứ quét quét trên mặt đất như cái chổi."
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Chim biết quét nhà luôn!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Một hình tròn chia đôi. Nửa trái là chim cánh cụt bơi dưới biển xanh bắt cá. Nửa phải là chim cánh cụt đứng trên bờ đá cạnh một quả trứng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Chim cánh cụt sống khoảng một nửa cuộc đời trên cạn, một nửa dưới biển. Dưới biển chúng bơi kiếm ăn rất giỏi. Nhưng đẻ trứng thì phải lên bờ, vì trứng chim cần nằm ở trên cạn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng đứng trước bàn có hai khay. Một khay là tấm băng trơn bóng, một khay đầy sỏi. Chú chim cánh cụt đồ chơi đang trượt khỏi khay băng, Hùng chồm tay theo bắt."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Anh Huy ơi, em mang tới hai cái khay nè. Một khay là băng trơn, một khay là sỏi. Để em đặt chú chim đồ chơi lên băng... ối, trượt mất rồi!"
+        },
+        {
+          "who": "Bối",
+          "how": "cười",
+          "text": "Anh Hùng ơi, chim trượt còn nhanh hơn anh chạy!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Bờ biển Nam Cực. Một bãi đá sẫm màu, trơ trọi, có cả đàn chim Adélie đứng. Gió thổi những vệt tuyết bay đi, xa xa là các đống tuyết dày không có con chim nào."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Chim Adélie cũng chọn kỹ lắm. Chúng không làm tổ trên băng. Chúng cần một bãi đất toàn đá, không có tuyết phủ. Chúng thích chỗ có gió thổi hoặc có nắng chiếu, để tuyết không đọng lại thành đống."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "count",
+        "what": "Một đường kẻ dài từ mép biển tới bãi đá làm tổ, ghi khoảng 100 km. Hàng chim cánh cụt nhỏ đang lạch bạch đi trên đường, bên cạnh là hình chiếc xe máy để so sánh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đầu mùa làm tổ, có khi bãi đá cách mép biển tới khoảng một trăm cây số. Xa như đi xe máy suốt mấy tiếng liền đó. Ghi nhớ thứ nhất nè các bạn. Chim Adélie cần một chỗ khô ráo bằng đá để đẻ trứng."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Bên trái là tổ chim sẻ bằng rơm cỏ khô trên cành cây cạnh cánh đồng lúa. Bên phải là vùng Nam Cực chỉ có đá và tuyết, không có cây, kèm dấu chấm hỏi."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Chim sẻ nhà em làm tổ bằng rơm với cỏ khô. Còn chim cánh cụt lấy rơm ở đâu hả anh Huy?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Hỏi đúng chỗ rồi Bối. Ở Nam Cực gần như không có cây, cũng chẳng có cánh đồng lúa nào để lấy rơm. Vậy thứ có nhiều nhất ở đó là gì nhỉ?"
+        },
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Đá! Với tuyết!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Hình cắt ngang một tổ chim Adélie, các viên sỏi nhỏ xếp thành vòng tròn như cái bát, quả trứng nằm ở giữa. Nhãn ghi sỏi nhỏ, lòng tổ, quả trứng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đúng rồi. Vì vậy chim Adélie xây tổ bằng những viên đá nhỏ, xếp thành một vòng tròn giống cái bát. Mỗi viên đá là một viên gạch. Càng nhiều đá thì tổ càng cao."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "Mặt trời chiếu xuống, tuyết tan thành dòng nước có mũi tên xanh chảy trên mặt đất. Nước chảy vòng quanh chân tổ sỏi, quả trứng trên đỉnh tổ vẫn khô."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Khi trời ấm hơn, tuyết tan thành nước, chảy lênh láng trên mặt đất. Các nhà khoa học cho rằng đống đá giúp nâng quả trứng lên cao hơn mặt đất, để nước lạnh chảy bên dưới mà trứng vẫn khô ráo."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng ngồi xổm, mỗi lần chỉ nhặt một viên sỏi bằng hai ngón tay chụm lại như cái mỏ, đặt vào một vòng sỏi nhỏ. Mồ hôi lấm tấm trên trán anh."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "quyết tâm",
+          "text": "Để em thử làm chim cánh cụt xây tổ nhé. Chim không có tay, chỉ có mỏ, nên mỗi lần chỉ tha được một viên thôi."
+        },
+        {
+          "who": "Hùng",
+          "how": "mệt",
+          "text": "Mới hai chục viên mà em mỏi tay rồi đó anh Huy."
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Vậy mỗi viên đá là cả một công sức đó!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Ba ngôi nhà chim cánh cụt cạnh nhau. Chim Adélie ngồi trên tổ sỏi. Chim cánh cụt hoàng đế cao lớn đặt quả trứng trên mu bàn chân. Một chú chim cánh cụt nhỏ ló đầu ra từ cái hang."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhưng không phải chim cánh cụt nào cũng xây tổ đá. Chim cánh cụt hoàng đế, cao khoảng một mét, giữ trứng ngay trên bàn chân mình. Vài loài khác thì làm tổ trong hang. Tặng đá là chuyện của những loài làm tổ trên bãi đá, như chim Adélie."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ cao một viên sỏi nhỏ, bên cạnh hiện chữ viên đá bằng viên gạch. Beo ngước nhìn tròn mắt."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ghi nhớ thứ hai nè các bạn. Với chim Adélie, viên đá không phải đồ chơi. Đó là gạch để xây ngôi nhà cho quả trứng."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Vậy chim tặng gạch hả anh Huy?"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Đúng là tặng gạch đó Beo."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Trên bãi đá, chú chim Adélie đực đặt một viên sỏi xuống trước chân cô chim cái. Xung quanh là những cặp chim khác cũng đang làm tổ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giờ mình quay lại cảnh tỏ tình nhé. Vào mùa làm tổ, người ta hay thấy chim đực tha đá về, rồi đặt viên đá xuống ngay trước mặt chim cái."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Bong bóng suy nghĩ của cô chim cái với ba hình nối bằng mũi tên, viên sỏi, rồi cái tổ, rồi quả trứng an toàn có trái tim nhỏ bên cạnh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các nhà khoa học cho rằng món quà này giống một lời hứa. Viên đá như muốn nói, anh biết xây tổ, anh sẽ cùng em lo cho quả trứng."
+        },
+        {
+          "who": "Bối",
+          "how": "mừng rỡ",
+          "text": "Ôi, dễ thương quá!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Một làng quê Việt Nam, chiếc xe máy chở gạch đỗ cạnh một ngôi nhà đang xây dở, có đống cát và chồng gạch đỏ ngay ngắn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giống như ở quê mình, trước khi làm nhà, người ta phải chở gạch, chở cát về từng chuyến. Ai chăm chở gạch thì nhà mới sớm xong. Các nhà khoa học cho rằng một chú chim chăm tha đá có thể cho thấy nó biết lo cho tổ."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Chim đực và chim cái đứng cạnh nhau, mỗi con ngậm một viên sỏi, cùng xếp vào vòng tổ đang cao dần."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Thế cô chim có nhận quà không anh?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nếu hai bạn chim thành một đôi, chúng sẽ cùng nhau xếp đá, sửa tổ. Tỏ tình của chim cánh cụt không chỉ là tặng quà, mà là cùng nhau xây nhà."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Trong sân nhà, Beo hai tay chìa ra một viên sỏi tròn về phía Bối. Bối cười, đưa tay nhận."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "tự hào",
+          "text": "Chị Bối ơi, em tặng chị viên sỏi nè!"
+        },
+        {
+          "who": "Bối",
+          "how": "cười",
+          "text": "Cảm ơn Beo nha. Nhưng chị đâu có đẻ trứng!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng cạnh hình vẽ chim đực tặng đá, có mũi tên chỉ tới cái tổ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ghi nhớ thứ ba nè. Viên đá là một món quà có ích. Nó cho thấy chú chim đực sẵn sàng cùng xây tổ."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "Dòng thời gian ba bước có mũi tên, tổ sỏi, rồi quả trứng trong tổ, rồi chim con lông xám nằm giữa chim bố và chim mẹ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Có tổ rồi thì sao nữa? Chim mẹ đẻ trứng vào tổ. Rồi cả chim bố lẫn chim mẹ cùng chăm sóc chim con. Tổ đá chính là chiếc nôi đầu tiên của chim con đó."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai khung. Khung trái là một cặp chim cánh cụt già đi cạnh nhau qua nhiều mùa tuyết. Khung phải là một cặp chim chỉ ở bên nhau trong một mùa, có hình mặt trời và bông tuyết."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Có loài chim cánh cụt sống thành đôi với nhau cả đời. Có loài thì chỉ ở với nhau một mùa. Các nhà khoa học vẫn đang tìm hiểu thêm về chuyện này. Nhưng với loài làm tổ đá, mùa nào cũng cần thật nhiều đá."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Một chuồng chim cánh cụt trong vườn thú. Hai chú chim cánh cụt ngồi bên tổ, giữa tổ là một hòn đá tròn như quả trứng. Hùng đứng ngoài hàng rào, cầm cuốn sách."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "ngạc nhiên",
+          "text": "Anh Huy ơi, em đọc được chuyện lạ lắm. Ở vài vườn thú bên Nhật và bên Đức, có những cặp chim cánh cụt đực cùng nhau xây tổ, rồi đặt hòn đá vào tổ thay cho quả trứng."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đúng vậy. Chuyện đó cho thấy chim cánh cụt rất thích xây tổ, ngay cả khi chưa có trứng."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy chỉ vào một viên sỏi hóa thành chiếc nôi nhỏ có chim con nằm ngủ. Beo vỗ tay."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ghi nhớ thứ tư. Viên đá là bước đầu của cả một gia đình, từ cái tổ, tới quả trứng, tới chim con."
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Viên đá thành cái nôi luôn!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Trên bàn có một khay nhựa, một nắm sỏi sạch, hai quả bóng bàn màu trắng. Một quả đặt thẳng xuống đáy khay, một quả đặt trên đống sỏi. Hùng đang xếp đồ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giờ mình thử một thí nghiệm nhỏ, an toàn nhé. Các bạn nhớ nhờ bố mẹ giúp. Hùng ơi, chuẩn bị giúp anh."
+        },
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Có ngay! Em có một khay nhựa, một nắm sỏi sạch, và hai quả bóng bàn làm trứng. Một quả đặt thẳng xuống khay, một quả đặt trên đống sỏi."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Bối đổ một cốc nước nhỏ vào khay. Quả bóng dưới đáy khay ướt và trôi lệch đi, quả bóng trên đống sỏi vẫn khô. Beo chỉ tay ngạc nhiên."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "quyết tâm",
+          "text": "Em đổ cốc nước vào làm tuyết tan nè!"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Quả trên đống sỏi không bị ướt kìa!"
+        },
+        {
+          "who": "Hùng",
+          "how": "cười",
+          "text": "Còn quả nằm dưới khay thì ướt nhẹp, trôi lung tung luôn."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Tranh tưởng tượng một chú chim Adélie đứng trên bãi đất ướt không còn viên sỏi nào, nhìn quả trứng của mình. Bên cạnh là viên sỏi nhỏ sáng lên như một thỏi vàng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn thử tưởng tượng nếu một chú chim không tìm được viên đá nào. Quả trứng sẽ phải nằm trên mặt đất lạnh và ướt. Thế nên ở bãi đá ấy, mỗi viên sỏi nhỏ đều quý giá lắm."
+        },
+        {
+          "who": "Beo",
+          "how": "lo lắng",
+          "text": "Tội quả trứng quá!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng giữa, một bên là chim đực ngậm sỏi, một bên là tổ sỏi có quả trứng, mũi tên nối hai hình."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Vậy là các bạn biết rồi. Chim Adélie sống ở Nam Cực, nơi gần như không có cỏ cây, nên tổ phải xây bằng đá. Chim đực tặng đá vì đó là gạch xây nhà cho quả trứng, và các nhà khoa học cho rằng đó còn như một lời hứa sẽ cùng nhau chăm con."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "Một con thuyền buồm thời xưa cập bờ Nam Cực, nhà thám hiểm người Pháp đứng nhìn đàn chim cánh cụt. Bên trên có khung ảnh bà Adèle mỉm cười, cạnh đó là tấm biển ghi vùng đất Adélie, năm 1840."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Thêm một chuyện vui nữa nè. Tên Adélie đặt theo một vùng đất, mà vùng đất ấy lại mang tên bà Adèle, vợ của nhà thám hiểm người Pháp đã tìm ra loài chim này vào năm 1840. Loài chim hay tặng quà lại mang tên một người vợ!"
+        },
+        {
+          "who": "Bối",
+          "how": "mừng rỡ",
+          "text": "Lãng mạn quá trời!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối và Beo vẫy tay chào. Phía sau là hình chim cánh cụt đang bơi trong biển xanh với dấu chấm hỏi, và nút đăng ký kênh Huy Kể Chuyện."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Lần sau mình sẽ hỏi tiếp, chim cánh cụt uống nước biển mặn chát mà sao vẫn khỏe? Các bạn nhớ đăng ký kênh Huy Kể Chuyện để không bỏ lỡ nhé. Hẹn gặp lại các bạn!"
+        },
+        {
+          "who": "Hùng",
+          "how": "cười",
+          "text": "Em giữ viên sỏi này làm kỷ niệm nha!"
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Tạm biệt các bạn!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Chim cánh cụt không biết bay và gần như tất cả sống ở Nam bán cầu",
+      "source": "Chim cánh cụt (vi.wikipedia); Penguin (en.wikipedia)"
+    },
+    {
+      "claim": "Chim cánh cụt ăn cá, mực và nhuyễn thể (krill); chim Adélie chủ yếu ăn krill và cá",
+      "source": "Penguin; Adélie penguin"
+    },
+    {
+      "claim": "Cánh chim cánh cụt đã thành chân chèo để bơi; lưng sẫm, bụng trắng",
+      "source": "Chim cánh cụt (vi.wikipedia)"
+    },
+    {
+      "claim": "Chim cánh cụt sống khoảng nửa đời trên cạn, nửa đời dưới biển",
+      "source": "Penguin; Chim cánh cụt (vi.wikipedia)"
+    },
+    {
+      "claim": "Chim Adélie sống phổ biến dọc khắp bờ biển châu Nam Cực",
+      "source": "Adélie penguin"
+    },
+    {
+      "claim": "Chim Adélie có lông đuôi dài, cứng, quét trên mặt đất khi đi",
+      "source": "Adélie penguin"
+    },
+    {
+      "claim": "Mùa sinh sản chim Adélie cần đất đá trơ trọi để làm tổ, không làm tổ trên băng, thích chỗ gió hoặc nắng giữ cho tuyết không đọng",
+      "source": "Adélie penguin"
+    },
+    {
+      "claim": "Đầu mùa sinh sản, bãi làm tổ có thể cách mặt nước biển tới khoảng 100 km",
+      "source": "Adélie penguin"
+    },
+    {
+      "claim": "Chim Adélie dùng đá nhỏ làm tổ; đá là vật liệu tổ của chim cánh cụt (các cặp chim trong vườn thú xây tổ và dùng đá thay trứng)",
+      "source": "Adélie penguin (làm tổ trên đất đá); Chim cánh cụt (vi.wikipedia), mục Hành vi quan hệ trống mái"
+    },
+    {
+      "claim": "Nam Cực gần như không có cây cối",
+      "source": "Kiến thức phổ thông về địa lý"
+    },
+    {
+      "claim": "Đống đá có thể giúp giữ trứng khỏi nước tuyết tan (được nói là các nhà khoa học cho rằng)",
+      "source": "Suy ra từ Adélie penguin: chim tránh chỗ tuyết đọng, làm tổ trên đất đá khô"
+    },
+    {
+      "claim": "Chim cánh cụt hoàng đế cao khoảng 1,1 m; chi Aptenodytes ấp trứng bằng cách đặt trứng trên bàn chân",
+      "source": "Penguin (en.wikipedia)"
+    },
+    {
+      "claim": "Các chi Spheniscus và Eudyptula làm tổ trong hang",
+      "source": "Penguin (en.wikipedia)"
+    },
+    {
+      "claim": "Ý nghĩa của món quà đá là lời hứa cùng xây tổ (được nói là các nhà khoa học cho rằng)",
+      "source": "Suy ra từ Adélie penguin (tổ đá) và Chim cánh cụt (vi.wikipedia): bố mẹ cùng chăm con"
+    },
+    {
+      "claim": "Cả chim bố lẫn chim mẹ cùng chăm sóc con non",
+      "source": "Chim cánh cụt (vi.wikipedia), mục Sinh sản"
+    },
+    {
+      "claim": "Một số loài kết đôi cả đời, loài khác chỉ một mùa",
+      "source": "Chim cánh cụt (vi.wikipedia), mục Sinh sản"
+    },
+    {
+      "claim": "Vườn thú ở Nhật Bản và Đức có các cặp chim cánh cụt đực xây tổ chung và dùng hòn đá thay trứng",
+      "source": "Chim cánh cụt (vi.wikipedia), mục Hành vi quan hệ trống mái"
+    },
+    {
+      "claim": "Chim Adélie mang tên vùng đất Adélie, đặt theo tên bà Adèle, vợ nhà thám hiểm Pháp Jules Dumont d'Urville, người phát hiện loài chim này năm 1840",
+      "source": "Adélie penguin"
+    },
+    {
+      "claim": "Chim cánh cụt uống được nước mặn nhờ tuyến lọc muối dư thừa (gợi ý cho tập sau)",
+      "source": "Chim cánh cụt (vi.wikipedia)"
+    }
+  ],
+  "shorts": [
+    1,
+    12,
+    18,
+    31
+  ],
+  "thumbnail": "Tặng đá để tỏ tình?",
+  "description": "Vì sao chú chim cánh cụt Adélie lại tặng bạn đời một viên đá nhỏ? Cùng anh Huy, anh Hùng, Bối và Beo khám phá cuộc sống ở Nam Cực, nơi viên sỏi chính là gạch xây tổ cho quả trứng, và làm một thí nghiệm nhỏ an toàn với khay nước và sỏi. Video dành cho các bạn nhỏ 6 đến 12 tuổi, bố mẹ có thể cùng xem và cùng làm thí nghiệm với con.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

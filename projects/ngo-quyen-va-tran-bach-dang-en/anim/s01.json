@@ -1,0 +1,190 @@
+{
+  "narration": "Các bạn nhỏ ơi, có bao giờ các bạn tự hỏi, làm sao những chiếc thuyền gỗ nhỏ bé lại thắng được cả một đoàn chiến thuyền khổng lồ không? Bí mật nằm ở ngay dưới lòng sông đấy! Hôm nay, Huy Kể Chuyện sẽ kể cho các bạn nghe câu chuyện Ngô Quyền và trận Bạch Đằng.",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ngo_quyen",
+        "place": "center",
+        "enter": "none",
+        "act": "lie",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "ngo_man",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "nong"
+    ],
+    "shot": "medium"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 15.733333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "nong",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "ngo_quyen",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a4a32",
+            "trim": "#4a2e20",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a3a28",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngo_man",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3b4f6b",
+            "trim": "#24344a",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a3444",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a5040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#9a9a9a"
+        },
+        "beard": "#b8b8b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true,
+          "mustache": "thick"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ngo_quyen",
+      "at": 0,
+      "do": "lie",
+      "face": "happy"
+    },
+    {
+      "actor": "ngo_man",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "ngo_quyen",
+      "at": 4.72,
+      "dur": 9.44
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ngo_quyen",
+        "ngo_man"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.66,
+      "type": "close",
+      "on": [
+        "ngo_quyen"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 10.7,
+      "type": "close",
+      "on": [
+        "ngo_man"
+      ],
+      "push": 0.05
+    }
+  ]
+}

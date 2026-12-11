@@ -1,0 +1,116 @@
+{
+  "narration": "Ngày xưa, có một làng quê ven sông, lũy tre xanh bao quanh. Bên cổng làng có cây đa già tỏa bóng mát. Sau làng là một khu rừng nhỏ. Ở đó các con vật sống vui vẻ bên nhau.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ba_cu",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.133333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ba_cu",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "tu_than",
+            "color": "#6d4c32",
+            "trim": "#3e2723",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "inner": {
+            "color": "#a1887f"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#1a1a1a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5d4037",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#cfcfcf"
+        },
+        "headwear": "khan_van",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "droopy",
+          "nose": "round",
+          "brows": "thin",
+          "wrinkles": true
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ba_cu",
+      "at": 0,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "ba_cu",
+      "at": 6.07,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "ba_cu"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.07,
+      "type": "close",
+      "on": [
+        "ba_cu"
+      ],
+      "push": 0.06
+    }
+  ]
+}

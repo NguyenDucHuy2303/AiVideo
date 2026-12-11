@@ -1,0 +1,83 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_lewis",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "ngo_dinh_le",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Ngo Quyen": "am_michael",
+    "Soldiers": {
+      "voice": "am_adam"
+    },
+    "Villagers": "bm_george",
+    "Duong Dinh Nghe": {
+      "voice": "am_michael",
+      "pitch": -2
+    },
+    "Ngo Man": {
+      "voice": "bm_lewis",
+      "pitch": -2
+    },
+    "Hoang Thao": "am_fenrir",
+    "Luu Cung": "am_onyx",
+    "Kieu Cong Tien": {
+      "voice": "am_fenrir",
+      "pitch": -2
+    },
+    "Tieu Ich": {
+      "voice": "am_onyx",
+      "pitch": -2
+    },
+    "Enemy Soldiers": {
+      "voice": "am_fenrir",
+      "pitch": 2
+    }
+  },
+  "speakers": {
+    "Ngo Quyen": [
+      "ngo_quyen",
+      "ngo_quyen_tran",
+      "ngo_vuong"
+    ],
+    "Soldiers": [
+      "tuong_si"
+    ],
+    "Villagers": [
+      "dan_lang"
+    ],
+    "Duong Dinh Nghe": [
+      "duong_dinh_nghe"
+    ],
+    "Ngo Man": [
+      "ngo_man"
+    ],
+    "Hoang Thao": [
+      "hoang_thao"
+    ],
+    "Luu Cung": [
+      "luu_cung"
+    ],
+    "Kieu Cong Tien": [
+      "kieu_cong_tien"
+    ],
+    "Tieu Ich": [
+      "tieu_ich"
+    ],
+    "Enemy Soldiers": [
+      "linh_giac"
+    ]
+  },
+  "thumbnail": {
+    "title": "Ngo Quyen and the Battle of Bach Dang",
+    "subtitle": "Vietnamese History for Kids"
+  },
+  "style": "son_mai",
+  "brand": {
+    "intro": "cuon_thu",
+    "outro": "cuon_thu"
+  }
+}

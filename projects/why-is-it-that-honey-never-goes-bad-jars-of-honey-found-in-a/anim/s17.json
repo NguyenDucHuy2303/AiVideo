@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 15,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "surprised"
+    },
+    {
+      "actor": "hung",
+      "at": 10.5,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Inside honey</text><circle cx=\"500\" cy=\"330\" r=\"230\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"1\"/><rect x=\"360\" y=\"220\" width=\"50\" height=\"50\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3\"/><rect x=\"440\" y=\"250\" width=\"50\" height=\"50\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3.5\"/><rect x=\"530\" y=\"210\" width=\"50\" height=\"50\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"4\"/><rect x=\"600\" y=\"290\" width=\"50\" height=\"50\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"4.5\"/><rect x=\"380\" y=\"330\" width=\"50\" height=\"50\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"5\"/><rect x=\"480\" y=\"360\" width=\"50\" height=\"50\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"5.5\"/><rect x=\"560\" y=\"400\" width=\"50\" height=\"50\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"6\"/><text x=\"860\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"6.5\">Super full!</text><path d=\"M800 220 L690 280\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" class=\"draw\" data-in=\"6.5\"/><circle cx=\"465\" cy=\"340\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"9\" class=\"pulse\"/><circle cx=\"520\" cy=\"290\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"10\" class=\"pulse\"/><text x=\"180\" y=\"480\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"11\">Water held tight</text><path d=\"M270 460 L450 370\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" class=\"draw\" data-in=\"11\"/></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 9
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

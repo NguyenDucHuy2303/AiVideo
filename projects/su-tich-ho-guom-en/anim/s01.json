@@ -1,0 +1,126 @@
+{
+  "narration": "Các bạn nhỏ ơi, giữa lòng thủ đô Hà Nội có một hồ nước xanh biếc quanh năm. Vì sao hồ ấy lại có tên là Hồ Gươm nhỉ? Thanh gươm nào đã nằm dưới đáy hồ? Hôm nay, Huy Kể Chuyện sẽ kể cho các bạn nghe Sự tích Hồ Gươm.",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "le_so",
+  "duration": 14.466666666666667,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "le_loi",
+      "type": "human",
+      "look": {
+        "name": "Nguyễn Trãi",
+        "description": "A brilliant strategist and writer who played a pivotal role in the Lam Son uprising, contributing significantly to the establishment of the Le Dynasty.",
+        "build": "strong",
+        "skin": "#e8b27c",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "feather_band",
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#e0aa74"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "le_loi",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "le_loi",
+      "at": 4.34,
+      "dur": 8.68
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "le_loi"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.23,
+      "type": "close",
+      "on": [
+        "le_loi"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "why-can-you-float-so-easily-in-the-dead-sea",
+  "topic": "Why can you float so easily in the Dead Sea?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-24T19:53:47.537Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-24T20:03:55.827Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-29T10:00:34.013Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.6/10)"
+    },
+    {
+      "at": "2026-11-29T10:00:50.555Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-29T10:28:21.993Z",
+      "status": "failed",
+      "info": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Boy-un-see!\" (Beo) nghe ra \"Bye and see.\""
+    },
+    {
+      "at": "2026-12-09T04:55:04.636Z",
+      "status": "approved",
+      "info": "làm lại: bước soát tiếng Anh đã bỏ báo nhầm (tiếng kêu, từ bịa, tên riêng)"
+    },
+    {
+      "at": "2026-12-09T23:01:02.219Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-09T23:41:55.100Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-09T23:41:55.545Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-10T01:17:16.246Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-10T01:44:45.975Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-10T03:00:00.510Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (477 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "A lake where you can sit and read a newspaper without sinking sounds like a magic trick, and kids can compare it with ordinary water.",
+  "by": "claude-opus",
+  "score": {
+    "value": 8.6,
+    "why": "Điểm mạnh: mở đầu hình ảnh lạ (người nằm đọc sách trên mặt nước), chủ đề được tìm nhiều, giải thích mạch lạc theo 4 bước với thí nghiệm dễ dựng (bóng, túi cát, muối tan, quả trứng nổi) và các giả thuyết sai của trẻ rất hợp lứa tuổi; điểm yếu: hơi dài và nhiều khái niệm (lực đẩy, khối lượng riêng, hòa tan, bay hơi) dồn vào một video, vài chỗ chưa chuẩn (nước biển Chết \"gần mười lần mặn hơn đại dương\" thực ra khoảng 8–10 lần, \"một phần ba khối lượng là muối\" hơi cao, mức 440 m chưa nhất quán với số liệu hiện nay vì mực nước đang hạ, \"hai phần năm\" thì đúng nhưng nên kiểm lại), và đoạn địa lý/chính trị về Jordan–Israel–Bờ Tây cần diễn đạt cẩn thận.",
+    "hash": "27f842fdc159859a"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-10T01:17:16.244Z",
+    "perMinute": 0.4,
+    "byKind": {
+      "still": {
+        "count": 3,
+        "seconds": 18.4
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-10T03:00:00.503Z",
+    "mtimeMs": 1796865409191.115,
+    "ok": true,
+    "problems": [],
+    "seconds": 477
+  },
+  "autoApproved": "2026-12-10T03:00:00.503Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Can You Float So Easily in the Dead Sea",
+      "publishAt": "2026-12-29T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.923Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Can You Float So Easily in the Dead Sea",
+        "publishAt": "2027-01-13T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.925Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Can You Float So Easily in the Dead Sea",
+        "publishAt": "2027-01-13T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.926Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Can You Float So Easily in the Dead Sea",
+        "publishAt": "2027-01-14T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.927Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "narration": "Hai chuột chui tọt vào một cái lỗ nhỏ sau lu nước. Tim đập thình thịch, thình thịch. Chuột Đồng (sợ hãi): \"Cậu ơi, tớ run quá! Con gì mà mắt sáng thế?\" Chuột Phố (thở dài): \"Chị Mèo đấy. Ở đây ngày nào cũng thế, cậu quen dần đi.\"",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "worry",
+        "thenFace": "sad"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "meo",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11.9,
+  "time": "night",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8c7b68"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 5.95,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "sit",
+      "face": "sad"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 5.95,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    },
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chuot_dong",
+        "chuot_pho",
+        "meo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

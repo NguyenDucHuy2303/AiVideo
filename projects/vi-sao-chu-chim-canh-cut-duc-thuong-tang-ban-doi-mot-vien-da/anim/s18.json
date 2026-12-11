@@ -1,0 +1,128 @@
+{
+  "castFile": "cast.json",
+  "duration": 8.83,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 6.18,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Viên đá là lời hứa</text><ellipse cx=\"500\" cy=\"330\" rx=\"450\" ry=\"200\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><icon name=\"penguin\" x=\"80\" y=\"420\" size=\"110\" data-in=\"1\"/><circle cx=\"250\" cy=\"330\" r=\"34\" fill=\"#b0a090\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2\"/><path d=\"M300 330 L390 330 L370 310 M390 330 L370 350\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"8\" class=\"flow\" stroke-dasharray=\"16 10\" data-in=\"3.5\"/><ellipse cx=\"500\" cy=\"340\" rx=\"85\" ry=\"45\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"4.5\"/><path d=\"M600 330 L690 330 L670 310 M690 330 L670 350\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"8\" class=\"flow\" stroke-dasharray=\"16 10\" data-in=\"5.5\"/><icon name=\"egg\" x=\"720\" y=\"280\" size=\"100\" data-in=\"6\"/><icon name=\"red heart\" x=\"830\" y=\"260\" size=\"60\" class=\"pulse\" data-in=\"6.5\"/></svg>",
+    "style": "sketch",
+    "icons": {
+      "penguin": {
+        "body": "<g fill=\"none\"><path fill=\"#533566\" d=\"M16.09 2.355c4.035 0 7.818 3.7 8.154 7.356c.033.358.214 1.199.448 2.273l.044.048c1.453 1.6 6.663 8.713 4.685 10.69c-.654.654-2.07.235-3.646-.619c-.28 1.173-.784 2.3-1.467 3.318L24 29s-5.988 1.075-8.16 1.044C13.76 30.014 8 29 8 29l-.362-3.58a10.3 10.3 0 0 1-1.442-3.3c-1.565.842-2.968 1.252-3.617.603C.653 20.796 5.544 14 7.143 12.168l.228-1.078c.138-.65.243-1.14.284-1.379c.644-3.74 3.923-7.356 8.434-7.356\"/><path fill=\"#fff\" d=\"M21.45 14.14c.589-.939.922-2.154.922-3.675c0-3.028-3.016-5.92-5.12-5.92c-.28 0-.378.302-.485.633c-.13.399-.272.839-.763.839c-.501 0-.666-.46-.811-.865c-.115-.32-.218-.608-.466-.608c-2.09 0-5.161 2.82-5.161 5.921c0 1.547.339 2.755.92 3.677a7.9 7.9 0 0 0-2.616 5.873c0 4.408 3.626 7.982 8.099 7.982s8.099-3.574 8.099-7.982a7.9 7.9 0 0 0-2.619-5.876\"/><path fill=\"#ff822d\" d=\"M13 13.016h6.017A3.027 3.027 0 0 0 16.005 10A3.01 3.01 0 0 0 13 13.016m-6.596 16.58a9.56 9.56 0 0 1 1.201-4.225c1.774 2.71 4.79 4.623 8.235 4.673c3.54.05 6.66-1.91 8.487-4.652a9.56 9.56 0 0 1 1.19 4.204a.433.433 0 0 1-.44.449H6.844a.433.433 0 0 1-.439-.449\"/><path fill=\"#1c1c1c\" d=\"M14 8.194c0 .278.222.5.5.5s.5-.222.5-.5V7.5c0-.278-.222-.5-.5-.5s-.5.222-.5.5zm3 0c0 .278.222.5.5.5s.5-.222.5-.5V7.5c0-.278-.222-.5-.5-.5s-.5.222-.5.5z\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "egg": {
+        "body": "<path fill=\"#f3ad61\" d=\"M16.331 2c-2.57 0-4.98 1.28-6.42 3.4l-.13.19A21.92 21.92 0 0 0 6.101 20l.08.8c.5 5.21 4.88 9.18 10.11 9.18c5.25 0 9.63-3.99 10.11-9.22l.09-.93a21.9 21.9 0 0 0-3.78-14.48A7.77 7.77 0 0 0 16.331 2\"/>",
+        "width": 32,
+        "height": 32
+      },
+      "red heart": {
+        "body": "<g fill=\"none\"><path fill=\"#f8312f\" d=\"M6 6c4.665-2.332 8.5.5 10 2.5c1.5-2 5.335-4.832 10-2.5c6 3 4.5 10.5 0 15c-2.196 2.196-6.063 6.063-8.891 8.214a1.764 1.764 0 0 1-2.186-.041C12.33 27.08 8.165 23.165 6 21C1.5 16.5 0 9 6 6\"/><path fill=\"#ca0b4a\" d=\"M16 8.5v3.05c1.27-2.685 4.425-6.27 9.658-5.713c-4.51-2.03-8.195.712-9.658 2.663m-4.054-2.963C10.26 4.95 8.225 4.887 6 6C0 9 1.5 16.5 6 21c2.165 2.165 6.33 6.08 8.923 8.173a1.764 1.764 0 0 0 2.186.04q.381-.29.785-.618c-2.854-2.143-6.86-5.519-9.035-7.462c-4.957-4.431-6.61-11.815 0-14.769a9.7 9.7 0 0 1 3.087-.827\"/><ellipse cx=\"23.477\" cy=\"12.594\" fill=\"#f37366\" rx=\"2.836\" ry=\"4.781\" transform=\"rotate(30 23.477 12.594)\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 5.3
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

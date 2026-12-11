@@ -1,7 +1,7 @@
 {
   "slug": "tran-quoc-toan-bop-nat-qua-cam",
   "topic": "Trần Quốc Toản bóp nát quả cam",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,75 @@
     {
       "at": "2026-11-09T03:16:13.794Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-08T10:00:27.099Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.2/10)"
+    },
+    {
+      "at": "2026-12-08T10:00:27.192Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-08T10:00:38.580Z",
+      "status": "failed",
+      "info": "/home/huynguyen/.nvm/versions/node/v22.23.3/bin/node exited with 1"
+    },
+    {
+      "at": "2026-12-09T01:38:31.534Z",
+      "status": "approved",
+      "info": "làm lại: bộ đọc VieNeu đã sửa (ghim bản mô hình đã thử)"
+    },
+    {
+      "at": "2026-12-09T01:38:59.309Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-09T01:39:20.814Z",
+      "status": "approved",
+      "info": "dừng giữa chừng, sẽ làm tiếp"
+    },
+    {
+      "at": "2026-12-09T01:39:24.484Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-09T02:55:59.213Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-09T08:33:26.690Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-09T10:47:56.068Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-09T16:56:27.669Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-09T18:13:16.556Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (402 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-10T07:43:49.967Z",
+      "status": "done",
+      "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-12-10T19:50:05.664Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
     }
   ],
   "kind": "lịch sử",
@@ -21,5 +90,72 @@
     "value": 8.2,
     "why": "Điểm mạnh: mở đầu bằng câu hỏi gợi tò mò, cốt truyện rõ (bị từ chối → bóp nát cam → lập quân → thắng giặc), đúng tư liệu chính (Bình Than 1282, cờ \"Phá cường địch, báo hoàng ân\", Chương Dương, Bác Hồ khen), chủ đề nổi tiếng, có trong sách giáo khoa nên nhiều người tìm, hình ảnh quả cam và lá cờ dễ dựng; điểm yếu: đoạn giữa dài, nhiều tên người/địa danh (Trần Khánh Dư, Hưng Đạo Vương, Hội nghị Bình Than) làm chậm nhịp và khó với trẻ 4–10 tuổi, phần sau (trận đánh, tên đất, thơ Bác Hồ) thiên về kể sử hơn là kịch tính, nên nên cắt gọn để video ngắn và giữ chân tốt hơn.",
     "hash": "e709371cfc25e67d"
-  }
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-09T10:47:56.050Z",
+    "perMinute": 3.8,
+    "byKind": {
+      "still": {
+        "count": 8,
+        "seconds": 48.1
+      },
+      "faces-overlap": {
+        "count": 6,
+        "seconds": 7.8
+      },
+      "head-cut": {
+        "count": 11,
+        "seconds": 21.7
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-09T18:13:16.543Z",
+    "mtimeMs": 1796813238066.336,
+    "ok": true,
+    "problems": [],
+    "seconds": 402
+  },
+  "autoApproved": "2026-12-09T18:13:16.543Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Trần Quốc Toản bóp nát quả cam",
+      "publishAt": "2026-12-26T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.758Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Trần Quốc Toản bóp nát quả cam",
+        "publishAt": "2026-12-29T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.760Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Trần Quốc Toản bóp nát quả cam",
+        "publishAt": "2026-12-29T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.762Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Trần Quốc Toản bóp nát quả cam",
+        "publishAt": "2026-12-30T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.763Z"
+      }
+    ],
+    "en": {
+      "dir": "/home/huynguyen/youtube/Trần Quốc Toản bóp nát quả cam",
+      "publishAt": "2026-12-27T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.764Z"
+    }
+  },
+  "english": "done"
 }

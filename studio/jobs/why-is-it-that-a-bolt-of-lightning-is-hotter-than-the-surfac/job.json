@@ -1,0 +1,116 @@
+{
+  "slug": "why-is-it-that-a-bolt-of-lightning-is-hotter-than-the-surfac",
+  "topic": "Why is it that a bolt of lightning is hotter than the surface of the Sun?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-02T10:00:41.910Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-02T12:24:29.097Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-03T10:00:05.964Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-12-03T12:46:41.740Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-03T13:21:11.586Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-03T13:21:11.629Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-03T14:17:09.241Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-03T14:32:38.072Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-03T15:33:13.592Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (511 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Bản dài của Short \"Did you know a bolt of lightning is hotter than the surface of the Sun?\"",
+  "wanted": true,
+  "fromShort": "did-you-know-a-bolt-of-lightning-is-hotter-than-the-surface-",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-03T14:17:09.239Z",
+    "perMinute": 1.3,
+    "byKind": {
+      "head-cut": {
+        "count": 9,
+        "seconds": 10
+      },
+      "still": {
+        "count": 2,
+        "seconds": 23.6
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-03T15:33:13.591Z",
+    "mtimeMs": 1796307419312.5176,
+    "ok": true,
+    "problems": [],
+    "seconds": 511
+  },
+  "autoApproved": "2026-12-03T15:33:13.591Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Is Lightning Hotter Than the Sun's Surface",
+      "publishAt": "2026-12-22T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.618Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Is Lightning Hotter Than the Sun's Surface",
+        "publishAt": "2027-01-01T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.619Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Is Lightning Hotter Than the Sun's Surface",
+        "publishAt": "2027-01-01T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.621Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Is Lightning Hotter Than the Sun's Surface",
+        "publishAt": "2027-01-02T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.623Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Why Is Lightning Hotter Than the Sun's Surface",
+    "mtime": 1796311993682.5754,
+    "at": "2026-12-03T15:37:44.925Z"
+  }
+}

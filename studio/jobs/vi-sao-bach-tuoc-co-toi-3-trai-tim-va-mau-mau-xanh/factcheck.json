@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "scene": 28,
+      "quote": "Chất này chở ô-xy kém hơn, nên bạch tuộc có hai tim nhỏ bơm máu qua mang và một tim lớn bơm máu khắp thân.",
+      "problem": "Nói như chắc chắn rằng ba tim có là VÌ máu xanh chở ô-xy kém. Nguồn chỉ nói bạch tuộc có 3 tim và hemocyanin kém hiệu quả hơn, không nói cái này là nguyên nhân của cái kia. Cảnh 21 đã nói đúng là 'các nhà khoa học nghĩ', nhưng phần tóm tắt lại bỏ mất.",
+      "fix": "Chất này chở ô-xy kém hơn. Bạch tuộc có hai tim nhỏ bơm máu qua mang và một tim lớn bơm máu khắp thân, và các nhà khoa học nghĩ điều đó giúp máu lấy đủ ô-xy."
+    },
+    {
+      "scene": 23,
+      "quote": "Ba tim cùng làm việc để bù cho máu xanh chở ô-xy kém.",
+      "problem": "Đưa ra như một sự thật chắc chắn điều mà các nhà khoa học mới chỉ cho là có thể đúng. Nguồn không nói điều này.",
+      "fix": "Ba tim cùng làm việc, và các nhà khoa học nghĩ như vậy giúp bù cho máu xanh chở ô-xy kém."
+    },
+    {
+      "scene": 17,
+      "quote": "Máu xanh chở ô-xy kém hơn máu đỏ, nên bạch tuộc phải có cách khác để máu chạy cho đủ.",
+      "problem": "Nói như chắc chắn rằng ba tim là cách bạch tuộc bù lại. Nguồn không nói vậy, đây chỉ là điều các nhà khoa học nghĩ.",
+      "fix": "Máu xanh chở ô-xy kém hơn máu đỏ. Các nhà khoa học nghĩ ba trái tim giúp máu chạy cho đủ."
+    },
+    {
+      "scene": 4,
+      "quote": "Bối nghĩ tới chuyện máu phải chạy tới tận đầu các tua, chuyện đó có liên quan thật đấy.",
+      "problem": "Gây hiểu nhầm. Nguồn nói hai tim bơm máu qua mang và một tim bơm đi khắp thân, không nói ba tim có vì tám cái chân cần máu. Chuyện đó không được nguồn xác nhận.",
+      "fix": "Bối nghĩ tới chuyện máu phải chạy khắp cơ thể, đúng là máu phải đi tới cả các tua. Nhưng ba trái tim không phải để mỗi chân có một tim đâu."
+    }
+  ]
+}

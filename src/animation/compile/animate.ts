@@ -15,8 +15,9 @@ import { pathToFileURL } from "node:url";
 import { ollama, type LlmProvider } from "../../script/providers.ts";
 import type { ParsedStory } from "../../story/parse.ts";
 import { exists, writeFileAtomic } from "../../utils/fs.ts";
-import { completeCast, designCartoonCast, fixPlan, planChapter, transformationScenes } from "./plan.ts";
+import { completeCast, designCartoonCast, fixPlan, planChapter, transformationScenes, visualGaps } from "./plan.ts";
 import { compileScene, type CastMember, type ScenePlan } from "./scene.ts";
+import { viewsOf } from "../backdrops.ts";
 
 const WORDS_PER_SECOND = 3.7;
 
@@ -96,8 +97,11 @@ export async function animate(projectDir: string, opts: AnimateOptions = {}): Pr
     const formFrom = new Map(cast.filter((c) => c.formOf).map((c) => [c.id, c.formOf!]));
     const changes = new Set(transformationScenes(parsed));
     const transformed = new Map<string, string>(); // from → to, once it has happened
+    const owners = new Map<string, string>(); // a thing in hand → who first held it
     const written: string[] = [];
     const fixedPlans: ScenePlan[] = [];
+    // (each scene's set, for the views of it the film moves through: backdrops.ts viewsOf)
+    const fixedSets: string[] = [];
     for (let i = 0; i < scenes.length; i++) {
       const name = `s${String(i + 1).padStart(2, "0")}`;
       const file = path.join(outDir, `${name}.json`);
@@ -106,16 +110,24 @@ export async function animate(projectDir: string, opts: AnimateOptions = {}): Pr
       const plan = plans[i]!;
       for (const a of plan.actors) if (transformed.has(a.id)) a.id = transformed.get(a.id)!;
       const previous = i > 0 && parsed.scenes[i - 1]!.chapter === parsed.scenes[i]!.chapter ? fixedPlans[i - 1] : i > 0 ? { ...fixedPlans[i - 1]!, time: plan.time } : undefined;
-      const { plan: fixed, transform } = fixPlan(plan, scenes[i]!.narration, cast, formFrom, changes.has(i), previous, transformed);
+      const { plan: fixed, transform } = fixPlan(plan, scenes[i]!.narration, cast, formFrom, changes.has(i), previous, transformed, owners);
       const once = new Set<string>();
       fixed.actors = fixed.actors.filter((a) => (once.has(a.id) ? false : (once.add(a.id), true)));
       if (transform) transformed.set(transform.from, transform.to);
+      // A later form the director put on stage ("Quốc Toản ra trận") stays from then on.
+      for (const a of fixed.actors) { const base = formFrom.get(a.id); if (base && !transformed.has(base)) transformed.set(base, a.id); }
       fixedPlans[i] = transform ? { ...fixed, actors: [{ id: transform.to, place: "center", enter: "none", act: "heroic", face: "determined", then: "none", thenFace: "determined" }, ...fixed.actors] } : fixed;
       const script = { ...(era ? { era } : {}), ...compileScene(fixed, { duration: durations[i]!, cast, transform }) };
+      fixedSets[i] = fixed.set;
       if (keepFile) { log(`  ${name}: kept (exists)`); continue; }
+      const view = viewsOf(fixedSets.map((set, k) => ({ set, chapter: parsed.scenes[k]?.chapter })))[i]!;
+      if (view) ((script as { set?: { view?: number } }).set ??= {}).view = view;
       await writeFileAtomic(file, `${JSON.stringify({ narration: scenes[i]!.narration, plan: fixed, ...script }, null, 2)}\n`);
       log(`  ${name}: ${fixed.set}/${fixed.time} · ${fixed.actors.map((a) => `${a.id} ${a.act}${a.then !== "none" ? `→${a.then}` : ""}`).join(", ")}${fixed.crowd ? ` · crowd ${fixed.crowd.id}×${fixed.crowd.count}` : ""}${transform ? ` · ${transform.from}⇒${transform.to}` : ""}`);
       written.push(file);
+      // What the words name and the picture lacks (no menu item for it yet): told, not hidden.
+      const gaps = visualGaps(scenes[i]!.narration, script as Parameters<typeof visualGaps>[1]);
+      if (gaps.length) log(`  ${name}: hình chưa có: ${gaps.join(", ")}`);
     }
     return written;
   } finally {

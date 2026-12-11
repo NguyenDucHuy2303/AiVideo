@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 13.63,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 9.54,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">One Yellow Dot</text><ellipse cx=\"500\" cy=\"330\" rx=\"170\" ry=\"220\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"1\"/><ellipse cx=\"500\" cy=\"340\" rx=\"90\" ry=\"130\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\"/><ellipse cx=\"500\" cy=\"340\" rx=\"35\" ry=\"60\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5\"/><line x1=\"660\" y1=\"200\" x2=\"760\" y2=\"140\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\"/><text x=\"770\" y=\"150\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"3\">tiny fruit</text><line x1=\"540\" y1=\"350\" x2=\"700\" y2=\"430\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5\"/><text x=\"710\" y=\"460\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"5\">seed</text><text x=\"150\" y=\"330\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#e53935\" data-in=\"8.5\" class=\"pulse\">a-KEEN!</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 8.18
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "narration": "Các bạn nhỏ ơi, có bao giờ các bạn tự hỏi vì sao chú mèo nhỏ leo cây thoăn thoắt, còn ông hổ to lớn lại chỉ đứng dưới gốc mà nhìn không? Hôm nay, Huy Kể Chuyện sẽ kể cho các bạn nghe câu chuyện ngụ ngôn Mèo dạy hổ.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "worry",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.533333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": -520,
+      "scale": 0.7,
+      "facing": 1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": 748.8000000000001,
+      "scale": 1.8,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "meo",
+      "at": 6.77,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ho",
+      "at": 6.77,
+      "do": "worry",
+      "face": "worried"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "meo",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

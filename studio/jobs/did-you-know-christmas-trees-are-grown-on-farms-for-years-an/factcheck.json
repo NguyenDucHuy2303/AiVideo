@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "Did you know a Christmas tree can take about seven to ten years to grow before it is sold?",
+      "problem": "The sources give no growing time for Christmas trees. The only figure is for plantations in general (mature around year 10-60). The 'seven to ten years' number is unsupported, and the whole video depends on it.",
+      "fix": "Did you know a Christmas tree can take many years to grow before it is sold?"
+    },
+    {
+      "scene": 7,
+      "quote": "A Christmas tree waits about seven to ten years for its big day.",
+      "problem": "Repeats the unsupported 'seven to ten years' figure. The sources do not give a time for Christmas trees, and it varies by tree type and farm.",
+      "fix": "A Christmas tree waits for many years for its big day."
+    },
+    {
+      "scene": 4,
+      "quote": "So a tree sold now was planted when I was little!",
+      "problem": "It depends on the unsupported seven-to-ten-year figure. For an 8-year-old Bối, a tree that old would have been planted before she was born or when she was a baby. It also states a specific planting time that the sources do not support.",
+      "fix": "So a tree sold now was planted a long time ago!"
+    }
+  ]
+}

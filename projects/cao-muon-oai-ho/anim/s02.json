@@ -1,0 +1,173 @@
+{
+  "narration": "Ngày xửa ngày xưa, sau lũy tre làng có một khu rừng xanh mát. Trong rừng có chú Thỏ trắng tai dài, có chị Hươu sao hiền lành, có cả bầy gà rừng lông đỏ rực. Thỏ (vui vẻ): \"Chào buổi sáng, chị Hươu ơi!\" Hươu (cười): \"Chào em Thỏ! Hôm nay cỏ bên suối non lắm đấy.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "huou",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "ga_mai",
+      "count": 3,
+      "act": "peck",
+      "then": "peck"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 14.733333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.6,
+      "facing": 1
+    },
+    {
+      "id": "huou",
+      "type": "animal",
+      "look": {
+        "species": "deer",
+        "color": "#b8803f"
+      },
+      "x": 520,
+      "scale": 1.1,
+      "facing": -1
+    },
+    {
+      "id": "ga_mai_1",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "ga_mai_2",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "ga_mai_3",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 7.37,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "huou",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "huou",
+      "at": 7.37,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "ga_mai_1",
+      "at": 0,
+      "do": "peck"
+    },
+    {
+      "actor": "ga_mai_1",
+      "at": 7.37,
+      "do": "peck"
+    },
+    {
+      "actor": "ga_mai_2",
+      "at": 0,
+      "do": "peck"
+    },
+    {
+      "actor": "ga_mai_2",
+      "at": 7.72,
+      "do": "peck"
+    },
+    {
+      "actor": "ga_mai_3",
+      "at": 0,
+      "do": "peck"
+    },
+    {
+      "actor": "ga_mai_3",
+      "at": 8.07,
+      "do": "peck"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "tho",
+        "huou"
+      ],
+      "push": 0.06
+    }
+  ]
+}

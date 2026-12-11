@@ -1,0 +1,85 @@
+{
+  "narration": "Bác Quạ dùng mỏ nhặt viên sỏi đầu tiên, bay lên miệng bình rồi thả xuống. Tõm! Quạ (vui vẻ): \"Một viên rồi! Thêm viên nữa nào!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "carry",
+        "face": "happy",
+        "then": "fly",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.8,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "carry",
+      "face": "happy",
+      "move": {
+        "by": 600,
+        "ease": "linear"
+      },
+      "dur": 7.8
+    },
+    {
+      "actor": "qua",
+      "at": 3.9,
+      "do": "fly",
+      "face": "happy",
+      "move": {
+        "toY": -2400,
+        "ease": "in"
+      },
+      "dur": 3.9
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

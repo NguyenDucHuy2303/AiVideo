@@ -1,0 +1,456 @@
+{
+  "narration": "Thế là các cụ dẫn con em đến theo, rồi tôn Bộ Lĩnh làm trưởng ở sách Đào Áo. Đinh Bộ Lĩnh (quyết tâm): \"Cháu cảm ơn các cụ. Cháu sẽ cùng anh em giữ yên xóm làng!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "bow",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "determined"
+      },
+      {
+        "id": "dinh_tien_hoang",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "dinh_dien",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "cu_gia",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 8.6,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "bo_linh_nho",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5230",
+            "trim": "#4a3220",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4028",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#3a2a1a",
+            "ends": true
+          }
+        },
+        "bareChest": false,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 0,
+      "scale": 0.82,
+      "facing": 1
+    },
+    {
+      "id": "dinh_tien_hoang",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a1f1f",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1010",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "dinh_dien",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4f6b3e",
+            "trim": "#34482a",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a3328",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3e2a",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.2
+        }
+      },
+      "x": 520,
+      "scale": 0.8,
+      "facing": -1
+    },
+    {
+      "id": "cu_gia_1",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 900,
+      "scale": 0.9025,
+      "facing": -1
+    },
+    {
+      "id": "cu_gia_2",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 1220,
+      "scale": 0.969,
+      "facing": -1
+    },
+    {
+      "id": "cu_gia_3",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.9025,
+      "facing": -1
+    },
+    {
+      "id": "cu_gia_4",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 1860,
+      "scale": 0.969,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "bo_linh_nho",
+      "at": 0,
+      "do": "bow",
+      "face": "determined"
+    },
+    {
+      "actor": "bo_linh_nho",
+      "at": 4.3,
+      "do": "heroic",
+      "face": "determined"
+    },
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "dinh_dien",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "cu_gia_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cu_gia_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cu_gia_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cu_gia_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "bo_linh_nho",
+        "dinh_tien_hoang",
+        "dinh_dien"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.3,
+      "type": "full",
+      "on": [
+        "bo_linh_nho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

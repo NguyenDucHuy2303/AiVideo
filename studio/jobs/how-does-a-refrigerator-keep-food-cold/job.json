@@ -1,0 +1,25 @@
+{
+  "slug": "how-does-a-refrigerator-keep-food-cold",
+  "topic": "How does a refrigerator keep food cold?",
+  "status": "review",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-24T19:53:47.536Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-24T19:58:01.464Z",
+      "status": "review",
+      "info": "1 vấn đề còn lại: The Short (scenes 1, 2, 12, 17, 19, 25, 32) has 334 words: it needs about 120–160."
+    }
+  ],
+  "kind": "qa",
+  "summary": "Kids open the fridge many times a day, and they'll be surprised that it doesn't make cold. It moves heat out of the box, which a simple diagram can show.",
+  "by": "claude-opus",
+  "score": {
+    "value": 8.2,
+    "why": "Điểm mạnh: mở đầu vui (người tuyết trong tủ lạnh), giải thích đúng khoa học theo 4 bước rõ ràng, có thí nghiệm giọt nước và các ví dụ gần gũi (bơm bóng, lên bờ hồ bơi), chủ đề nhiều người tìm, dễ dựng minh họa vòng lặp; điểm yếu: phần giữa hơi dài và nhiều thuật ngữ (evaporator, compressor, condenser, expansion valve) cho trẻ 6–12, lời giải thích van tiết lưu hơi mơ hồ, và mấy đoạn như 'cold doesn't come from anywhere' hay con số 100.000 tấn băng/500 cá voi xanh nên kiểm chứng lại.",
+    "hash": "b7fcf40b5bea2d70"
+  }
+}

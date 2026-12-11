@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 12.8,
+  "duration": 15.03,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -14,6 +14,27 @@
       "type": "human",
       "look": "huy_front",
       "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -250,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": 240,
+      "facing": -1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": 415,
+      "facing": -1
     }
   ],
   "actions": [
@@ -21,15 +42,48 @@
       "actor": "huy",
       "at": 0,
       "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
       "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 10.52,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
     }
   ],
   "shots": [
     {
       "at": 0,
-      "type": "medium",
+      "type": "full",
       "on": [
-        "huy"
+        "huy",
+        "hung",
+        "boi",
+        "beo"
       ],
       "push": 0.06
     }

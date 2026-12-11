@@ -1,7 +1,7 @@
 {
   "slug": "quang-trung-dai-pha-quan-thanh",
   "topic": "Quang Trung đại phá quân Thanh",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -36,6 +36,90 @@
     {
       "at": "2026-11-09T09:14:14.617Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-20T10:03:52.040Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.4/10)"
+    },
+    {
+      "at": "2026-11-20T10:03:52.111Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T10:16:01.244Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work "
+    },
+    {
+      "at": "2026-11-20T10:46:15.895Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T10:47:27.302Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work "
+    },
+    {
+      "at": "2026-11-20T11:17:51.402Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T11:19:02.362Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work "
+    },
+    {
+      "at": "2026-11-20T11:49:29.007Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T11:50:39.884Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work "
+    },
+    {
+      "at": "2026-11-20T12:20:54.673Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T12:37:34.366Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-20T12:37:34.561Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-20T14:18:29.645Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-20T14:40:56.419Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-20T15:58:38.372Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (441 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-11-20T16:42:10.748Z",
+      "status": "done",
+      "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-11-20T19:06:59.240Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
     }
   ],
   "kind": "lịch sử",
@@ -58,5 +142,118 @@
     "value": 8.4,
     "why": "Điểm mạnh: mở đầu bằng câu hỏi \"ăn Tết hai lần\" rất cuốn, mạch truyện rõ (giặc chiếm thành → lui quân → lên ngôi → hành quân thần tốc → Hà Hồi, Ngọc Hồi, Đống Đa), có kế mộc rơm ướt và cảnh Tôn Sĩ Nghị chạy dễ dựng hình, chủ đề Tết/anh hùng nhiều người tìm; điểm yếu: nhiều tên người, địa danh (Tam Điệp, Biện Sơn, Gián Khẩu, Khương Thượng…) dễ làm trẻ 4–6 tuổi rối, vài chỗ tư liệu cần chỉnh (lời thề \"đánh cho để dài tóc\" là sai/nên là \"đánh cho để dài tóc\" theo Hịch nhưng thường gán; chi tiết thầy Hiến, đoạn ba người thay phiên khiêng võng và cành đào là truyền thuyết nên đã được ghi \"người ta kể\"; Nguyễn Huệ ở đoạn đầu bị gắn nhãn thoại là \"Quang Trung\" khi còn nhỏ) và cuối truyện hơi dài, nhiều đoạn kể lướt.",
     "hash": "88aa2c0f099ab19c"
+  },
+  "autoPicked": true,
+  "retryAt": "2026-11-20T12:20:39.884Z",
+  "inspect": {
+    "at": "2026-11-20T14:18:29.644Z",
+    "perMinute": 5.5,
+    "byKind": {
+      "head-cut": {
+        "count": 14,
+        "seconds": 25.3
+      },
+      "faces-overlap": {
+        "count": 20,
+        "seconds": 39.1
+      },
+      "still": {
+        "count": 5,
+        "seconds": 29.4
+      },
+      "held": {
+        "count": 1,
+        "seconds": 2.5
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-20T15:58:38.370Z",
+    "mtimeMs": 1795184290825.9465,
+    "ok": true,
+    "problems": [],
+    "seconds": 441
+  },
+  "autoApproved": "2026-11-20T15:58:38.370Z",
+  "exported": {},
+  "drive": {
+    "folder": "Quang Trung đại phá quân Thanh",
+    "mtime": 1795201648283.4124,
+    "at": "2026-11-20T19:09:45.936Z"
+  },
+  "english": "done",
+  "social": {
+    "facebook:short:0": "2026-12-10T09:18:20.828Z",
+    "facebook:short:1": "2026-12-10T13:55:34.435Z",
+    "facebook:short:2": "2026-12-11T00:00:11.822Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1510747290987363",
+      "postId": "122118328029549373",
+      "url": "https://www.facebook.com/reel/1510747290987363/",
+      "at": "2026-12-10T09:18:20.858Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1878945159802389",
+      "postId": "122118435657549373",
+      "url": "https://www.facebook.com/reel/1878945159802389/",
+      "at": "2026-12-10T13:55:34.435Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1362416515952921",
+      "postId": "122118587571549373",
+      "url": "https://www.facebook.com/reel/1362416515952921/",
+      "at": "2026-12-11T00:00:11.822Z"
+    }
+  },
+  "published": {
+    "long": {
+      "videoId": "LyB6JfOaIp8",
+      "url": "https://youtu.be/LyB6JfOaIp8",
+      "publishAt": "2026-12-14T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T04:25:35.270Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "EIVvQrW07GM",
+        "url": "https://youtube.com/shorts/EIVvQrW07GM",
+        "publishAt": "2026-12-15T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T04:27:54.003Z",
+        "manual": true
+      },
+      {
+        "videoId": "RjnV2btIWfk",
+        "url": "https://youtube.com/shorts/RjnV2btIWfk",
+        "publishAt": "2026-12-16T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T04:28:45.107Z",
+        "manual": true
+      },
+      {
+        "videoId": "7ez7sPEMgXM",
+        "url": "https://youtube.com/shorts/7ez7sPEMgXM",
+        "publishAt": "2026-12-16T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T04:29:38.040Z",
+        "manual": true
+      }
+    ],
+    "en": {
+      "videoId": "YXlurWEdTPs",
+      "url": "https://youtu.be/YXlurWEdTPs",
+      "publishAt": "2026-12-15T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T04:30:41.477Z",
+      "manual": true
+    }
   }
 }

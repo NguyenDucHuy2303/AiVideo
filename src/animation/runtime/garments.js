@@ -82,6 +82,74 @@
     }
   }
 
+  /**
+   * Today's clothes on a chui top: a shoulder yoke in another colour (top.yoke), a polo collar with
+   * a buttoned placket (top.collar: "polo", top.collarColor), a print on the chest (top.print:
+   * badge · bear · dino · star, top.printColor). The prints are our own simple drawings, never a
+   * brand's character.
+   */
+  function modern(S, t, top, w, T, look, skin) {
+    const front = look.view === "front", color = top.color || "#6a4a2a";
+    // Front view: the chest's middle is x 2; three-quarter: the chest is towards +x.
+    const mx = front ? 2 : -w * 0.04;
+    if (top.yoke) {
+      el("path", { d: `M ${f2(-w * 0.46)} ${f2(-T + 6)} Q ${f2(front ? 2 : 0)} ${f2(-T - 14)} ${f2(w * 0.48)} ${f2(-T + 6)} L ${f2(w * 0.49)} ${f2(-T + T * 0.16)} Q ${f2(front ? 2 : 0)} ${f2(-T + T * 0.02)} ${f2(-w * 0.47)} ${f2(-T + T * 0.16)} Z`, fill: S.mat(top.yoke), ...OUT, "stroke-width": 2.5 }, t);
+    }
+    if (top.collar === "polo") {
+      const cc = top.collarColor || shade(color, -0.3);
+      // The placket: a strip down from the neck with two buttons.
+      const px = front ? 2 : w * 0.16, pw = w * 0.07;
+      el("rect", { x: f2(px - pw), y: f2(-T * 0.9), width: f2(pw * 2), height: f2(T * 0.26), rx: 3, fill: S.mat(color), ...OUT, "stroke-width": 2 }, t);
+      for (const k of [0.78, 0.7]) el("circle", { cx: f2(px), cy: f2(-T * k), r: 2.4, fill: shade(color, -0.25) }, t);
+      if (front) {
+        // The open V of skin, then a flap on each side lying on the shoulders, pointing down.
+        el("path", { d: `M ${f2(2 - w * 0.12)} ${f2(-T - 2)} L 2 ${f2(-T * 0.88)} L ${f2(2 + w * 0.12)} ${f2(-T - 2)} Z`, fill: S.mat(shade(skin, -0.1)) }, t);
+        for (const s of [-1, 1]) el("path", { d: `M ${f2(2 + s * w * 0.1)} ${f2(-T - 8)} L ${f2(2 + s * w * 0.3)} ${f2(-T - 2)} L ${f2(2 + s * w * 0.14)} ${f2(-T * 0.8)} L 2 ${f2(-T * 0.88)} L ${f2(2 + s * w * 0.12)} ${f2(-T - 2)} Z`, fill: S.mat(cc, true), ...OUT, "stroke-width": 2.5 }, t);
+      } else {
+        // Three-quarter: the band round the back of the neck and the near flap on the chest.
+        el("path", { d: `M ${f2(-w * 0.24)} ${f2(-T + 2)} Q ${f2(-w * 0.2)} ${f2(-T - 12)} ${f2(w * 0.04)} ${f2(-T - 10)} L ${f2(w * 0.3)} ${f2(-T - 3)} L ${f2(w * 0.22)} ${f2(-T * 0.84)} L ${f2(w * 0.1)} ${f2(-T * 0.9)} L ${f2(w * 0.02)} ${f2(-T - 2)} Q ${f2(-w * 0.12)} ${f2(-T - 3)} ${f2(-w * 0.24)} ${f2(-T + 2)} Z`, fill: S.mat(cc, true), ...OUT, "stroke-width": 2.5 }, t);
+      }
+    }
+    const pc = top.printColor || shade(color, -0.4);
+    // Three-quarter: the print sits beside the near arm, which hangs over the front of the chest.
+    const r = w * (front ? 0.15 : 0.12), py = -T * 0.5;
+    switch (top.print) {
+      case "badge": {
+        // A small crest on the left breast (the viewer's right from the front).
+        const bx = front ? 2 + w * 0.2 : w * 0.3, by = -T * 0.7, s = w * 0.07;
+        el("path", { d: `M ${f2(bx - s)} ${f2(by - s)} L ${f2(bx + s)} ${f2(by - s)} L ${f2(bx + s)} ${f2(by + s * 0.2)} Q ${f2(bx + s * 0.8)} ${f2(by + s)} ${f2(bx)} ${f2(by + s * 1.4)} Q ${f2(bx - s * 0.8)} ${f2(by + s)} ${f2(bx - s)} ${f2(by + s * 0.2)} Z`, fill: pc, stroke: INK, "stroke-width": 1.5 }, t);
+        el("circle", { cx: f2(bx), cy: f2(by + s * 0.1), r: f2(s * 0.42), fill: "#ffffff" }, t);
+        break;
+      }
+      case "bear": {
+        // A round little bear face: ears, eyes, a muzzle with a nose.
+        const bx = mx, ink = shade(pc, -0.55);
+        for (const s of [-1, 1]) el("circle", { cx: f2(bx + s * r * 0.72), cy: f2(py - r * 0.72), r: f2(r * 0.36), fill: pc, stroke: ink, "stroke-width": 2 }, t);
+        el("circle", { cx: f2(bx), cy: f2(py), r: f2(r), fill: pc, stroke: ink, "stroke-width": 2 }, t);
+        el("ellipse", { cx: f2(bx), cy: f2(py + r * 0.3), rx: f2(r * 0.42), ry: f2(r * 0.3), fill: "#ffffff", opacity: 0.85 }, t);
+        el("ellipse", { cx: f2(bx), cy: f2(py + r * 0.2), rx: f2(r * 0.14), ry: f2(r * 0.1), fill: ink }, t);
+        for (const s of [-1, 1]) el("circle", { cx: f2(bx + s * r * 0.38), cy: f2(py - r * 0.18), r: f2(r * 0.11), fill: ink }, t);
+        break;
+      }
+      case "dino": {
+        // A long-necked dinosaur walking to the left: body, neck and head, tail, four legs.
+        const u = r * 1.05, bx = mx - u * 0.3;
+        el("path", { d: `M ${f2(bx - u * 1.0)} ${f2(py - u * 1.1)} q ${f2(-u * 0.35)} ${f2(u * 0.02)} ${f2(-u * 0.4)} ${f2(u * 0.28)} q ${f2(u * 0.2)} ${f2(u * 0.1)} ${f2(u * 0.4)} ${f2(u * 0.02)}`
+          + ` Q ${f2(bx - u * 0.6)} ${f2(py - u * 0.3)} ${f2(bx - u * 0.5)} ${f2(py + u * 0.05)} Q ${f2(bx + u * 0.3)} ${f2(py - u * 0.55)} ${f2(bx + u * 0.75)} ${f2(py + u * 0.1)}`
+          + ` Q ${f2(bx + u * 1.2)} ${f2(py + u * 0.25)} ${f2(bx + u * 1.6)} ${f2(py + u * 0.05)} Q ${f2(bx + u * 1.2)} ${f2(py + u * 0.5)} ${f2(bx + u * 0.7)} ${f2(py + u * 0.5)}`
+          + ` L ${f2(bx + u * 0.7)} ${f2(py + u * 0.85)} L ${f2(bx + u * 0.45)} ${f2(py + u * 0.85)} L ${f2(bx + u * 0.45)} ${f2(py + u * 0.55)} L ${f2(bx - u * 0.2)} ${f2(py + u * 0.55)}`
+          + ` L ${f2(bx - u * 0.2)} ${f2(py + u * 0.85)} L ${f2(bx - u * 0.45)} ${f2(py + u * 0.85)} L ${f2(bx - u * 0.45)} ${f2(py + u * 0.4)} Q ${f2(bx - u * 0.75)} ${f2(py - u * 0.2)} ${f2(bx - u * 0.82)} ${f2(py - u * 0.8)} Z`,
+          fill: pc, stroke: shade(pc, -0.45), "stroke-width": 2, "stroke-linejoin": "round" }, t);
+        el("circle", { cx: f2(bx - u * 1.12), cy: f2(py - u * 0.98), r: 1.8, fill: "#ffffff" }, t);
+        for (const [dx, dy] of [[0.0, -0.1], [0.3, -0.05], [-0.25, 0.1]]) el("circle", { cx: f2(bx + u * dx), cy: f2(py + u * dy), r: f2(u * 0.08), fill: shade(pc, 0.3) }, t);
+        break;
+      }
+      case "star":
+        el("path", { d: Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.45 : r; return `${i ? "L" : "M"} ${f2(mx + Math.cos(a) * rr)} ${f2(py + Math.sin(a) * rr)}`; }).join(" ") + " Z", fill: pc, stroke: shade(pc, -0.45), "stroke-width": 2, "stroke-linejoin": "round" }, t);
+        break;
+    }
+  }
+
   /** The upper body: top, yếm, collar, buttons, belt (torso coordinates: hips 0, shoulders -T). */
   function torso(S, t, B, outfit, skin, look) {
     const T = B.torsoH, w = B.torsoW, belly = (B.belly || 0) * w;
@@ -110,6 +178,7 @@
           if (look.body !== "child" && look.body !== "small") el("path", { d: nd + " Z", fill: S.mat(shade(skin, -0.1)) }, t);
           el("path", { d: nd, stroke: trim, "stroke-width": 5, fill: "none" }, t);
         } else el("path", { d: `M ${f2(-w * 0.18)} ${f2(-T - 1)} Q 4 ${f2(-T * 0.72)} ${f2(w * 0.26)} ${f2(-T - 1)}`, stroke: trim, "stroke-width": 5, fill: "none" }, t);
+        modern(S, t, top, w, T, look, skin);
         break;
       }
       case "tu_than": {

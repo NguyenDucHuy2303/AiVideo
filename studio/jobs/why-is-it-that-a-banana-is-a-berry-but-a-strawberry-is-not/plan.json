@@ -1,0 +1,757 @@
+{
+  "title": "Why Is a Banana a Berry, but a Strawberry Is Not?",
+  "question": "Why is it that a banana is a berry, but a strawberry is not?",
+  "answer": "To plant scientists, a true berry grows from one flower with one ovary. The whole ovary wall turns soft, and the seeds sit inside. A banana fits all three rules. A strawberry grows from a flower with many tiny ovaries. Each little dot on the outside is a tiny fruit of its own, and the red juicy part is the swollen stem those dots sit on. So the strawberry is not a true berry.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A bright kitchen. Hùng holds out a bowl with one banana and one strawberry. Bối points at the strawberry, Beo stares at the banana, and Huy grins."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "Here's a puzzle for you. Which one is a berry, the banana or the strawberry?"
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "The strawberry, of course! It has berry in its name!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Plant scientists say the banana is a berry. And the strawberry is not!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "The banana is cheating!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to camera. Behind him are a big question mark, a banana with a crown and a strawberry with a puzzled face."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Today we'll find out what a berry really means to scientists. We'll see why a banana is one, and what a strawberry really is. And it all starts with a flower."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "compare",
+        "what": "A thought bubble above Bối shows small round blueberries next to a long yellow banana with a question mark."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "firmly",
+          "text": "I think berries are small, sweet and round. A banana is long and big, so it can't be a berry."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good thinking! In everyday talk, that's just what people mean. Berry means a small, sweet fruit. But plant scientists use the word in a different way."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo whispers politely to a banana. Hùng holds a banana up to his ear as if it were a phone, looking confused."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Maybe the banana asked nicely to be a berry."
+        },
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "I asked my banana. It said nothing."
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Fruits don't choose, sadly. Size, shape and name don't decide either. What decides is how the fruit grows from its flower."
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "beat": "step",
+      "visual": {
+        "kind": "labels",
+        "what": "A simple flower cut in half, with labels for petals, the middle, and a small round room at the bottom called the ovary, with tiny baby seeds inside."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A scientist who studies plants is called a botanist. To a botanist, a fruit is the part of a plant that grows from a flower and holds the seeds."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Look at the bottom of the flower's middle. There's a tiny room called the ovary. It's like a little egg box where baby seeds grow."
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "beat": "step",
+      "visual": {
+        "kind": "arrows",
+        "what": "Three pictures in a row joined by arrows. A bee brings yellow dust to a flower, then the petals fall off, then the ovary swells into a round fruit."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A bee brings a yellow dust called pollen from another flower. Then the ovary starts to grow. The petals fall off, and the ovary gets bigger and bigger."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So the fruit is the ovary, all grown up?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes, in many fruits it is."
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng proudly holds up a picture of a banana plant with a big flower hanging down. Beo looks amazed."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "So a banana was a flower first?"
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Yep! Look, I found a picture of a banana plant in flower."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Every fruit starts as a flower."
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "beat": "step",
+      "visual": {
+        "kind": "host",
+        "what": "Huy next to a big card showing a flower with an arrow pointing to a fruit."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So remember this. A fruit is the part that grows from a flower and holds the seeds."
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "beat": "step",
+      "visual": {
+        "kind": "diagram",
+        "what": "A card titled True Berry Rules with three pictures. One flower with one ovary, a soft juicy wall, and seeds sitting inside the soft part."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Botanists have three rules for a true berry. Rule one, it grows from one flower with one ovary. Rule two, the whole ovary wall turns soft and juicy. Rule three, the seeds sit inside the soft part."
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "beat": "step",
+      "visual": {
+        "kind": "count",
+        "what": "Three big empty tick boxes numbered 1, 2 and 3. Bối and Beo hold pencils ready like it's a game show."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "Three rules. It's like a game!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "I like games!"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "beat": "step",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng holds a peeled banana cut in half the long way on a plate. Bối ticks box 1 and box 2."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Let's test the banana. I peeled it and cut it in half."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "One flower, one ovary? Yes. Soft all the way through?"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Yes, super squishy!"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "beat": "step",
+      "visual": {
+        "kind": "zoom",
+        "what": "A close-up of a banana slice, showing tiny dark dots in a ring in the middle, with a magnifying glass over them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now look closely at the middle. See those tiny dark dots? They're little seeds that never grew big, and they sit inside the soft part."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Banana sprinkles!"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "beat": "step",
+      "visual": {
+        "kind": "compare",
+        "what": "A banana, a bunch of grapes and a tomato stand side by side, each with three green ticks and a gold badge saying True Berry."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The banana passes all three rules, so it's a true berry. Grapes and tomatoes pass too!"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "beat": "step",
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up a banana like a trophy, with the three ticked boxes beside him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So remember this. A true berry grows from one ovary, is soft all through, and keeps its seeds inside."
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "beat": "step",
+      "visual": {
+        "kind": "zoom",
+        "what": "A giant close-up of a strawberry, its red skin covered in little yellow dots. Bối points at them with wide eyes."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Now the strawberry! Wait, its seeds are on the outside!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "You spotted the big clue!"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "beat": "step",
+      "visual": {
+        "kind": "labels",
+        "what": "One yellow dot from a strawberry, shown big and cut open. Its outer shell is labelled tiny fruit and the inside is labelled seed."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Those little dots aren't just seeds. Each one is a tiny fruit all by itself, with a seed inside. Botanists call each one an achene. Say it with me, a-KEEN."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "A-KEEN!"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "beat": "step",
+      "visual": {
+        "kind": "diagram",
+        "what": "A strawberry flower cut in half. In its middle is a small green bump covered in many tiny ovaries, each one labelled ovary."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A strawberry flower doesn't have just one ovary. It has lots of tiny ones, sitting on a little bump in the middle. Each tiny ovary grows into one of those dots."
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "beat": "step",
+      "visual": {
+        "kind": "arrows",
+        "what": "Arrows show the green bump in the flower swelling into a big red strawberry, with the tiny fruits riding on its skin. The red part is labelled swollen stem."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So what's the big red juicy part? It's the swollen end of the plant's stem, right under the tiny fruits. It grows big, sweet and red, and carries the real fruits on its skin."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "I ate a stem?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "A very tasty one!"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng squints through a magnifying glass at a strawberry, counting dots on his fingers, then throws up his hands in a muddle."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "tired",
+          "text": "Fifty-one tiny fruits, fifty-two... oh no, I lost count again!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "That's a lot of fruits in one strawberry!"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "beat": "step",
+      "visual": {
+        "kind": "compare",
+        "what": "Banana and strawberry side by side with the three rules. The banana has three green ticks and the strawberry has three red crosses."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "firmly",
+          "text": "So the strawberry breaks every rule. It has many ovaries, not one. Its seeds are outside, not inside. And the soft part isn't even the ovary!"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Exactly! Botanists call it an aggregate fruit. Aggregate means lots of small parts joined into one."
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "beat": "step",
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a strawberry, with little arrows pointing to the dots that say tiny fruit and to the red part that says stem."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So remember this. A strawberry is lots of tiny fruits sitting on a sweet, swollen stem. That's why it's not a true berry."
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "Long ago, people in simple clothes pick small wild strawberries in a sunny forest, with baskets on their arms."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "Then why is it called a strawberry?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "People have eaten wild strawberries for thousands of years. They named fruits long before botanists made their rules."
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "beat": "step",
+      "visual": {
+        "kind": "compare",
+        "what": "A pile of straw with a red cross, a strawberry, and a true berry badge with a red cross. Beo stands in the middle, licking his lips."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And here's a funny thing. No one is really sure where the name strawberry came from. It's not a kind of straw, and it's not a true berry."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Not straw, not berry. Just yummy!"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "beat": "step",
+      "visual": {
+        "kind": "compare",
+        "what": "A raspberry, a blackberry and a strawberry wear little fake moustaches under a sign that says Berry in name only."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The strawberry isn't the only one. Raspberries and blackberries aren't true berries either."
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "beat": "step",
+      "visual": {
+        "kind": "compare",
+        "what": "A tomato, an eggplant, a chilli, a guava and a pomegranate wear secret agent sunglasses under a sign that says Secret True Berries."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And lots of true berries hide without berry in their name. Tomatoes, eggplants, chillies, guavas and pomegranates are all true berries!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "A chilli is a berry? Wow!"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng wobbles as he carries a huge pumpkin. A melon, an orange and a lemon sit on the table beside him."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "tired",
+          "text": "Oof! Is this one a berry too?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Yes! Pumpkins, melons, oranges and lemons are berries too. They're built a bit differently inside, so botanists give them their own special names."
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Well, it's the heaviest berry ever."
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "beat": "step",
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands between two signs. One says Everyday names, with a basket of fruit. The other says Botanist names, with a flower and an arrow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So remember this. Everyday names are old and fun. Botanist names follow how the fruit grows from its flower."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A grown-up's hands have cut a tomato in half on a plate. Hùng and Bối look at the seeds sitting inside the juicy middle."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Here's a check you can try at home. Ask a grown-up to cut a tomato in half for you. No knives for kids!"
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "The seeds are inside the soft part. True berry!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Beo looks at a strawberry through a big magnifying glass. The dots look huge, and Beo waves at them."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Then look at a strawberry with a magnifying glass. Every dot is a tiny fruit."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Hello, tiny fruits!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "A silly made-up banana covered in little dots on the outside, like a strawberry. Hùng is dressed in a dotty banana costume."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Imagine if bananas grew like strawberries, with tiny fruits all over the outside."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Ta-da! The dotty banana!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "A spotty banana!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "compare",
+        "what": "A banana with a gold True Berry badge next to a strawberry made of many tiny fruits on a red stem, with a badge that says Aggregate Fruit."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So a banana is a berry because it grows from one flower's one ovary, it's soft all through, and its seeds are inside. A strawberry is lots of tiny fruits on a swollen stem, so it's not."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "map",
+        "what": "A simple world map with arrows from North America and South America to a small spot in northwest France, where a big garden strawberry appears with a little pineapple beside it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here's a fun fact! The big strawberries we eat today were first made in France about 270 years ago, by mixing different wild strawberries. Their science name even means pineapple-like!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "A pineapple strawberry!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "The whole family waves. Hùng holds a brown, spotty banana, and a big sign says Subscribe to Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we'll find out why bananas turn brown. Subscribe to Ask Huy so you don't miss it!"
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "Bye, berry fans!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "When botanists talk about berries, they mean a simple fruit produced from a single ovary.",
+      "source": "Berry"
+    },
+    {
+      "claim": "In a true berry the whole ovary wall becomes the soft part you eat, and the seeds are inside the soft part.",
+      "source": "Berry"
+    },
+    {
+      "claim": "In everyday English, berry means small fruits with many seeds that can be eaten.",
+      "source": "Berry"
+    },
+    {
+      "claim": "Bananas, tomatoes, grapes, eggplants, guavas, pomegranates and chillies are true berries.",
+      "source": "Berry"
+    },
+    {
+      "claim": "Pumpkins, melons, oranges and lemons are berries with a slightly different structure, and they have their own special names.",
+      "source": "Berry"
+    },
+    {
+      "claim": "Raspberries, blackberries and strawberries are not true berries.",
+      "source": "Berry"
+    },
+    {
+      "claim": "The real fruits of the strawberry are the tiny seed-like dots (achenes) on the surface.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "The red part of a strawberry is the swollen, sweet part of the plant's stem around the real fruits.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "A fruit where many ovaries grow together into one larger fruit is called an aggregate fruit.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "People have eaten wild strawberries for thousands of years.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "No one is really sure where the name strawberry came from. It is not a kind of straw, and the fruit is not really a berry.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "The modern garden strawberry was first made in the 1750s near Brest in France by mixing wild strawberries, including ones from North and South America.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "The science name ananassa means pineapple-like.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "Bees pollinate strawberries.",
+      "source": "Strawberry"
+    },
+    {
+      "claim": "Fruits grow from flowers. After pollen arrives, the ovary grows into the fruit, the petals fall off, and the fruit holds the seeds.",
+      "source": "Basic school science"
+    },
+    {
+      "claim": "The tiny dark dots in the middle of a banana are small seeds that do not grow big.",
+      "source": "Basic school science"
+    }
+  ],
+  "shorts": [
+    1,
+    16,
+    32,
+    33
+  ],
+  "thumbnail": "Banana a Berry? Strawberry NOT?!",
+  "description": "Why do scientists call a banana a berry but say a strawberry isn't one? Huy, Hùng, Bối and Beo look closely at flowers to find out what a true berry really is, and why every strawberry is really lots of tiny fruits. There's a safe look-at-home check you can do with a grown-up, using a tomato and a magnifying glass.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

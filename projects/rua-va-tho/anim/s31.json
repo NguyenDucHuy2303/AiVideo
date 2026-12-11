@@ -1,0 +1,110 @@
+{
+  "narration": "Chiều xuống, các bạn thú ngồi quây quần bên bờ hồ. Các bạn nhỏ biết không, Rùa và Thỏ là truyện ngụ ngôn của ông Aesop, người kể chuyện ở nước Hy Lạp từ rất xa xưa. Câu chuyện được kể khắp thế giới, đi cùng câu nói quen thuộc chậm mà chắc. Ngày nay, người ta còn đặt tên cho một cách tính toán là thuật toán rùa và thỏ nữa đấy.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "rua",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "happy",
+        "then": "sit",
+        "thenFace": "happy"
+      },
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "none",
+        "act": "sit",
+        "face": "happy",
+        "then": "sit",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 20.1,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "sit",
+      "face": "happy"
+    },
+    {
+      "actor": "rua",
+      "at": 10.05,
+      "do": "sit",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "sit",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 10.05,
+      "do": "sit",
+      "face": "happy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "rua",
+      "at": 6.03,
+      "dur": 12.06
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "rua",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

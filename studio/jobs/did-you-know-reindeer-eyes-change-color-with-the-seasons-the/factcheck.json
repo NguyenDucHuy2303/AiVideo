@@ -1,0 +1,40 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "Did you know reindeer eyes change color with the seasons?",
+      "problem": "Misleading. The source says the color of the tapetum lucidum, the shiny layer at the back of the eye, changes with the seasons. The part of the eye we see doesn't change color. Children may think the eyes look different from the outside.",
+      "fix": "Did you know a shiny layer at the back of a reindeer's eye changes color with the seasons?"
+    },
+    {
+      "scene": 3,
+      "quote": "The shiny layer looks golden.",
+      "problem": "Unsupported. The sources say only that the color in reindeer changes seasonally. They never say it is golden in summer. The link to long bright days is also not in the sources.",
+      "fix": "In summer, the far north has very long, bright days. The shiny layer has one color then. In winter it changes."
+    },
+    {
+      "scene": 4,
+      "quote": "Then the layer turns blue.",
+      "problem": "Unsupported. The sources say the color changes seasonally and helps in low-light winter. They never say the winter color is blue.",
+      "fix": "In winter, the days are short and dark. Then the layer changes color."
+    },
+    {
+      "scene": 5,
+      "quote": "Scientists think blue helps reindeer notice danger in dim light.",
+      "problem": "Blue isn't supported by the sources. The source says the color change helps reindeer better avoid predators in low-light winter, at the price of blurrier vision.",
+      "fix": "Scientists think the winter color helps reindeer avoid danger in dim light. But the picture gets a little blurrier."
+    },
+    {
+      "scene": 6,
+      "quote": "Golden in summer, blue in winter!",
+      "problem": "The golden and blue colors are not in the sources (see scenes 3 and 4).",
+      "fix": "The shiny layer changes color with the seasons! Follow Ask Huy for more wow facts."
+    },
+    {
+      "scene": 6,
+      "quote": "Beo: Wow! Blue eyes!",
+      "problem": "Misleading. A child could think reindeer have blue eyes. The color change is in the shiny layer inside the eye, and the blue color isn't in the sources. The line is left uncorrected.",
+      "fix": "Beo: Wow! Color-changing eyes!"
+    }
+  ]
+}

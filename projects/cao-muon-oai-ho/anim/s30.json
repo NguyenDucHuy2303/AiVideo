@@ -1,0 +1,141 @@
+{
+  "narration": "Hổ nhìn theo, rồi quay sang chú Thỏ đứng trên tảng đá. Hổ (thở dài): \"Ta to lớn thế này mà lại cả tin, để một con cáo bé tí lừa mất. Cảm ơn cháu Thỏ.\" Nói rồi, Hổ lững thững quay về hang của mình trong rừng sâu.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "sad",
+        "then": "walk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.333333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8923a"
+      },
+      "x": -832,
+      "scale": 2,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#ffffff"
+      },
+      "x": 520,
+      "scale": 0.6,
+      "facing": -1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": -520,
+      "scale": 0.7,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    },
+    {
+      "actor": "ho",
+      "at": 6.17,
+      "do": "walk",
+      "face": "sad",
+      "move": {
+        "by": 1400,
+        "ease": "in"
+      },
+      "dur": 6.163333333333334
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 6.17,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho",
+        "tho",
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

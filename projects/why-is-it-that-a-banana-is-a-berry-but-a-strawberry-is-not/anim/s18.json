@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 16.4,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 11.48,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "laugh"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><ellipse cx=\"170\" cy=\"300\" rx=\"70\" ry=\"60\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><text x=\"170\" y=\"420\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">green bump</text><line x1=\"270\" y1=\"300\" x2=\"480\" y2=\"300\" stroke=\"#3a2a20\" stroke-width=\"8\" stroke-dasharray=\"20 14\" class=\"flow\" data-in=\"2\"/><polygon points=\"480,265 540,300 480,335\" fill=\"#3a2a20\" data-in=\"2\"/><icon name=\"strawberry\" x=\"570\" y=\"130\" size=\"360\" data-in=\"5\" class=\"float\"/><line x1=\"750\" y1=\"380\" x2=\"870\" y2=\"480\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"8\"/><text x=\"940\" y=\"530\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"end\" fill=\"#e53935\" data-in=\"8\">swollen stem</text><g data-in=\"10\"><circle cx=\"700\" cy=\"260\" r=\"9\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"3\"/><circle cx=\"780\" cy=\"310\" r=\"9\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"3\"/></g><text x=\"500\" y=\"570\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"10\">tiny fruits on skin</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "strawberry": {
+        "body": "<g fill=\"none\"><path fill=\"#008463\" d=\"M15.98 2a1 1 0 0 1 1 1v4.41a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1\"/><path fill=\"#f8312f\" d=\"m18.18 29.01l5.27-5.97c5.67-6.43 1.11-16.55-7.47-16.55S2.84 16.61 8.51 23.04l5.27 5.97a2.94 2.94 0 0 0 4.4 0\"/><path fill=\"#1c1c1c\" d=\"M9.62 13.24c-.51 0-.93.42-.93.93v.93c0 .51.42.93.93.93s.93-.42.93-.93v-.93c0-.52-.42-.93-.93-.93m2.25 5.83c0-.51.42-.93.93-.93c.52 0 .93.42.93.93V20c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm6.37 0c0-.51.42-.93.93-.93c.52 0 .93.42.93.93V20c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm-3.18-4.9c0-.51.42-.93.93-.93s.93.41.93.93v.93c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm.93 8.52c-.51 0-.93.42-.93.93v.93c0 .51.42.93.93.93s.93-.42.93-.93v-.93c0-.51-.42-.93-.93-.93m5.45-8.52c0-.51.42-.93.93-.93s.93.41.93.93v.93c0 .51-.42.93-.93.93s-.93-.42-.93-.93z\"/><path fill=\"#00d26a\" d=\"M6.14 11.44h5.54a5.43 5.43 0 0 0 4.296-2.103a5.43 5.43 0 0 0 4.293 2.103h5.54c0-3-2.43-5.44-5.44-5.44h-8.79c-3 0-5.44 2.44-5.44 5.44\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 9.84
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "narration": "Ngày xưa, dưới thời nhà Trần, nước ta có tên là Đại Việt. Trong họ nhà vua có một thiếu niên tên là Trần Quốc Toản, được phong làm Hoài Văn hầu. Cậu thông minh, khỏe mạnh và rất yêu nước. Trần Quốc Toản (quyết tâm): \"Lớn lên, ta sẽ giúp vua giữ gìn đất nước!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quoc_toan",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "proud"
+      },
+      {
+        "id": "vua_nhan_tong",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "left",
+        "enter": "none",
+        "act": "still",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium",
+    "grow": true
+  },
+  "era": "ly_tran",
+  "duration": 15.066666666666666,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 0,
+      "scale": 0.92,
+      "facing": 1
+    },
+    {
+      "id": "vua_nhan_tong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#f0d98a",
+            "trim": "#b8860b",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#7a4a12",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#8b1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "round",
+          "brows": "thin",
+          "mustache": "thin"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 7.53,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "vua_nhan_tong",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 3.01,
+      "dur": 0.7,
+      "set": {
+        "scale": 1.1
+      },
+      "ease": "backOut"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 6.78,
+      "dur": 0.7,
+      "set": {
+        "scale": 1.29
+      },
+      "ease": "backOut"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 10.55,
+      "dur": 0.7,
+      "set": {
+        "scale": 1.47
+      },
+      "ease": "backOut"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "quoc_toan",
+      "at": 4.52,
+      "dur": 9.04
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "quoc_toan"
+      ],
+      "share": 0.5,
+      "sizeLag": 0.6
+    }
+  ]
+}

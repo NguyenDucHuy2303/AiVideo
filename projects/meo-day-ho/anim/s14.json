@@ -1,0 +1,112 @@
+{
+  "narration": "Ngày qua ngày, hổ học hết bài này đến bài khác. Hổ ngày càng to khỏe, đi săn chẳng mấy khi trượt. Muông thú trong rừng thấy hổ đều sợ, gọi hổ là chúa sơn lâm. Chim Sáo (sửng sốt): \"Trời ơi, anh hổ bây giờ oai quá!\" Hổ (tự hào): \"Ha ha, ta là chúa sơn lâm!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "cheer",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "chim_sao",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "rays"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 15.066666666666666,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": 0,
+      "scale": 1.8,
+      "facing": -1
+    },
+    {
+      "id": "chim_sao",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1a1a1a"
+      },
+      "x": 520,
+      "scale": 0.4,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "ho",
+      "at": 7.53,
+      "do": "cheer",
+      "face": "laugh"
+    },
+    {
+      "actor": "chim_sao",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "chim_sao",
+      "at": 7.53,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 15.066666666666666,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "ho",
+        "chim_sao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

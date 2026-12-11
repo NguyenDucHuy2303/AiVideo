@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 25.53,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 17.87,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0\" x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#2a2a40\">Inside sand and glass</text><rect data-in=\"1\" x=\"50\" y=\"130\" width=\"410\" height=\"340\" rx=\"30\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect data-in=\"1\" x=\"540\" y=\"130\" width=\"410\" height=\"340\" rx=\"30\" fill=\"#d6efff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><g data-in=\"3\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"><circle cx=\"130\" cy=\"210\" r=\"26\"/><circle cx=\"210\" cy=\"210\" r=\"26\"/><circle cx=\"290\" cy=\"210\" r=\"26\"/><circle cx=\"370\" cy=\"210\" r=\"26\"/><circle cx=\"130\" cy=\"290\" r=\"26\"/><circle cx=\"210\" cy=\"290\" r=\"26\"/><circle cx=\"290\" cy=\"290\" r=\"26\"/><circle cx=\"370\" cy=\"290\" r=\"26\"/><circle cx=\"130\" cy=\"370\" r=\"26\"/><circle cx=\"210\" cy=\"370\" r=\"26\"/><circle cx=\"290\" cy=\"370\" r=\"26\"/><circle cx=\"370\" cy=\"370\" r=\"26\"/></g><g data-in=\"10\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"><circle cx=\"610\" cy=\"200\" r=\"26\"/><circle cx=\"720\" cy=\"230\" r=\"26\"/><circle cx=\"850\" cy=\"195\" r=\"26\"/><circle cx=\"660\" cy=\"310\" r=\"26\"/><circle cx=\"790\" cy=\"320\" r=\"26\"/><circle cx=\"880\" cy=\"400\" r=\"26\"/><circle cx=\"600\" cy=\"410\" r=\"26\"/><circle cx=\"730\" cy=\"420\" r=\"26\"/></g><text data-in=\"5\" x=\"255\" y=\"530\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\">Neat rows</text><text data-in=\"13\" x=\"745\" y=\"530\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\">Jumbled mess</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 15.32
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

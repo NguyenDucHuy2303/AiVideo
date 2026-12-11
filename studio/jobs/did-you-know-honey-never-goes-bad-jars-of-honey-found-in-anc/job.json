@@ -1,0 +1,89 @@
+{
+  "slug": "did-you-know-honey-never-goes-bad-jars-of-honey-found-in-anc",
+  "topic": "Did you know honey never goes bad? Jars of honey found in ancient Egyptian tombs were still safe to eat after thousands of years!",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-25T10:21:39.148Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-25T10:22:13.806Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-29T10:00:44.296Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8/10)"
+    },
+    {
+      "at": "2026-11-29T10:28:22.037Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-29T10:33:54.230Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-29T10:33:54.253Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-29T10:40:07.195Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-29T13:21:20.145Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (59 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Well-documented on Wikipedia (Honey article). Easy to picture: a golden honey jar next to an Egyptian tomb. Kids love sharing it. It's a different area from the animal, plant, space and landmark facts already used.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 8,
+    "why": "Mở đầu hấp dẫn (mật ong để được hàng nghìn năm, đối lập với bánh của Beo), đúng sự thật (mật ong trong mộ Ai Cập, ít nước, nhiều đường nên vi khuẩn khó sống; kết tinh đường có thể làm ấm cho chảy), chủ đề quen thuộc, dễ dựng hình và nhiều người tìm; điểm yếu là hơi ngắn, giải thích còn đơn giản (thiếu nhắc tới độ axit/enzyme, và \"microbes get thirsty\" hơi nhân hóa), cuối bài hơi chung chung và thiếu một câu hỏi/mẹo hấp dẫn để giữ chân đến cuối.",
+    "hash": "4d53d9870b7529d6"
+  },
+  "autoPicked": true,
+  "longJob": "why-is-it-that-honey-never-goes-bad-jars-of-honey-found-in-a",
+  "inspect": {
+    "at": "2026-11-29T10:40:07.194Z",
+    "perMinute": 2,
+    "byKind": {
+      "head-cut": {
+        "count": 2,
+        "seconds": 1.5
+      }
+    }
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-11-29T13:21:20.144Z",
+    "mtimeMs": 1795948805537.5007,
+    "ok": true,
+    "problems": [],
+    "seconds": 59
+  },
+  "autoApproved": "2026-11-29T13:21:20.144Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/The Food That Never Goes Bad",
+        "publishAt": "2027-01-02T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.673Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "The Food That Never Goes Bad",
+    "mtime": 1795958480227.394,
+    "at": "2026-11-29T13:27:41.296Z"
+  }
+}

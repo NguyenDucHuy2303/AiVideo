@@ -1,0 +1,203 @@
+[
+  {
+    "id": "cao",
+    "name": "Cáo",
+    "kind": "animal",
+    "look": {
+      "species": "fox",
+      "color": "#e2692a"
+    },
+    "scale": 0.7,
+    "group": false,
+    "speaks": [
+      "Cáo"
+    ],
+    "role": "Cáo lông đỏ cam, đuôi xù to đầu trắng, mắt xếch láo liên, dáng gầy nhỏ, hay ưỡn ngực vênh mặt.",
+    "designed": true
+  },
+  {
+    "id": "ho",
+    "name": "Hổ",
+    "kind": "animal",
+    "look": {
+      "species": "tiger",
+      "color": "#e8923a"
+    },
+    "scale": 2,
+    "group": false,
+    "speaks": [
+      "Hổ"
+    ],
+    "role": "Hổ chúa sơn lâm to lớn, lông vàng cam sọc đen, bụng trắng, râu dài, mắt vàng, tròn trịa dễ thương, gầm không lộ nanh.",
+    "designed": true
+  },
+  {
+    "id": "tho",
+    "name": "Thỏ",
+    "kind": "animal",
+    "look": {
+      "species": "rabbit",
+      "color": "#ffffff"
+    },
+    "scale": 0.6,
+    "group": false,
+    "speaks": [
+      "Thỏ"
+    ],
+    "role": "Chú thỏ trắng tai dài, mắt tròn đen, nhỏ nhắn lanh lợi, người hùng nhanh trí của rừng.",
+    "designed": true
+  },
+  {
+    "id": "huou",
+    "name": "Hươu",
+    "kind": "animal",
+    "look": {
+      "species": "deer",
+      "color": "#b8803f"
+    },
+    "scale": 1.1,
+    "group": false,
+    "speaks": [
+      "Hươu"
+    ],
+    "role": "Chị hươu sao lông nâu vàng đốm trắng, chân mảnh, mắt to hiền, bạn của Thỏ.",
+    "designed": true
+  },
+  {
+    "id": "ga_trong",
+    "name": "Gà Trống",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#d9541e"
+    },
+    "scale": 0.9,
+    "group": false,
+    "speaks": [
+      "Gà Trống"
+    ],
+    "role": "Bác gà rừng đầu đàn lông đỏ cam, đuôi xanh đen óng, mào đỏ.",
+    "designed": true
+  },
+  {
+    "id": "ga_mai",
+    "name": "Bầy gà mái",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#8b5a2b"
+    },
+    "scale": 0.8,
+    "group": true,
+    "speaks": [],
+    "role": "Bầy gà mái rừng lông nâu, bới đất tìm sâu, hoảng chạy tán loạn.",
+    "designed": true
+  },
+  {
+    "id": "ga_con",
+    "name": "Gà con",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#f5d742"
+    },
+    "scale": 0.4,
+    "group": true,
+    "speaks": [],
+    "role": "Đàn gà con lông vàng tươi theo mẹ.",
+    "designed": true
+  },
+  {
+    "id": "cu_ong",
+    "name": "Cụ ông kể chuyện",
+    "kind": "human",
+    "look": {
+      "body": "elder",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "ngu_than",
+          "color": "#1f2430",
+          "trim": "#1f2430",
+          "length": "shin",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#f5f5f0",
+          "length": "ankle"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#d9d9d9"
+      },
+      "headwear": "khan_xep",
+      "beard": "#e6e6e6",
+      "prop": {
+        "type": "stick"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "droopy",
+        "nose": "long",
+        "brows": "bushy",
+        "wrinkles": true,
+        "mustache": "droopy"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [],
+    "role": "Cụ ông dưới gốc đa đầu làng, áo dài ngũ thân the thâm, quần trắng, khăn xếp, ngồi chiếu cói kể chuyện.",
+    "designed": true
+  },
+  {
+    "id": "tre_con",
+    "name": "Trẻ con trong làng",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8d6e63",
+          "trim": "#5d4037",
+          "length": "waist",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5d4037",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.15
+      }
+    },
+    "scale": 0.8,
+    "group": true,
+    "speaks": [],
+    "role": "Đám trẻ tóc để chỏm, áo cánh ngắn nâu, quần lửng, đi chân đất, khoanh tay ngồi nghe kể chuyện.",
+    "designed": true
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 14.13,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 1.4,
+      "do": "point",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 9.89,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Maps Need a Start</text><rect x=\"60\" y=\"140\" width=\"380\" height=\"300\" rx=\"20\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><path d=\"M110 380 L180 250 L260 330 L330 200 L400 290\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"6\" stroke-dasharray=\"16 12\" class=\"flow\" data-in=\"2\"/><circle cx=\"330\" cy=\"200\" r=\"18\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"2.5\"/><text x=\"250\" y=\"490\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"1.5\">Sea map</text><rect x=\"560\" y=\"140\" width=\"380\" height=\"300\" rx=\"20\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5\"/><path d=\"M600 300 Q640 270 680 300 T760 300 T840 300 T920 300\" fill=\"none\" stroke=\"#fffaf0\" stroke-width=\"6\" class=\"pulse\" data-in=\"6\"/><text x=\"750\" y=\"490\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"7\">No signs!</text><text x=\"750\" y=\"230\" font-family=\"sans-serif\" font-size=\"80\" text-anchor=\"middle\" fill=\"#fffaf0\" class=\"pulse\" data-in=\"8\">?</text></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 8.48
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

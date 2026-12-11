@@ -1,0 +1,111 @@
+{
+  "castFile": "cast.json",
+  "duration": 12.8,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\">Two Ways to Measure a Day</text><rect data-in=\"2\" x=\"40\" y=\"110\" width=\"450\" height=\"450\" rx=\"24\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><g data-in=\"3.5\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"3\"><circle class=\"pulse\" cx=\"90\" cy=\"200\" r=\"9\"/><circle class=\"pulse\" cx=\"440\" cy=\"210\" r=\"9\"/><circle class=\"pulse\" cx=\"80\" cy=\"440\" r=\"9\"/><circle class=\"pulse\" cx=\"450\" cy=\"430\" r=\"9\"/><circle class=\"pulse\" cx=\"260\" cy=\"190\" r=\"9\"/></g><text data-in=\"3.5\" x=\"265\" y=\"160\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#2a2a40\">Far stars</text><icon name=\"Venus\" x=\"165\" y=\"250\" size=\"200\" data-in=\"2.5\"/><g data-in=\"4.5\" fill=\"#e53935\" stroke=\"#e53935\" stroke-width=\"6\"><path fill=\"none\" d=\"M140,260 Q265,200 390,260\"/><polygon points=\"390,260 376,262 382,248\"/></g><text data-in=\"5\" x=\"265\" y=\"530\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\">One spin</text><rect data-in=\"6\" x=\"510\" y=\"110\" width=\"450\" height=\"450\" rx=\"24\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><icon name=\"Venus\" x=\"640\" y=\"290\" size=\"200\" data-in=\"6.5\"/><icon name=\"sun\" x=\"560\" y=\"150\" size=\"80\" data-in=\"7\"/><icon name=\"sun\" x=\"820\" y=\"150\" size=\"80\" data-in=\"8\"/><g data-in=\"8\" fill=\"#fb8c00\" stroke=\"#fb8c00\" stroke-width=\"6\"><line class=\"flow\" x1=\"650\" y1=\"190\" x2=\"790\" y2=\"190\"/><polygon points=\"810,190 785,175 785,205\"/></g><text data-in=\"7\" x=\"600\" y=\"270\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">1</text><text data-in=\"8\" x=\"860\" y=\"270\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">2</text><text data-in=\"8.5\" x=\"735\" y=\"530\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\">Sunrise to sunrise</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "Venus": {
+        "body": "<circle cx=\"16\" cy=\"16\" r=\"13\" fill=\"#efc27a\"/><path d=\"M3.6 12.5q12.4-4 24.8 0\" stroke=\"#d6964b\" stroke-width=\"2.4\" fill=\"none\" opacity=\".7\"/><path d=\"M3.2 18.5q12.8 4 25.6 0\" stroke=\"#d6964b\" stroke-width=\"2\" fill=\"none\" opacity=\".6\"/><path d=\"M6.5 24.6q9.5 2.6 19 0\" stroke=\"#e4ae63\" stroke-width=\"1.8\" fill=\"none\"/><path d=\"M6.8 7.6q9.2-2.4 18.4 0\" stroke=\"#f7d79c\" stroke-width=\"1.8\" fill=\"none\"/><circle cx=\"11\" cy=\"10.5\" r=\"3.2\" fill=\"#fff\" opacity=\".22\"/>",
+        "width": 32,
+        "height": 32
+      },
+      "sun": {
+        "body": "<g fill=\"none\"><path fill=\"#ff822d\" d=\"M13.638 3.202a2.936 2.936 0 0 1 4.724 0a2.94 2.94 0 0 0 3.25 1.055a2.936 2.936 0 0 1 3.822 2.778a2.94 2.94 0 0 0 2.008 2.763a2.936 2.936 0 0 1 1.46 4.494a2.94 2.94 0 0 0 0 3.416a2.936 2.936 0 0 1-1.46 4.494a2.94 2.94 0 0 0-2.008 2.763a2.936 2.936 0 0 1-3.823 2.778a2.94 2.94 0 0 0-3.249 1.055a2.936 2.936 0 0 1-4.724 0a2.94 2.94 0 0 0-3.25-1.055a2.936 2.936 0 0 1-3.822-2.778a2.94 2.94 0 0 0-2.008-2.763a2.936 2.936 0 0 1-1.46-4.494a2.94 2.94 0 0 0 0-3.416a2.936 2.936 0 0 1 1.46-4.494a2.94 2.94 0 0 0 2.008-2.763a2.936 2.936 0 0 1 3.823-2.778a2.94 2.94 0 0 0 3.249-1.055\"/><path fill=\"#fcd53f\" d=\"M25.062 21.232c-2.89 5.005-9.29 6.72-14.294 3.83s-6.72-9.29-3.83-14.294s9.29-6.72 14.294-3.83s6.72 9.29 3.83 14.294\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 7.68
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 17.8,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 12.46,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0.3\" x=\"500\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#2a2a40\">Inside a Wombat's Mouth</text><rect data-in=\"1\" x=\"50\" y=\"130\" width=\"540\" height=\"380\" rx=\"70\" fill=\"#e57373\" stroke=\"#3a2a20\" stroke-width=\"5\"/><g data-in=\"2.5\"><rect x=\"110\" y=\"150\" width=\"100\" height=\"120\" rx=\"20\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"240\" y=\"150\" width=\"100\" height=\"120\" rx=\"20\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"370\" y=\"150\" width=\"100\" height=\"120\" rx=\"20\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/></g><g data-in=\"3.5\"><rect x=\"110\" y=\"370\" width=\"100\" height=\"120\" rx=\"20\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"240\" y=\"370\" width=\"100\" height=\"120\" rx=\"20\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"370\" y=\"370\" width=\"100\" height=\"120\" rx=\"20\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/></g><g data-in=\"5\" class=\"pulse\"><circle cx=\"170\" cy=\"320\" r=\"12\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"290\" cy=\"325\" r=\"14\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"410\" cy=\"318\" r=\"12\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text data-in=\"6.5\" x=\"330\" y=\"560\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#e53935\">Flat molars</text><icon data-in=\"9\" name=\"pepper mill\" x=\"690\" y=\"170\" size=\"220\" class=\"float\"/><text data-in=\"10\" x=\"790\" y=\"480\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\">Pepper mill</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 10.68
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

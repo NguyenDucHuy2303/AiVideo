@@ -1,0 +1,464 @@
+{
+  "narration": "Một hôm, có người phi ngựa về báo tin dữ. Quân Nguyên Mông hùng mạnh ở phương Bắc đang lăm le sang xâm lược nước ta. Lính đưa tin (hoảng hốt): \"Bẩm cậu, giặc Nguyên sắp kéo sang đánh nước ta rồi!\" Trần Quốc Toản (tức giận): \"Giặc dám nhòm ngó đất nước ta sao?\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "linh_tin",
+        "place": "left",
+        "enter": "from_left",
+        "act": "ride",
+        "face": "worried",
+        "then": "swing",
+        "thenFace": "worried"
+      },
+      {
+        "id": "quoc_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "surprised",
+        "then": "still",
+        "thenFace": "angry"
+      },
+      {
+        "id": "linh_gac",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "run",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "full",
+    "crowd": {
+      "id": "linh_giac",
+      "count": 4,
+      "act": "march",
+      "then": "none"
+    }
+  },
+  "era": "ly_tran",
+  "duration": 12.4,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "linh_tin",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8a6a3a",
+            "trim": "#8b1a1a",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#8b1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "scroll"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thick"
+        }
+      },
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 520,
+      "scale": 0.92,
+      "facing": -1
+    },
+    {
+      "id": "linh_gac",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#3b3b3b",
+            "trim": "#8b1a1a",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#8b1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "tattoo": false,
+        "props": [
+          {
+            "type": "spear"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1.03,
+      "facing": 1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_1",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_2",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_3",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_4",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d8a878",
+        "outfit": {
+          "type": "enemy",
+          "color": "#6b5a3a",
+          "skirt": "#4a3a2a",
+          "trim": "#8a7a4a"
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "linh_tin",
+      "at": -0.1,
+      "do": "leap",
+      "onto": "ngua_toan",
+      "dur": 0.01,
+      "arc": 0
+    },
+    {
+      "actor": "linh_tin",
+      "at": 0,
+      "do": "ride",
+      "face": "worried"
+    },
+    {
+      "actor": "linh_tin",
+      "at": 6.2,
+      "do": "ride_swing",
+      "face": "worried"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 6.2,
+      "do": "still",
+      "face": "angry"
+    },
+    {
+      "actor": "linh_gac",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "gallop",
+      "face": "neutral",
+      "move": {
+        "speed": -716.6666666666667
+      }
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.4
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.4
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.4
+    },
+    {
+      "actor": "linh_giac_4",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.4
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "ngua_toan",
+        "linh_tin"
+      ],
+      "push": 0.06
+    }
+  ]
+}

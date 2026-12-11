@@ -1,0 +1,113 @@
+{
+  "slug": "why-is-it-that-the-eiffel-tower-grows-taller-in-summer-hot-w",
+  "topic": "Why is it that the Eiffel Tower grows taller in summer? Hot weather makes the iron expand by about 15 centimetres?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-27T10:00:31.028Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-27T14:57:05.211Z",
+      "status": "review",
+      "info": "1 vấn đề còn lại: The Short (scenes 1, 12, 18, 19, 29) has 228 words: it needs about 120–160."
+    },
+    {
+      "at": "2026-11-28T10:00:19.883Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-11-28T11:11:00.904Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-28T11:38:27.122Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-28T11:38:27.148Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-28T12:31:12.849Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-28T12:50:12.954Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-28T13:50:44.257Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (474 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Bản dài của Short \"Did you know the Eiffel Tower grows taller in summer? Hot weather makes the iron expand by about 15 centimetres!\"",
+  "wanted": true,
+  "fromShort": "did-you-know-the-eiffel-tower-grows-taller-in-summer-hot-wea",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-28T12:31:12.847Z",
+    "perMinute": 0.9,
+    "byKind": {
+      "still": {
+        "count": 7,
+        "seconds": 62.9
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-28T13:50:44.256Z",
+    "mtimeMs": 1795869063229.0708,
+    "ok": true,
+    "problems": [],
+    "seconds": 474
+  },
+  "autoApproved": "2026-11-28T13:50:44.256Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Does the Eiffel Tower Really Grow in Summer",
+      "publishAt": "2026-12-18T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.476Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Does the Eiffel Tower Really Grow in Summer",
+        "publishAt": "2026-12-25T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.477Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Does the Eiffel Tower Really Grow in Summer",
+        "publishAt": "2026-12-26T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.478Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Does the Eiffel Tower Really Grow in Summer",
+        "publishAt": "2026-12-26T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.481Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Does the Eiffel Tower Really Grow in Summer",
+    "mtime": 1795873844306.339,
+    "at": "2026-11-28T14:52:45.035Z"
+  }
+}

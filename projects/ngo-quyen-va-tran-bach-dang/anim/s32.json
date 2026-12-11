@@ -1,0 +1,390 @@
+{
+  "narration": "Các bạn nhỏ thân mến, Ngô Quyền thắng giặc không chỉ nhờ sức mạnh, mà nhờ biết suy nghĩ, biết quan sát thiên nhiên và biết đoàn kết mọi người. Khi gặp khó khăn, các bạn hãy bình tĩnh suy nghĩ, chắc chắn sẽ tìm ra cách nhé. Nếu thấy câu chuyện hay, các bạn hãy đăng ký kênh Huy Kể Chuyện để nghe thêm nhiều câu chuyện lịch sử thú vị nhé! Hẹn gặp lại các bạn!",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "ngo_vuong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "joy"
+      },
+      {
+        "id": "ngo_quyen_tran",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "ngo_man",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "linh_giac",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    },
+    "fx": [
+      "rays",
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 21.2,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "ngo_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a3a1a",
+            "trim": "#d4a017",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1e12",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#2a2a2a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ngo_quyen_tran",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "armor",
+          "color": "#5a4630",
+          "trim": "#8a6a3a"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngo_man",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3b4f6b",
+            "trim": "#24344a",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a3444",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a5040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#9a9a9a"
+        },
+        "beard": "#b8b8b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true,
+          "mustache": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "linh_giac_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ngo_vuong",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "ngo_vuong",
+      "at": 10.6,
+      "do": "wave",
+      "face": "joy"
+    },
+    {
+      "actor": "ngo_quyen_tran",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ngo_man",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "linh_giac_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 21.2,
+      "scale": 2.4
+    },
+    {
+      "fx": "sparkle",
+      "on": "ngo_vuong",
+      "at": 6.359999999999999,
+      "dur": 12.719999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "ngo_vuong",
+        "ngo_quyen_tran",
+        "ngo_man"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 10.6,
+      "type": "full",
+      "on": [
+        "ngo_vuong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

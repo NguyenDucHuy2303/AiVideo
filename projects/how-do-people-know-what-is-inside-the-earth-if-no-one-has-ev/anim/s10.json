@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 15.77,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 11.04,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"260\" y=\"75\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Seismic Waves</text><circle cx=\"500\" cy=\"330\" r=\"220\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"0.5\"/><circle cx=\"500\" cy=\"330\" r=\"120\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><circle cx=\"500\" cy=\"330\" r=\"45\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><polygon points=\"500,95 512,125 545,125 518,143 528,175 500,155 472,175 482,143 455,125 488,125\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"2\"/><circle cx=\"500\" cy=\"150\" r=\"50\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"5\" data-in=\"4\"/><circle cx=\"500\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"5\" data-in=\"5\"/><circle cx=\"500\" cy=\"150\" r=\"170\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"5\" data-in=\"6\"/><circle cx=\"500\" cy=\"150\" r=\"230\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"5\" data-in=\"7\"/><text x=\"580\" y=\"110\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"2\">Earthquake</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 9.46
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "narration": "Bỗng vụt một cái, Hổ nhảy phốc ra, giữ chặt Cáo dưới bàn chân to tướng. Hổ (hớn hở): \"Ha ha! Hôm nay ta có bữa trưa rồi!\" Cáo (hoảng hốt): \"Ối! Ối! Thả tôi ra!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "charge",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "fall",
+        "face": "surprised",
+        "then": "call",
+        "thenFace": "shout"
+      }
+    ],
+    "fx": [
+      "pop",
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.5,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8923a"
+      },
+      "x": -832,
+      "scale": 2,
+      "facing": 1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": 0,
+      "scale": 0.7,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "charge",
+      "face": "happy",
+      "move": {
+        "by": 1200,
+        "ease": "linear"
+      },
+      "dur": 9.5
+    },
+    {
+      "actor": "ho",
+      "at": 4.75,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "fall",
+      "face": "surprised"
+    },
+    {
+      "actor": "cao",
+      "at": 4.75,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": 489.99999999999994,
+        "ease": "in"
+      },
+      "dur": 4.75
+    }
+  ],
+  "fx": [
+    {
+      "fx": "pop",
+      "on": "ho",
+      "at": 4.75,
+      "dur": 5.7
+    },
+    {
+      "fx": "shake",
+      "at": 4.75,
+      "power": 0.5
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho",
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

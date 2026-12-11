@@ -1,0 +1,102 @@
+{
+  "narration": "Hổ nheo mắt nhìn con cáo bé nhỏ. Nó chẳng tin chút nào. Hổ (cười): \"Ha ha! Ngươi bé tí thế này mà làm vua muôn thú à?\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "idle",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "worried",
+        "then": "idle",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.6,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8923a"
+      },
+      "x": 832,
+      "scale": 2,
+      "facing": -1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": -520,
+      "scale": 0.7,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "ho",
+      "at": 3.8,
+      "do": "idle",
+      "face": "laugh"
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "idle",
+      "face": "worried"
+    },
+    {
+      "actor": "cao",
+      "at": 3.8,
+      "do": "idle",
+      "face": "worried"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho",
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

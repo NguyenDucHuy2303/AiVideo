@@ -1,0 +1,215 @@
+{
+  "narration": "Các bạn nhỏ ơi, Tết đến, nhà bạn có gói bánh chưng không? Bạn có biết vì sao bánh chưng lại vuông, còn bánh giầy lại tròn không? Hôm nay, Huy Kể Chuyện sẽ kể cho các bạn nghe truyền thuyết Bánh chưng, bánh giầy nhé!",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "bowls",
+      "mat"
+    ],
+    "shot": "medium",
+    "crowd": {
+      "id": "tre_em",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "van_lang",
+  "duration": 13.5,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      },
+      {
+        "type": "mat",
+        "x": 260
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "tre_em_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_4",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1860,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tre_em_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_em_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_em_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "tre_em_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "tre_em_1",
+      "at": 4.05,
+      "dur": 8.1
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "tre_em_1",
+        "tre_em_4"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.75,
+      "type": "full",
+      "on": [
+        "tre_em_1"
+      ],
+      "push": 0.06
+    }
+  ]
+}

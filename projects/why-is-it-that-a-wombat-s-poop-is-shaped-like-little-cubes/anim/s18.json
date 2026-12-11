@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 16.17,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 11.32,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#2a2a40\" data-in=\"0\">Uneven squeeze</text><circle cx=\"220\" cy=\"330\" r=\"130\" fill=\"#f8b4b4\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><circle cx=\"220\" cy=\"330\" r=\"70\" fill=\"#8d5a3b\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"500\" cy=\"330\" r=\"130\" fill=\"#f8b4b4\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5\"/><rect x=\"430\" y=\"260\" width=\"140\" height=\"140\" rx=\"40\" fill=\"#8d5a3b\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5.5\"/><circle cx=\"780\" cy=\"330\" r=\"130\" fill=\"#f8b4b4\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"9\"/><rect x=\"710\" y=\"260\" width=\"140\" height=\"140\" rx=\"8\" fill=\"#8d5a3b\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"9.5\"/><path class=\"flow\" d=\"M220 120V190M202 170L220 190L238 170M220 540V470M202 510L220 470L238 510\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"14 8\" data-in=\"2\"/><path class=\"flow\" d=\"M45 330H80M65 315L80 330L65 345M395 330H360M375 315L360 330L375 345\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"6\" stroke-dasharray=\"8 6\" data-in=\"3\"/><path class=\"flow\" d=\"M500 120V190M482 170L500 190L518 170M500 540V470M482 510L500 470L518 510\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"14 8\" data-in=\"6\"/><path class=\"flow\" d=\"M325 330H360M345 315L360 330L345 345M675 330H640M655 315L640 330L655 345\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"6\" stroke-dasharray=\"8 6\" data-in=\"6.5\"/><path class=\"flow\" d=\"M780 120V190M762 170L780 190L798 170M780 540V470M762 510L780 470L798 510\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"14 8\" data-in=\"10\"/><path class=\"flow\" d=\"M605 330H640M625 315L640 330L625 345M955 330H920M935 315L920 330L935 345\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"6\" stroke-dasharray=\"8 6\" data-in=\"10.5\"/><text x=\"220\" y=\"575\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"1.5\">round</text><text x=\"500\" y=\"575\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"7\">rounded square</text><text x=\"780\" y=\"575\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\" data-in=\"11\">neat square</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 9.7
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

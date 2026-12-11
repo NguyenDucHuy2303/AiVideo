@@ -1,0 +1,351 @@
+{
+  "narration": "Lúc nước triều rút, mọi người lội xuống lòng sông, đóng từng chiếc cọc xuống bùn, thành hàng hàng lớp lớp ở hai bên cửa biển. Khi nước triều lên, cả bãi cọc chìm sâu, không ai nhìn thấy. Dân làng (cười): \"Nước lên rồi, chẳng thấy cọc đâu cả!\" Ngô Quyền (cười): \"Tốt lắm! Giặc sẽ không ngờ được đâu.\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ngo_quyen",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "ngo_man",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "tuong_si",
+      "count": 3,
+      "act": "cheer",
+      "then": "none"
+    },
+    "fx": [],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 15.833333333333334,
+  "time": "dusk",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "ngo_quyen",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a4a32",
+            "trim": "#4a2e20",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a3a28",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngo_man",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3b4f6b",
+            "trim": "#24344a",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a3444",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a5040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#9a9a9a"
+        },
+        "beard": "#b8b8b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true,
+          "mustache": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "tuong_si_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f4a6b",
+            "trim": "#1f2f45",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a3a",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2a1a10",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "tuong_si_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f4a6b",
+            "trim": "#1f2f45",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a3a",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2a1a10",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "tuong_si_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2f4a6b",
+            "trim": "#1f2f45",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a3a",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2a1a10",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ngo_quyen",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "ngo_quyen",
+      "at": 7.92,
+      "do": "cheer",
+      "face": "laugh"
+    },
+    {
+      "actor": "ngo_man",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "tuong_si_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tuong_si_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tuong_si_3",
+      "at": 0,
+      "do": "cheer"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "ngo_quyen",
+        "ngo_man"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.92,
+      "type": "full",
+      "on": [
+        "ngo_quyen"
+      ],
+      "push": 0.06
+    }
+  ]
+}

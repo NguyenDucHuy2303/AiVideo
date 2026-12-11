@@ -1,0 +1,742 @@
+[
+  {
+    "id": "quoc_toan",
+    "name": "Trần Quốc Toản",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "giao_linh",
+          "color": "#2e6fa8",
+          "trim": "#e8e0c8",
+          "length": "shin",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#3b2f22",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#e8e0c8",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "sword"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "button",
+        "brows": "thick",
+        "eyeScale": 1.1
+      },
+      "headwear": "khan_chit"
+    },
+    "scale": 0.92,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "quoc_toan_tran",
+    "name": "Trần Quốc Toản ra trận",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#6b4a2a",
+          "trim": "#c0392b",
+          "length": "hip",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#3b2f22",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#8b1a1a",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "sword"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "button",
+        "brows": "thick",
+        "eyeScale": 1.1
+      },
+      "headwear": "khan_chit"
+    },
+    "scale": 0.92,
+    "group": false,
+    "formOf": "quoc_toan",
+    "designed": true
+  },
+  {
+    "id": "vua_nhan_tong",
+    "name": "Vua Trần Nhân Tông",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#e0aa74",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "vien_linh",
+          "color": "#f0d98a",
+          "trim": "#b8860b",
+          "length": "ankle",
+          "sleeves": "wide",
+          "pattern": "dragon"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#7a4a12",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#8b1a1a",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "crown",
+      "beard": "#1a1a1a",
+      "face": {
+        "shape": "oval",
+        "eyes": "droopy",
+        "nose": "round",
+        "brows": "thin",
+        "mustache": "thin"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "hung_dao",
+    "name": "Hưng Đạo Vương",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "color": "#5a5a5a",
+        "skirt": "#8b1a1a",
+        "trim": "#c9a227",
+        "top": {
+          "cut": "giao_linh",
+          "color": "#7a1f1f",
+          "trim": "#c9a227",
+          "length": "ankle",
+          "sleeves": "wide",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#2b2b2b",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#c9a227",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "turban",
+        "color": "#1a1a1a"
+      },
+      "headwear": "helmet",
+      "cape": false,
+      "beard": "#1a1a1a",
+      "prop": {
+        "type": "scroll"
+      },
+      "face": {
+        "shape": "square",
+        "eyes": "almond",
+        "nose": "long",
+        "brows": "bushy",
+        "mustache": "thick"
+      }
+    },
+    "scale": 1.05,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "quang_khai",
+    "name": "Trần Quang Khải",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "giao_linh",
+          "color": "#6b4226",
+          "trim": "#c9a227",
+          "length": "ankle",
+          "sleeves": "wide",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#2b2b2b",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#8b1a1a",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "turban",
+        "color": "#1a1a1a"
+      },
+      "beard": "#1a1a1a",
+      "prop": {
+        "type": "sword"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "long",
+        "brows": "thick",
+        "mustache": "thin"
+      }
+    },
+    "scale": 1.03,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "nguyen_khoai",
+    "name": "Nguyễn Khoái",
+    "kind": "human",
+    "look": {
+      "body": "strong",
+      "build": "heavy",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "armor",
+        "color": "#6b5a3a",
+        "skirt": "#2e6b4a",
+        "trim": "#c9a227"
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "helmet",
+      "cape": false,
+      "beard": "#1a1a1a",
+      "prop": {
+        "type": "sword"
+      },
+      "face": {
+        "shape": "square",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick",
+        "mustache": "thick"
+      }
+    },
+    "scale": 1.05,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "khanh_du",
+    "name": "Trần Khánh Dư",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#c99560",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#6b4a2a",
+          "trim": "#4a3b2a",
+          "length": "hip",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#3b2f22",
+          "length": "knee"
+        },
+        "belt": {
+          "color": "#4a3b2a",
+          "ends": false
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "prop": {
+        "type": "basket"
+      },
+      "face": {
+        "shape": "square",
+        "eyes": "narrow",
+        "nose": "round",
+        "brows": "bushy",
+        "mustache": "thick"
+      },
+      "beard": "#2b2b2b"
+    },
+    "scale": 1,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "ong_lao",
+    "name": "Ông lão gia nô",
+    "kind": "human",
+    "look": {
+      "body": "elder",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#6b4a2a",
+          "trim": "#2b2b2b",
+          "length": "hip",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#2b2b2b",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#6b4f2a",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#e8e8e8"
+      },
+      "beard": "#f0f0f0",
+      "prop": {
+        "type": "stick"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "droopy",
+        "nose": "long",
+        "brows": "bushy",
+        "wrinkles": true,
+        "mustache": "droopy"
+      }
+    },
+    "scale": 0.95,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "gia_no",
+    "name": "Gia nô",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#2f4a6b",
+          "trim": "#1f1f1f",
+          "length": "hip",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#3b2f22",
+          "length": "knee"
+        },
+        "belt": {
+          "color": "#4a3b2a",
+          "ends": false
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "tattoo": false,
+      "props": [
+        {
+          "type": "spear"
+        },
+        {
+          "type": "shield"
+        }
+      ],
+      "face": {
+        "shape": "square",
+        "eyes": "almond",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "designed": true
+  },
+  {
+    "id": "linh_tin",
+    "name": "Lính đưa tin",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8a6a3a",
+          "trim": "#8b1a1a",
+          "length": "hip",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#2b2b2b",
+          "length": "knee"
+        },
+        "belt": {
+          "color": "#8b1a1a",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "tattoo": false,
+      "props": [
+        {
+          "type": "scroll"
+        }
+      ],
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thick"
+      }
+    },
+    "scale": 0.97,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "linh_gac",
+    "name": "Lính gác",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#3b3b3b",
+          "trim": "#8b1a1a",
+          "length": "hip",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#2b2b2b",
+          "length": "knee"
+        },
+        "belt": {
+          "color": "#8b1a1a",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "tattoo": false,
+      "props": [
+        {
+          "type": "spear"
+        }
+      ],
+      "face": {
+        "shape": "square",
+        "eyes": "narrow",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1.03,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "vi_quan",
+    "name": "Vị quan",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "heavy",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "giao_linh",
+          "color": "#4a5a3a",
+          "trim": "#c9a227",
+          "length": "ankle",
+          "sleeves": "wide",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#2b2b2b",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#2b2b2b",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "turban",
+        "color": "#1a1a1a"
+      },
+      "beard": "#3b3b3b",
+      "prop": {
+        "type": "scroll"
+      },
+      "face": {
+        "shape": "jowl",
+        "eyes": "narrow",
+        "nose": "round",
+        "brows": "thick",
+        "mustache": "droopy"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "thoat_hoan",
+    "name": "Thoát Hoan",
+    "kind": "human",
+    "look": {
+      "body": "strong",
+      "build": "heavy",
+      "skin": "#d8a878",
+      "outfit": {
+        "type": "enemy",
+        "color": "#5a3a1a",
+        "skirt": "#3b3b3b",
+        "trim": "#b8962e"
+      },
+      "hair": {
+        "style": "long",
+        "color": "#1a1a1a"
+      },
+      "headwear": "enemy_helmet",
+      "beard": "#1a1a1a",
+      "prop": {
+        "type": "sword"
+      },
+      "face": {
+        "shape": "jowl",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick",
+        "mustache": "droopy",
+        "eyeScale": 1.1
+      }
+    },
+    "scale": 1.1,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "linh_giac",
+    "name": "Lính giặc",
+    "kind": "human",
+    "look": {
+      "body": "strong",
+      "build": "average",
+      "skin": "#d8a878",
+      "outfit": {
+        "type": "enemy",
+        "color": "#6b5a3a",
+        "skirt": "#4a3a2a",
+        "trim": "#8a7a4a"
+      },
+      "hair": {
+        "style": "long",
+        "color": "#1a1a1a"
+      },
+      "headwear": "enemy_helmet",
+      "beard": "#1a1a1a",
+      "prop": {
+        "type": "sword"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick",
+        "mustache": "droopy",
+        "eyeScale": 1.1
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "designed": true
+  },
+  {
+    "id": "dan_lang",
+    "name": "Dân làng",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "giao_linh",
+          "color": "#7a6a4a",
+          "trim": "#4a3b2a",
+          "length": "hip",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#3b2f22",
+          "length": "knee"
+        },
+        "belt": {
+          "color": "#4a3b2a",
+          "ends": false
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "prop": {
+        "type": "flag"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "designed": true
+  },
+  {
+    "id": "ngua_toan",
+    "name": "Ngựa của Quốc Toản",
+    "kind": "horse",
+    "look": {
+      "kind": "plain",
+      "color": "#8b5a2b",
+      "mane": "#2b1a0a",
+      "saddle": "#8b1a1a"
+    },
+    "scale": 1,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "ngua_tin",
+    "name": "Ngựa của lính đưa tin",
+    "kind": "horse",
+    "look": {
+      "kind": "plain",
+      "color": "#5a3a1a",
+      "mane": "#1a1a1a",
+      "saddle": "#4a3b2a"
+    },
+    "scale": 1,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "ngua_giac",
+    "name": "Ngựa của Thoát Hoan",
+    "kind": "horse",
+    "look": {
+      "kind": "plain",
+      "color": "#d8d0c0",
+      "mane": "#4a3b2a",
+      "saddle": "#3b3b3b"
+    },
+    "scale": 1.1,
+    "group": false,
+    "designed": true
+  }
+]

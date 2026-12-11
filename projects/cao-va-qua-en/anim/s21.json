@@ -1,0 +1,111 @@
+{
+  "narration": "Cáo ngoe nguẩy cái đuôi, chạy biến vào bụi rậm. Quạ ngồi ngẩn ngơ trên cành cây. Quạ (khóc): \"Ôi, sao mình dại thế này!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "happy",
+        "then": "run",
+        "thenFace": "happy"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.433333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "run",
+      "face": "happy",
+      "move": {
+        "by": 600,
+        "ease": "linear"
+      },
+      "dur": 7.433333333333334
+    },
+    {
+      "actor": "cao",
+      "at": 3.72,
+      "do": "run",
+      "face": "happy",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 3.7133333333333334
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "sad"
+    },
+    {
+      "actor": "qua",
+      "at": 3.72,
+      "do": "worry",
+      "face": "sad"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao",
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "castFile": "cast.json",
+  "duration": 9.67,
+  "time": "day",
+  "place": "a bright cozy modern Vietnamese living room: a sofa, a rug, a big window, a front door, no people",
+  "set": {
+    "name": "plain"
+  },
+  "mood": "playful",
+  "speakerShots": false,
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 500,
+      "facing": -1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 300,
+      "facing": -1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -260,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -420,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0.2,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 3.688,
+      "do": "idle",
+      "lookAt": "boi",
+      "face": "surprised"
+    },
+    {
+      "actor": "huy",
+      "at": 5.73,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 7.63,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "items": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "share": 0.56,
+      "push": 0.025
+    }
+  ],
+  "style": "hien_dai",
+  "styleLook": {},
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7eec286e69a1.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

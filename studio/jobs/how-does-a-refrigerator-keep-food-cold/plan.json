@@ -1,0 +1,731 @@
+{
+  "title": "How Does a Fridge Keep Food Cold? It Moves Heat Out!",
+  "question": "How does a refrigerator keep food cold?",
+  "answer": "A fridge doesn't put cold in. It takes heat out. A special liquid in hidden pipes soaks up heat inside the fridge as it turns into a gas. A pump squeezes the gas, and pipes on the back let the heat out into the kitchen. Then it goes round again. In the cold, germs grow much more slowly, so food stays good for longer.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A bright family kitchen. Bối opens a big white fridge and a little cold mist floats out, while Beo peeks inside on tiptoe and Huy smiles beside them."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Brrr! The fridge is so cold inside, and the kitchen is so warm."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Is there a snowman living in there?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "No snowman, Beo. But it's a great question. How does a fridge keep food cold?"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to the camera next to a cartoon fridge. A small red heat squiggle waves goodbye as it leaves the fridge through the back."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is a surprise. A fridge does not put cold into your food. It takes heat out, and it sends that heat into your kitchen! Today we'll follow the heat on its trip. We'll find the hidden pipes, the humming pump, and the secret that keeps food from going bad."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "compare",
+        "what": "On the left, an old wooden icebox with a big block of ice inside. On the right, a modern fridge with no ice block, just shelves of food."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "I know! There's a big block of ice hidden inside, like in a picnic cooler."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good thinking, Bối! Long ago, people really did use iceboxes filled with ice. But ice melts, so somebody had to keep bringing more. A modern fridge has no ice block making it cold. So there must be another trick."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo imagines a tiny cartoon cloud with a happy face blowing cold wind inside the fridge. Bối giggles and Huy listens kindly."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Maybe a little cold wind lives inside and blows all day!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "I love that, Beo. Some fridges do have a small fan inside. But a fan only moves air around. It can't make cold by itself."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So where does the cold come from?"
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "That's the thing. The cold doesn't come from anywhere. Let's find out why."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A steaming cup of cocoa and a cold ice lolly on a table. Red arrows show heat flowing from the warm cocoa into the cooler air, and from the warmer air into the ice lolly."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "First we need to know about heat. Heat is a kind of energy. It's what makes things feel warm. And heat has one big habit. On its own, it always moves from warmer things to cooler things."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng carries a mug of cocoa and an ice lolly on a tray. The ice lolly is dripping onto his shoe, and he looks down in surprise."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I brought a warm cocoa and a cold ice lolly to show you!"
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Oh no, the lolly is dripping on my shoe!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "That's heat at work, Hùng. Heat from the warm room is moving into your cold lolly, so it melts. And the cocoa is slowly giving its heat away, so it cools down."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A cut-away fridge with food on the shelves. Small red heat squiggles leave the food and travel out to the back of the fridge, where they float into the kitchen."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cold isn't a thing you can pour in. Cold just means there is less heat. So to make food cold, a fridge has to carry heat out of the inside and put it somewhere else. That's its whole job."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up a card with a fridge and an arrow pointing out of it, with the words Heat out!"
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "So here's step one. A fridge doesn't make cold. It takes heat away."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "A fridge drawn see-through, showing thin pipes in a loop. Labels show pipes inside the walls, a pump at the bottom, and coils on the back. A blue liquid flows inside the pipes."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So how does it carry the heat? A fridge is full of hidden pipes, and they make one big loop. Inside them flows a special fluid called a refrigerant. A fluid is anything that can flow, like a liquid or a gas. The refrigerant is the heat carrier, like a delivery truck for heat."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Beo holds out an empty cup towards the fridge, hoping. Hùng gently shakes his head and points to the closed pipes."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Is it lemonade? Can I have some?"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Sorry, Beo! It's not for drinking. It stays shut inside the pipes, so nobody ever touches it."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối stands by a swimming pool, wet and shivering a little in the breeze, with tiny water drops rising from her arms as wisps."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "When I get out of the pool, I feel cold, even on a sunny day!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That's the secret, Bối! The water on your skin slowly turns into a gas and floats away. That's called evaporating. To turn into a gas, water needs heat, so it takes heat from your skin. That's why you feel cold."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom into a pipe inside the fridge wall. The blue liquid refrigerant bubbles and turns into gas, and red heat dots from the fridge air jump into the pipe."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The fridge does the same trick. Inside the fridge walls, the refrigerant is very cold, and it's a liquid. It soaks up heat from the air and food around it. That heat makes it turn into a gas. These cold pipes are called the evaporator, because that's where the refrigerant evaporates."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "Inside the fridge, curved arrows show air moving past the cold pipes. The arrows start orange and turn blue as the air passes the pipes and flows over the food."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Air in the fridge moves past the cold pipes, and some fridges use a little fan to help. The air gives its heat to the pipes and comes back cooler. Then it cools the milk, the cheese and the fruit."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Beo pretends to be a pipe, slurping up red heat dots with a straw. Bối laughs."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "The pipe is eating the heat! Yum yum!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "That's a great way to say it, Beo! It soaks up heat like a sponge soaks up water."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a card showing a liquid drop turning into a gas cloud, with red heat dots going into it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step two. When a liquid turns into a gas, it soaks up heat, and that cools the inside of the fridge."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "labels",
+        "what": "The bottom back of a fridge, with a round black box labelled compressor and a small label saying electric motor. Hum lines come from it, and Hùng puts a hand to his ear."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Listen! Hear that quiet humming? That's the fridge's pump."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Right, Hùng. It's called the compressor, and an electric motor runs it. Now the refrigerant is a gas full of heat. The compressor squeezes that gas into a much smaller space."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng pumps up a football with a hand bicycle pump. Little warm wavy lines rise from the bottom of the pump."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "When I pump up a ball for a long time, the bottom of the pump gets a little warm!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes! When you squeeze a gas, it gets hotter. Your pump is squeezing air. The fridge's compressor squeezes the refrigerant, so the gas gets hot. It's even hotter than the kitchen now."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom into the pipe after the compressor. Lots of tiny gas dots are crowded close together, glowing orange and red."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Remember heat's habit? It moves from warmer to cooler. Before, the gas was cold. Now it's hotter than the kitchen air. So the heat is ready to leave."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "labels",
+        "what": "The back of a fridge with zigzag coils labelled condenser. Red heat waves drift out into the kitchen air, and the gas inside turns back into blue liquid drops."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The hot gas flows through the zigzag coils on the back or under the fridge. These are called the condenser. Here the heat escapes into the kitchen air. As the gas loses its heat, it turns back into a liquid."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối points from a yogurt pot inside the fridge to the back of the fridge, amazed. Beo wears tiny sunglasses and waves at a red heat squiggle wearing a sun hat."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So the heat from my yogurt ends up in the kitchen!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "The yogurt heat is going on holiday!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a card showing a squeezed gas, then heat waves leaving the back of a fridge."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Step three. Squeeze the gas and it gets hot, so it can drop its heat outside the fridge."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A narrow opening in the pipe labelled expansion valve. The liquid squeezes through and spreads out into a wider pipe, turning icy blue with tiny frost sparkles."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now the liquid is warm-ish and squeezed tight. Next it goes through a tiny narrow gap called the expansion valve. On the other side, it isn't squeezed any more. Some of it quickly turns into gas, and that makes the whole liquid get very cold, colder than the inside of the fridge."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "A round race track drawn as a loop with four stops. Evaporator inside the fridge in blue, compressor, condenser on the back in red, expansion valve. A little refrigerant car drives round and round."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And now the very cold liquid flows back into the pipes inside the fridge, ready to soak up more heat. Round and round it goes, like a car on a race track. It picks up heat inside, then drops it outside, again and again."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "Three big thermometers side by side. The kitchen shows about 25 °C, the fridge shows about 4 °C, and the freezer shows about minus 18 °C."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A home fridge is usually kept at about 4 or 5 degrees Celsius. That's chilly, but not freezing. The freezer uses the same loop to get much colder, about minus 18 degrees. That's colder than a snowy winter day in many places!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom onto a strawberry. Tiny cartoon germs with sleepy faces move very slowly in the cold, with little snowflakes around them."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "But why does cold keep food good?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Food goes bad because of tiny living things called germs, like bacteria. They're too small to see. Most of them grow fast in warm places. In the cold, they grow much more slowly. They don't all go away, so food still doesn't last forever. But it stays good for longer."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Beo imagines germs wearing pajamas and snoring under a blanket on a slice of cheese. Bối laughs."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "The germs put on pajamas and go to sleep!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Ha! Something like that, Beo. They get very slow and lazy in the cold."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a card with a snowflake next to a sleepy germ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step four. The loop keeps going round, and the cold slows down the germs that spoil food."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng puts one small drop of water on the back of his hand and blows on it gently. A big splash of water has also landed on his shirt by mistake."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "You can feel the fridge trick yourself! Put one little drop of water on the back of your hand. Then blow on it gently."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Oops, I used way too much water. My shirt's all wet! Just one drop is enough."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "It feels cool! The water is taking heat from my hand as it evaporates."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "A hot summer kitchen with a fan and a sun in the window. Bối stands by the fridge with the door wide open, imagining cool air filling the room."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine this. It's a very hot day. What if we leave the fridge door open to cool down the whole kitchen?"
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "The cold would come out and the kitchen would get cooler!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "arrows",
+        "what": "The open fridge in the kitchen. Blue arrows go out the front, and red heat arrows come out the back into the same room, making a circle. A tired cartoon compressor sweats."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Good guess, but think about the race track. The fridge grabs heat from the front and drops it out the back, into the same kitchen! So the room doesn't really cool down. The motor works extra hard, and that even adds a little more heat."
+        },
+        {
+          "who": "Beo",
+          "how": "worried",
+          "text": "Poor fridge! Close the door!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "A simple fridge with the refrigerant loop drawn in blue inside and red on the back, with heat arrows going from the food to the kitchen."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So a fridge doesn't make cold. A special fluid soaks up heat inside as it turns into gas. A pump squeezes it, and the heat goes out the back into the kitchen. Then it goes round again. The cold slows down germs, so food stays good longer."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "An old-time winter scene. People with saws cut big blocks of ice from a frozen lake, and a horse pulls a cart of ice blocks."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Here's a fun fact! Before fridges, people cut huge blocks of ice from frozen lakes in winter. They kept it in icehouses and sold it to fill iceboxes."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "In the year 1856, the city of New York used about 100,000 tons of ice. That's heavier than about 500 blue whales!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "The whole family waves in the kitchen. Hùng holds an ice cube that is melting in his hand, and a big Subscribe to Ask Huy button glows on screen."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we'll ask another cool question. Why does ice float on water instead of sinking?"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Ice can swim?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Come back and find out! Subscribe to Ask Huy so you don't miss it. See you next time!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A refrigerator keeps things cold by taking heat away from the air inside and moving it to the air outside.",
+      "source": "Refrigerator"
+    },
+    {
+      "claim": "The heat pump in a fridge is usually driven by an electric motor.",
+      "source": "Refrigerator"
+    },
+    {
+      "claim": "Iceboxes use ice instead of electricity and only keep things cold until the ice melts. Refrigerator-sized iceboxes were used before there was electricity.",
+      "source": "Refrigerator"
+    },
+    {
+      "claim": "Refrigeration means removing heat from a space and moving it somewhere warmer.",
+      "source": "Vapor-compression refrigeration"
+    },
+    {
+      "claim": "A refrigerant is a working fluid that soaks up heat from a cold place and gives it out in a warmer place.",
+      "source": "Refrigeration"
+    },
+    {
+      "claim": "The system has four parts, a compressor, a condenser, an expansion valve and an evaporator, and the refrigerant goes round in a loop.",
+      "source": "Vapor-compression refrigeration"
+    },
+    {
+      "claim": "In the evaporator, the cold refrigerant takes heat from the air and turns into a gas. Air moves across it on its own or with a fan.",
+      "source": "Vapor-compression refrigeration"
+    },
+    {
+      "claim": "When the compressor squeezes the refrigerant gas to a higher pressure, the gas also gets hotter.",
+      "source": "Vapor-compression refrigeration"
+    },
+    {
+      "claim": "In the condenser, the heat goes out into the air and the refrigerant turns back into a liquid.",
+      "source": "Vapor-compression refrigeration"
+    },
+    {
+      "claim": "At the expansion valve the pressure drops suddenly and some of the liquid turns into gas, which makes the refrigerant colder than the space being cooled.",
+      "source": "Vapor-compression refrigeration"
+    },
+    {
+      "claim": "When liquids evaporate they cool things down. Long ago, Egyptians cooled water this way, and so did Coolgardie safes.",
+      "source": "Refrigeration"
+    },
+    {
+      "claim": "Heat moves on its own from warmer things to cooler things, and squeezing air in a pump warms it.",
+      "source": "Basic school science"
+    },
+    {
+      "claim": "Home fridges are usually kept at about 4 to 5 °C.",
+      "source": "Refrigerator"
+    },
+    {
+      "claim": "Freezers are usually about −18 °C and use the same coolant loop as the fridge part.",
+      "source": "Refrigerator"
+    },
+    {
+      "claim": "Keeping food in the fridge helps it stay good for longer.",
+      "source": "Refrigerator"
+    },
+    {
+      "claim": "Cooling does not kill all germs. It keeps their numbers low enough to be unlikely to cause illness if food is eaten before its date.",
+      "source": "Pasteurization"
+    },
+    {
+      "claim": "Germs called bacteria grow more slowly in the cold.",
+      "source": "Basic school science"
+    },
+    {
+      "claim": "People cut ice from frozen lakes, stored it in icehouses and used it in iceboxes to keep food.",
+      "source": "Refrigeration"
+    },
+    {
+      "claim": "New York City used about 100,000 tons of ice in 1856.",
+      "source": "Refrigeration"
+    },
+    {
+      "claim": "100,000 tons is heavier than a thousand blue whales, because a blue whale weighs about 100 to 150 tons.",
+      "source": "Basic school science"
+    }
+  ],
+  "shorts": [
+    1,
+    2,
+    12,
+    17,
+    19,
+    25,
+    32
+  ],
+  "thumbnail": "Your Fridge Makes NO Cold?!",
+  "description": "How does a fridge keep food cold? Huy, Hùng, Bối and Beo find out that a fridge doesn't make cold at all. It moves heat out of the fridge and into your kitchen, using a special fluid that travels round and round in hidden pipes. It's a fun, simple science lesson for kids aged 6 to 12, with a safe try-at-home activity that shows how evaporation cools things down.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

@@ -1,0 +1,345 @@
+{
+  "narration": "Mùa đông năm 1282, vua Trần Nhân Tông ngự thuyền ra bến Bình Than, nơi nhiều dòng sông gặp nhau. Nhà vua cho mời các vương hầu và trăm quan đến họp, bàn kế đánh giặc. Người đời sau gọi đó là Hội nghị Bình Than. Vua (dõng dạc): \"Giặc mạnh lắm. Hôm nay, ta cùng các khanh bàn cách giữ nước!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "vua_nhan_tong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "raise",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "vi_quan",
+      "count": 4,
+      "act": "idle",
+      "then": "bow"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ly_tran",
+  "duration": 17.366666666666667,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "vua_nhan_tong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#f0d98a",
+            "trim": "#b8860b",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#7a4a12",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#8b1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "round",
+          "brows": "thin",
+          "mustache": "thin"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "vi_quan_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4a5a3a",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#2b2b2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#1a1a1a"
+        },
+        "beard": "#3b3b3b",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "vi_quan_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4a5a3a",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#2b2b2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#1a1a1a"
+        },
+        "beard": "#3b3b3b",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "vi_quan_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4a5a3a",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#2b2b2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#1a1a1a"
+        },
+        "beard": "#3b3b3b",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "vi_quan_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4a5a3a",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#2b2b2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#1a1a1a"
+        },
+        "beard": "#3b3b3b",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "vua_nhan_tong",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "vua_nhan_tong",
+      "at": 8.68,
+      "do": "raise",
+      "face": "determined"
+    },
+    {
+      "actor": "vi_quan_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "vi_quan_1",
+      "at": 8.68,
+      "do": "bow"
+    },
+    {
+      "actor": "vi_quan_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "vi_quan_2",
+      "at": 9.03,
+      "do": "bow"
+    },
+    {
+      "actor": "vi_quan_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "vi_quan_3",
+      "at": 9.38,
+      "do": "bow"
+    },
+    {
+      "actor": "vi_quan_4",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "vi_quan_4",
+      "at": 9.73,
+      "do": "bow"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "vua_nhan_tong"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 8.68,
+      "type": "full",
+      "on": [
+        "vua_nhan_tong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

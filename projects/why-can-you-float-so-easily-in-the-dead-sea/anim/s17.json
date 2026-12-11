@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.7,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 7.49,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Zoom into Salty Water</text><circle cx=\"500\" cy=\"330\" r=\"230\" fill=\"#d8f0ff\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"0\"/><circle cx=\"390\" cy=\"230\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"500\" cy=\"210\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"610\" cy=\"240\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"340\" cy=\"340\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"450\" cy=\"330\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"560\" cy=\"340\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"660\" cy=\"350\" r=\"40\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"400\" cy=\"440\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"510\" cy=\"445\" r=\"50\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"610\" cy=\"440\" r=\"45\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><g class=\"pulse\" data-in=\"3\"><circle cx=\"445\" cy=\"270\" r=\"16\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"555\" cy=\"270\" r=\"16\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"395\" cy=\"385\" r=\"16\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"505\" cy=\"385\" r=\"16\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"610\" cy=\"390\" r=\"16\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text x=\"50\" y=\"250\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#4aa3e0\" data-in=\"2\">water bits</text><text x=\"50\" y=\"500\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#fb8c00\" data-in=\"4\">salt bits</text><text x=\"780\" y=\"330\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#e53935\" class=\"pulse\" data-in=\"7\">denser!</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 6.42
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

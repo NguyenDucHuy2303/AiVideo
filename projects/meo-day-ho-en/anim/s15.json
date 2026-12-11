@@ -1,0 +1,114 @@
+{
+  "narration": "Một buổi chiều, mèo gọi hổ đến bên gốc đa. Mèo (vui vẻ): \"Con đã học hết những bài thầy dạy rồi. Từ nay con tự đi săn được rồi đấy.\" Hổ (vui vẻ): \"Con cảm ơn thầy ạ.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "happy",
+        "then": "bow",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.866666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": -3142.8,
+      "scale": 1.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "meo",
+      "at": 4.43,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -748.8000000000001,
+        "ease": "out"
+      },
+      "dur": 3.99,
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 3.99,
+      "do": "still",
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 4.43,
+      "do": "bow",
+      "face": "happy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "meo",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

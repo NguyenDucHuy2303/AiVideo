@@ -1,0 +1,125 @@
+{
+  "slug": "why-is-it-that-christmas-trees-are-grown-on-farms-for-years-",
+  "topic": "Why is it that christmas trees are grown on farms for years, and a single tree can take about 7 to 10 years to get tall enough to be sold?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-06T10:00:39.771Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-06T12:02:26.635Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-07T10:00:23.987Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-12-07T10:00:24.043Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-07T11:24:20.840Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-07T11:24:21.062Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-07T12:28:12.312Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-07T12:46:06.946Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-07T13:47:05.935Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (487 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Bản dài của Short \"Did you know Christmas trees are grown on farms for years, and a single tree can take about 7 to 10 years to get tall enough to be sold?\"",
+  "wanted": true,
+  "fromShort": "did-you-know-christmas-trees-are-grown-on-farms-for-years-an",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-07T12:28:12.308Z",
+    "perMinute": 0.8,
+    "byKind": {
+      "still": {
+        "count": 4,
+        "seconds": 25.5
+      },
+      "head-cut": {
+        "count": 2,
+        "seconds": 4
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-07T13:47:05.934Z",
+    "mtimeMs": 1796646479964.037,
+    "ok": true,
+    "problems": [],
+    "seconds": 487
+  },
+  "autoApproved": "2026-12-07T13:47:05.934Z",
+  "exported": {},
+  "drive": {
+    "folder": "Why Do Christmas Trees Take So Many Years to Grow",
+    "mtime": 1796651225996.2192,
+    "at": "2026-12-07T21:38:50.244Z"
+  },
+  "published": {
+    "long": {
+      "videoId": "j4UmvtW3SdQ",
+      "url": "https://youtu.be/j4UmvtW3SdQ",
+      "publishAt": "2026-12-12T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T04:09:49.880Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "61CnMn5d-PU",
+        "url": "https://youtube.com/shorts/61CnMn5d-PU",
+        "publishAt": "2026-12-13T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:11:51.637Z",
+        "manual": true
+      },
+      {
+        "videoId": "ZBfgLTL4Acg",
+        "url": "https://youtube.com/shorts/ZBfgLTL4Acg",
+        "publishAt": "2026-12-14T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:12:42.296Z",
+        "manual": true
+      },
+      {
+        "videoId": "w6h_ZolBJQc",
+        "url": "https://youtube.com/shorts/w6h_ZolBJQc",
+        "publishAt": "2026-12-14T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:13:45.899Z",
+        "manual": true
+      }
+    ]
+  }
+}

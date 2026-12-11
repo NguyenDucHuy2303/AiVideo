@@ -1,0 +1,137 @@
+{
+  "slug": "qua-khat-nuoc",
+  "topic": "Quạ khát nước",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-19T16:32:25.594Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-19T16:34:54.003Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-22T10:00:37.318Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 7.2/10)"
+    },
+    {
+      "at": "2026-11-22T10:34:13.581Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-22T10:39:32.846Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-22T10:39:32.909Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-22T12:54:31.178Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-22T13:31:07.865Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-22T14:31:41.174Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (387 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "ngụ ngôn",
+  "era": "co_tich_lang_que",
+  "summary": "Mùa hè nắng gắt, bác Quạ bay mãi qua đồng làng và đồi cây mà không tìm thấy nước. Bạn Gà, bạn Ếch, bạn Kiến lần lượt gặp và chia sẻ, nhưng ao đã cạn. Cuối cùng Quạ thấy một chiếc bình sành của bác nông dân bên gốc đa, trong bình còn chút nước nhưng mỏ không với tới. Quạ không nản, bình tĩnh suy nghĩ rồi nhặt từng viên sỏi thả vào bình, nước dâng lên dần và Quạ được uống. Quạ còn chỉ cho các bạn cách làm để cùng uống nước. Bài học: bình tĩnh, kiên trì và biết suy nghĩ sẽ tìm ra cách giải quyết khó khăn.",
+  "by": "claude-opus",
+  "art": {
+    "style": "mau_nuoc",
+    "intro": "sach_truyen",
+    "outro": "sach_truyen",
+    "suggest": {
+      "style": "mau_nuoc",
+      "intro": "sach_truyen",
+      "outro": "sach_truyen",
+      "why": "Đây là truyện ngụ ngôn nhẹ nhàng về các con vật cho bé nhỏ, nên màu nước mềm mại cùng cuốn sách truyện mở ra rất hợp.",
+      "by": "brain"
+    }
+  },
+  "score": {
+    "value": 7.2,
+    "why": "Điểm mạnh: mở đầu bằng câu hỏi gây tò mò, chủ đề ngụ ngôn quen thuộc nhiều người tìm, mạch truyện rõ, bài học tốt, nhiều cảnh dễ dựng và có thêm phần giải thích sỏi chiếm chỗ nước, còn nói đúng nguồn gốc Ê-dốp; điểm yếu: đây là truyện Hy Lạp được Việt hóa chứ không phải truyện Việt Nam nên lệch định hướng kênh, đoạn giữa (Gà, Ếch, Kiến đi tìm nước) hơi dài và chậm, phần kết giảng giải khá nhiều, và các chi tiết thêm vào như bình sành, bác nông dân là sáng tạo ngoài bản gốc.",
+    "hash": "a853cbffdad5e388"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-22T12:54:31.172Z",
+    "perMinute": 7.3,
+    "byKind": {
+      "speaker-off": {
+        "count": 41,
+        "seconds": 110.7
+      },
+      "head-cut": {
+        "count": 3,
+        "seconds": 2
+      },
+      "prop-face": {
+        "count": 2,
+        "seconds": 12.7
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-22T14:31:41.171Z",
+    "mtimeMs": 1795352054906.1123,
+    "ok": true,
+    "problems": [],
+    "seconds": 387
+  },
+  "autoApproved": "2026-11-22T14:31:41.171Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Quạ Khát Nước",
+      "publishAt": "2026-12-15T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.382Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Quạ Khát Nước",
+        "publishAt": "2026-12-16T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.383Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Quạ Khát Nước",
+        "publishAt": "2026-12-17T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.384Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Quạ Khát Nước",
+        "publishAt": "2026-12-17T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.386Z"
+      }
+    ]
+  },
+  "english": "failed: Claude Code failed on translate-en: You've hit your weekly limit · resets Nov 24, 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits and retries",
+  "drive": {
+    "folder": "Quạ Khát Nước",
+    "mtime": 1795357901378.5918,
+    "at": "2026-11-22T14:35:53.332Z"
+  }
+}

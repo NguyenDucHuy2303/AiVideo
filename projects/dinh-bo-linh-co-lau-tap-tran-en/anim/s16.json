@@ -1,0 +1,140 @@
+{
+  "narration": "Đúng lúc ấy, hai con rồng vàng hiện ra, uốn mình hai bên che chở cho Bộ Lĩnh. Ánh vàng rực rỡ cả mặt sông. Chú Dự (sợ hãi): \"Rồng vàng! Có rồng vàng che chở nó! Thôi, lui mau!\" Người chú sợ quá, vội vàng quay về.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "chu_du",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [
+      "rays",
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 12.7,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chu_du",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3a2f33",
+            "trim": "#2a2024",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a2a2e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#5a2a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chu_du",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "chu_du",
+      "at": 6.35,
+      "do": "run",
+      "face": "worried",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 6.35
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 12.7,
+      "scale": 2.4
+    },
+    {
+      "fx": "glow",
+      "on": "chu_du",
+      "at": 3.8099999999999996,
+      "dur": 7.619999999999999
+    },
+    {
+      "fx": "sparkle",
+      "on": "chu_du",
+      "at": 3.8099999999999996,
+      "dur": 7.619999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "chu_du"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.35,
+      "type": "close",
+      "on": [
+        "chu_du"
+      ],
+      "push": 0.06
+    }
+  ]
+}

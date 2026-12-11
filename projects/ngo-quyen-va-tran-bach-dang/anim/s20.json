@@ -1,0 +1,360 @@
+{
+  "narration": "Lúc ấy nước triều đang lên cao. Ngô Quyền sai một toán thuyền nhẹ ra khiêu chiến. Tướng sĩ (hô to): \"Giặc Nam Hán kia, có giỏi thì vào đây!\" Hoằng Tháo (tức giận): \"Thuyền bé tí mà dám thách ta! Đuổi theo!\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "hoang_thao",
+        "place": "right",
+        "enter": "none",
+        "act": "point",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "angry"
+      },
+      {
+        "id": "ngo_quyen",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "ngo_man",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "linh_giac",
+      "count": 3,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 9.866666666666667,
+  "time": "dusk",
+  "mood": "battle",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "hoang_thao",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#c9c9c0",
+          "trim": "#b22222"
+        },
+        "headwear": "enemy_helmet",
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "thin",
+          "eyeScale": 1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngo_quyen",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a4a32",
+            "trim": "#4a2e20",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a3a28",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ngo_man",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3b4f6b",
+            "trim": "#24344a",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a3444",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a5040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#9a9a9a"
+        },
+        "beard": "#b8b8b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true,
+          "mustache": "thick"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "hoang_thao",
+      "at": 0,
+      "do": "point",
+      "face": "angry"
+    },
+    {
+      "actor": "hoang_thao",
+      "at": 4.93,
+      "do": "charge",
+      "face": "angry",
+      "move": {
+        "by": -700,
+        "ease": "in"
+      },
+      "dur": 4.936666666666667
+    },
+    {
+      "actor": "ngo_quyen",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ngo_man",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 9.866666666666667
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 4.93,
+      "do": "charge"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 9.866666666666667
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 5.28,
+      "do": "charge"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 9.866666666666667
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 5.63,
+      "do": "charge"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "hoang_thao",
+        "ngo_quyen",
+        "ngo_man"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.93,
+      "type": "full",
+      "on": [
+        "hoang_thao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "meo",
+    "name": "Mèo",
+    "kind": "animal",
+    "look": {
+      "species": "cat",
+      "color": "#8d7b68"
+    },
+    "scale": 0.7,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "ho",
+    "name": "Hổ",
+    "kind": "animal",
+    "look": {
+      "species": "tiger",
+      "color": "#e8801e"
+    },
+    "scale": 1.8,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "chim_sao",
+    "name": "Chim Sáo",
+    "kind": "animal",
+    "look": {
+      "species": "crow",
+      "color": "#1a1a1a"
+    },
+    "scale": 0.4,
+    "group": false,
+    "designed": true
+  },
+  {
+    "id": "tre_lang",
+    "name": "Trẻ em làng",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8d6e63",
+          "trim": "#5d4037",
+          "length": "waist",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5d4037",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.15
+      }
+    },
+    "scale": 0.8,
+    "group": true,
+    "designed": true
+  },
+  {
+    "id": "nong_dan",
+    "name": "Nông dân",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5a3a20",
+          "length": "shin"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "props": [
+        {
+          "type": "basket"
+        }
+      ],
+      "face": {
+        "shape": "square",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "designed": true
+  },
+  {
+    "id": "phu_nu_lang",
+    "name": "Phụ nữ làng",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "average",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#8b5a2b",
+          "trim": "#5a3a20",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#c8a46e"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#6b8e23",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_mo_qua",
+      "prop": {
+        "type": "basket"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "almond",
+        "nose": "button",
+        "brows": "thin"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "designed": true
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 12.83,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 8.98,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Zoom Into the Air</text><icon name=\"storm cloud\" x=\"40\" y=\"120\" size=\"200\" data-in=\"0.5\"/><line x1=\"200\" y1=\"300\" x2=\"330\" y2=\"340\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1.5\"/><circle cx=\"640\" cy=\"320\" r=\"230\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"8\" data-in=\"2\"/><line x1=\"800\" y1=\"490\" x2=\"920\" y2=\"560\" stroke=\"#3a2a20\" stroke-width=\"20\" stroke-linecap=\"round\" data-in=\"2\"/><circle cx=\"530\" cy=\"230\" r=\"26\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"4\"/><circle cx=\"740\" cy=\"210\" r=\"26\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"4.3\"/><circle cx=\"600\" cy=\"420\" r=\"26\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"4.6\"/><circle cx=\"770\" cy=\"400\" r=\"26\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"4.9\"/><circle cx=\"660\" cy=\"150\" r=\"26\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"5.2\"/><circle cx=\"500\" cy=\"360\" r=\"26\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"5.5\"/><text x=\"640\" y=\"520\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5.5\">tiny air bits</text><path d=\"M440 180 L560 300 L600 260 L720 380 L820 330\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"18\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"7.5\"/><path d=\"M440 180 L560 300 L600 260 L720 380 L820 330\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-in=\"7.5\"/><text x=\"180\" y=\"480\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#e53935\" data-in=\"8\">lightning!</text><text x=\"500\" y=\"570\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#e53935\" class=\"pulse\" data-in=\"9\">bump! bump!</text></svg>",
+    "style": "sketch",
+    "icons": {
+      "storm cloud": {
+        "body": "<g fill=\"none\"><path fill=\"#b4acbc\" d=\"M27.938 8.838c-3.896-3.797-10.104-3.78-13.963.026a5.036 5.036 0 0 0-5.987 2.065A7.457 7.457 0 0 0 1 18.374a7.47 7.47 0 0 0 1.62 4.644a7.48 7.48 0 0 0 5.96 2.946h12.69a9.37 9.37 0 0 0 7.634-3.925c3.012-3.956 2.677-9.635-.965-13.2z\"/><path fill=\"#f3eef8\" d=\"M14.55 9.704c3.46-3.55 9.14-3.61 12.69-.15c3.28 3.21 3.58 8.33.86 11.89a8.37 8.37 0 0 1-6.83 3.52H8.58c-2.11 0-3.98-1-5.17-2.56A6.47 6.47 0 0 1 2 18.374a6.457 6.457 0 0 1 6.589-6.458a4.04 4.04 0 0 1 5.624-1.849q.163-.184.337-.363\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 7.7
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "narration": "Nhà vua nhìn ra, thấy Hoài Văn hầu Quốc Toản và Hoài Nhân vương Kiện đều còn trẻ tuổi. Năm ấy, Quốc Toản mới mười lăm, mười sáu tuổi thôi. Vua (vui vẻ): \"Các cháu còn nhỏ tuổi, chưa thể dự bàn. Hãy về đi, việc này để các bậc lớn lo.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "vua_nhan_tong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "worried",
+        "then": "point",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "quoc_toan",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "left",
+        "enter": "none",
+        "act": "still",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "ly_tran",
+  "duration": 13.266666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "vua_nhan_tong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#f0d98a",
+            "trim": "#b8860b",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#7a4a12",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#8b1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "round",
+          "brows": "thin",
+          "mustache": "thin"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": -520,
+      "scale": 0.92,
+      "facing": 1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "vua_nhan_tong",
+      "at": 0,
+      "do": "talk",
+      "face": "worried",
+      "talk": 1
+    },
+    {
+      "actor": "vua_nhan_tong",
+      "at": 6.63,
+      "do": "point",
+      "face": "neutral"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "idle",
+      "face": "sad"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 6.63,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "vua_nhan_tong",
+        "quoc_toan",
+        "ngua_toan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.78,
+      "type": "close",
+      "on": [
+        "vua_nhan_tong"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 9.02,
+      "type": "close",
+      "on": [
+        "quoc_toan"
+      ],
+      "push": 0.05
+    }
+  ]
+}

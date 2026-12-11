@@ -18,6 +18,16 @@ export const RENDERER_VERSION = "3";
 export const FFMPEG = process.env.FFMPEG_PATH ?? "ffmpeg";
 export const FFPROBE = process.env.FFPROBE_PATH ?? "ffprobe";
 
+/**
+ * Last video filter of every finished film: BT.709 colour, tagged. The clips, brand clips and
+ * pictures in between stay as ffmpeg makes them from Chrome's frames (BT.601 matrix, untagged), so
+ * cached clips keep working; this one step turns the whole film to BT.709 and says so in the file.
+ * Before (until 11/12/2026) films were BT.601 with no tag, and players that assume BT.709 for HD
+ * showed greens and reds a little off. The colorspace filter, not scale: scale's matrix change
+ * darkened the picture by ~1% (grey 808080 came out 7c7e7e), colorspace keeps it exact.
+ */
+export const TO_BT709 = "format=yuv420p,colorspace=space=bt709:trc=bt709:primaries=bt709:range=tv:ispace=bt470bg:itrc=bt709:iprimaries=bt709:irange=tv,format=yuv420p";
+
 export const AUDIO_SAMPLE_RATE = 48_000;
 
 /** Image backgrounds are upscaled by this factor before zoompan to avoid sub-pixel jitter. */

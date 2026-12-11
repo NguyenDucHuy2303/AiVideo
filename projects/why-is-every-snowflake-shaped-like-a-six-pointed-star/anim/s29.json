@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 11.23,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "idle",
+      "face": "laugh"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "boi",
+      "at": 1.4,
+      "do": "point",
+      "face": "surprised"
+    },
+    {
+      "actor": "boi",
+      "at": 7.86,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"90\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Paper Snowflake</text><rect x=\"110\" y=\"220\" width=\"160\" height=\"160\" rx=\"10\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><text x=\"190\" y=\"450\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"2\">folded in 4</text><path d=\"M330 300 L450 300\" stroke=\"#fb8c00\" stroke-width=\"8\" stroke-linecap=\"round\" class=\"draw\" data-in=\"3\"/><polygon points=\"450,270 500,300 450,330\" fill=\"#fb8c00\" data-in=\"4\"/><g stroke=\"#8e24aa\" stroke-width=\"8\" stroke-linecap=\"round\" data-in=\"5\"><line x1=\"900\" y1=\"300\" x2=\"600\" y2=\"300\"/><line x1=\"856\" y1=\"406\" x2=\"644\" y2=\"194\"/><line x1=\"750\" y1=\"450\" x2=\"750\" y2=\"150\"/><line x1=\"644\" y1=\"406\" x2=\"856\" y2=\"194\"/></g><text x=\"750\" y=\"520\" font-family=\"sans-serif\" font-size=\"38\" text-anchor=\"middle\" fill=\"#e53935\" data-in=\"6\">8 points!</text><text x=\"190\" y=\"530\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"7\">snow: only 6</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 6.74
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

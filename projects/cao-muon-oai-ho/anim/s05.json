@@ -1,0 +1,84 @@
+{
+  "narration": "Một buổi trưa, Cáo lững thững đi tìm mồi bên bờ suối. Nó mải nhìn mấy con chuồn chuồn bay lượn, mà không biết có một đôi mắt vàng đang rình sau bụi cây.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "neutral",
+        "then": "walk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.533333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": -2420,
+      "scale": 0.7,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -520,
+        "ease": "out"
+      },
+      "dur": 4.29,
+      "face": "neutral"
+    },
+    {
+      "actor": "cao",
+      "at": 4.29,
+      "do": "still",
+      "face": "neutral"
+    },
+    {
+      "actor": "cao",
+      "at": 4.77,
+      "do": "walk",
+      "face": "happy",
+      "move": {
+        "by": 489.99999999999994,
+        "ease": "in"
+      },
+      "dur": 4.763333333333334
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

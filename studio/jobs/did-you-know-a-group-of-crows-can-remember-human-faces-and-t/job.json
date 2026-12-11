@@ -1,0 +1,89 @@
+{
+  "slug": "did-you-know-a-group-of-crows-can-remember-human-faces-and-t",
+  "topic": "Did you know a group of crows can remember human faces, and they can even teach their friends who to be careful of?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-02T12:25:03.408Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-02T12:25:49.513Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-04T10:00:32.076Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8/10)"
+    },
+    {
+      "at": "2026-12-04T13:05:28.211Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-04T13:10:05.023Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-04T13:10:05.050Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-04T13:16:17.482Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-04T16:59:16.630Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (58 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Well documented in research on American crows (University of Washington, Wikipedia: Corvus/Crow intelligence). Kids love the idea that crows recognise people. Easy to show with two pictures: a crow looking at a smiling face, then a crow telling other crows. Safe and friendly.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 8,
+    "why": "Chủ đề quạ nhớ mặt người rất hấp dẫn, đúng khoa học (thí nghiệm mặt nạ của Marzluff), có mở đầu gây tò mò, giải thích \"học bằng quan sát\" và dễ dựng hình với chiếc mặt nạ; điểm yếu là hơi nhiều câu \"scientists think\" lặp lại, đoạn giữa hơi dài, thiếu một chi tiết bất ngờ cụ thể (như quạ truyền tin qua nhiều năm) và lời thoại phụ của Hùng/Beo còn chung chung.",
+    "hash": "4fa2a340f1e0d5f5"
+  },
+  "autoPicked": true,
+  "longJob": "why-is-it-that-a-group-of-crows-can-remember-human-faces-and",
+  "inspect": {
+    "at": "2026-12-04T13:16:17.482Z",
+    "perMinute": 4,
+    "byKind": {
+      "head-cut": {
+        "count": 4,
+        "seconds": 7.1
+      }
+    }
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-12-04T16:59:16.629Z",
+    "mtimeMs": 1796390175902.1702,
+    "ok": true,
+    "problems": [],
+    "seconds": 58
+  },
+  "autoApproved": "2026-12-04T16:59:16.629Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Crows Remember Your Face and Tell Their Friends!",
+        "publishAt": "2027-01-09T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.839Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Crows Remember Your Face and Tell Their Friends!",
+    "mtime": 1796403556758.918,
+    "at": "2026-12-04T17:04:45.265Z"
+  }
+}

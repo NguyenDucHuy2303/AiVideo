@@ -1,0 +1,114 @@
+{
+  "narration": "Bài thứ tư là bài rình mồi. Mèo nằm im sau bụi cỏ, mắt không chớp, đuôi không động. Mèo chỉ cho hổ cách đặt chân sau đúng vào dấu chân trước, để bước đi thật êm. Mèo (dõng dạc): \"Rình mồi phải kiên nhẫn. Bước thật nhẹ, đừng để lá khô kêu một tiếng nào.\" Hổ (vui vẻ): \"Dạ, con sẽ bước thật khẽ ạ.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "left",
+        "enter": "none",
+        "act": "lie",
+        "face": "determined",
+        "then": "sit_up",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "walk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "footprint"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 16.566666666666666,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "footprint",
+        "x": 260
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": -520,
+      "scale": 0.7,
+      "facing": 1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": 748.8000000000001,
+      "scale": 1.8,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "lie",
+      "face": "determined"
+    },
+    {
+      "actor": "meo",
+      "at": 8.28,
+      "do": "sit_up",
+      "face": "determined"
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "walk",
+      "face": "happy",
+      "move": {
+        "by": -1080,
+        "ease": "linear"
+      },
+      "dur": 16.566666666666666
+    },
+    {
+      "actor": "ho",
+      "at": 8.28,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "meo",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

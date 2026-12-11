@@ -1,0 +1,130 @@
+{
+  "narration": "Cáo (hớn hở): \"Chị hát cho em nghe một bài nhé? Giọng chị là nhất rừng mà!\" Lần này Quạ không vội. Chị đặt con cá xuống cành, lấy móng chân giữ thật chặt, rồi mới mở mỏ. Quạ (cười): \"Cảm ơn anh Cáo nhé. Nhưng hôm nay tôi không hát đâu!\"",
+  "plan": {
+    "set": "field",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "kneel",
+        "thenFace": "happy"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "ca",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.7,
+  "time": "dawn",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": 0,
+      "scale": 0.4,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "cao",
+      "at": 6.35,
+      "do": "kneel",
+      "face": "happy"
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "determined"
+    },
+    {
+      "actor": "qua",
+      "at": 6.35,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao",
+        "qua",
+        "ca"
+      ],
+      "push": 0.06
+    }
+  ]
+}

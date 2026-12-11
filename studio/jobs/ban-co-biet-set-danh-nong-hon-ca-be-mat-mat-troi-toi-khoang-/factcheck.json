@@ -1,0 +1,16 @@
+{
+  "issues": [
+    {
+      "scene": 6,
+      "quote": "Tia sét chớp nhoáng mà nóng gấp khoảng 5 lần Mặt Trời.",
+      "problem": "Misleading. The sources compare lightning with the Sun's surface (5,778 K), not the whole Sun. The Sun's core is far hotter than lightning. The word 'Mặt Trời' alone suggests the whole Sun.",
+      "fix": "Tia sét chớp nhoáng mà không khí quanh nó nóng gấp khoảng 5 lần bề mặt Mặt Trời."
+    },
+    {
+      "scene": 3,
+      "quote": "Gấp khoảng 5 lần Mặt Trời ạ? Huy: Đúng rồi!",
+      "problem": "Misleading. Huy confirms 'Mặt Trời' as a whole, but the 5 times figure only applies to the Sun's surface temperature.",
+      "fix": "Gấp khoảng 5 lần bề mặt Mặt Trời ạ? Huy: Đúng rồi!"
+    }
+  ]
+}

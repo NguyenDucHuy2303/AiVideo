@@ -144,5 +144,11 @@
   "perJobTokens": 80000,
   "perDayTokens": 1000000,
   "fallbackModel": "gemma3:12b",
-  "paused": false
+  "paused": false,
+  "drive": {
+    "off": true
+  },
+  "tiktok": {
+    "off": true
+  }
 }

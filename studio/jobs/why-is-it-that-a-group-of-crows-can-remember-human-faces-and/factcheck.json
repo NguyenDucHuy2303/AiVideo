@@ -1,0 +1,34 @@
+{
+  "issues": [
+    {
+      "scene": 9,
+      "quote": "That is why scientists think crows can tell one person from another.",
+      "problem": "The sources don't say crows can tell people apart. They only say crows have keen eyesight and big brains for their size. The sentence links these facts to face recognition as if the sources proved it.",
+      "fix": "Crows have sharp eyes and big brains, so scientists think they are good at noticing and remembering things, maybe even people."
+    },
+    {
+      "scene": 3,
+      "quote": "But hats change every day, and crows seem to notice more than clothes.",
+      "problem": "Nothing in the sources says crows notice more than clothes, or that they recognise faces. This is an unsupported claim presented as a finding.",
+      "fix": "Huy: That is a smart guess. Scientists test guesses just like that. Maybe the hat helps the crows, but we will look at what else a crow can notice."
+    },
+    {
+      "scene": 21,
+      "quote": "A young crow sees the grown-ups make a fuss at one person. Next time, it is careful of that person too.",
+      "problem": "The sources only say that in birds, observational learning is often based on instinct set off by watching another bird, for example mobbing. They give no example of crows learning to fear a particular person. The script states it as proven fact.",
+      "fix": "Scientists think a young crow may see the grown-ups make a fuss at one person. Next time, it may be careful of that person too."
+    },
+    {
+      "scene": 22,
+      "quote": "Then that young crow can show others, and they can show others. A lesson passing along like this is called a diffusion chain.",
+      "problem": "The sources describe a diffusion chain for people and culture. They don't say crows pass lessons on this way, and 'show others' suggests the crow teaches on purpose, which the script itself denies in scene 24.",
+      "fix": "In people, a lesson can pass from one learner to the next like this. It is called a diffusion chain. Scientists think something like it may happen with crows, too."
+    },
+    {
+      "scene": 30,
+      "quote": "Other crows watch that fuss and learn who to be careful of, and the lesson spreads.",
+      "problem": "The summary states as certain what the sources do not show for crows. Scene 24 was careful about this, but the summary drops the caution.",
+      "fix": "Scientists think other crows may watch that fuss and learn who to be careful of, so the lesson can spread."
+    }
+  ]
+}

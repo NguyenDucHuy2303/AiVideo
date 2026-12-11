@@ -210,6 +210,20 @@
     }
   }
 
+  /** The river set's ground: the water behind the actors and, unless they are in a boat, a wharf. */
+  function riverside(S, deck) {
+    const G = S.layer("ground"), R = rand(17), P = S.palette;
+    el("rect", { x: X0, y: -200, width: X1 - X0, height: deck ? 1800 : 200, fill: S.grad(P.water[0], P.water[1], 0.8), opacity: 0.92 }, G);
+    for (let i = 0; i < 120; i++) el("path", { d: `M ${f2(X0 + R() * (X1 - X0))} ${f2(-190 + R() * 170)} q 30 -6 60 0 t 60 0`, stroke: "#ffffff", "stroke-width": 3, fill: "none", opacity: 0.3 + R() * 0.2 }, G);
+    if (deck) return;
+    const wood = S.time === "night" ? "#5a4636" : "#9a6a3e";
+    el("rect", { x: X0, y: -18, width: X1 - X0, height: 70, fill: S.mat(wood, true) }, G);
+    for (let x = X0; x < X1; x += 90) el("line", { x1: x, y1: -18, x2: x, y2: 52, stroke: shade(wood, -0.3), "stroke-width": 3 }, G);
+    el("path", { d: `M ${X0} -18 L ${X1} -18`, stroke: shade(wood, 0.25), "stroke-width": 6 }, G);
+    for (let x = X0 + 200; x < X1; x += 700) el("rect", { x, y: -60, width: 26, height: 140, rx: 6, fill: S.mat(shade(wood, -0.2)), ...OUT }, G); // posts
+    el("rect", { x: X0, y: 52, width: X1 - X0, height: 1600, fill: S.grad(P.water[1], shade(P.water[1], -0.25), 0.2) }, G); // water under the wharf
+  }
+
   function frontGrass(S, seed = 9) {
     const R = rand(seed);
     for (let i = 0; i < 90; i++) {
@@ -258,13 +272,88 @@
   }
 
   /**
+   * Boats of the river (scenery for the river set, 10/12/2026), drawn at the waterline (y = 0),
+   * bow to the right. Văn Lang boats sweep up high at both ends like those on the Đông Sơn
+   * drums; later ones are planked hulls with a woven bamboo canopy (mui), the king's has a
+   * roofed red cabin and a dragon's head at the prow.
+   */
+  function hull(S, c, len, h, color, dongson) {
+    const L = len / 2, up = dongson ? h * 2.2 : h * 0.9;
+    el("path", { d: `M ${-L} ${-h - up * 0.5} Q ${-L * 0.82} ${h * 0.55} ${-L * 0.5} ${h * 0.5} L ${L * 0.5} ${h * 0.5} Q ${L * 0.82} ${h * 0.55} ${L} ${-h - up} Q ${L * 0.7} ${-h * 0.95} ${L * 0.45} ${-h} L ${-L * 0.45} ${-h} Q ${-L * 0.7} ${-h * 0.95} ${-L} ${-h - up * 0.5} Z`, fill: S.mat(color, true), ...OUT }, c);
+    el("path", { d: `M ${-L * 0.86} ${-h * 0.62} Q 0 ${-h * 0.42} ${L * 0.86} ${-h * 0.7}`, stroke: shade(color, -0.35), "stroke-width": 5, fill: "none" }, c);
+    el("path", { d: `M ${-L * 0.7} ${-h * 0.15} Q 0 ${h * 0.05} ${L * 0.7} ${-h * 0.2}`, stroke: shade(color, -0.25), "stroke-width": 4, fill: "none", opacity: 0.7 }, c);
+    if (dongson) for (let i = 0; i < 7; i++) el("circle", { cx: f2(-L * 0.5 + i * L / 6), cy: f2(-h * 0.45), r: 9, fill: "none", stroke: shade(color, 0.35), "stroke-width": 3 }, c);
+  }
+  function ripples(S, c, len) {
+    for (let i = 0; i < 4; i++) el("path", { d: `M ${f2(-len * 0.55 + i * len * 0.3)} ${12 + (i % 2) * 10} q 40 -8 80 0 t 80 0`, stroke: "#ffffff", "stroke-width": 4, fill: "none", opacity: 0.45 }, c);
+  }
+  function sampan(S, c) { // a small boat with a woven canopy
+    const dongson = S.era === "van_lang";
+    hull(S, c, 900, 70, "#7a4f30", dongson);
+    if (!dongson) {
+      el("path", { d: "M -200 -70 Q -190 -230 0 -236 Q 190 -230 200 -70 Z", fill: S.mat("#b08a52", true), ...OUT }, c);
+      for (let i = -3; i <= 3; i++) el("path", { d: `M ${i * 52} -72 Q ${i * 50} -200 ${i * 30} -232`, stroke: "#8a6a3a", "stroke-width": 3, fill: "none", opacity: 0.7 }, c);
+    }
+    el("line", { x1: -380, y1: -120, x2: -560, y2: 60, stroke: "#5a3a22", "stroke-width": 12, "stroke-linecap": "round" }, c); // oar
+    ripples(S, c, 900);
+  }
+  function royalBoat(S, c) { // the king's boat: a long hull, a roofed cabin, a dragon's head
+    const dongson = S.era === "van_lang";
+    hull(S, c, 2100, 110, dongson ? "#7a4f30" : "#8a2a1a", dongson);
+    if (!dongson) {
+      // dragon's head at the prow, tail at the stern
+      el("path", { d: "M 1000 -200 q 60 -120 170 -110 q -20 30 10 46 q 60 10 50 60 q -50 -4 -80 20 q -60 40 -150 -16 Z", fill: S.mat("#c9902a", true), ...OUT }, c);
+      el("circle", { cx: 1110, cy: -258, r: 11, fill: "#2a1a0a" }, c);
+      el("path", { d: "M -1050 -180 q -70 -90 -40 -200 q 30 60 90 80 Z", fill: S.mat("#c9902a", true), ...OUT }, c);
+    }
+    // the cabin: red pillars, wooden walls, a curved tiled roof
+    const red = "#9c2f1c", tile = dongson ? "#b07a3c" : "#8a3a26", wall = "#d9a85c";
+    el("rect", { x: -520, y: -420, width: 840, height: 312, fill: S.mat(wall, true), ...OUT }, c);
+    for (let i = 0; i < 6; i++) el("rect", { x: -520 + i * 160, y: -430, width: 26, height: 324, fill: S.mat(red), ...OUT }, c);
+    for (const dx of [-330, -90, 150]) el("rect", { x: dx, y: -380, width: 120, height: 200, fill: "#4a2414", ...OUT }, c);
+    el("path", { d: "M -640 -410 Q -560 -440 -520 -500 L 320 -500 Q 360 -440 440 -410 Q -100 -380 -640 -410 Z", fill: S.mat(tile, true), ...OUT }, c);
+    el("path", { d: "M -520 -500 Q -100 -620 320 -500 Z", fill: S.mat(shade(tile, -0.12), true), ...OUT }, c);
+    for (const sx of [-640, 440]) el("path", { d: `M ${sx} -410 q ${sx < 0 ? -40 : 40} -30 ${sx < 0 ? -30 : 30} -80 q ${sx < 0 ? 10 : -10} 30 ${sx < 0 ? 40 : -40} 60 Z`, fill: S.mat(tile, true), ...OUT }, c);
+    // a yellow royal banner at the stern
+    el("rect", { x: -880, y: -760, width: 14, height: 640, fill: S.mat("#6b4a2a"), ...OUT }, c);
+    el("path", { d: "M -866 -756 L -640 -720 L -866 -650 Z", fill: "#e8b93a", ...OUT }, c);
+    ripples(S, c, 2100);
+  }
+  function warBoat(S, c, banner) { // a fighting boat: oars out, shields along the side, a banner
+    const dongson = S.era === "van_lang";
+    hull(S, c, 1300, 90, dongson ? "#6e4a2c" : "#5d3a22", dongson);
+    for (let i = 0; i < 6; i++) el("line", { x1: -380 + i * 150, y1: -60, x2: -440 + i * 150, y2: 80, stroke: "#4a2e1a", "stroke-width": 9, "stroke-linecap": "round" }, c);
+    for (let i = 0; i < 7; i++) el("circle", { cx: -420 + i * 135, cy: -112, r: 34, fill: S.mat("#a0522d"), ...OUT }, c);
+    el("rect", { x: 40, y: -600, width: 12, height: 510, fill: S.mat("#6b4a2a"), ...OUT }, c);
+    el("path", { d: "M 52 -596 L 300 -560 L 52 -480 Z", fill: banner || "#c0392b", ...OUT }, c);
+    ripples(S, c, 1300);
+  }
+  /** The boat everyone stands in: its side in front of their legs, water below (deck layer). */
+  function boatDeck(S, c) {
+    const dongson = S.era === "van_lang", wood = dongson ? "#7a4f30" : "#6a4428";
+    el("rect", { x: -6000, y: 40, width: 26000, height: 1600, fill: S.grad(S.palette.water[0], S.palette.water[1], 0.3), opacity: 0.95 }, c);
+    for (let i = 0; i < 40; i++) el("path", { d: `M ${-4000 + i * 230} ${90 + (i % 4) * 34} q 50 -10 100 0 t 100 0`, stroke: "#ffffff", "stroke-width": 5, fill: "none", opacity: 0.35 }, c);
+    el("path", { d: `M -2200 -70 L 1500 -70 Q 1900 -80 2150 ${dongson ? -420 : -230} Q 2050 60 1700 150 L -1900 150 Q -2200 60 -2350 ${dongson ? -380 : -190} Q -2300 -70 -2200 -70 Z`, fill: S.mat(wood, true), ...OUT }, c);
+    el("path", { d: "M -2200 -70 L 1500 -70", stroke: shade(wood, 0.3), "stroke-width": 16 }, c); // the gunwale
+    for (let i = 0; i < 3; i++) el("path", { d: `M -2000 ${-10 + i * 50} Q 0 ${10 + i * 50} 1800 ${-20 + i * 50}`, stroke: shade(wood, -0.3), "stroke-width": 5, fill: "none" }, c);
+  }
+
+  /**
    * Props standing or lying in the set: { type, x, scale, layer ("back" by default) }.
    *   footprint · mat · rice · nong (count, food: rice | ca, empty) · bowls · armor · banner (color) · stumps · stone · fire_pit
    */
   function object(S, o) {
-    const layer = S.layer(o.layer || (o.type === "footprint" || o.type === "mat" ? "ground" : "back"));
-    const c = g(layer, { transform: `translate(${o.x || 0},${o.y || 0}) scale(${(o.scale || 1) * (o.facing === -1 ? -1 : 1)},${o.scale || 1})` });
+    const boat = { boat: [-70, 1.1], royal_boat: [-115, 1.45], war_boats: [-90, 0.85] }[o.type];
+    const layer = S.layer(o.layer || (o.type === "footprint" || o.type === "mat" ? "ground" : o.type === "boat_deck" ? "deck" : "back"));
+    const sc = (o.scale || (boat ? boat[1] : 1)), y = o.y ?? (boat ? boat[0] : 0);
+    const c = g(layer, { transform: `translate(${o.x || 0},${y}) scale(${sc * (o.facing === -1 ? -1 : 1)},${sc})` });
     switch (o.type) {
+      case "boat": sampan(S, c); break;
+      case "royal_boat": royalBoat(S, c); break;
+      case "war_boats": // a fleet: three boats, the far ones smaller and higher on the water
+        for (const [dx, dy, k] of [[0, 0, 1], [1500, -50, 0.8], [-1300, -80, 0.7]]) warBoat(S, g(c, { transform: `translate(${dx},${dy}) scale(${k})` }), o.color);
+        break;
+      case "boat_deck": boatDeck(S, c); break;
       case "footprint": { // the giant footprint pressed into the field, seen low from the side
         el("ellipse", { cx: 0, cy: 6, rx: 230, ry: 26, fill: "#a37a4a" }, c); // raised rim of earth
         el("path", { d: "M -200 4 C -190 -12 -100 -18 -20 -14 C 80 -10 170 -16 196 0 C 210 14 160 24 60 22 C -40 20 -190 26 -200 4 Z", fill: "#4a3018", opacity: 0.9 }, c);
@@ -354,6 +443,7 @@
    *   palace   – the king's hall behind the action
    *   mountain – Sóc Sơn rising behind the paddies
    *   sky      – above the clouds (the realm of the immortals)
+   *   river    – a wooden wharf on the water (objects: boat, royal_boat, war_boats; boat_deck puts everyone in a boat)
    */
   function build(S, name, opts = {}) {
     const R = rand(opts.seed ?? 11);
@@ -374,15 +464,25 @@
     const grove = name === "bamboo";
     if (!painted || grove) for (let i = 0; i < 30; i++) bamboo(S, mid, -5000 + i * 460 + R() * 200, 0.55, 100 + i, shade(S.palette.mid[0], -0.1));
     if (name === "mountain" && !painted) mountain(S, opts.mountainX ?? 600, opts.mountainScale ?? 1.2);
-    if (name !== "bamboo") {
-      for (let i = 0; i < 16; i++) house(S, village, -3600 + i * 880 + R() * 300, 0.42, true);
+    // (over a painting the far row of little houses stood on the actors' ground line and read as
+    // toys in the field, 10/12/2026: the painting's land is far enough without them)
+    if (name !== "bamboo" && name !== "river") {
+      if (!painted) for (let i = 0; i < 16; i++) house(S, village, -3600 + i * 880 + R() * 300, 0.42, true);
       if (!painted) for (let i = 0; i < 34; i++) palm(S, village, -3800 + i * 400 + R() * 200, 0.62, 200 + i);
     }
     if (!painted || grove) for (let i = 0; i < 20; i++) bamboo(S, village, -3600 + i * (grove ? 420 : 680) + R() * 300, grove ? 1.2 : 0.82, 300 + i, "#466b3a");
-    ground(S, { paddies: name !== "palace" && name !== "bamboo", painted });
-    if (name === "village") house(S, back, opts.houseX ?? -640, opts.houseScale ?? 1.3, false);
-    if (name === "palace") palace(S, back, opts.palaceX ?? 0, opts.palaceScale ?? 1.4);
+    const deck = (opts.objects || []).some((o) => o.type === "boat_deck");
+    if (name === "river") riverside(S, deck);
+    else ground(S, { paddies: name !== "palace" && name !== "bamboo", painted });
+    // Sizes against people (a man is about 350 tall): a house door about as tall as a man, the
+    // palace doors taller (10/12/2026: at 1.3 and 1.4 the door came to a man's waist).
+    if (name === "village") {
+      house(S, back, opts.houseX ?? -700, opts.houseScale ?? 2.2, false);
+      if (painted) house(S, village, opts.house2X ?? 1900, 1.7, true);
+    }
+    if (name === "palace") palace(S, back, opts.palaceX ?? 0, opts.palaceScale ?? 2.1);
     const clumps = grove ? 60 : 14;
+    if (name === "river") return (opts.objects || []).map((o) => ({ o, node: object(S, o) }));
     if (opts.bambooLeft !== null) bamboo(S, back, opts.bambooLeft ?? -1050, 1.35, 900, "#3f6634");
     if (opts.bambooRight !== null) bamboo(S, back, opts.bambooRight ?? 1550, 1.4, 901, "#3f6634");
     for (let i = 0; i < clumps; i++) bamboo(S, back, (grove ? -4000 + i * 320 : 2600 + i * 640) + R() * 250, grove ? 1.9 + R() * 0.9 : 1.2 + R() * 0.5, 910 + i, "#3f6634");
@@ -391,5 +491,5 @@
     return objects;
   }
 
-  WA.scenery = { build, object, house, boatHouse, thatchHouse, tileHouse, tilePalace, palace, bamboo, palm, mountain };
+  WA.scenery = { build, object, sampan, royalBoat, warBoat, house, boatHouse, thatchHouse, tileHouse, tilePalace, palace, bamboo, palm, mountain };
 })();

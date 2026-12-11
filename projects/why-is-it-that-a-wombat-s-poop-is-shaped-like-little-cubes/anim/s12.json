@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 18.3,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 12.81,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0.3\" x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#2a2a40\">Large Intestine</text><rect data-in=\"1\" x=\"70\" y=\"260\" width=\"860\" height=\"200\" rx=\"90\" fill=\"#f8bbd0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect data-in=\"1.5\" x=\"120\" y=\"300\" width=\"760\" height=\"120\" rx=\"60\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><g data-in=\"3\"><ellipse cx=\"190\" cy=\"360\" rx=\"50\" ry=\"42\" fill=\"#a1887f\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse cx=\"290\" cy=\"360\" rx=\"46\" ry=\"38\" fill=\"#a1887f\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><g data-in=\"5\"><ellipse cx=\"450\" cy=\"360\" rx=\"42\" ry\"34\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><g data-in=\"10\"><rect x=\"600\" y=\"340\" width=\"60\" height=\"40\" rx=\"12\" fill=\"#6d4c41\" stroke=\"#3a2a20\" stroke-width=\"4\"/><rect x=\"700\" y=\"340\" width=\"60\" height=\"40\" rx=\"12\" fill=\"#6d4c41\" stroke=\"#3a2a20\" stroke-width=\"4\"/><rect x=\"790\" y=\"340\" width=\"60\" height=\"40\" rx=\"12\" fill=\"#6d4c41\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><icon data-in=\"6\" name=\"water drop\" x=\"170\" y=\"110\" size=\"70\" class=\"float\"/><icon data-in=\"6.5\" name=\"water drop\" x=\"400\" y=\"110\" size=\"70\" class=\"float\"/><icon data-in=\"7\" name=\"water drop\" x=\"630\" y=\"110\" size=\"70\" class=\"float\"/><g data-in=\"7.5\" class=\"flow\" stroke=\"#4aa3e0\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"12 10\"><path d=\"M205 290L205 200\"/><path d=\"M435 290L435 200\"/><path d=\"M665 290L665 200\"/></g><text data-in=\"9\" x=\"230\" y=\"530\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\">Wet and mushy</text><text data-in=\"11\" x=\"730\" y=\"530\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\">Dry and firm</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "water drop": {
+        "body": "<path fill=\"#26c9fc\" d=\"M18.27 3.388c-.991-1.85-3.663-1.85-4.643 0l-6.273 11.8c-3.842 6.58.95 14.81 8.614 14.81h.21c7.554 0 12.266-8.1 8.494-14.58z\"/>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 10.98
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 22,
+      "quote": "when it's lunchtime in Vietnam, children in America are fast asleep in the middle of the night!",
+      "problem": "America is very wide and has many time zones. When it is noon in Vietnam it is about midnight on the US east coast, but only about 9 or 10 in the evening on the west coast. So \"children in America\" is not right for all of it, and it is not unsupported by the sources.",
+      "fix": "And because only half of Earth is lit at a time, when it's lunchtime in Vietnam, children on the east coast of America are fast asleep in the middle of the night!"
+    },
+    {
+      "scene": 19,
+      "quote": "That's about 16 times faster than a fast car on a highway!",
+      "problem": "The 16 times figure is not in the sources. It only works if the car goes about 100 km/h. Highway speeds differ from place to place, so the number is shaky.",
+      "fix": "That's more than 10 times faster than a fast car on a highway!"
+    },
+    {
+      "scene": 21,
+      "quote": "Because Earth turns very smoothly, always at the same speed.",
+      "problem": "The sources say Earth's spin is not exactly constant. It slows a tiny bit over time and sometimes speeds up. Scene 29 also says it slows down, so the script contradicts itself. The changes are far too small to feel.",
+      "fix": "Because Earth turns very smoothly, at almost exactly the same speed all the time."
+    }
+  ]
+}

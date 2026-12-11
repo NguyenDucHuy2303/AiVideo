@@ -1,0 +1,68 @@
+{
+  "narration": "Mèo ngồi ngoài lỗ, rình mãi, rình mãi. Một lúc lâu, chị ngáp dài rồi bỏ đi. Mèo (tức giận): \"Hừ, để lần sau ta bắt được!\"",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "angry",
+        "then": "stretch",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.166666666666666,
+  "time": "night",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8c7b68"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "sit",
+      "face": "angry"
+    },
+    {
+      "actor": "meo",
+      "at": 4.08,
+      "do": "stretch",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "meo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

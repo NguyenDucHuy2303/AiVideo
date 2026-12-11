@@ -1,0 +1,87 @@
+{
+  "slug": "did-you-know-christmas-trees-are-grown-on-farms-for-years-an",
+  "topic": "Did you know Christmas trees are grown on farms for years, and a single tree can take about 7 to 10 years to get tall enough to be sold?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-04T13:47:40.804Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-04T13:48:24.049Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-06T10:00:33.590Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 6.8/10)"
+    },
+    {
+      "at": "2026-12-06T10:00:39.808Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-06T10:08:32.716Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-06T10:08:32.745Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-06T10:15:47.347Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-06T11:59:35.683Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (64 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Fits the Christmas season (25/12). Surprising to kids who see a tree appear overnight; checkable on Wikipedia (Christmas tree production). Easy visuals: a tiny seedling growing year by year into a big decorated tree.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 6.8,
+    "why": "Chủ đề Giáng sinh theo mùa có sức tìm kiếm tốt, nội dung đúng (cây thông trồng ở trang trại, mất nhiều năm), câu so sánh \"như cà rốt\" và câu đùa bánh mì nướng vui, dễ dựng; nhưng câu mở \"Did you know\" khá quen và thiếu con số cụ thể (ví dụ 7–10 năm), đoạn giữa hơi đều và ít bất ngờ, câu đùa 10 phút bánh mì chưa thật mượt.",
+    "hash": "13032e21607339ea"
+  },
+  "autoPicked": true,
+  "longJob": "why-is-it-that-christmas-trees-are-grown-on-farms-for-years-",
+  "inspect": {
+    "at": "2026-12-06T10:15:47.346Z",
+    "perMinute": 0,
+    "byKind": {}
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-12-06T11:59:35.682Z",
+    "mtimeMs": 1796552145735.723,
+    "ok": true,
+    "problems": [],
+    "seconds": 64
+  },
+  "autoApproved": "2026-12-06T11:59:35.682Z",
+  "exported": {},
+  "drive": {
+    "folder": "Christmas trees take years to grow!",
+    "mtime": 1796558375785.1433,
+    "at": "2026-12-06T12:03:38.527Z"
+  },
+  "published": {
+    "shorts": [
+      {
+        "videoId": "YxGuIWIe7L0",
+        "url": "https://youtube.com/shorts/YxGuIWIe7L0",
+        "publishAt": "2026-12-11T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:03:12.135Z",
+        "manual": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "narration": "Chuột Phố gặm một hạt thóc, rồi bỏ xuống. Chuột Phố (thở dài): \"Cứng quá! Ngày nào cậu cũng ăn thế này sao?\" Chuột Đồng (vui vẻ): \"Ngày nào cũng thế. Ăn no là vui rồi.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "eat",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.233333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "eat",
+      "face": "sad"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 4.12,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 4.12,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chuot_pho",
+        "chuot_dong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 11.5,
+  "duration": 16.5,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -14,6 +14,27 @@
       "type": "human",
       "look": "huy",
       "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
     }
   ],
   "actions": [
@@ -21,19 +42,37 @@
       "actor": "huy",
       "at": 0,
       "do": "talk",
-      "face": "neutral"
+      "face": "happy"
     },
     {
-      "actor": "huy",
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
       "at": 1.4,
       "do": "point",
-      "face": "neutral"
+      "face": "happy"
     },
     {
-      "actor": "huy",
-      "at": 8.05,
+      "actor": "hung",
+      "at": 11.55,
       "do": "talk",
-      "face": "neutral"
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
     }
   ],
   "shots": [
@@ -41,17 +80,23 @@
       "at": 0,
       "type": "full",
       "on": [
-        "huy"
+        "huy",
+        "hung",
+        "boi",
+        "beo"
       ],
-      "dx": 0.33,
-      "share": 0.56,
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
       "gy": 0.9,
       "push": 0.05
     }
   ],
   "mood": "playful",
   "board": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"40\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Day and night length</text><circle cx=\"250\" cy=\"320\" r=\"140\" fill=\"#2b2d6e\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"1\"/><path d=\"M250 320 L250 180 A140 140 0 1 1 129 390 Z\" fill=\"#ffd23f\" data-in=\"2\"/><icon name=\"sun\" x=\"270\" y=\"250\" size=\"70\" data-in=\"3\"/><text x=\"150\" y=\"540\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"3\">Summer</text><circle cx=\"720\" cy=\"320\" r=\"140\" fill=\"#2b2d6e\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"5\"/><path d=\"M720 320 L720 180 A140 140 0 0 1 858 344 Z\" fill=\"#ffd23f\" data-in=\"6\"/><icon name=\"moon\" x=\"640\" y=\"290\" size=\"60\" data-in=\"7\"/><text x=\"630\" y=\"540\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"7.5\">Winter</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"260\" y=\"90\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Summer</text><text x=\"740\" y=\"90\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Winter</text><circle cx=\"260\" cy=\"300\" r=\"140\" fill=\"#3a2a20\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><path d=\"M260 300 L260 160 A140 140 0 1 1 139 370 Z\" fill=\"#ffd23f\" data-in=\"3\"/><icon name=\"sun\" x=\"290\" y=\"190\" size=\"60\" data-in=\"3\"/><icon name=\"moon\" x=\"160\" y=\"200\" size=\"50\" data-in=\"4\"/><text x=\"260\" y=\"510\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#fb8c00\" data-in=\"5\">Long days</text><circle cx=\"740\" cy=\"300\" r=\"140\" fill=\"#3a2a20\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"7\"/><path d=\"M740 300 L740 160 A140 140 0 0 1 861 370 Z\" fill=\"#ffd23f\" data-in=\"9\"/><icon name=\"sun\" x=\"780\" y=\"210\" size=\"50\" data-in=\"9\"/><icon name=\"moon\" x=\"660\" y=\"330\" size=\"60\" data-in=\"10\"/><text x=\"740\" y=\"510\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#8e24aa\" data-in=\"11\">Short days</text></svg>",
     "style": "grid",
     "icons": {
       "sun": {
@@ -64,7 +109,8 @@
         "width": 32,
         "height": 32
       }
-    }
+    },
+    "reveal": 9.9
   },
   "speakerShots": false,
   "backdrop": {

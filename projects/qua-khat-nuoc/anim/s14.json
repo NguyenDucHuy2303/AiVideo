@@ -1,0 +1,62 @@
+{
+  "narration": "Bác Quạ thò mỏ vào bình. Nhưng bình thì cao, miệng bình lại hẹp, còn nước thì nằm tận dưới đáy. Bác rướn cổ hết cỡ, rướn mãi, rướn mãi, mà mỏ vẫn chưa chạm tới nước. Quạ (ngạc nhiên): \"Ơ kìa, sao lại không với tới thế này?\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "lie",
+        "face": "surprised",
+        "then": "none",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.633333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "lie",
+      "face": "surprised"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

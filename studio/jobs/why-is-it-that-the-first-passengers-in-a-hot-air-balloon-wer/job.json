@@ -1,0 +1,168 @@
+{
+  "slug": "why-is-it-that-the-first-passengers-in-a-hot-air-balloon-wer",
+  "topic": "Why is it that the first passengers in a hot-air balloon were a sheep, a duck and a rooster?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-18T10:00:38.191Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-18T22:50:18.245Z",
+      "status": "review",
+      "info": "1 vấn đề còn lại: The Short (scenes 1, 15, 16, 17, 18, 28, 29) has 232 words: it needs about 120–160."
+    },
+    {
+      "at": "2026-11-19T10:00:16.411Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-11-19T10:53:17.994Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T11:03:31.745Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-19T11:33:48.239Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T11:34:52.944Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-19T12:04:53.313Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T12:25:50.534Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-19T12:25:50.588Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-19T13:15:34.875Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-19T13:35:47.794Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-19T16:18:47.712Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (438 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Bản dài của Short \"Did you know the first passengers in a hot-air balloon were a sheep, a duck and a rooster?\"",
+  "wanted": true,
+  "fromShort": "did-you-know-the-first-passengers-in-a-hot-air-balloon-were-",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "retryAt": "2026-11-19T12:04:52.944Z",
+  "inspect": {
+    "at": "2026-11-19T13:15:34.874Z",
+    "perMinute": 0.6,
+    "byKind": {
+      "head-cut": {
+        "count": 4,
+        "seconds": 4.3
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-19T16:18:47.683Z",
+    "mtimeMs": 1795094125179.0723,
+    "ok": true,
+    "problems": [],
+    "seconds": 438
+  },
+  "autoApproved": "2026-11-19T16:18:47.683Z",
+  "exported": {},
+  "drive": {
+    "folder": "Why Were a Sheep, a Duck and a Rooster the First Balloon Passengers",
+    "mtime": 1795105127739.7305,
+    "at": "2026-11-19T16:39:45.739Z"
+  },
+  "social": {
+    "facebook:short:0": "2026-12-10T07:12:23.122Z",
+    "facebook:short:1": "2026-12-10T09:18:34.263Z",
+    "facebook:short:2": "2026-12-10T10:48:48.312Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "29108910552142928",
+      "postId": "122114246451556851",
+      "url": "https://www.facebook.com/reel/29108910552142928/",
+      "at": "2026-12-10T07:12:23.122Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1476160770612674",
+      "postId": "122114292585556851",
+      "url": "https://www.facebook.com/reel/1476160770612674/",
+      "at": "2026-12-10T09:18:34.263Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1826526748599420",
+      "postId": "122114327793556851",
+      "url": "https://www.facebook.com/reel/1826526748599420/",
+      "at": "2026-12-10T10:48:48.312Z"
+    }
+  },
+  "published": {
+    "long": {
+      "videoId": "LIObhMvvEIQ",
+      "url": "https://youtu.be/LIObhMvvEIQ",
+      "publishAt": "2026-12-13T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T04:15:12.573Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "Gi3naPRYSD4",
+        "url": "https://youtube.com/shorts/Gi3naPRYSD4",
+        "publishAt": "2026-12-15T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:17:08.119Z",
+        "manual": true
+      },
+      {
+        "videoId": "9s5lkhb3IkA",
+        "url": "https://youtube.com/shorts/9s5lkhb3IkA",
+        "publishAt": "2026-12-16T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:17:55.592Z",
+        "manual": true
+      },
+      {
+        "videoId": "wJxCM0FnC0s",
+        "url": "https://youtube.com/shorts/wJxCM0FnC0s",
+        "publishAt": "2026-12-16T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:18:44.127Z",
+        "manual": true
+      }
+    ]
+  }
+}

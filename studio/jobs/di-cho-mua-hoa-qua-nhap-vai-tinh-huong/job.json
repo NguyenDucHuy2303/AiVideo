@@ -1,7 +1,7 @@
 {
   "slug": "di-cho-mua-hoa-qua-nhap-vai-tinh-huong",
   "topic": "Đi chợ mua hoa quả (Nhập vai tình huống)",
-  "status": "review",
+  "status": "failed",
   "notes": [],
   "history": [
     {
@@ -11,9 +11,31 @@
     {
       "at": "2026-11-18T02:03:42.285Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-02T10:00:41.878Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 7.6/10)"
+    },
+    {
+      "at": "2026-12-02T10:00:41.942Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-02T10:12:26.086Z",
+      "status": "failed",
+      "info": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Hooray! Let us go!\" (Chuột) nghe ra \"Horé, let us go.\""
     }
   ],
   "kind": "lesson",
   "format": "roleplay",
-  "summary": "Tình huống quen thuộc với bé khi đi chợ cùng mẹ; các câu ngắn như \"Hello!\", \"I want an apple, please.\", \"How much?\", \"Thank you!\", \"Goodbye!\" và tên quả (apple, banana, orange, mango) đều vẽ được và dùng được ngay."
+  "summary": "Tình huống quen thuộc với bé khi đi chợ cùng mẹ; các câu ngắn như \"Hello!\", \"I want an apple, please.\", \"How much?\", \"Thank you!\", \"Goodbye!\" và tên quả (apple, banana, orange, mango) đều vẽ được và dùng được ngay.",
+  "score": {
+    "value": 7.6,
+    "why": "Điểm mạnh: mở đầu có tình huống hấp dẫn (giấy bay mất), nhân vật có cá tính rõ, từ vựng lặp \"nói cùng Beo\" và ôn lại cuối tập rất hợp trẻ 5–9 tuổi, dễ dựng nhờ nhiều gag hình ảnh (chuối là điện thoại, cam là bóng, giỏ rung); điểm yếu: tờ giấy bị bỏ lửng sau khi chuột lấy, một số đoạn hơi dài và loãng (trả tiền, về nhà), \"mouse\" lạc chủ đề hoa quả, chuột đưa tiền xu hơi vô lý, và chủ đề 5 từ vựng cơ bản thì nhiều kênh đã làm nên sức lan tỏa vừa phải.",
+    "hash": "a47f00c172067bad"
+  },
+  "autoPicked": true,
+  "error": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Hooray! Let us go!\" (Chuột) nghe ra \"Horé, let us go.\""
 }

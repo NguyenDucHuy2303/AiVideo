@@ -1,0 +1,548 @@
+{
+  "title": "Beo mặc nhầm quần áo! hat, shoes, socks, scarf, jacket | Học tiếng Anh",
+  "answer": "shoes = đôi giày, hat = cái mũ, socks = đôi tất, scarf = khăn quàng cổ, jacket = áo khoác",
+  "description": "Beo mặc nhầm quần áo: đội giày lên đầu, đeo tất vào tay, buộc khăn ngang bụng. Cả nhà giúp bé sửa lại cho đúng. Các bé học các từ tiếng Anh: shoes, hat, socks, scarf, jacket.",
+  "thumbnail": "Beo đội giày lên đầu!",
+  "words": [
+    {
+      "en": "shoes",
+      "vi": "đôi giày"
+    },
+    {
+      "en": "hat",
+      "vi": "cái mũ"
+    },
+    {
+      "en": "socks",
+      "vi": "đôi tất"
+    },
+    {
+      "en": "scarf",
+      "vi": "khăn quàng cổ"
+    },
+    {
+      "en": "jacket",
+      "vi": "áo khoác"
+    }
+  ],
+  "story": true,
+  "scenes": [
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Beo ơi, sao em đội giày lên đầu vậy?"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em đội mũ đi chơi mà!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ôi Beo, đó đâu phải cái mũ."
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Anh thấy em đội nhầm cả buổi sáng rồi!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Beo, giày mang ở chân nhé. Nghe giày nói nè."
+        },
+        {
+          "who": "Giày",
+          "how": "",
+          "text": "Hello! We are shoes! Put us on your feet!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Shoes! Là đôi giày!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Shoes!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giỏi quá! Giày mang ở chân."
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Beo ơi, thử cái này đi!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ồ, socks đẹp quá! Em đội liền!"
+        },
+        {
+          "who": "Mũ",
+          "how": "",
+          "text": "Hello! I am a hat! I go on your head!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Hat! Là cái mũ!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn nói cùng Bối nào: Hat!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đúng rồi! Mũ đội trên đầu."
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em đeo hat vào tay nè!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Đó là tất, Beo ơi! Mang vào chân."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Tiếng Anh là socks. Beo nói đi."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Socks! Tất mang ở chân!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Các bạn nói cùng Hùng nào: Socks!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn giỏi quá!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Beo, đây là jacket của em đó."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ồ! Em buộc vào bụng nhé."
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Không phải đâu. Đây là khăn, quàng ở cổ."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Tiếng Anh là scarf. Bối nói thử."
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Scarf! Khăn quàng cổ!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Scarf!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Giỏi quá, anh đùa thôi mà!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Hắt xì! Em lạnh quá!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mặc áo khoác vào đi em."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em cho chân vào tay áo!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Tay mới vào tay áo chứ!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Jacket! Áo khoác!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nói cùng Huy nào: Jacket!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Giỏi lắm, mặc ấm rồi!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Beo, cái nào đội trên đầu?"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Hat! Em biết rồi!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Còn giày thì mang ở đâu?"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ở chân! Em mang shoes nè!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Beo mặc đẹp quá, ra vườn chơi thôi!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Vườn đẹp quá! Chạy thôi!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Mũ",
+          "how": "",
+          "text": "Help! The wind is blowing me away!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Mũ của em bay rồi!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Hùng ơi, đuổi theo nó!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Mũ bay lên cây rồi!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Hu hu, mũ của em!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Đừng sợ. Bối trèo giỏi lắm."
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Mũ",
+          "how": "",
+          "text": "Thank you! You are kind!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Mũ về với em rồi!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Beo, sao tất của em nằm ngoài giày?"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Để giày không bị bẩn mà!"
+        },
+        {
+          "who": "Giày",
+          "how": "",
+          "text": "Hey! I am under the socks!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Em là siêu nhân tất rồi!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Thôi, mình sửa lại nhé."
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Tất mang trước, giày mang sau."
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Xong rồi! Em mặc đúng hết nè!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Mũ, khăn, áo khoác, tất, giày!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Beo giỏi nhất nhà!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Mũ",
+          "how": "",
+          "text": "Hat!"
+        },
+        {
+          "who": "Giày",
+          "how": "",
+          "text": "Shoes!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Socks!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Scarf!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Jacket!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Cả nhà nhắc lại nào: Hat, shoes, socks, scarf, jacket!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Hat, shoes, socks, scarf, jacket!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nhớ bấm đăng ký kênh Huy Kể Chuyện để xem tập sau nhé!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Tập sau Beo sẽ nấu ăn, bỏ muối vào kem đó!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ơ, kem cũng mặn hả?"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Hẹn gặp lại các bạn nhé!"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Huy",
+      "role": "anh cả"
+    },
+    {
+      "name": "Hùng",
+      "role": "em trai"
+    },
+    {
+      "name": "Bối",
+      "role": "bé gái 8 tuổi"
+    },
+    {
+      "name": "Beo",
+      "role": "bé trai 5 tuổi"
+    },
+    {
+      "name": "Giày",
+      "role": "running shoe"
+    },
+    {
+      "name": "Mũ",
+      "role": "top hat"
+    }
+  ],
+  "facts": []
+}

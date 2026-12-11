@@ -1,0 +1,107 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_lewis",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "ngo_dinh_le",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Dinh Bo Linh": "am_michael",
+    "Mother": "af_heart",
+    "Uncle Du": "am_fenrir",
+    "Dinh Dien": {
+      "voice": "af_bella",
+      "pitch": 3
+    },
+    "Nguyen Bac": {
+      "voice": "af_heart",
+      "pitch": 1
+    },
+    "Luu Co": {
+      "voice": "af_bella",
+      "pitch": 1
+    },
+    "Trinh Tu": {
+      "voice": "af_heart",
+      "pitch": 5
+    },
+    "Tran Minh Cong": "bm_lewis",
+    "Old Villager": "bm_george",
+    "Monk": {
+      "voice": "am_michael",
+      "pitch": -2
+    },
+    "Farmer": "am_adam",
+    "Children from the next village": {
+      "voice": "af_bella",
+      "pitch": 5
+    },
+    "Soldier": "am_puck",
+    "Official": {
+      "voice": "bm_lewis",
+      "pitch": -2
+    },
+    "Warlord Soldier": "am_onyx"
+  },
+  "speakers": {
+    "Dinh Bo Linh": [
+      "bo_linh_nho",
+      "bo_linh_lon",
+      "dinh_tien_hoang"
+    ],
+    "Mother": [
+      "me"
+    ],
+    "Uncle Du": [
+      "chu_du"
+    ],
+    "Dinh Dien": [
+      "dinh_dien"
+    ],
+    "Nguyen Bac": [
+      "nguyen_bac"
+    ],
+    "Luu Co": [
+      "luu_co"
+    ],
+    "Trinh Tu": [
+      "trinh_tu"
+    ],
+    "Children from the next village": [
+      "tre_thon_ben"
+    ],
+    "Tran Minh Cong": [
+      "tran_minh_cong"
+    ],
+    "Old Villager": [
+      "cu_gia"
+    ],
+    "Monk": [
+      "nha_su"
+    ],
+    "Farmer": [
+      "bac_nong_dan"
+    ],
+    "Soldier": [
+      "linh"
+    ],
+    "Warlord Soldier": [
+      "linh_su_quan"
+    ],
+    "Official": [
+      "quan"
+    ]
+  },
+  "thumbnail": {
+    "title": "Dinh Bo Linh and the Reed Flag Battles",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "dong_ho",
+  "brand": {
+    "intro": "trong_dong",
+    "outro": "trong_dong"
+  }
+}

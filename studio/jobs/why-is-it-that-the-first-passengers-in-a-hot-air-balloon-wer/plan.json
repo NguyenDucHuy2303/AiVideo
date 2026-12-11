@@ -1,0 +1,688 @@
+{
+  "title": "Why Were a Sheep, a Duck and a Rooster the First Balloon Passengers?",
+  "question": "Why is it that the first passengers in a hot-air balloon were a sheep, a duck and a rooster?",
+  "answer": "In 1783 nobody had ever flown, so nobody knew for sure what flying would do to a living creature. The Montgolfier brothers built their balloon step by step. A sheep, a duck and a rooster went first, then a person in a balloon tied to the ground with a rope, and after that a free flight. Scientists think the animals went first as a safety test. The old records don't tell us exactly why those three animals were picked.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A bright studio. Hùng holds up a small toy basket under a paper balloon, with a toy sheep, duck and rooster inside, and the toy rooster is tumbling out. Huy, Bối and Beo watch."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Long ago, before planes and before rockets, a big balloon floated up into the sky. And its very first passengers were a sheep, a duck and a rooster!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "A sheep can fly?"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Only with a little help. Oops, come back, Mister Rooster!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiles at the camera. Three small pictures float beside him, a hot-air balloon, two brothers in old-fashioned coats, and a sheep, a duck and a rooster."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Today we will find out three things. How does a hot-air balloon fly? Who built the first one? And why did animals go up before people?"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối, thinking hard, holds a feather in one hand and a heavy book in the other. Huy listens with a friendly nod."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I know! Animals are lighter than people, so the balloon could lift them more easily."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good thinking! Weight really matters for a balloon. But a sheep is not exactly tiny. If the brothers only wanted something light, a little bird would do. So weight is not the whole story."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo pretends to be a sheep looking up at fluffy clouds, with a dreamy thought bubble of a sheep sitting on a cloud. Huy laughs kindly."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "The sheep wanted to see the clouds!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Maybe it did! But nobody asked the sheep. The real reason is a big question nobody could answer back then. Let's start with how a balloon flies."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A modern hot-air balloon with labels. Envelope (the big cloth bag), burner (a small flame under the bag), basket (hanging below on ropes)."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A hot-air balloon is a giant cloth bag. The bag has a special name. It's called the envelope. A basket hangs underneath on ropes. Today a burner makes short bursts of fire to heat the air inside the bag."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zooming into the air. On the left, cold air bits huddle close together like children in a cosy group. On the right, hot air bits zoom fast and spread far apart."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Air is made of tiny bits called molecules. They are far too small to see. When air is cold, the bits stay close together. When air gets hot, they move faster and spread apart."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Hot bits run around like me at recess!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Two boxes of the same size side by side. The cold air box is packed with many dots and its scale shows heavier. The hot air box has only a few dots and its scale shows lighter."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So the same box holds fewer air bits when the air is hot. Fewer bits means lighter. A box of hot air weighs less than the same box of cold air."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng holds a clear glass of water. An air bubble rises from the bottom to the top, with an arrow pointing up."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Look, a bubble of air in water always floats up. It's lighter than the water around it."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Exactly! Hot air does the same thing in cold air. A balloon full of hot air is like a giant bubble in the sky."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "A bubble you can ride in!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "A balloon rising over a frosty field, with a big UP arrow. A thermometer shows hot inside the balloon and cold outside."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The bigger the difference between hot air inside and cold air outside, the stronger the balloon pulls up. That's why balloons can carry more on a cold day. Here is the big idea. Hot air is lighter than cold air, so a bag full of it floats up."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "An old French town by a river with a paper mill. Two brothers in 1700s coats stand by stacks of paper. Joseph looks dreamy, and Étienne holds a notebook."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now back to the story. About 240 years ago, in France, there lived two brothers, Joseph and Étienne Montgolfier. Their big family made paper."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "The paper brothers!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "An old kitchen where a grown-up dries laundry near a fireplace. A shirt puffs up with little arrows pointing upward. Joseph watches, amazed."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Joseph saw something funny. Laundry drying over a fire puffed up into little pockets that pushed upward. He also watched tiny glowing bits float up out of a fire, and he wondered. Could that push lift something bigger?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A thought bubble over Joseph shows smoke with a sparkly label Montgolfier gas and a question mark. Next to it, a correct diagram shows red hot air arrows rising."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Joseph thought smoke had a special magic gas inside it. He even named it after his family, Montgolfier gas. Today we know there was no magic gas. Hot air was doing all the lifting."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So even inventors guess wrong sometimes!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "All the time! Guessing and testing is how scientists learn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "An old room where a light wooden box covered in thin shiny cloth bumps against the ceiling. Joseph looks up, delighted. A small sign says 1782."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "In 1782, Joseph built a very light box from thin wood, about as tall as an eight-year-old. He covered it with thin cloth called taffeta. Hot air from underneath lifted it right up to the ceiling!"
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Remember, the fire part was for grown-up inventors only. Never try fire at home."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "count",
+        "what": "Three balloons in a row getting bigger, from a small box to a bigger box to a huge round balloon. A dotted line shows the bigger balloon drifting almost 3 kilometres across fields."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Then they built a bigger one, and it pulled so hard they couldn't hold on to it!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It floated away for almost 3 kilometres. So here is step two. The brothers learned that trapped hot air can lift things, and they built bigger and bigger balloons."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy in front of a big empty sky with a giant question mark among the clouds."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now here's the big question. Back then, no person had ever flown up in a balloon. Was it safe up there for a living creature? Nobody knew for sure."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "The two brothers at a table. On one side is a drawing of a person in a basket with a question mark, and on the other a drawing of farm animals in a basket with a tick."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Historians think the brothers sent animals up first because nobody knew if the high air was safe for a living creature. The old records don't say for sure."
+        },
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "Wasn't that a bit scary for the animals?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "It was a short trip."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "A grand palace courtyard full of people in fancy 1700s clothes. A king and queen watch as a huge blue and gold balloon rises with a basket under it. A sign says 19 September 1783."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "On the 19th of September, 1783, the brothers showed their balloon to the King and Queen of France. A big crowd gathered to watch."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "labels",
+        "what": "A close-up of the basket with three calm passengers, labelled sheep, duck and rooster, peeking over the edge."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Baa! Quack! Cock-a-doodle-doo!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "But why those three animals?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Great question! The old records don't tell us exactly why they picked these three. Maybe they were just easy to find on a farm. We don't know for sure."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "The balloon's path drawn above a row of about five football pitches end to end, labelled about 480 metres."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "The balloon flew about 480 metres. That's about as long as five football pitches in a row. So here is step three. Animals went first, and historians think it was as a test, because nobody knew yet if flying was safe for living things."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A timeline with four pictures. 19 September 1783, the animals. 15 October, a person in a balloon tied to a rope. 21 November, a free balloon. 1 December, a different balloon filled with gas."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The animal flight was only the beginning. Look how fast things happened next, in just a few weeks!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Étienne waves from a basket under a balloon held by a long rope tied to the ground. Next to the picture, Hùng holds a kite on a string."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "On the 15th of October, Étienne himself went up. But the balloon was tied to the ground with a rope, so it couldn't fly away."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Just like my kite! It goes up, but I can always pull it back. Whoa, a little wind!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "A balloon floating free over the rooftops of old Paris with two men waving from it. A cut rope dangles below, and Beo waves goodbye."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then on the 21st of November, two men flew with no rope at all. It was the first free flight, high over Paris!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye-bye, rope!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "On the left, the balloon with a clock showing about 25 minutes. On the right, a child walking along a long road with a sign saying about 9 kilometres, about two hours on foot."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "They flew for about 25 minutes and travelled about 9 kilometres. Walking that far would take you about two hours!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Three stepping stones with arrows between them, labelled animals, person on a rope and free flight. Next to them, a child on a bike with training wheels."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Animals first, then a person on a rope, then a free flight. It's like learning to ride a bike with training wheels first. So here is step four. Flying was tested step by step, and the animals were the very first step."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A kitchen table with an empty plastic bottle, a balloon stretched over its neck, and two bowls, one labelled warm tap water and one labelled cold water. A grown-up stands nearby."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Want to see hot air spread out, with no fire at all? You need an empty plastic bottle, a balloon, and a grown-up to help you get warm tap water. Warm, not hot!"
+        },
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "First I stretch the balloon over the top of the bottle. Ready!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "The bottle stands in the bowl of warm water. The balloon on top slowly puffs up and stands tall. Beo stares with wide eyes."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Now I put the bottle in the warm water and wait."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "It's growing!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The air in the bottle warms up. Its tiny bits spread out and need more room, so they push into the balloon."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "The bottle is now in the cold water bowl and the balloon droops and shrinks. Hùng has splashed water on his shirt and grins sheepishly."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "And into the cold water. Oops, I splashed my shirt!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The balloon is shrinking!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cold air squeezes back into less space. That's the same idea that lifted the sheep, the duck and the rooster."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands beside a small drawing of the balloon with the sheep, duck and rooster waving from the basket."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "So why were a sheep, a duck and a rooster the first passengers? Nobody had ever flown before, so historians think the brothers tested their hot-air balloon with animals first. Then came people."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "zoom",
+        "what": "A close-up of a huge round balloon covered in rows of buttons, with a counter showing about 1,800. Beo points at a button on his coat."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Here's a fun fact. One of the brothers' big balloons was made of cloth and paper, held together with about 1,800 buttons!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Buttons! Like my coat!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Everyone waves under a sky full of fluffy clouds. A big Ask Huy subscribe button glows in the corner."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time we'll ask another sky question. Why don't clouds fall down? If you liked today's flight, subscribe to Ask Huy so you don't miss it!"
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "See you next time!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A hot-air balloon is lifted by heating the air inside it; today a burner uses bursts of fire fuelled by propane.",
+      "source": "Hot air balloon"
+    },
+    {
+      "claim": "The cloth bag is called the envelope; passengers stand in a basket attached by ropes.",
+      "source": "Hot air balloon"
+    },
+    {
+      "claim": "Air is made of molecules; in hot air they move faster and spread apart, so the same space holds fewer molecules and hot air is lighter than cold air.",
+      "source": "Hot air balloon"
+    },
+    {
+      "claim": "Hot air rises in cold air like a bubble of air in a pot of water.",
+      "source": "Hot air balloon"
+    },
+    {
+      "claim": "The bigger the difference between hot and cold, the stronger the pull up; balloons can carry more weight on a cold day.",
+      "source": "Hot air balloon"
+    },
+    {
+      "claim": "Joseph and Étienne Montgolfier were brothers from a family of paper makers in Annonay, France.",
+      "source": "Montgolfier brothers"
+    },
+    {
+      "claim": "Joseph got the idea from laundry drying over a fire that billowed upward and from embers lifting from a fire.",
+      "source": "Montgolfier brothers"
+    },
+    {
+      "claim": "Joseph believed smoke contained a special gas he called Montgolfier Gas.",
+      "source": "Montgolfier brothers"
+    },
+    {
+      "claim": "In 1782 Joseph built a light box of thin wood, about 1.2 metres tall, covered with taffeta, which lifted off and hit the ceiling.",
+      "source": "Montgolfier brothers"
+    },
+    {
+      "claim": "A bigger balloon on 14 December 1782 lifted so strongly they lost control, and it floated nearly 3 kilometres.",
+      "source": "Montgolfier brothers"
+    },
+    {
+      "claim": "On 19 September 1783 the balloon was shown to King Louis XVI and Queen Marie Antoinette; the passengers were a sheep, a duck and a rooster, and it flew 480 metres.",
+      "source": "Hot air balloon"
+    },
+    {
+      "claim": "The first passenger flight on 19 September 1783 carried a sheep, a duck and a rooster.",
+      "source": "Balloon (aeronautics)"
+    },
+    {
+      "claim": "Some of the earliest balloon flights were tied to the ground for safety (the idea that the animals were a safety test is presented as what scientists think).",
+      "source": "Balloon (aeronautics)"
+    },
+    {
+      "claim": "On 15 October 1783 Jacques-Étienne Montgolfier went up in a balloon tied to the ground by a rope.",
+      "source": "Hot air balloon"
+    },
+    {
+      "claim": "The first free flight was on 21 November 1783 over Paris, with Pilâtre de Rozier and the Marquis d'Arlandes, covering about 8.9 km in 25 minutes.",
+      "source": "Balloon (aeronautics)"
+    },
+    {
+      "claim": "On 1 December 1783 the first gas balloon (hydrogen) flew from Paris.",
+      "source": "Balloon (aeronautics)"
+    },
+    {
+      "claim": "When air is heated it expands, and a given space holds less air (basis of the bottle and balloon demo).",
+      "source": "Balloon (aeronautics)"
+    },
+    {
+      "claim": "The 1783 demonstration balloon was made of sackcloth with layers of paper inside and held together by 1,800 buttons.",
+      "source": "Montgolfier brothers"
+    }
+  ],
+  "shorts": [
+    1,
+    15,
+    16,
+    17,
+    18,
+    28,
+    29
+  ],
+  "thumbnail": "A SHEEP FLEW FIRST?!",
+  "description": "Why did a sheep, a duck and a rooster fly in a hot-air balloon before any person? Huy, Hùng, Bối and Beo look at how hot air lifts a balloon and meet the Montgolfier brothers, who tested flying step by step in 1783. Includes a safe, fire-free bottle and balloon demo to try with a grown-up.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

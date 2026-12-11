@@ -1,0 +1,719 @@
+{
+  "title": "Why Do Reindeer Eyes Change Color? The Hidden Mirror Inside",
+  "question": "Why do reindeer eyes change color with the seasons, golden in summer and blue in winter? Does it help them see in the dark?",
+  "answer": "The colored part that changes is not the iris. It is a shiny layer at the back of the eye called the tapetum lucidum, a hidden mirror that bounces light back through the retina for a second chance. In reindeer this mirror changes color with the seasons. Scientists think the winter change helps reindeer see better in the long, dim Arctic winter and spot predators sooner. The price is that things look a little blurrier.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A snowy Arctic evening in a pine forest. A reindeer stands in the blue dusk with its eyes shining blue. Huy, Hùng, Bối and Beo in winter coats watch from behind a snowy log."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, look! That reindeer's eyes are glowing blue! I heard they turn golden in summer. Do reindeer eyes really change color?"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Like magic!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "They really do, Bối. And here is a surprise. The part that changes color is a hidden mirror, deep inside the eye!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiles at the camera. Next to him floats a cartoon reindeer head, its eyes golden on one side and blue on the other, with a big question mark."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Today we will find out what that hidden mirror is, why it turns blue in winter, and if it really helps reindeer see in the dark. Let's go!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối holds a hand mirror and points at the colored ring in her own eye. Beo wears big toy sunglasses and pretends to have antlers with his fingers."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I think the colored circle at the front changes. Like changing your clothes for winter."
+        },
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "I think reindeer wear sunglasses in summer!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "A reindeer in sunglasses! I would love to see that. Bối, your guess is a smart one. That colored circle is called the iris. It is what we usually mean when we talk about eye color."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "compare",
+        "what": "Left, a reindeer face in daylight with ordinary dark eyes. Right, the same reindeer at night in a torch beam, its eyes shining blue."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But the shining color does not come from the iris. It comes from much deeper inside. And here is another thing. Eyes do not make light like a torch. They can only bounce light back. So let's look inside an eye."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A big cartoon eye cut in half, side view. Labels say cornea, pupil, iris, lens, retina and optic nerve."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Let's open up an eye, just in a drawing! Light comes in through the pupil. That is the black circle in the middle. The iris around it is like a door. It opens and closes to let in more or less light."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "A yellow light arrow goes in through the pupil, through the lens, and lands on the retina at the back of the eye, making a small upside-down tree picture."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Next, the light goes through the lens. The lens works like the lens in a camera. It makes a clear picture on a thin layer at the back of the eye. That layer is called the retina."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom into the retina. Tiny tube-shaped and cone-shaped cells catch light dots. Little envelopes zoom along the optic nerve to a smiling cartoon brain."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The retina is full of tiny cells that catch light. They are called rods and cones. They turn light into messages, and a nerve carries the messages to the brain. Then the brain says, I see a tree!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "The eye sends letters to the brain?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Super fast letters, Beo!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "A room with the lights turned low. Hùng holds a giant paper eye model and bumps into a chair. Bối stands by the light switch."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Hey, who made it so dark? I can't find the table for my eye model!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "I did! See? When there is only a little light, the retina gets only a little to work with."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy at the camera with a small eye drawing beside him and a sign that says Step 1, catch the light."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, step one. To see, your eye must catch light on the retina. Less light makes that job harder."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "The same cut-open eye, now with a shiny silver layer right behind the retina, labelled tapetum lucidum, the hidden mirror."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Many animals have a clever trick. Right behind the retina, they have a shiny layer. It is called the tapetum lucidum. Those are old Latin words that mean bright blanket. Let's just call it the hidden mirror."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Ta-pee-tum loo-sih-dum! What a funny name."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "A light arrow passes through the retina, hits the shiny layer, and bounces back through the retina a second time. Numbers 1 and 2 mark the two trips."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Light goes through the retina once, and some of it is not caught. Then it hits the mirror and bounces back through the retina again. So the retina gets a second chance to catch it."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng throws a soft ball past Bối, who is the goalie. The ball bounces off a wall behind her and hits Hùng gently on the nose."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I am the light! If the goalie misses, the wall bounces the ball back. Second chance!"
+        },
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Ow! It came back to my nose."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "The wall gave you a second chance too, Hùng!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "A garden at night. Huy holds a torch pointed at the ground near a cat and a dog. Their eyes shine back green and white."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "This hidden mirror is why a cat's or dog's eyes shine at night when light hits them. That shine is called eyeshine. It is light bouncing back out of the eye."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Our cat has torch eyes!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Left, a human eye with no shiny layer and a sun icon. Right, a cat eye with the shiny layer and a moon icon."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Do people have a hidden mirror? No, we don't. Humans are daytime animals. That is one reason our eyes don't shine like a cat's eyes."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Two pictures of the same fox. Left, sharp and dim. Right, brighter but a little blurry. Labels say no mirror and with mirror."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But there is a price. The bounced light makes the picture a little blurry. More light, but a bit less sharp. So, step two. A hidden mirror gives light a second chance, so animals see better in dim light, but a little less clearly."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "map",
+        "what": "Hùng spins a globe. The top of the world glows, with northern Norway, Sweden, Finland and Russia, Siberia, Canada and Alaska marked with small reindeer icons."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I brought the globe! Reindeer live way up here, near the top."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "That's right. They live in cold Arctic lands and snowy forests in the far north. In North America, people call them caribou."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "A year timeline from January to December. In June, a sun stays above the land even at midnight. In December, the sky is dark and dim almost all day."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The year up there is very strange. In the middle of summer, the sun stays up all night. In the middle of winter, it is dark or dim almost all day, for weeks."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Sunshine at bedtime in summer, and no sun at lunchtime in winter?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "In blue winter twilight, a reindeer scrapes snow away with its big hooves and finds pale green lichen on the ground. Beo copies it, digging in the snow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Reindeer still need food in the dark winter. They dig under the snow with their hooves to find lichen. Lichen is a crusty little living thing that grows on rocks and on the ground."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Snow digging! Like me at the beach!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "A reindeer herd in dim winter light. Far away, at the edge of the trees, a wolf's shadow. One reindeer lifts its head, ears up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "There are also predators in winter. A predator is an animal that hunts other animals, like a wolf. A reindeer that spots danger early can run away in time."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Left, a reindeer in green summer grass with darker brown fur. Right, the same reindeer in snow with lighter, paler fur."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Reindeer change other things with the seasons too. Their fur is darker in summer and lighter in winter. So, step three. Reindeer live where summer is bright and winter is dark, so one kind of eye is not perfect all year."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Two close-ups of the same reindeer eye in torchlight. Left, a summer sun icon and golden eyeshine. Right, a snowflake icon and deep blue eyeshine."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is the big answer. The hidden mirror in a reindeer's eye changes color with the seasons. Scientists have seen that it looks golden in summer and blue in winter."
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "So the color really does change!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A winter reindeer eye with a blue mirror. A few thin moonlight arrows come in and bounce around. Labels say more light caught and picture a bit fuzzy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Scientists think the blue winter mirror helps the eye make the most of the little light there is. So reindeer can see better in the dark and spot predators sooner."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A summer reindeer eye with a golden mirror. Many bright sun arrows come in. Label says plenty of light, sharp picture."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "In summer there is plenty of light, so reindeer don't need that extra help. Their golden summer eyes give a sharper picture."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng wears cardboard antlers and pretends to be a reindeer. Beo looks up at him. A cartoon wolf drawn on paper is a little blurry."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "So in winter reindeer see a bit fuzzy?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "A little fuzzy, yes. But seeing a fuzzy wolf is much better than seeing no wolf at all!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Fuzzy wolf? Still run!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom into the shiny layer of a reindeer eye, with a cartoon scientist and a magnifying glass and a few question marks floating."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "How does the mirror change its color? Scientists are still working out all the details. Maybe one day you will help find out!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy at the camera beside a sign that says Step 4, golden for summer, blue for winter."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, step four. The reindeer's hidden mirror turns blue for the dark winter to help it see, and golden for the bright summer to see more sharply. One eye trick for each season."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A dim room. On a table there is a toy reindeer with a round bike reflector stuck on it, and a plain piece of cardboard. Hùng holds a torch pointed at the table."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Want to see a mirror like that at work? I have a torch and a bike reflector. Ask a grown-up to help, and never shine a torch into anyone's eyes."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng's torch beam hits the reflector, which shines brightly back. The cardboard next to it stays dull. Bối and Beo cheer."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Hmm, why is it not shining? Oh! I stuck the reflector on backwards."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Turn it around! Look, now it shines right back at the torch, and the cardboard doesn't."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "That is just like eyeshine. The reflector bounces the light straight back, the same way a hidden mirror does."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Imagine bubble: Bối in a dark winter garden with reindeer-style glowing blue eyes. The garden looks brighter but soft and blurry, like through a steamy window. Beo hugs a teddy found on the grass."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine you had reindeer eyes. On a dark winter evening, the garden would look brighter to you, but a bit fuzzy, like looking through a steamy window."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "I could find my teddy at night!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối holds a storybook, and the words on the page look blurry and wobbly. She squints and laughs."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "But I could not read my bedtime book with fuzzy eyes!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Exactly. More light or sharper pictures. That is the trade reindeer make."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "A reindeer eye split in two halves, golden with a sun on one side and blue with a snowflake on the other. A small arrow points to the shiny layer behind the retina."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, reindeer eyes change color because a hidden mirror at the back of the eye changes, golden in summer and blue in winter. Scientists think the blue helps them see in the long, dark winter, even if things look a bit blurry."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "labels",
+        "what": "A mother reindeer with smaller antlers and a father reindeer with bigger antlers stand side by side, labelled female and male. Hùng and Beo wear antler headbands."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And here is a fun fact. Reindeer are the only deer where both the mums and the dads grow antlers!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Mummy reindeer have antlers too!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "The whole family waves goodbye in the snowy forest. A friendly owl sits on a branch, turning its head. A big sign says Subscribe to Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we will ask another question about animals and the dark. How can an owl turn its head so far? Subscribe to Ask Huy so you don't miss it. Bye for now!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye, reindeer!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The tapetum lucidum is a layer of tissue in the eye of many animals, right behind the retina.",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "Tapetum lucidum is Latin, roughly 'bright blanket' (bright tapestry or coverlet).",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "It reflects light back through the retina, giving the light-catching cells more light, but it makes the image a little blurry.",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "The tapetum lucidum helps animals see in dimmer light, and it causes eyeshine.",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "Humans do not have a tapetum lucidum because they are daytime animals.",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "Dogs and cats have a tapetum lucidum.",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "In reindeer the color of the tapetum lucidum changes with the seasons. This helps them avoid predators in the dim winter, but their vision is blurrier.",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "Ruminant tapeta can look golden green or blue. The summer golden and winter blue colors match what the question describes.",
+      "source": "Tapetum lucidum"
+    },
+    {
+      "claim": "Light passes through the pupil. The iris controls how much light comes in. The lens works like a camera lens. The retina has cells that turn light into nerve signals, and the optic nerve carries them to the brain.",
+      "source": "Eye"
+    },
+    {
+      "claim": "In mammals, rods and cones are the cells that make sight possible.",
+      "source": "Eye"
+    },
+    {
+      "claim": "Animals that are active at night see better in low light than daytime animals.",
+      "source": "Eye"
+    },
+    {
+      "claim": "Reindeer live in Arctic areas and coniferous forests in Sápmi (Norway, Sweden, Finland, Russia), North America and Siberia, and in North America they are called caribou.",
+      "source": "Reindeer"
+    },
+    {
+      "claim": "In winter reindeer eat lichen, which they find by digging under the snow with their hooves.",
+      "source": "Reindeer"
+    },
+    {
+      "claim": "Reindeer fur is darker in summer and lighter in winter.",
+      "source": "Reindeer"
+    },
+    {
+      "claim": "Reindeer are the only deer where both males and females have antlers, and the females' antlers are smaller.",
+      "source": "Reindeer"
+    },
+    {
+      "claim": "Far in the north, the sun stays up all night in midsummer, and in midwinter it is dark or dim almost all day for weeks.",
+      "source": "Basic school knowledge (Earth's tilt and the seasons)"
+    },
+    {
+      "claim": "Wolves are predators that hunt reindeer.",
+      "source": "Basic school knowledge (Tapetum lucidum source mentions predators of reindeer)"
+    },
+    {
+      "claim": "A bike reflector bounces light straight back toward where it came from, like a retroreflector.",
+      "source": "Tapetum lucidum (retroreflector); basic school knowledge"
+    }
+  ],
+  "shorts": [
+    1,
+    21,
+    22,
+    32
+  ],
+  "thumbnail": "Reindeer Eyes Turn BLUE?!",
+  "description": "Why do reindeer eyes shine golden in summer and blue in winter? Huy, Hùng, Bối and Beo look at the hidden mirror at the back of the eye (the tapetum lucidum) and find out how it helps reindeer see in the long, dark Arctic winter, and what it costs them. There's also a safe torch and bike reflector demo to try at home with a grown-up.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

@@ -1,0 +1,140 @@
+{
+  "narration": "Quạ (hoảng hốt): \"Ơ! Cá của tôi! Trả lại đây!\" Cáo (cười): \"Chị Quạ ơi, chị nhớ nhé. Ai thích nghe lời ngọt thì sẽ mất phần đấy!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "worried"
+      },
+      {
+        "id": "ca",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 6.4,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": -520,
+      "scale": 0.4,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "run",
+      "face": "laugh",
+      "move": {
+        "by": 600,
+        "ease": "linear"
+      },
+      "dur": 6.4
+    },
+    {
+      "actor": "cao",
+      "at": 3.2,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "call",
+      "face": "surprised",
+      "talk": 1,
+      "move": {
+        "by": -600,
+        "ease": "linear"
+      },
+      "dur": 6.4
+    },
+    {
+      "actor": "qua",
+      "at": 3.2,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao",
+        "qua",
+        "ca"
+      ],
+      "push": 0.06
+    }
+  ]
+}

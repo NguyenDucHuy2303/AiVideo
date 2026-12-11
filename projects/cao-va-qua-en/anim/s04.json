@@ -1,0 +1,187 @@
+{
+  "narration": "Quạ bay qua ao làng. Bên bờ ao, bác nông dân vừa kéo vó, đổ cá vào giỏ tre. Một chú cá nhỏ nhảy tót ra, nằm trên bờ cỏ. Quạ (ngạc nhiên): \"Ồ, một con cá kìa!\" Quạ (hớn hở): \"Hôm nay mình được bữa ngon rồi!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "nong_dan",
+        "place": "left",
+        "enter": "none",
+        "act": "lie",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ca",
+        "place": "center",
+        "enter": "none",
+        "act": "hop",
+        "face": "neutral",
+        "then": "lie",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "from_right",
+        "act": "idle",
+        "face": "surprised",
+        "then": "point",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.966666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "nong",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#7a5230",
+            "trim": "#5a3a20",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a3a20",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "props": [
+          {
+            "type": "basket"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": 0,
+      "scale": 0.4,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 2420,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "nong_dan",
+      "at": 0,
+      "do": "lie",
+      "face": "happy"
+    },
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "hop",
+      "face": "neutral"
+    },
+    {
+      "actor": "ca",
+      "at": 6.48,
+      "do": "lie",
+      "face": "neutral"
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 520,
+        "ease": "out"
+      },
+      "dur": 5.84,
+      "face": "surprised"
+    },
+    {
+      "actor": "qua",
+      "at": 5.84,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "qua",
+      "at": 6.48,
+      "do": "point",
+      "face": "joy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "nong_dan",
+        "ca",
+        "qua"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.48,
+      "type": "close",
+      "on": [
+        "nong_dan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

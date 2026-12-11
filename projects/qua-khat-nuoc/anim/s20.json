@@ -1,0 +1,80 @@
+{
+  "narration": "Viên thứ hai, viên thứ ba, viên thứ tư. Bác bay đi bay lại không ngừng. Mỏ bác mỏi nhừ, nắng chiếu xuống lưng nóng rát. Quạ (mệt): \"Mệt quá. Nhưng mỗi viên sỏi là nước lại cao thêm một chút.\" Quạ (quyết tâm): \"Cố lên nào! Từng viên một thôi!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "fly",
+        "face": "sad",
+        "then": "carry",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.366666666666667,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "fly",
+      "face": "sad"
+    },
+    {
+      "actor": "qua",
+      "at": 6.68,
+      "do": "carry",
+      "face": "determined",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 6.686666666666667
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

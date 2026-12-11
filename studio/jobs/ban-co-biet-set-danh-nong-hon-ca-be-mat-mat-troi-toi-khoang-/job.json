@@ -1,0 +1,84 @@
+{
+  "slug": "ban-co-biet-set-danh-nong-hon-ca-be-mat-mat-troi-toi-khoang-",
+  "topic": "Bạn có biết sét đánh nóng hơn cả bề mặt Mặt Trời, tới khoảng 30.000 độ C?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-26T10:47:29.418Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-26T10:48:14.809Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-29T10:00:50.373Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 7.3/10)"
+    },
+    {
+      "at": "2026-11-29T13:21:20.286Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-29T13:25:21.182Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-29T13:25:21.205Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-29T13:30:01.608Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-29T17:20:05.786Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (43 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact-vi",
+  "summary": "Sự thật gây bất ngờ, có trên Wikipedia (tia sét nóng khoảng 28.000–30.000 °C, bề mặt Mặt Trời khoảng 5.500 °C). Dễ minh họa bằng hai hình: tia sét và Mặt Trời kèm nhiệt kế. Trẻ thích kể lại cho bạn bè.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 7.3,
+    "why": "Điểm mạnh: câu mở \"sét nóng hơn Mặt Trời\" gây tò mò ngay, số liệu đúng (khoảng 30.000 °C so với 5.500 °C, gấp ~5 lần), giải thích tiếng sấm đơn giản, hợp lứa tuổi và chủ đề nhiều người tìm. Điểm yếu: hơi ngắn và thiếu ý (chưa nói sét hình thành thế nào, cách an toàn khi có giông), tiêu đề/lời dẫn chưa nói rõ đó là nhiệt độ không khí quanh tia sét, lời thoại nhân vật phụ (Hùng \"toát mồ hôi\", Bối) còn hơi thừa, và cuối bài kêu gọi theo dõi kênh \"Huy Kể Chuyện\" thay vì kênh hỏi–đáp Ask Huy nên cần sửa.",
+    "hash": "b880a9ae2b5a846c"
+  },
+  "autoPicked": true,
+  "longJob": "vi-sao-set-danh-nong-hon-ca-be-mat-mat-troi-toi-khoang-30-00",
+  "inspect": {
+    "at": "2026-11-29T13:30:01.608Z",
+    "perMinute": 0,
+    "byKind": {}
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-11-29T17:20:05.785Z",
+    "mtimeMs": 1795959000148.4456,
+    "ok": true,
+    "problems": [],
+    "seconds": 43
+  },
+  "autoApproved": "2026-11-29T17:20:05.785Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Sét nóng gấp 5 lần Mặt Trời!",
+        "publishAt": "2026-12-27T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.701Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Sét nóng gấp 5 lần Mặt Trời!",
+    "mtime": 1795972806266.9124,
+    "at": "2026-11-29T17:23:35.989Z"
+  }
+}

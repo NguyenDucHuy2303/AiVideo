@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 9.37,
+  "duration": 11.1,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -14,6 +14,27 @@
       "type": "human",
       "look": "huy",
       "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
     }
   ],
   "actions": [
@@ -21,19 +42,49 @@
       "actor": "huy",
       "at": 0,
       "do": "talk",
-      "face": "neutral"
+      "face": "happy"
     },
     {
       "actor": "huy",
       "at": 1.4,
       "do": "point",
-      "face": "neutral"
+      "face": "happy"
     },
     {
       "actor": "huy",
-      "at": 6.56,
+      "at": 7.77,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
       "do": "talk",
       "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 7.77,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
     }
   ],
   "shots": [
@@ -41,17 +92,23 @@
       "at": 0,
       "type": "full",
       "on": [
-        "huy"
+        "huy",
+        "hung",
+        "boi",
+        "beo"
       ],
-      "dx": 0.33,
-      "share": 0.56,
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
       "gy": 0.9,
       "push": 0.05
     }
   ],
   "mood": "playful",
   "board": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"40\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Six months later</text><icon name=\"sun\" x=\"640\" y=\"210\" size=\"180\" class=\"pulse\" data-in=\"1\"/><icon name=\"earth\" x=\"120\" y=\"230\" size=\"140\" data-in=\"2.5\"/><line x1=\"150\" y1=\"200\" x2=\"230\" y2=\"400\" stroke=\"#e53935\" stroke-width=\"6\" stroke-linecap=\"round\" class=\"draw\" data-in=\"4.5\"/><text x=\"40\" y=\"180\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"5.5\">North</text><line x1=\"620\" y1=\"300\" x2=\"320\" y2=\"300\" stroke=\"#fb8c00\" stroke-width=\"6\" stroke-dasharray=\"20 14\" class=\"flow\" data-in=\"6\"/><text x=\"330\" y=\"500\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#8e24aa\" data-in=\"6.5\">December</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Earth in December</text><ellipse cx=\"500\" cy=\"340\" rx=\"350\" ry=\"190\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"4\" stroke-dasharray=\"14 12\" class=\"flow\"/><icon name=\"sun\" x=\"410\" y=\"250\" size=\"180\" class=\"pulse\"/><text x=\"500\" y=\"490\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\">Sun</text><icon name=\"earth\" x=\"90\" y=\"270\" size=\"140\" data-in=\"2\"/><line x1=\"110\" y1=\"230\" x2=\"190\" y2=\"410\" stroke=\"#e53935\" stroke-width=\"6\" stroke-linecap=\"round\" class=\"draw\" data-in=\"4.5\"/><text x=\"150\" y=\"500\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#e53935\" data-in=\"3.5\">December</text><path d=\"M250 240 L100 190\" fill=\"none\" stroke=\"#8e24aa\" stroke-width=\"6\" data-in=\"7\"/><text x=\"200\" y=\"165\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#8e24aa\" data-in=\"7\">North leans away</text></svg>",
     "style": "grid",
     "icons": {
       "sun": {
@@ -64,7 +121,8 @@
         "width": 32,
         "height": 32
       }
-    }
+    },
+    "reveal": 6.66
   },
   "speakerShots": false,
   "backdrop": {

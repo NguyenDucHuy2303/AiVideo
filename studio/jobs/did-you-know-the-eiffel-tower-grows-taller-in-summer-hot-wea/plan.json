@@ -1,0 +1,191 @@
+{
+  "title": "The Eiffel Tower grows taller in summer!",
+  "question": "Did you know the Eiffel Tower grows taller in summer?",
+  "answer": "In hot weather the iron of the Eiffel Tower expands, so the tower grows about 15 centimetres taller.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "The Eiffel Tower in Paris under a big smiling sun, with a little measuring line beside the top and a small arrow pointing up. Beo looks up from the bottom."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Did you know the Eiffel Tower grows taller in summer?"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Like a flower?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "The tower, about 300 metres tall, next to three football pitches laid end to end, to show how big it is. The tower is made of grey iron."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "The tower is made of iron. It is about 300 metres tall. That is about three football pitches in a line!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom into a piece of iron to see tiny round bits side by side, standing still and calm, in a cool blue colour."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Iron is made of tiny bits, too small to see. When it is cool, they stay close together."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "The same tiny bits, now orange and wiggling, with small gaps between them, and a hot sun above."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "But when the sun makes iron hot, the tiny bits wiggle more. They need more room, so they spread out a little."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "The tower with small arrows pointing up from every part, as if it is stretching. Hùng stands next to it, stretching his arms like a cat."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "A tiny bit of extra space from every bit adds up, and the whole tower stretches!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "The tower is doing a big stretch, like me after a nap!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "compare",
+        "what": "Cool day tower on the left, hot day tower on the right, slightly taller. A pencil about 15 centimetres long is drawn beside the gap."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "On a hot day it can grow about 15 centimetres. That is about as long as a pencil."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Does it shrink when it is cold?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes, it gets a little smaller again."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy waves at the camera with the Eiffel Tower behind him and the words Ask Huy on a banner. Bối and Beo wave too."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "So the Eiffel Tower really is taller in summer! Follow Ask Huy for more wow facts."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye, stretchy tower!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The Eiffel Tower is about 300 metres tall, not counting the aerial on top.",
+      "source": "Eiffel Tower (Simple English Wikipedia)"
+    },
+    {
+      "claim": "The metal facing the sun heats up and expands. The tower can grow about 15 centimetres taller, and the top can lean away from the sun by up to about 18 centimetres.",
+      "source": "Eiffel Tower (Simple English Wikipedia)"
+    },
+    {
+      "claim": "When a substance is heated, its tiny particles move more quickly and usually spread further apart, so it gets bigger. This is called thermal expansion.",
+      "source": "Thermal expansion (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Substances usually contract, or get smaller, when the temperature goes down.",
+      "source": "Thermal expansion (English Wikipedia)"
+    },
+    {
+      "claim": "Iron is a metal, and iron alloys such as steel are the most common industrial metals.",
+      "source": "Iron (English Wikipedia)"
+    }
+  ],
+  "description": "The Eiffel Tower really does grow about 15 centimetres taller on hot days. Find out why heat makes iron stretch!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

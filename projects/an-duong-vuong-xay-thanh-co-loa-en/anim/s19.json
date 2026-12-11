@@ -1,0 +1,203 @@
+{
+  "narration": "Cao Lỗ làm một chiếc nỏ thật lớn, lắp lẫy móng rùa vào. Thế là có nỏ thần. Cao Lỗ (tự hào): \"Tâu đức vua, nỏ thần đã xong! Một phát bắn ra muôn mũi tên đồng!\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "cao_lo",
+        "place": "center",
+        "enter": "none",
+        "act": "swing",
+        "face": "proud",
+        "then": "raise",
+        "thenFace": "proud"
+      },
+      {
+        "id": "rua_vang",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "au_lac",
+  "duration": 9.4,
+  "time": "dusk",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao_lo",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#2f3f6b",
+            "trim": "#b08a3e",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#3e2a18",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#b08a3e",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "khan_chit",
+        "beard": "#1a1a1a",
+        "tattoo": true,
+        "bracelets": true,
+        "props": [
+          {
+            "type": "spear"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "bushy",
+          "mustache": "thick",
+          "iris": "#2e1c10",
+          "eyeScale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#e0b432",
+            "trim": "#fff0a8",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#c99a20",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#fff0a8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#f0e6b8"
+        },
+        "beard": "#f0e6b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy",
+          "iris": "#4a3020",
+          "eyeScale": 1
+        },
+        "bracelets": true
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao_lo",
+      "at": 0,
+      "do": "swing",
+      "face": "proud"
+    },
+    {
+      "actor": "cao_lo",
+      "at": 4.7,
+      "do": "raise",
+      "face": "proud"
+    },
+    {
+      "actor": "rua_vang",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "cao_lo",
+      "at": 2.82,
+      "dur": 5.64
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao_lo",
+        "rua_vang"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 3.38,
+      "type": "close",
+      "on": [
+        "cao_lo"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 6.39,
+      "type": "close",
+      "on": [
+        "rua_vang"
+      ],
+      "push": 0.05
+    }
+  ]
+}

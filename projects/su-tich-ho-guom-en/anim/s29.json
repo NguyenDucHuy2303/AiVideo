@@ -1,0 +1,138 @@
+{
+  "narration": "Ngày nay, Hồ Gươm vẫn xanh biếc giữa lòng Hà Nội. Giữa hồ có Tháp Rùa nhỏ xinh đứng trên gò Rùa. Phía bắc hồ có đền Ngọc Sơn và cây cầu Thê Húc đỏ thắm. Bên bờ có Tháp Bút như đang viết lên trời xanh.",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "wide",
+    "crowd": {
+      "id": "rua_vang",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "le_so",
+  "duration": 13.633333333333333,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "rua_vang_1",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang_2",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang_3",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "rua_vang_4",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "species": "turtle",
+        "color": "gold"
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua_vang_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "rua_vang_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "rua_vang_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "rua_vang_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "rua_vang_1",
+      "at": 4.09,
+      "dur": 8.18
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "rua_vang_1",
+        "rua_vang_4"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.82,
+      "type": "full",
+      "on": [
+        "rua_vang_1"
+      ],
+      "push": 0.06
+    }
+  ]
+}

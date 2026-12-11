@@ -1,0 +1,340 @@
+{
+  "narration": "Bộ Lĩnh chia các bạn thành hai phe, rồi đứng trên gò đất cao để bày trận. Đinh Bộ Lĩnh (dõng dạc): \"Phe bên trái đi vòng sau gò! Phe bên phải giữ chặt bờ ruộng!\" Lưu Cơ (hô to): \"Rõ! Anh em nghe theo Bộ Lĩnh nào!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "luu_co",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "charge",
+        "thenFace": "determined"
+      },
+      {
+        "id": "dinh_tien_hoang",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "dinh_dien",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 10.633333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "bo_linh_nho",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5230",
+            "trim": "#4a3220",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4028",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#3a2a1a",
+            "ends": true
+          }
+        },
+        "bareChest": false,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 0,
+      "scale": 0.82,
+      "facing": -1
+    },
+    {
+      "id": "luu_co",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4a5f7a",
+            "trim": "#2e3e52",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a3a40",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#2e3e52",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#2a2a2a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "thin",
+          "eyeScale": 1
+        }
+      },
+      "x": 520,
+      "scale": 0.78,
+      "facing": -1
+    },
+    {
+      "id": "dinh_tien_hoang",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a1f1f",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1010",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "dinh_dien",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4f6b3e",
+            "trim": "#34482a",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a3328",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3e2a",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.2
+        }
+      },
+      "x": 520,
+      "scale": 0.8,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "bo_linh_nho",
+      "at": 0,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "bo_linh_nho",
+      "at": 5.32,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": -574,
+        "ease": "in"
+      },
+      "dur": 5.313333333333333
+    },
+    {
+      "actor": "luu_co",
+      "at": 0,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": -468,
+        "ease": "linear"
+      },
+      "dur": 10.633333333333333
+    },
+    {
+      "actor": "luu_co",
+      "at": 5.32,
+      "do": "charge",
+      "face": "determined",
+      "move": {
+        "by": -546,
+        "ease": "in"
+      },
+      "dur": 5.313333333333333
+    },
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "dinh_dien",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "bo_linh_nho",
+        "luu_co",
+        "dinh_tien_hoang",
+        "dinh_dien"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 3.83,
+      "type": "close",
+      "on": [
+        "bo_linh_nho"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 7.23,
+      "type": "close",
+      "on": [
+        "luu_co"
+      ],
+      "push": 0.05
+    }
+  ]
+}

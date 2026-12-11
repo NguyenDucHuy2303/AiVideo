@@ -1,7 +1,7 @@
 {
   "slug": "cao-va-qua",
   "topic": "Cáo và Quạ",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,40 @@
     {
       "at": "2026-11-18T02:01:42.367Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-03T10:00:05.972Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 6.8/10)"
+    },
+    {
+      "at": "2026-12-03T10:00:11.740Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-03T10:04:51.010Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-03T10:04:51.080Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-03T11:58:56.012Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-03T12:32:48.399Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-03T14:33:06.796Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (338 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "ngụ ngôn",
@@ -28,5 +62,68 @@
       "why": "Truyện ngụ ngôn nhẹ nhàng với nhiều con vật và thiên nhiên làng quê hợp nét màu nước dịu, mở đầu bằng trang sách truyện và khép lại bằng cánh diều đồng quê.",
       "by": "brain"
     }
-  }
+  },
+  "score": {
+    "value": 6.8,
+    "why": "Điểm mạnh: mở bài bằng câu hỏi gần gũi, cốt truyện rõ ràng, thoại sinh động, bài học dễ hiểu, có thêm đoạn Quạ khôn ra ở lần gặp thứ hai, và nhiều cảnh dễ dựng; điểm yếu: đây là truyện ngụ ngôn Aesop của Hy Lạp (không phải truyện Việt), rất phổ biến và dễ trùng với nhiều video khác, phần mở dài dòng (tả làng quê) trước khi vào chuyện, kịch bản khá dài với nhiều nhân vật phụ lặp lại lời cảnh báo, và phần kiến thức cuối hơi kéo dài, nên chưa nổi bật hay đúng trọng tâm truyền thuyết, lịch sử Việt Nam của kênh.",
+    "hash": "c80642560ade6f8a"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-03T11:58:56.012Z",
+    "perMinute": 7.6,
+    "byKind": {
+      "speaker-off": {
+        "count": 42,
+        "seconds": 111.6
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-03T14:33:06.795Z",
+    "mtimeMs": 1796299121707.8242,
+    "ok": true,
+    "problems": [],
+    "seconds": 338
+  },
+  "autoApproved": "2026-12-03T14:33:06.795Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Cáo và Quạ",
+      "publishAt": "2026-12-24T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.681Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Cáo và Quạ",
+        "publishAt": "2026-12-26T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.682Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Cáo và Quạ",
+        "publishAt": "2026-12-27T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.683Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Cáo và Quạ",
+        "publishAt": "2026-12-27T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.685Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Cáo và Quạ",
+    "mtime": 1796308389818.1045,
+    "at": "2026-12-03T14:37:47.454Z"
+  },
+  "english": "failed: tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Fox's ttummy rumbled.\" (người dẫn) nghe ra \"Fox's tea tummy rumbled.\"; \"Caw! Caw! Caw caw caw!\" (Crow) nghe ra \"Ka ka ka ka ka.\""
 }

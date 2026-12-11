@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 18.43,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 12.9,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect x=\"80\" y=\"60\" width=\"840\" height=\"400\" rx=\"20\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><rect x=\"80\" y=\"60\" width=\"840\" height=\"70\" rx=\"20\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><g data-in=\"2\"><circle cx=\"160\" cy=\"190\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"260\" cy=\"190\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"190\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"460\" cy=\"190\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"560\" cy=\"190\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"660\" cy=\"190\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"760\" cy=\"190\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><g data-in=\"4\"><circle cx=\"160\" cy=\"290\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"260\" cy=\"290\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"290\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"460\" cy=\"290\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"560\" cy=\"290\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"660\" cy=\"290\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"760\" cy=\"290\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><g data-in=\"6\"><circle cx=\"160\" cy=\"390\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"260\" cy=\"390\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"360\" cy=\"390\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"460\" cy=\"390\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"560\" cy=\"390\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"660\" cy=\"390\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"760\" cy=\"390\" r=\"34\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text class=\"pulse\" x=\"500\" y=\"545\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#e53935\" data-in=\"8\">about one month</text><text x=\"500\" y=\"107\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#ffffff\" data-in=\"1\">29½ days</text></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 11.06
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

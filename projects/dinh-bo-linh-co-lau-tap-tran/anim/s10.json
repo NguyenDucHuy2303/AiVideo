@@ -1,0 +1,414 @@
+{
+  "narration": "Ngày rỗi, Bộ Lĩnh dẫn các bạn sang thôn khác đánh trận giả. Đến đâu, bọn trẻ ở đó cũng phục. Trẻ thôn bên (ngạc nhiên): \"Các cậu giỏi quá, chúng tớ thua rồi! Cho chúng tớ theo với!\" Lũ trẻ thôn bên rủ nhau đến, ngày ngày giúp kiếm củi, thổi cơm.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "left",
+        "enter": "none",
+        "act": "walk",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 5,
+      "act": "talk",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 14.733333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "bo_linh_nho",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5230",
+            "trim": "#4a3220",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4028",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#3a2a1a",
+            "ends": true
+          }
+        },
+        "bareChest": false,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.15
+        }
+      },
+      "x": -520,
+      "scale": 0.82,
+      "facing": 1
+    },
+    {
+      "id": "tre_thon_ben_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_thon_ben_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_thon_ben_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_thon_ben_4",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1860,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_thon_ben_5",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 2180,
+      "scale": 0.76,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "bo_linh_nho",
+      "at": 0,
+      "do": "walk",
+      "face": "happy",
+      "move": {
+        "by": 491.99999999999994,
+        "ease": "linear"
+      },
+      "dur": 14.733333333333333
+    },
+    {
+      "actor": "bo_linh_nho",
+      "at": 7.37,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "tre_thon_ben_1",
+      "at": 0,
+      "do": "talk"
+    },
+    {
+      "actor": "tre_thon_ben_1",
+      "at": 7.37,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_thon_ben_2",
+      "at": 0,
+      "do": "talk"
+    },
+    {
+      "actor": "tre_thon_ben_2",
+      "at": 7.72,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_thon_ben_3",
+      "at": 0,
+      "do": "talk"
+    },
+    {
+      "actor": "tre_thon_ben_3",
+      "at": 8.07,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_thon_ben_4",
+      "at": 0,
+      "do": "talk"
+    },
+    {
+      "actor": "tre_thon_ben_4",
+      "at": 8.42,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_thon_ben_5",
+      "at": 0,
+      "do": "talk"
+    },
+    {
+      "actor": "tre_thon_ben_5",
+      "at": 8.77,
+      "do": "cheer"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "bo_linh_nho"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.37,
+      "type": "full",
+      "on": [
+        "bo_linh_nho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

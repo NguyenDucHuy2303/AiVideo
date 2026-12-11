@@ -70,6 +70,7 @@ Node ≥ 22.18 chạy TypeScript trực tiếp, không có bước build. Import
 - Chạy thường trực dưới tên `wata-studio` (systemd --user, đã bật linger).
   - Xem trạng thái: `systemctl --user status wata-studio`.
   - Nhật ký: `studio/scheduler.log`.
+  - Thiếu chỗ thì việc nặng chờ, không lỗi (`src/studio/room.ts`, `settings.json` `room`): ổ đĩa dưới 15 GB thì không render, không chuẩn bị; RAM trống dưới 3,5 GB thì không render, dưới 5 GB thì không vẽ FLUX. Nhật ký ghi `⏸` mỗi giờ một lần.
   - **Sửa code studio xong phải `systemctl --user restart wata-studio`.** Việc đang dở không bị đánh dấu lỗi; studio làm tiếp khi chạy lại.
 - Việc dài làm tay (benchmark, render thử, vẽ ảnh) phải chạy bằng `systemd-run --user --collect --unit <tên> --setenv=PATH="$PATH" …`. Đừng chạy như tiến trình con của phiên Claude, vì nó chết theo khi phiên đóng.
 - Trạng thái từng video nằm ở `studio/jobs/<slug>/job.json`:
@@ -93,12 +94,15 @@ Node ≥ 22.18 chạy TypeScript trực tiếp, không có bước build. Import
   - Đổ bóng nhân vật (`look.cel` trong `style.js`) mặc định tắt: mọi bộ lọc trên lớp nhân vật làm mỗi khung chậm ~1,7 lần. Nhân vật được nhuộm theo màu bầu trời của tranh nền (`toneOf` trong `backdrops.ts`, không tốn gì).
   - Ask Huy trước bảng (10/12/2026): hai hàng, người lớn sau, hai bé trước (`boardSpots` trong `qaproduce.ts`); ai chỉ bảng hay đưa đồ đứng gần bảng; khác chỗ cảnh trước thì đi tới (`walkOver`), máy quay giữ yên (`hold` trong `camera.js`). `board.js` phóng phần vẽ cho kín bảng (tối đa 1,5 lần).
   - Âm lượng phim: đo rồi chỉnh một mức tăng tới -14 LUFS, đỉnh thật dưới -1,5 dB (`loudTo` trong `story.ts`); `loudnorm` một lượt chỉ ra khoảng -16.
+  - Màu: phim xuất cuối được đổi sang BT.709 và gắn nhãn (`TO_BT709` trong `config.ts`, 11/12/2026); clip trung gian vẫn BT.601 không nhãn nên clip lưu sẵn dùng tiếp được.
+  - Render 3 clip cảnh cùng lúc (`story.ts`, `WATA_RENDER_JOBS`, 11/12/2026): một Chrome chỉ dùng ~1,5 nhân, 3 cái nhanh gấp ~2,25 lần cả phim, ~2,8 GB RAM.
+  - Bóng chân (`contact` trong `player.js`): vệt tối ngay chỗ bàn chân chạm đất, ngoài bóng đổ mềm; mất khi nhảy lên.
   - Số khung/giây: 30 mặc định; `project.json` `"fps": 60` hoặc `story.ts --fps 60` (render lâu gấp đôi).
 - **Phong cách vẽ:** 7 kiểu trong `library/styles.json`, gồm `backdrop` (lời tả cho máy vẽ nền) và `look` (cách `runtime/style.js` khoác lên phần vector).
   - Phim lấy phong cách từ `project.json` `"style"`, do `loadScene` gắn vào từng cảnh.
 - **Tranh nền:** FLUX.2 klein 4B Q4 (Apache-2.0) qua stable-diffusion.cpp, khoảng 3–4 phút mỗi ảnh. Mỗi tổ hợp set × giờ × thời đại × phong cách chỉ vẽ một lần, cache ở `assets/library/generated/backdrops/`.
   - Mỗi bối cảnh có thêm góc nhìn (`VIEWS`, `viewsOf` trong `backdrops.ts`): phim quay lại một bối cảnh hoặc sang chương mới ở đó thì thấy góc khác; góc 0 là lời tả cũ (tranh cũ vẫn dùng).
-  - SD-Turbo chỉ còn làm dự phòng (giấy phép Stability phải đăng ký nếu kiếm tiền).
+  - SD-Turbo không bao giờ được tự chọn (từ 11/12/2026; giấy phép Stability phải đăng ký nếu kiếm tiền): thiếu FLUX thì cảnh không có tranh nền. Chỉ dùng tay với `WATA_IMAGE_MODEL=sd-turbo`.
 - **Thương hiệu theo kênh:** Huy Kể Chuyện ở `assets/brand/`; Ask Huy ở `assets/brand/ask-huy/` (kiểu `ask_huy`, vẽ trong `brand/askhuy.js`). Phim chọn theo `project.json` `"brandId"`.
 - **Intro/outro:** 6 bộ (`brand/brand.html` cho trống đồng, `brand/themes.js` cho các bộ khác), chọn theo `project.json` `"brand": {intro, outro}`. Clip cache ở `assets/brand/clips/`; sửa thiết kế thì xóa file trong đó.
 - **Lựa chọn của từng video** (`job.art`, `src/studio/art.ts`): bộ não gợi ý, người dùng đổi trên trang duyệt, render thì đồng bộ vào `project.json`.
@@ -109,7 +113,7 @@ Node ≥ 22.18 chạy TypeScript trực tiếp, không có bước build. Import
 
 ## Giọng
 
-- Tiếng Việt: VieNeu-TTS (`vendor/vieneu`), dàn giọng theo nhân vật trong `src/studio/cast.ts`.
+- Tiếng Việt: VieNeu-TTS (`vendor/vieneu`), dàn giọng theo nhân vật trong `src/studio/cast.ts`. Chỉ dùng v3 Turbo và 25 giọng mẫu của nó (`vieneu_worker.py` chặn giọng khác): bộ giọng cũ trong gói (Binh, Doan, Ly, Ngoc, Tuyen, Vinh) là CC BY-NC, cấm thương mại. Giấy phép mọi thành phần: `THIRD_PARTY.md`.
 - Tiếng Anh: Kokoro-82M (`vendor/kokoro`, Python 3.12 do uv cài riêng).
 - VieNeu chỉ dùng mô hình đã có trên máy (`HF_HUB_OFFLINE` trong `engines.ts`): bản mới trên HuggingFace ngày 5/12/2026 làm hỏng mọi bài tiếng Việt. Muốn nâng cấp thì cố ý tải về và nghe thử trước.
 

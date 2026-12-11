@@ -1,0 +1,454 @@
+{
+  "narration": "Từ đó, mỗi dịp Tết, nhà nhà đều gói bánh chưng, làm bánh giầy để dâng cúng tổ tiên. Người xưa còn gọi Tết ấy là Tết Liệu, theo tên chàng Lang Liêu. Bà cụ (hớn hở): \"Tết đến rồi, các cháu ơi! Cùng gói bánh chưng nào!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ba_cu",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "joy"
+      },
+      {
+        "id": "lang_lieu",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "lang_ca",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "lang_hai",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "tre_em",
+      "count": 4,
+      "act": "cheer",
+      "then": "hop"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "rice",
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  "era": "van_lang",
+  "duration": 13.433333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      },
+      {
+        "type": "bowls",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "ba_cu",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "outfit": {
+          "type": "dongson",
+          "color": "#7a5a3a",
+          "skirt": "#3a2a22",
+          "trim": "#c9902a"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#c8c4bc"
+        },
+        "earrings": true,
+        "props": [
+          {
+            "type": "basket"
+          }
+        ],
+        "build": "average",
+        "skin": "#d9a06c",
+        "bracelets": true,
+        "face": {
+          "shape": "round",
+          "eyes": "droopy",
+          "nose": "button",
+          "brows": "thin",
+          "wrinkles": true
+        }
+      },
+      "x": 0,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "lang_lieu",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#6a4a2a",
+          "trim": "#a87a3a",
+          "color": "#8a6a42"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "basket"
+          },
+          {
+            "type": "bowl"
+          }
+        ],
+        "build": "slim",
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "lang_ca",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "skin": "#d8a070",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#6a4a2a",
+          "trim": "#c9902a",
+          "color": "#a0442a"
+        },
+        "bareChest": true,
+        "tattoo": true,
+        "headwear": "feather_band",
+        "bracelets": true,
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        },
+        "build": "heavy",
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        }
+      },
+      "x": -520,
+      "scale": 1.05,
+      "facing": 1
+    },
+    {
+      "id": "lang_hai",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#c99a68",
+        "outfit": {
+          "type": "dongson",
+          "skirt": "#4a3a2a",
+          "trim": "#c9902a",
+          "color": "#2f5a7a"
+        },
+        "bareChest": false,
+        "tattoo": true,
+        "headwear": "feather_band",
+        "bracelets": true,
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "eyeScale": 0.95
+        },
+        "build": "slim",
+        "hair": {
+          "style": "bun",
+          "color": "#2a1a12"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_em_4",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "outfit": {
+          "type": "dongson",
+          "color": "#c9a46a",
+          "trim": "#8a3a22",
+          "skirt": "#7a4a2a"
+        },
+        "hair": {
+          "style": "traidao"
+        },
+        "bracelets": true,
+        "props": [
+          {
+            "type": "bowl"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": 1860,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ba_cu",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "ba_cu",
+      "at": 6.72,
+      "do": "wave",
+      "face": "joy"
+    },
+    {
+      "actor": "lang_lieu",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "lang_ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "lang_hai",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "tre_em_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_em_1",
+      "at": 6.72,
+      "do": "hop"
+    },
+    {
+      "actor": "tre_em_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_em_2",
+      "at": 7.07,
+      "do": "hop"
+    },
+    {
+      "actor": "tre_em_3",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_em_3",
+      "at": 7.42,
+      "do": "hop"
+    },
+    {
+      "actor": "tre_em_4",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_em_4",
+      "at": 7.77,
+      "do": "hop"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "ba_cu",
+      "at": 4.03,
+      "dur": 8.06
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ba_cu",
+        "lang_lieu",
+        "lang_ca",
+        "lang_hai"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.72,
+      "type": "full",
+      "on": [
+        "ba_cu"
+      ],
+      "push": 0.06
+    }
+  ]
+}

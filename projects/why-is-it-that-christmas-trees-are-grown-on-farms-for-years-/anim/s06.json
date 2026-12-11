@@ -1,0 +1,100 @@
+{
+  "castFile": "cast.json",
+  "duration": 15.77,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "raise",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">Conifer Branch</text><path d=\"M80 400 Q500 360 900 380\" fill=\"none\" stroke=\"#8d5a2b\" stroke-width=\"22\" stroke-linecap=\"round\" data-in=\"1\"/><path d=\"M250 390 L220 300 M340 385 L320 290 M430 380 L430 285 M520 378 L540 285 M610 378 L650 295 M700 380 L760 310 M300 392 L250 480 M400 388 L370 485 M500 385 L500 490 M600 385 L640 485\" fill=\"none\" stroke=\"#43a047\" stroke-width=\"10\" stroke-linecap=\"round\" data-in=\"2\"/><ellipse cx=\"480\" cy=\"330\" rx=\"38\" ry=\"60\" fill=\"#8d5a2b\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"6\"/><line x1=\"440\" y1=\"260\" x2=\"400\" y2=\"160\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"6\"/><text x=\"400\" y=\"145\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"6\">Upright cone</text><line x1=\"300\" y1=\"520\" x2=\"300\" y2=\"490\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\"/><text x=\"300\" y=\"555\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"3\">Thin needles</text><text x=\"780\" y=\"500\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#43a047\" data-in=\"10\">Needles = leaves!</text></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 9.46
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

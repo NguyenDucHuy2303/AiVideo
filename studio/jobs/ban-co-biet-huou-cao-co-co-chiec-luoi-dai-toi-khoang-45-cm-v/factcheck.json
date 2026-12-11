@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "hươu cao cổ có chiếc lưỡi dài khoảng bốn mươi lăm xăng-ti-mét, lại còn màu tím đen",
+      "problem": "The sources never give the length or colour of a giraffe's tongue. They only give the human tongue (about 10 cm). The 45 cm and dark purple-black figures are unsupported. Scene 3 ('tới bốn lần') depends on them.",
+      "fix": "Add a source for the giraffe tongue (length and colour) before using these numbers. If none is added, cut the claim and use something the sources do support: \"Các bạn có biết hươu cao cổ là con vật cao nhất trên cạn, và nó ăn lá cây keo ở rất cao không?\""
+    },
+    {
+      "scene": 4,
+      "quote": "Các nhà khoa học nghĩ màu sẫm giúp lưỡi đỡ bị cháy nắng, vì hươu ăn lá ngoài trời nắng suốt ngày.",
+      "problem": "The sources say nothing about tongue colour or sunburn. The 'scientists think' hedge does not make the claim sourced.",
+      "fix": "Add a source for this hypothesis, or cut it. If it is kept, say plainly that it is only an idea: \"Có nhà khoa học đoán rằng màu sẫm giúp bảo vệ lưỡi khỏi nắng, nhưng người ta chưa chắc chắn đâu.\""
+    },
+    {
+      "scene": 5,
+      "quote": "Lưỡi dài còn cuốn được cành cây, kéo lá vào miệng rất khéo.",
+      "problem": "The sources do not mention how the giraffe uses its tongue to grip branches. They only say giraffes browse leaves at heights other herbivores cannot reach.",
+      "fix": "Add a source for the tongue grip, or replace the line with a supported one: \"Hươu cao cổ gặm lá cây keo ở trên cao, nơi nhiều con vật khác không với tới.\""
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "Bạn có biết những chú tuần lộc kéo xe ông già Noel rất có thể là tuần lộc cái không?",
+      "problem": "The sources call Santa's flying reindeer a legend and say nothing about their sex. They also say nothing about which reindeer still have antlers in December. \"Rất có thể\" is too strong for a guess based on an unsourced claim.",
+      "fix": "Bạn có biết tuần lộc cái cũng có gạc, nên biết đâu những chú tuần lộc kéo xe ông già Noel trong truyện lại là tuần lộc cái không?"
+    },
+    {
+      "scene": 3,
+      "quote": "Tuần lộc là loài hươu nai hiếm hoi mà con cái cũng có thể mọc gạc.",
+      "problem": "\"Hiếm hoi\" suggests a few deer species do this. The sources say reindeer are the only deer in which females normally grow antlers. The sources also say some females have none, and that how many do varies by subspecies.",
+      "fix": "Tuần lộc là loài hươu nai duy nhất mà con cái thường cũng mọc gạc, dù có một số con cái không có gạc."
+    },
+    {
+      "scene": 4,
+      "quote": "Nhiều con đực rụng gạc vào cuối thu.",
+      "problem": "The sources say antlers are shed and regrown each year, and that daylight controls this. They give no season for when males shed. The timing is stated as fact without support, and in reality it varies, often falling in late autumn or early winter.",
+      "fix": "Các con đực rụng gạc mỗi năm, thường là sau mùa thu hoặc đầu mùa đông, tùy từng con."
+    },
+    {
+      "scene": 5,
+      "quote": "Còn nhiều con cái giữ gạc suốt mùa đông.",
+      "problem": "No source says when females keep or shed their antlers. The sources say only that the share of females with antlers varies between populations, and that some females have none.",
+      "fix": "Còn nhiều con cái giữ gạc lâu hơn con đực, nhưng không phải con cái nào cũng có gạc."
+    },
+    {
+      "scene": 6,
+      "quote": "Giáng sinh vào mùa đông, nên tuần lộc còn gạc nhiều khả năng là con cái.",
+      "problem": "This conclusion rests on shedding timing that the sources do not support. It also treats a fairy tale (flying reindeer) as if it were a real animal-science fact. Males can still have antlers around Christmas in some cases.",
+      "fix": "Vào dịp Giáng sinh, nhiều con đực đã rụng gạc, còn nhiều con cái vẫn còn gạc. Nên trong tranh vẽ, những chú tuần lộc có gạc có thể là con cái. Nhưng đó chỉ là một cách đoán vui thôi nhé!"
+    }
+  ]
+}

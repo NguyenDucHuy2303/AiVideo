@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 8.6,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 6.02,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Air bubble in the tummy</text><icon name=\"stomach\" x=\"300\" y=\"230\" size=\"400\" data-in=\"0.8\"/><path d=\"M180 260 Q500 60 820 260 Z\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2.2\"/><text x=\"500\" y=\"190\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#ffffff\" data-in=\"2.8\">diaphragm</text><circle cx=\"500\" cy=\"315\" r=\"45\" fill=\"#bfe6ff\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"4\"/><text x=\"760\" y=\"420\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"5\">air bubble</text><path d=\"M750 400 L550 335\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" data-in=\"5\"/></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 5.16
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

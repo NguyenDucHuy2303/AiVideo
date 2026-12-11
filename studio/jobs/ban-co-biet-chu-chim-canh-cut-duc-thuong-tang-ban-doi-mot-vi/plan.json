@@ -1,0 +1,173 @@
+{
+  "title": "Chim cánh cụt tặng đá để tỏ tình!",
+  "question": "Bạn có biết chú chim cánh cụt đực ở một số loài thường tặng bạn đời một viên đá nhỏ đẹp để tỏ tình không?",
+  "answer": "Ở một số loài như cánh cụt Adélie, chú đực tìm một viên đá đẹp tặng bạn đời, và đá cũng dùng để xếp tổ cho trứng.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Trên nền tuyết trắng, một chú chim cánh cụt đực ngậm viên đá tròn bóng đưa trước mặt một chị chim cánh cụt, có lấp lánh ngôi sao nhỏ quanh viên đá."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "ngạc nhiên",
+          "text": "Các bạn có biết không? Ở một vài loài, chú cánh cụt đực mang một viên đá nhỏ đến đặt trước mặt bạn đời, như một món quà làm quen đấy!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Một đàn chim cánh cụt đứng trên bờ đá cạnh biển, nửa hình bên trái là bờ, nửa bên phải là biển xanh có chim đang bơi."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Chim cánh cụt là loài chim không bay được, và chúng dành khoảng một nửa cuộc đời trên cạn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Chú chim cánh cụt đực cúi xuống giữa bãi sỏi, so sánh vài viên đá, chọn viên tròn đẹp nhất. Bên cạnh, Beo đứng nghiêng đầu nhìn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Ở một số loài, như cánh cụt Adélie, các nhà khoa học thấy chú đực đi tìm một viên đá nhỏ mang về."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Ôi, sao không tặng kẹo ạ?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Chú đực đặt viên đá xuống trước chân chị chim; chị chim cúi đầu nhìn, có trái tim nhỏ nổi lên."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Chú đặt viên đá trước mặt bạn đời. Nếu chị chim thích, chị nhận lấy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Cái tổ tròn bằng nhiều viên đá nhỏ, bên trong có một quả trứng nằm khô trên cao; xung quanh là vũng nước tuyết tan nhỏ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Ở một số loài, đá còn được xếp thành tổ, để trứng nằm cao hơn chỗ nước tuyết tan."
+        },
+        {
+          "who": "Hùng",
+          "how": "lo lắng",
+          "text": "Em tìm được viên đá đẹp rồi! Ối, rơi mất!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai nửa hình. Bên trái là viên đá làm quà có nơ nhỏ. Bên phải là viên đá nằm trong tổ. Giữa hai nửa có dấu bằng."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Vậy là viên đá vừa là quà, vừa để xây tổ ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Đúng rồi!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy, Hùng, Bối và Beo đứng cạnh nhau, Hùng ôm một viên đá, Beo giơ tay chào; phía sau là biểu tượng trống đồng của kênh Huy Kể Chuyện."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Tặng đá mà thành lời yêu thương, tuyệt không nào? Theo dõi kênh Huy Kể Chuyện để biết thêm nhé!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Chim cánh cụt là nhóm chim nước không bay được, sống hầu như chỉ ở Nam bán cầu.",
+      "source": "Chim cánh cụt (vi.wikipedia.org)"
+    },
+    {
+      "claim": "Chim cánh cụt dành khoảng một nửa cuộc đời trên cạn và nửa còn lại ở biển.",
+      "source": "Chim cánh cụt (vi.wikipedia.org) và Penguin (en.wikipedia.org)"
+    },
+    {
+      "claim": "Ở một số loài như cánh cụt Adélie, chim đực tặng chim cái một viên đá làm quà tỏ tình, và đá cũng được xếp thành tổ để trứng khỏi ướt khi tuyết tan. Ý này không có trong các nguồn đã cho, mà là kiến thức phổ thông về loài chim cánh cụt, nên cần kiểm tra lại với một nguồn riêng trước khi đăng.",
+      "source": "Kiến thức phổ thông, không nằm trong các nguồn đã cho"
+    }
+  ],
+  "description": "Có chú chim cánh cụt đực tìm viên đá đẹp nhất để tặng bạn đời! Cùng Huy, Hùng, Bối và Beo xem vì sao viên đá nhỏ lại quan trọng đến thế.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

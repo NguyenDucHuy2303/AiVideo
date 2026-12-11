@@ -1,0 +1,737 @@
+{
+  "title": "Why Is Antarctica a Desert When It Is Covered in Ice?",
+  "question": "Why is Antarctica called a desert even though it is covered in ice?",
+  "answer": "A desert is a place where very little rain or snow falls in a year, less than about 25 centimetres of water. It does not have to be hot or sandy. Antarctica gets only about 17 centimetres a year on average, and as little as about 5 centimetres in the high middle, so it is the biggest desert on Earth. It is covered in ice because the little snow that falls almost never melts. Year after year, the layers pile up and get squeezed into thick ice, over millions of years.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A bright studio. Bối holds a globe and points at the white land at the bottom. Beo holds a toy camel and looks confused. Huy smiles."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, my teacher said the biggest desert in the whole world is not the Sahara. She said it is Antarctica!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "But Antarctica is all ice. Where do the camels live?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "No camels there, Beo. But your teacher is right!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to camera next to a big picture of Antarctica, all white, with a sign that says Desert and a giant question mark."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Antarctica is almost all ice. About 99 out of every 100 parts of it are covered. And still, scientists call it a desert. Today we find out what a desert really is, how little snow falls on Antarctica, and where all that ice came from."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "compare",
+        "what": "Bối's thought bubble shows a hot sandy desert with tall sand hills and a big sun. Next to it, a white icy Antarctica with a question mark."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "I think a desert has to be hot and sandy, with big sand hills and a burning sun."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "That is what most people picture, and it is a smart guess. The Sahara, in Africa, is just like that. It is the biggest hot desert. But hot and sandy is not the whole story."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo imagines sand grains wearing tiny scarves and shivering. Hùng holds up an ice cube that drips down his sleeve."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Maybe the ice is sand that got really cold!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Frozen sand! I love that idea, Beo."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I checked for you. Here is an ice cube from our freezer. No sand inside, just frozen water."
+        },
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "And now it is melting down my sleeve!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Antarctica's ice is frozen water too, just like Hùng's ice cube."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands by a sign that says Desert means DRY. The words hot and sand are crossed out."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So what makes a desert a desert? Here is the secret. It is not the heat. It is not the sand. A desert is a place where very little rain or snow falls in a whole year. Desert means dry."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A tall clear jar labelled rain gauge, with a line marked 25 cm. Rain and snowflakes fall into it. A school ruler stands beside it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Scientists measure this with a rain gauge. That is a tall jar that catches rain and snow. If all the water caught in a whole year is less than about 25 centimetres deep, the place counts as a desert."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "That is a bit shorter than my school ruler!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "A green garden in the rainy season. Hùng in a raincoat proudly holds up a jar with lots of water in it."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I put a jar out in our garden in the rainy season. Look, lots of water already!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Right. Where we live it rains a lot, so our home is not a desert."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Three panels side by side. A sandy desert, a stony desert, and a desert covered in snow and ice. Each has one small raindrop above it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Deserts can look very different. Some have sand, some have stones, and some are covered in snow and ice. What matters is not what is on the ground. It is how little water falls from the sky."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A globe with labels. Hot deserts in the middle are marked hot desert. The snowy top and bottom are marked polar desert."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So there are hot deserts and cold deserts. Cold deserts near the North and South Poles are called polar deserts. Polar just means near the poles."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "So a desert can wear a snow coat!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Exactly! Step one. A desert is about being dry, not about being hot."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "map",
+        "what": "The Earth seen from below. Antarctica is a big white continent around the South Pole, with the Southern Ocean all around it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now let's visit Antarctica. It is a giant continent at the very bottom of the Earth, around the South Pole. It is the coldest, the driest and the windiest continent of all."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Hùng holds two jars. One is marked desert line 25 cm. The other, marked Antarctica, has water only up to about 17 cm, below the line."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "I made two jars to show you."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Averaged over the whole continent, Antarctica gets only about 17 centimetres of water a year. Remember the desert line? Less than about 25."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So Antarctica is under the line. It really is a desert!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "map",
+        "what": "Antarctica with a snowy coast marked more snow, and the high middle marked about 5 cm a year. Beo holds up his little finger next to it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Near the sea, more snow falls. But deep in the high middle, it can be as little as about 5 centimetres a year. That is about as long as your little finger."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "My little finger is a desert ruler!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A tall pile of fluffy snow with little air bubbles drawn inside, an arrow labelled melt, and a much smaller puddle of water."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "There is a tricky part. Almost all of it falls as snow, not rain. Fluffy snow is full of air."
+        },
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "So scientists melt the snow first, and measure the water."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Yes! That way snow and rain are measured fairly."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Antarctica and the Sahara drawn side by side as shapes. Antarctica, about 14 million square km, is clearly bigger than the Sahara, about 9 million."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Antarctica is about 14 million square kilometres. The Sahara is about 9 million. So Antarctica is the biggest desert on Earth, and the coldest too. Step two. Antarctica gets so little snow each year that it counts as a real desert."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối scratches her head in front of a huge wall of ice. A tiny snowflake floats above it with a question mark."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "But wait. If so little snow falls, how did Antarctica get so much ice?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That is the big puzzle, Bối. And the answer is simple. The snow almost never melts."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "A giant thermometer. Marks show the home freezer, then about minus 43 degrees for the middle of Antarctica, then about minus 89 degrees, the coldest air ever measured there."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "On most of Antarctica it is far below freezing all year. In the middle, the average is about minus 43 degrees. That is much colder than the inside of your freezer at home. The coldest air ever measured there was about minus 89 degrees!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "A side view of snow layers stacked like pancakes, with year labels. Arrows press down from the top, and the bottom layers turn into blue ice."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So each year a thin layer of snow falls, and it stays. Next year, another layer lands on top. The heavy layers on top squeeze the ones below. Slowly, the squashed snow turns into hard ice."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng squeezes a ball of fluffy shaved ice in his hands. In the next moment the icy ball pops out and bonks him on the head, with little stars around him."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Watch. I squeeze fluffy shaved ice really hard, and it turns into a hard icy ball."
+        },
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Whoops! It slipped and bonked me on the head."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Squeezed snow is hard, all right!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "A cut-away of the ice sheet with a long blue lake hidden deep underneath, labelled Lake Vostok, and a sign saying at least 15 million years."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "This piling up has gone on for millions of years. Deep under the ice there is a huge lake, called Lake Vostok. It has been covered by ice for at least 15 million years."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "That is even older than Grandpa!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A tall block of ice next to about 15 football pitches stacked end to end, pointing up to the sky, the same height."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Today the ice is, on average, at least one and a half kilometres thick, and much thicker in some places. That is like at least 15 football pitches stood end to end, pointing up to the sky!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "Two rows of ten ice cubes, 9 coloured as Antarctica. Ten cups of water, more than 7 coloured as Antarctica."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Antarctica holds about 9 out of every 10 bits of ice on Earth, and more than 7 out of every 10 bits of fresh water. Step three. A little snow, no melting and a very long time make a mountain of ice."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Two boxes of air. The warm box is full of tiny water vapour dots. The very cold box has only a few dots."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "But why does so little snow fall in the first place?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Part of the answer is the cold. Water floats in the air as tiny bits you cannot see, called water vapour. Warm air can hold lots of it. Very cold air can hold only a little."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Scientists in thick red coats at a research station in the snow, rubbing their dry hands. Beo holds up a giant pretend lip balm."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So the air over Antarctica is super dry. Scientists who work there get dry skin and cracked lips all the time."
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Like my lips in winter, but much worse!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "They need a really big lip balm."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "A side view of Antarctica, high in the middle. Arrows of cold wind slide downhill to the sea and push back a snowy cloud coming from the ocean."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "There is one more reason. The middle of Antarctica is very high. Cold, heavy air slides down the icy slopes toward the sea as strong winds. They are called katabatic winds, which just means winds that blow downhill. These winds help stop snowy weather from the ocean reaching far inside."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy in front of a simple drawing of Antarctica with a cold thermometer and a downhill wind arrow, and only one tiny snowflake in the middle."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four. Very cold air holds very little water, and downhill winds push snowy weather back. So hardly any new snow reaches the middle."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng at a kitchen table holds a clear glass filled to the top with fluffy snow, not pressed down."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Here is a check you can try. If it snows where you live, fill a glass to the top with fluffy snow. Do not press it down. Then leave it indoors to melt."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "The same glass later, with only a little water at the bottom. Bối points at it with wide eyes."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The whole glass of snow made only a little water at the bottom!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Yes! Fluffy snow is mostly air. That is why scientists melt snow before measuring it."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "A lonely bucket in the middle of flat white Antarctica, with a curious penguin peeking in. Beo holds up a tiny toy bucket."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine you put a bucket in the middle of Antarctica for a whole year. Then you melt what is inside. You might get water only about as deep as your little finger is long."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Then I will bring a tiny bucket!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy next to a simple picture of snow layers piling up on Antarctica, with a small snowflake above and a sign saying desert."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, Antarctica is a desert because very little snow falls there each year. It is covered in ice because the little snow that falls almost never melts, and it has piled up for millions of years."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "zoom",
+        "what": "A zoom onto a tiny wingless fly on a mossy rock in Antarctica, wearing a pretend gold crown. Beo stares at it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Fun fact! The biggest animal that lives only on land in Antarctica is a wingless midge, a tiny fly with no wings."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "The biggest one is a tiny fly?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Yes!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng waddles in wearing a penguin costume. Bối points at a big Subscribe to Ask Huy button. Beo waves."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Next time, we will ask, how do penguins keep warm in all that ice?"
+        },
+        {
+          "who": "Hùng",
+          "how": "joyfully",
+          "text": "I am already wearing my penguin suit!"
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Subscribe to Ask Huy so you do not miss it!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A desert is a dry place that gets less than about 25 cm of rain or snow a year.",
+      "source": "Desert"
+    },
+    {
+      "claim": "Desert surfaces can be stones, sand or snow.",
+      "source": "Desert"
+    },
+    {
+      "claim": "The Sahara is the largest hot desert, in northern Africa, about 9 million square kilometres.",
+      "source": "Desert"
+    },
+    {
+      "claim": "Cold deserts near the poles are called polar deserts; Antarctica is the world's largest cold desert.",
+      "source": "Desert"
+    },
+    {
+      "claim": "Antarctica is about 14 million square kilometres, the biggest desert.",
+      "source": "Desert"
+    },
+    {
+      "claim": "About 99% of Antarctica is covered by ice.",
+      "source": "Antarctica"
+    },
+    {
+      "claim": "Antarctica is on the South Pole, surrounded by the Southern Ocean, and is the coldest, driest and windiest continent; it is the largest and coldest desert.",
+      "source": "Antarctica"
+    },
+    {
+      "claim": "Antarctica averages about 166 mm (about 17 cm) of precipitation a year; more near the sea and the Peninsula, as little as about 50 mm in the high interior.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "Almost all Antarctic precipitation falls as snow, and it is measured as the water it equals, not snow depth.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "Snow rarely melts on most of Antarctica; compressed snow becomes the glacier ice of the ice sheet.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "The interior averages about minus 43.5 degrees C; the lowest measured air temperature was minus 89.2 degrees C at Vostok Station.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "Lake Vostok has been covered by ice for at least 15 million years.",
+      "source": "Antarctica"
+    },
+    {
+      "claim": "The ice sheet averages at least about 1.5 km thick, thicker in places.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "Antarctica holds about 90% of the world's ice and more than 70% of its fresh water.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "Low temperatures mean very low humidity; dry skin and cracked lips are a constant problem for scientists there.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "Weather fronts rarely get far into the continent because of katabatic winds.",
+      "source": "Climate of Antarctica"
+    },
+    {
+      "claim": "Antarctica is on average the highest continent.",
+      "source": "Antarctica"
+    },
+    {
+      "claim": "Most of the interior of Antarctica is polar desert despite the thick ice cover.",
+      "source": "Polar desert"
+    },
+    {
+      "claim": "The largest animal living entirely on land in Antarctica is a wingless midge.",
+      "source": "Antarctica"
+    },
+    {
+      "claim": "Warm air can hold more water vapour than cold air; fluffy snow is mostly air and melts to much less water.",
+      "source": "basic school knowledge"
+    },
+    {
+      "claim": "A home freezer is much colder than freezing but far warmer than minus 43 degrees C.",
+      "source": "basic school knowledge"
+    }
+  ],
+  "shorts": [
+    1,
+    5,
+    29,
+    30
+  ],
+  "thumbnail": "The Biggest Desert Is ICE?",
+  "description": "How can a place covered in ice be a desert? Huy, Hùng, Bối and Beo find out that a desert means dry, not hot. They learn that Antarctica gets very little snow, and that its giant ice sheet built up because that snow almost never melts. A calm, fun science answer for kids aged 6 to 12, with a simple snow-melting check families can try together.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

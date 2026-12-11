@@ -1,0 +1,128 @@
+{
+  "narration": "Trong truyện của ông Aesop, các con vật biết nói và có tính nết như người, như truyện Rùa và Thỏ, truyện Kiến và Châu Chấu. Ngoài đời, quạ là loài chim rất thông minh, biết nhớ chỗ cất thức ăn. Còn cáo thì hay rình mồi một mình, có cái mõm dài và cái đuôi rậm.",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "left",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "cao",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "idle",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 16.9,
+  "time": "dusk",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#fafafa"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "eat",
+      "face": "happy"
+    },
+    {
+      "actor": "qua",
+      "at": 8.45,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "cao",
+      "at": 8.45,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua",
+        "cao",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

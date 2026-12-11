@@ -1,0 +1,231 @@
+{
+  "narration": "Thành Cổ Loa thất thủ. Nhà vua đưa Mỵ Châu lên ngựa, chạy về phương Nam. An Dương Vương (lo lắng): \"Con ngồi cho vững nhé, cha con mình đi về phương Nam!\" Chạy mãi, chạy mãi, trước mặt đã là biển cả mênh mông.",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "an_duong_vuong",
+        "place": "center",
+        "enter": "none",
+        "act": "ride",
+        "face": "worried",
+        "then": "ride",
+        "thenFace": "worried"
+      },
+      {
+        "id": "my_chau",
+        "place": "right",
+        "enter": "none",
+        "act": "ride",
+        "face": "worried",
+        "then": "ride",
+        "thenFace": "sad"
+      },
+      {
+        "id": "ngua_chay",
+        "place": "center",
+        "enter": "none",
+        "act": "run",
+        "face": "neutral",
+        "then": "run",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "au_lac",
+  "duration": 11.6,
+  "time": "dusk",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "my_chau",
+      "type": "human",
+      "look": {
+        "body": "woman",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#ecd98f",
+            "trim": "#c8553d",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#7a4a2a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8c15a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "earrings": true,
+        "bracelets": true,
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1.15
+        }
+      },
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ngua_chay",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8a5a3a",
+        "mane": "#2a1a10",
+        "saddle": "#6b4a2b"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "an_duong_vuong",
+      "at": -0.1,
+      "do": "leap",
+      "onto": "ngua_chay",
+      "dur": 0.01,
+      "arc": 0
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "ride",
+      "face": "worried"
+    },
+    {
+      "actor": "my_chau",
+      "at": -0.1,
+      "do": "leap",
+      "onto": "ngua_chay",
+      "dur": 0.01,
+      "arc": 0
+    },
+    {
+      "actor": "my_chau",
+      "at": 0,
+      "do": "ride",
+      "face": "worried"
+    },
+    {
+      "actor": "ngua_chay",
+      "at": 0,
+      "do": "gallop",
+      "face": "neutral",
+      "move": {
+        "speed": -716.6666666666667
+      }
+    },
+    {
+      "actor": "ngua_chay",
+      "at": 5.8,
+      "do": "gallop",
+      "face": "neutral",
+      "move": {
+        "by": -700,
+        "ease": "in"
+      },
+      "dur": 5.8
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 13.6
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "ngua_chay",
+        "an_duong_vuong",
+        "my_chau"
+      ],
+      "push": 0.06
+    }
+  ]
+}

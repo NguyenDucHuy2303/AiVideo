@@ -1,0 +1,168 @@
+{
+  "narration": "Tòm! Tòm! Cả hai chú dê cùng rơi xuống suối. Nước bắn tung tóe lên cao, làm đàn cá con giật mình bơi tán loạn.",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "left",
+        "enter": "none",
+        "act": "fall",
+        "face": "surprised",
+        "then": "swim",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "ca_con",
+      "count": 4,
+      "act": "swim",
+      "then": "run"
+    },
+    "fx": [
+      "pop"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.066666666666666,
+  "time": "dawn",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    },
+    {
+      "id": "ca_con_1",
+      "type": "human",
+      "look": {
+        "species": "fish",
+        "color": "#e8a24a"
+      },
+      "x": 900,
+      "scale": 0.57,
+      "facing": -1
+    },
+    {
+      "id": "ca_con_2",
+      "type": "human",
+      "look": {
+        "species": "fish",
+        "color": "#e8a24a"
+      },
+      "x": 1220,
+      "scale": 0.612,
+      "facing": -1
+    },
+    {
+      "id": "ca_con_3",
+      "type": "human",
+      "look": {
+        "species": "fish",
+        "color": "#e8a24a"
+      },
+      "x": 1540,
+      "scale": 0.57,
+      "facing": -1
+    },
+    {
+      "id": "ca_con_4",
+      "type": "human",
+      "look": {
+        "species": "fish",
+        "color": "#e8a24a"
+      },
+      "x": 1860,
+      "scale": 0.612,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "fall",
+      "face": "surprised"
+    },
+    {
+      "actor": "de_trang",
+      "at": 4.53,
+      "do": "swim",
+      "face": "worried"
+    },
+    {
+      "actor": "ca_con_1",
+      "at": 0,
+      "do": "swim"
+    },
+    {
+      "actor": "ca_con_1",
+      "at": 4.53,
+      "do": "run"
+    },
+    {
+      "actor": "ca_con_2",
+      "at": 0,
+      "do": "swim"
+    },
+    {
+      "actor": "ca_con_2",
+      "at": 4.88,
+      "do": "run"
+    },
+    {
+      "actor": "ca_con_3",
+      "at": 0,
+      "do": "swim"
+    },
+    {
+      "actor": "ca_con_3",
+      "at": 5.23,
+      "do": "run"
+    },
+    {
+      "actor": "ca_con_4",
+      "at": 0,
+      "do": "swim"
+    },
+    {
+      "actor": "ca_con_4",
+      "at": 5.58,
+      "do": "run"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "pop",
+      "on": "de_trang",
+      "at": 4.53,
+      "dur": 5.4399999999999995
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "de_trang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

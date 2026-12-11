@@ -1,0 +1,111 @@
+{
+  "castFile": "cast.json",
+  "duration": 11.03,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">One spin = one day</text><icon name=\"globe\" x=\"90\" y=\"170\" size=\"300\" data-in=\"0.5\"/><circle cx=\"250\" cy=\"310\" r=\"20\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2\"/><text x=\"240\" y=\"530\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#e53935\" data-in=\"2.5\">sticker: Vietnam</text><path d=\"M110 150 Q240 90 370 150\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"8\" stroke-dasharray=\"16 10\" class=\"flow\" data-in=\"3.5\"/><icon name=\"clock\" x=\"580\" y=\"170\" size=\"240\" data-in=\"5\"/><text x=\"700\" y=\"470\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"6\">24 hours</text><text x=\"700\" y=\"540\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#43a047\" class=\"pulse\" data-in=\"7\">1 day!</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "globe": {
+        "body": "<path fill=\"#83cbff\" d=\"M2 16C2 8.28 8.28 2 16 2s14 6.28 14 14s-6.28 14-14 14S2 23.72 2 16m2.041-1h3.99a16 16 0 0 1 1.129-5H5.609a11.9 11.9 0 0 0-1.568 5m5.994 0H15v-5h-3.654a14 14 0 0 0-1.31 5M15 17h-4.965a14 14 0 0 0 1.31 5H15zm0 7h-2.494A14 14 0 0 0 15 26.73zm4.005 3.62A12 12 0 0 0 24.94 24h-3.074a16 16 0 0 1-2.86 3.62M22.84 22h3.55v.002A11.9 11.9 0 0 0 27.959 17h-3.99a16 16 0 0 1-1.13 5m-.875-5H17v5h3.654a14 14 0 0 0 1.31-5m2.004-2h3.99a11.9 11.9 0 0 0-1.569-5.002V10h-3.55a16 16 0 0 1 1.13 5m-3.315-5H17v5h4.965a14 14 0 0 0-1.31-5m1.212-2h3.073a12 12 0 0 0-5.926-3.618A16 16 0 0 1 21.865 8M17 5.27V8h2.494A14 14 0 0 0 17 5.27m-2 0A14 14 0 0 0 12.506 8H15zM17 24v2.73A14 14 0 0 0 19.494 24zM5.609 22h3.554a16 16 0 0 1-1.132-5H4.04c.15 1.81.703 3.506 1.568 5M13 27.621A16 16 0 0 1 10.14 24H7.06a12 12 0 0 0 5.941 3.621M10.134 8a16 16 0 0 1 2.853-3.617A12 12 0 0 0 7.061 8z\"/>",
+        "width": 32,
+        "height": 32
+      },
+      "clock": {
+        "body": "<g fill=\"none\"><path fill=\"#d3d3d3\" d=\"M23.207 24.58C21 25.5 19.05 26 16.5 26c-2.788 0-4.5-.5-7.203-1.86l-2.586 2.237C5.317 27.588 6.11 30 7.905 30H24.09c1.796 0 2.599-2.412 1.194-3.623z\"/><path fill=\"#f8312f\" d=\"M16.5 27C22.299 27 27 22.299 27 16.5S22.299 6 16.5 6S6 10.701 6 16.5S10.701 27 16.5 27\"/><path fill=\"#fff\" d=\"M16.5 24a7.5 7.5 0 1 0 0-15a7.5 7.5 0 0 0 0 15\"/><path fill=\"#f9c23c\" d=\"M4.273 9.228c-.735-2.284.039-4.883 2.033-6.294s4.588-1.178 6.32.396c.542.497.484 1.4-.106 1.817l-6.601 4.66c-.6.416-1.414.132-1.646-.579m24.454 0c.735-2.284-.039-4.883-2.033-6.294s-4.588-1.178-6.32.396c-.542.497-.484 1.4.106 1.817l6.601 4.66c.6.416 1.414.132 1.646-.579\"/><path fill=\"#f8312f\" d=\"M15.168 16.445a1 1 0 0 1 1.387-.277l3 2a1 1 0 1 1-1.11 1.664l-3-2a1 1 0 0 1-.277-1.387\"/><path fill=\"#212121\" d=\"M16 11a1 1 0 0 1 1 1v5a1 1 0 1 1-2 0v-5a1 1 0 0 1 1-1\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 6.62
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

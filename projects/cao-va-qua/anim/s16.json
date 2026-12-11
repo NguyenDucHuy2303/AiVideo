@@ -1,0 +1,185 @@
+{
+  "narration": "Quạ nghĩ thầm. Chưa ai khen mình hay như thế. Nếu mình hát, cả rừng sẽ biết mình hát hay nhất. Hươu (hoảng hốt): \"Chị Quạ đừng hát! Chị đang ngậm cá mà!\" Gà (hét): \"Ò ó o! Coi chừng chị ơi!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "huou",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "surprised",
+        "then": "call",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "sit",
+        "face": "proud",
+        "then": "sit",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ga",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "ca",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "full"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11.3,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "huou",
+      "type": "animal",
+      "look": {
+        "species": "deer",
+        "color": "#a8744a"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ga",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#b8863b"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": 520,
+      "scale": 0.4,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huou",
+      "at": 0,
+      "do": "call",
+      "face": "surprised",
+      "talk": 1,
+      "move": {
+        "by": 510,
+        "ease": "linear"
+      },
+      "dur": 11.3
+    },
+    {
+      "actor": "huou",
+      "at": 5.65,
+      "do": "call",
+      "face": "surprised",
+      "talk": 1,
+      "move": {
+        "by": 595,
+        "ease": "in"
+      },
+      "dur": 5.65
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "proud"
+    },
+    {
+      "actor": "qua",
+      "at": 5.65,
+      "do": "sit",
+      "face": "proud"
+    },
+    {
+      "actor": "ga",
+      "at": 0,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": -420,
+        "ease": "linear"
+      },
+      "dur": 11.3
+    },
+    {
+      "actor": "ga",
+      "at": 5.65,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": -489.99999999999994,
+        "ease": "in"
+      },
+      "dur": 5.65
+    },
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huou",
+        "qua",
+        "ga",
+        "ca"
+      ],
+      "push": 0.06
+    }
+  ]
+}

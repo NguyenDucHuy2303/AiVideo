@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 15.17,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 10.62,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.5\">Vocal Cords: A Tiny Door</text><rect x=\"110\" y=\"110\" width=\"240\" height=\"380\" rx=\"40\" fill=\"#f4a58a\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1.5\"/><polygon points=\"110,290 180,310 180,350 110,370\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"3\"/><polygon points=\"350,290 280,310 280,350 350,370\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"3\"/><text x=\"230\" y=\"545\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\" data-in=\"3.5\">Open</text><text x=\"500\" y=\"340\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"5\">Vocal cords</text><rect x=\"650\" y=\"110\" width=\"240\" height=\"380\" rx=\"40\" fill=\"#f4a58a\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"7\"/><polygon points=\"650,290 770,310 770,350 650,370\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"7.8\"/><polygon points=\"890,290 770,310 770,350 890,370\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"7.8\"/><text x=\"770\" y=\"545\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\" data-in=\"8.5\">Shut!</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 9.1
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

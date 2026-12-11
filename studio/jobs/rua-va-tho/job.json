@@ -1,7 +1,7 @@
 {
   "slug": "rua-va-tho",
   "topic": "Rùa và Thỏ",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,90 @@
     {
       "at": "2026-11-11T03:28:41.469Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-19T10:01:22.126Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 6.8/10)"
+    },
+    {
+      "at": "2026-11-19T10:03:31.529Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T10:15:25.997Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-19T10:51:01.879Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T10:52:13.286Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-19T11:22:32.305Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T11:23:42.524Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-19T11:54:06.877Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T11:55:17.224Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your 5-hour limit · resets 7pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-19T13:35:47.826Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-19T13:36:55.007Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-19T13:36:55.046Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-19T15:43:33.215Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-19T16:18:22.430Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-19T17:19:07.615Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (372 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-11-19T17:35:58.492Z",
+      "status": "done",
+      "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-11-19T20:23:55.404Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
     }
   ],
   "kind": "ngụ ngôn",
@@ -33,5 +117,81 @@
     "value": 6.8,
     "why": "Điểm mạnh: truyện kinh điển, mạch lạc, dễ dựng, bài học rõ, nhiều người tìm, mở bằng câu hỏi gợi tò mò; điểm yếu: là ngụ ngôn Hy Lạp của Aesop chứ không phải cổ tích/truyền thuyết/lịch sử Việt Nam nên lệch định hướng kênh (dù đã Việt hóa bối cảnh), cốt truyện quá quen và hơi dài dòng, phần cuối nhắc \"thuật toán rùa và thỏ\" không hợp trẻ 4–10 tuổi và cần kiểm chứng.",
     "hash": "8631c92158a70dc9"
+  },
+  "autoPicked": true,
+  "retryAt": "2026-11-19T12:25:17.223Z",
+  "inspect": {
+    "at": "2026-11-19T15:43:33.214Z",
+    "perMinute": 6.8,
+    "byKind": {
+      "speaker-off": {
+        "count": 41,
+        "seconds": 112.6
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-19T17:19:07.613Z",
+    "mtimeMs": 1795102998687.606,
+    "ok": true,
+    "problems": [],
+    "seconds": 372
+  },
+  "autoApproved": "2026-11-19T17:19:07.613Z",
+  "exported": {},
+  "english": "done",
+  "drive": {
+    "folder": "Rùa và Thỏ",
+    "mtime": 1795119838070.8618,
+    "at": "2026-11-19T21:49:44.412Z"
+  },
+  "published": {
+    "long": {
+      "videoId": "mtIDr0o2lzw",
+      "url": "https://youtu.be/mtIDr0o2lzw",
+      "publishAt": "2026-12-13T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:53:40.759Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "usE8XSAE0Cc",
+        "url": "https://youtube.com/shorts/usE8XSAE0Cc",
+        "publishAt": "2026-12-14T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:55:03.723Z",
+        "manual": true
+      },
+      {
+        "videoId": "TRWAQQMrR2w",
+        "url": "https://youtube.com/shorts/TRWAQQMrR2w",
+        "publishAt": "2026-12-15T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:56:36.855Z",
+        "manual": true
+      },
+      {
+        "videoId": "AZ5EAo0YodQ",
+        "url": "https://youtube.com/shorts/AZ5EAo0YodQ",
+        "publishAt": "2026-12-15T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:58:49.592Z",
+        "manual": true
+      }
+    ],
+    "en": {
+      "videoId": "pmYp2lk-1DA",
+      "url": "https://youtu.be/pmYp2lk-1DA",
+      "publishAt": "2026-12-14T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T04:00:37.276Z",
+      "manual": true
+    }
   }
 }

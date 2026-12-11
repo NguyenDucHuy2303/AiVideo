@@ -30,6 +30,7 @@ import { startFacebookSide } from "./fbside.ts";
 import { prunePosted } from "./prune.ts";
 import { loadJob, saveJob, setStatus } from "./jobs.ts";
 import { autoApprove, dueAutoApprove, needsCheck } from "./autoreview.ts";
+import { room, shortOf, type RoomSettings } from "./room.ts";
 import { proposeTopics, eras } from "./topics.ts";
 
 const STATE = path.join(STUDIO_DIR, "scheduler.json");
@@ -42,6 +43,8 @@ export interface ScheduleSettings {
   scriptsAhead: number;
   /** By day, renders start once the user has been away this many minutes (0: never by day). */
   idleRenderMinutes?: number;
+  /** Room before heavy work (room.ts): free disk, available RAM; short of it, heavy work waits. */
+  room?: RoomSettings;
   /** Threads for the image model during office hours. */
   officeThreads: number;
   /** The daily pick (pick.ts): cut-off time and content lines with their videos per day. */
@@ -112,6 +115,15 @@ export async function userAway(minutes: number): Promise<boolean> {
   } catch { return false; }
 }
 
+/** Short of room for heavy work: said in the log once an hour per reason, not at every tick. */
+const roomWarned = new Map<string, number>();
+async function warnRoom(why: string): Promise<void> {
+  const key = why.split(" ")[0]!;
+  if (Date.now() - (roomWarned.get(key) ?? 0) < 3600_000) return;
+  roomWarned.set(key, Date.now());
+  await log(`⏸ ${why}`);
+}
+
 /** The next thing to do, by the rules above. */
 async function next(jobs: Job[], office: boolean, s: ScheduleSettings): Promise<{ what: string; slug?: string; run: () => Promise<unknown> } | undefined> {
   const known = await eras();
@@ -135,7 +147,10 @@ async function next(jobs: Job[], office: boolean, s: ScheduleSettings): Promise<
   const ready = first((j) => j.status === "producing" && j.stage === "ready");
   const cut = first((j) => (j.status === "video" || j.status === "done") && !j.shorts);
   const enFilm = first((j) => j.status === "done" && j.english === "ready");
-  const heavy = !office || ((ready || cut || enFilm) && (await userAway(s.idleRenderMinutes ?? 15)));
+  const free = await room();
+  const renderShort = shortOf(free, "render", s.room), prepareShort = shortOf(free, "prepare", s.room);
+  if (renderShort && (ready || cut || enFilm)) await warnRoom(renderShort);
+  const heavy = !renderShort && (!office || ((ready || cut || enFilm) && (await userAway(s.idleRenderMinutes ?? 15))));
   if (heavy && ready) return { what: "render", slug: ready.slug, run: () => render(ready.slug, say(ready.slug)) };
   if (heavy && cut) return { what: "shorts", slug: cut.slug, run: () => shorts(cut.slug, say(cut.slug)) };
   // The English version of an approved film: voices by day, the film at night (or while away).
@@ -208,7 +223,8 @@ async function next(jobs: Job[], office: boolean, s: ScheduleSettings): Promise<
     return { what: "pick", run: async () => { try { await dailyPick(jobs, { ...s.pick, offDays: s.publish["huy-ke-chuyen"]?.offDays }, (l) => void log(l.trim())); } finally { state.pickedOn = today; } } };
   }
   const toPrepare = first((j) => (j.status === "approved" || j.status === "fix") && (!j.era || !!known[j.era]));
-  if (toPrepare) return { what: "prepare", slug: toPrepare.slug, run: () => prepare(toPrepare.slug, say(toPrepare.slug)) };
+  if (toPrepare && prepareShort) await warnRoom(prepareShort);
+  if (toPrepare && !prepareShort) return { what: "prepare", slug: toPrepare.slug, run: () => prepare(toPrepare.slug, say(toPrepare.slug)) };
   const enPrep = first((j) => j.status === "done" && !j.english && !isQA(j.kind));
   if (enPrep && !(await brainSettings()).paused) return { what: "english", slug: enPrep.slug, run: () => english(enPrep.slug, "prepare", say(enPrep.slug)) };
   const toWrite = first((j) => j.status === "writing" || j.status === "rewrite");

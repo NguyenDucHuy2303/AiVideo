@@ -1,0 +1,986 @@
+[
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "stretch",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "from_left",
+        "act": "run",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "rice"
+    ],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "lie",
+        "face": "happy",
+        "then": "lie",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "happy",
+        "then": "walk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "trau",
+        "place": "center",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "neutral",
+        "then": "walk",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 3,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "joy",
+        "then": "talk",
+        "thenFace": "joy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "laugh",
+        "then": "sit",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "mat"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "give",
+        "face": "joy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "neutral",
+        "then": "sit",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "rice",
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "eat",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "raise",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "bow",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "from_left",
+        "act": "ride",
+        "face": "worried",
+        "then": "ride",
+        "thenFace": "worried"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "center",
+        "enter": "from_left",
+        "act": "ride",
+        "face": "laugh",
+        "then": "ride",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "right",
+        "enter": "from_left",
+        "act": "carry",
+        "face": "neutral",
+        "then": "carry",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "surprised",
+        "then": "point",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "center",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "proud",
+        "then": "walk",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 3,
+      "act": "walk",
+      "then": "walk"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "point",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "right",
+        "enter": "none",
+        "act": "raise",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [
+      "rice",
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "eat",
+        "face": "joy",
+        "then": "eat",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "bowls",
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "from_right",
+        "act": "charge",
+        "face": "angry",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "run",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "flash"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "worried"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "run",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "worried"
+      },
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "fall",
+        "face": "angry",
+        "then": "fall",
+        "thenFace": "angry"
+      }
+    ],
+    "fx": [
+      "shake",
+      "pop"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "track"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "worry",
+        "thenFace": "sad"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "angry",
+        "then": "stretch",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "eat",
+        "face": "worried",
+        "then": "fall",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "cho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "call",
+        "face": "shout",
+        "then": "call",
+        "thenFace": "shout"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "run",
+        "face": "happy",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "fall",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "center",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "run",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cho",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "angry",
+        "then": "call",
+        "thenFace": "angry"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "kneel",
+        "face": "worried",
+        "then": "kneel",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "co_chu",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "cho",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "sit",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "sad",
+        "then": "idle",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "idle",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "right",
+        "enter": "none",
+        "act": "ride",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "center",
+        "enter": "none",
+        "act": "carry",
+        "face": "neutral",
+        "then": "walk",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "from_left",
+        "act": "run",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "lie",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "bac_nong_dan",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 4,
+      "act": "sit",
+      "then": "cheer"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "bow",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 3,
+      "act": "wave",
+      "then": "cheer"
+    },
+    "fx": [
+      "rays",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  }
+]

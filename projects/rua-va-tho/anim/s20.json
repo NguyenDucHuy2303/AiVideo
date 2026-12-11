@@ -1,0 +1,94 @@
+{
+  "narration": "Trong khi đó, Rùa vẫn bò từng bước, từng bước. Mặt trời lên cao, nắng chiếu xuống mai Rùa nóng ran. Rùa (mệt): \"Phù, nóng quá. Nhưng mình không được dừng lại.\" Rùa (quyết tâm): \"Từng bước một, rồi sẽ tới!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "rua",
+        "place": "center",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "sad",
+        "then": "walk",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [
+      "rays"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11.033333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": -1900,
+      "scale": 0.9,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 4.97,
+      "face": "sad"
+    },
+    {
+      "actor": "rua",
+      "at": 4.97,
+      "do": "still",
+      "face": "sad"
+    },
+    {
+      "actor": "rua",
+      "at": 5.52,
+      "do": "walk",
+      "face": "determined",
+      "move": {
+        "by": 630,
+        "ease": "in"
+      },
+      "dur": 5.513333333333334
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 11.033333333333333,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "rua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

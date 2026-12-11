@@ -1,0 +1,47 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_lewis",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "co_tich_lang_que",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Fox": "am_fenrir",
+    "Tiger": "am_michael",
+    "Rabbit": {
+      "voice": "af_heart",
+      "pitch": 3
+    },
+    "Deer": "af_bella",
+    "Rooster": "bm_lewis"
+  },
+  "speakers": {
+    "Fox": [
+      "cao"
+    ],
+    "Tiger": [
+      "ho"
+    ],
+    "Rabbit": [
+      "tho"
+    ],
+    "Deer": [
+      "huou"
+    ],
+    "Rooster": [
+      "ga_trong"
+    ]
+  },
+  "thumbnail": {
+    "title": "The Fox Borrows the Tiger's Power",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "mau_nuoc",
+  "brand": {
+    "intro": "sach_truyen",
+    "outro": "dong_que"
+  }
+}

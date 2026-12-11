@@ -1,0 +1,166 @@
+{
+  "narration": "Nhanh như chớp, Cáo nhảy tới đớp lấy con cá. Cáo (cười): \"Ha ha ha! Cảm ơn chị Quạ nhé!\" Gà (hoảng hốt): \"Ối, Cáo lấy mất rồi!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "ca",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "charge",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "ga",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "surprised",
+        "then": "call",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "full"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.066666666666666,
+  "time": "day",
+  "mood": "battle",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": -520,
+      "scale": 0.4,
+      "facing": 1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ga",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#b8863b"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "charge",
+      "face": "happy",
+      "move": {
+        "by": -600,
+        "ease": "linear"
+      },
+      "dur": 7.066666666666666
+    },
+    {
+      "actor": "cao",
+      "at": 3.53,
+      "do": "eat",
+      "face": "laugh"
+    },
+    {
+      "actor": "ga",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "ga",
+      "at": 3.53,
+      "do": "call",
+      "face": "surprised",
+      "talk": 1,
+      "move": {
+        "by": -489.99999999999994,
+        "ease": "in"
+      },
+      "dur": 3.5366666666666666
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ca",
+        "cao",
+        "ga",
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "why-is-it-that-venus-has-days-longer-than-its-years-one-spin",
+  "topic": "Why is it that Venus has days longer than its years? One spin on its axis takes longer than a trip around the Sun?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-25T10:00:45.802Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-25T10:21:35.467Z",
+      "status": "review",
+      "info": "1 vấn đề còn lại: The Short (scenes 1, 11, 12, 13, 28, 29) has 199 words: it needs about 120–160."
+    },
+    {
+      "at": "2026-11-27T10:00:25.106Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-11-27T12:36:10.575Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-27T12:58:48.362Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-27T12:58:48.385Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-27T13:44:25.281Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-27T14:01:18.940Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-27T15:01:49.031Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (421 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Bản dài của Short \"Did you know Venus has days longer than its years? One spin on its axis takes longer than a trip around the Sun!\"",
+  "wanted": true,
+  "fromShort": "did-you-know-venus-has-days-longer-than-its-years-one-spin-o",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-27T13:44:25.281Z",
+    "perMinute": 0.9,
+    "byKind": {
+      "still": {
+        "count": 3,
+        "seconds": 28.2
+      },
+      "head-cut": {
+        "count": 3,
+        "seconds": 2.5
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-27T15:01:49.030Z",
+    "mtimeMs": 1795787055977.5742,
+    "ok": true,
+    "problems": [],
+    "seconds": 421
+  },
+  "autoApproved": "2026-11-27T15:01:49.030Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Is a Day on Venus Longer Than Its Year",
+      "publishAt": "2026-12-17T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.412Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Is a Day on Venus Longer Than Its Year",
+        "publishAt": "2026-12-23T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.413Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Is a Day on Venus Longer Than Its Year",
+        "publishAt": "2026-12-24T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.414Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Is a Day on Venus Longer Than Its Year",
+        "publishAt": "2026-12-24T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.415Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Why Is a Day on Venus Longer Than Its Year",
+    "mtime": 1795791709131.8308,
+    "at": "2026-11-27T15:08:39.522Z"
+  }
+}

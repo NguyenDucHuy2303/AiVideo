@@ -1,7 +1,7 @@
 {
   "slug": "why-do-cats-purr",
   "topic": "Why do cats purr?",
-  "status": "review",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.278Z",
@@ -631,6 +631,55 @@
     {
       "at": "2026-11-16T02:10:07.382Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-22T10:00:27.447Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-22T10:00:37.360Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-22T10:34:13.315Z",
+      "status": "failed",
+      "info": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Boom, boom, clang!\" (Beo) nghe ra \"Doom Doom Clang\"; \"Bye bye! Rrrrrr!\" (Bối) nghe ra \"Bye-bye, ar-ar-ar-ar-ar-ars.\"; \"Rrrr! Bye!\" (Beo) nghe ra \"Ararrarrarrarr. Bye.\"; \"Miso is tickly!\" (Beo) nghe ra \"Missou is tickly.\"; \"Rrrrrr! I sound just like Miso!\" (Bố"
+    },
+    {
+      "at": "2026-12-09T04:55:04.640Z",
+      "status": "approved",
+      "info": "làm lại: bước soát tiếng Anh đã bỏ báo nhầm (tiếng kêu, từ bịa, tên riêng)"
+    },
+    {
+      "at": "2026-12-09T04:55:05.696Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-09T06:41:11.442Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-09T11:36:33.018Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-09T13:17:37.226Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-09T17:23:41.233Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-09T20:43:46.170Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (504 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "qa",
@@ -640,5 +689,61 @@
     "value": 8.3,
     "why": "Chủ đề \"mèo kêu rù rù\" được nhiều người tìm, mở đầu vui (động cơ trong mèo, hộp đồ chơi), có cấu trúc 4 bước kèm tóm tắt rõ, thí nghiệm an toàn tại nhà, thừa nhận khoa học chưa chắc chắn và dặn trẻ báo người lớn; nhưng phần giữa về thanh quản và não hơi dài, nặng chữ, khó dựng, câu \"sư tử gầm – báo gê-pa rù rù\" còn mơ hồ và hơi lan man nên giữ chân kém hơn đoạn đầu.",
     "hash": "8e6fce082c00acf2"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-09T13:17:37.221Z",
+    "perMinute": 0.7,
+    "byKind": {
+      "head-cut": {
+        "count": 2,
+        "seconds": 2.5
+      },
+      "still": {
+        "count": 4,
+        "seconds": 26.7
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-09T20:43:46.163Z",
+    "mtimeMs": 1796822231008.831,
+    "ok": true,
+    "problems": [],
+    "seconds": 504
+  },
+  "autoApproved": "2026-12-09T20:43:46.163Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Do Cats Purr The Secret Inside the Rumble",
+      "publishAt": "2026-12-24T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.742Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Do Cats Purr The Secret Inside the Rumble",
+        "publishAt": "2027-01-04T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.742Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do Cats Purr The Secret Inside the Rumble",
+        "publishAt": "2027-01-05T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.743Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do Cats Purr The Secret Inside the Rumble",
+        "publishAt": "2027-01-05T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.744Z"
+      }
+    ]
   }
 }

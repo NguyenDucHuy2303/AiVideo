@@ -1,0 +1,110 @@
+{
+  "narration": "Hổ bám móng vào thân cây, cố trèo lên. Nhưng thân hổ nặng quá, trèo được một đoạn lại tuột xuống. Hổ (tức giận): \"Sao thầy không dạy con bài leo cây?\" Mèo (dõng dạc): \"Thầy giữ lại bài cuối cùng này để phòng thân. Hôm nay thầy mới biết mình giữ lại là đúng.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "swing",
+        "face": "angry",
+        "then": "fall",
+        "thenFace": "angry"
+      },
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.833333333333334,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": -748.8000000000001,
+      "scale": 1.8,
+      "facing": 1
+    },
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "swing",
+      "face": "angry"
+    },
+    {
+      "actor": "ho",
+      "at": 6.42,
+      "do": "fall",
+      "face": "angry"
+    },
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "meo",
+      "at": 6.42,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    }
+  ],
+  "fx": [
+    {
+      "fx": "impact",
+      "on": "ho",
+      "at": 7.02,
+      "power": 0.3
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho",
+        "meo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

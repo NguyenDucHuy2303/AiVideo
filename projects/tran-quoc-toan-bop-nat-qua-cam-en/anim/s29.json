@@ -1,0 +1,243 @@
+{
+  "narration": "Hơn sáu trăm năm sau, Bác Hồ viết cuốn Lịch sử nước ta, có mấy câu thơ khen ngợi Quốc Toản. Quốc Toản là trẻ có tài, mới mười sáu tuổi ra oai trận tiền. Thật là một đấng anh hùng, trẻ con Nam Việt nên cùng noi theo.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "quoc_toan_tran",
+        "place": "center",
+        "enter": "none",
+        "act": "ride",
+        "face": "proud",
+        "then": "still",
+        "thenFace": "proud"
+      },
+      {
+        "id": "quoc_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle",
+      "glow"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  "era": "ly_tran",
+  "duration": 14.433333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "quoc_toan_tran",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#6b4a2a",
+            "trim": "#c0392b",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#8b1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 520,
+      "scale": 0.92,
+      "facing": -1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "quoc_toan_tran",
+      "at": -0.1,
+      "do": "leap",
+      "onto": "ngua_toan",
+      "dur": 0.01,
+      "arc": 0
+    },
+    {
+      "actor": "quoc_toan_tran",
+      "at": 0,
+      "do": "ride",
+      "face": "proud"
+    },
+    {
+      "actor": "quoc_toan_tran",
+      "at": 7.22,
+      "do": "ride",
+      "face": "proud"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "quoc_toan_tran",
+      "at": 4.33,
+      "dur": 8.66
+    },
+    {
+      "fx": "glow",
+      "on": "quoc_toan_tran",
+      "at": 4.33,
+      "dur": 8.66
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "quoc_toan_tran",
+        "quoc_toan",
+        "ngua_toan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.2,
+      "type": "close",
+      "on": [
+        "quoc_toan_tran"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 9.81,
+      "type": "close",
+      "on": [
+        "quoc_toan"
+      ],
+      "push": 0.05
+    }
+  ]
+}

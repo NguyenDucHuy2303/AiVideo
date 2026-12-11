@@ -1,0 +1,988 @@
+[
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "center",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "nguyen_hue_tre",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "bow",
+        "thenFace": "determined"
+      },
+      {
+        "id": "thay_hien",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "mat"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "right",
+        "enter": "from_right",
+        "act": "cheer",
+        "face": "proud",
+        "then": "cheer",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 4,
+      "act": "march",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ton_si_nghi",
+        "place": "center",
+        "enter": "none",
+        "act": "point",
+        "face": "angry",
+        "then": "talk",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "quan_thanh",
+      "count": 3,
+      "act": "march",
+      "then": "march"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "mountain",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ton_si_nghi",
+        "place": "center",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "laugh"
+      }
+    ],
+    "crowd": {
+      "id": "quan_thanh",
+      "count": 6,
+      "act": "march",
+      "then": "march"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ngo_van_so",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "ngo_thi_nham",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "point",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "cac_tuong",
+      "count": 2,
+      "act": "idle",
+      "then": "worry"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "mountain",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ngo_van_so",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "point",
+        "thenFace": "determined"
+      },
+      {
+        "id": "do_doc_tuyet",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "run",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 3,
+      "act": "march",
+      "then": "march"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ton_si_nghi",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "eat",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "quan_thanh",
+      "count": 3,
+      "act": "eat",
+      "then": "eat"
+    },
+    "fx": [],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ba_cu",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      },
+      {
+        "id": "em_be",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "dan_thang_long",
+      "count": 3,
+      "act": "worry",
+      "then": "worry"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "do_doc_tuyet",
+        "place": "left",
+        "enter": "from_left",
+        "act": "kneel",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "quang_trung",
+        "place": "right",
+        "enter": "none",
+        "act": "raise",
+        "face": "angry",
+        "then": "point",
+        "thenFace": "angry"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "mountain",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quang_trung_king",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "determined",
+        "then": "point",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "cac_tuong",
+      "count": 4,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [
+      "rays",
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "mountain",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "linh_tay_son",
+        "place": "left",
+        "enter": "none",
+        "act": "carry",
+        "face": "happy",
+        "then": "carry",
+        "thenFace": "happy"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "right",
+        "enter": "none",
+        "act": "lie",
+        "face": "happy",
+        "then": "sit_up",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 4,
+      "act": "march",
+      "then": "march"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quang_trung_king",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chang_trai",
+        "place": "right",
+        "enter": "from_right",
+        "act": "bow",
+        "face": "determined",
+        "then": "raise",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "chang_trai",
+      "count": 3,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "quang_trung_king",
+        "place": "center",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "heroic",
+        "thenFace": "shout"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 6,
+      "act": "cheer",
+      "then": "raise"
+    },
+    "fx": [
+      "shake"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "mountain",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ngo_van_so",
+        "place": "left",
+        "enter": "from_left",
+        "act": "bow",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "ngo_thi_nham",
+        "place": "center",
+        "enter": "from_left",
+        "act": "bow",
+        "face": "sad",
+        "then": "bow",
+        "thenFace": "sad"
+      },
+      {
+        "id": "quang_trung_king",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "give",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 2,
+      "act": "march",
+      "then": "idle"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "mountain",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quang_trung_king",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "proud",
+        "then": "raise",
+        "thenFace": "proud"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 5,
+      "act": "eat",
+      "then": "cheer"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "banner",
+      "bowls"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "center",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "march",
+        "thenFace": "determined"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "run",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 5,
+      "act": "march",
+      "then": "march"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "linh_tay_son",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "kneel",
+        "face": "worried",
+        "then": "raise",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 6,
+      "act": "charge",
+      "then": "cheer"
+    },
+    "fx": [
+      "embers"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 3,
+      "act": "carry",
+      "then": "carry"
+    },
+    "fx": [],
+    "objects": [
+      "armor",
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "surprised"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 6,
+      "act": "carry",
+      "then": "march"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [
+      "armor"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "center",
+        "enter": "none",
+        "act": "ride",
+        "face": "shout",
+        "then": "charge",
+        "thenFace": "shout"
+      },
+      {
+        "id": "voi_chien",
+        "place": "center",
+        "enter": "none",
+        "act": "charge",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "angry"
+      }
+    ],
+    "crowd": {
+      "id": "quan_thanh",
+      "count": 4,
+      "act": "fall",
+      "then": "run"
+    },
+    "fx": [
+      "smoke",
+      "fire"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "do_doc_long",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "charge",
+        "thenFace": "shout"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "run",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 5,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "ton_si_nghi",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "fall",
+        "face": "surprised",
+        "then": "run",
+        "thenFace": "surprised"
+      }
+    ],
+    "crowd": {
+      "id": "quan_thanh",
+      "count": 5,
+      "act": "run",
+      "then": "fall"
+    },
+    "fx": [
+      "shake"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "center",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "right",
+        "enter": "from_left",
+        "act": "cheer",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "laugh"
+      }
+    ],
+    "crowd": {
+      "id": "quan_tay_son",
+      "count": 5,
+      "act": "march",
+      "then": "cheer"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "ba_cu",
+        "place": "left",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "em_be",
+        "place": "right",
+        "enter": "none",
+        "act": "hop",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "dan_thang_long",
+      "count": 5,
+      "act": "cheer",
+      "then": "wave"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "left",
+        "enter": "none",
+        "act": "give",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      },
+      {
+        "id": "do_doc_tuyet",
+        "place": "center",
+        "enter": "none",
+        "act": "bow",
+        "face": "determined",
+        "then": "ride",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ngua_tuyet",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "run",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "dan_thang_long",
+        "place": "center",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "wave",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "dan_thang_long",
+      "count": 4,
+      "act": "cheer",
+      "then": "wave"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "stone",
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "em_be",
+      "count": 3,
+      "act": "wave",
+      "then": "cheer"
+    },
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "em_be",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "quang_trung",
+        "place": "right",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "wave",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "dan_thang_long",
+      "count": 3,
+      "act": "wave",
+      "then": "cheer"
+    },
+    "fx": [
+      "sparkle",
+      "rays"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  }
+]

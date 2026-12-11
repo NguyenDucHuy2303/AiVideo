@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 14.47,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 10.13,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "surprised"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.5\">Smooth Swing vs Jerk</text><icon name=\"swing\" x=\"150\" y=\"110\" size=\"200\" class=\"float\" data-in=\"2\"/><path d=\"M70 480 Q250 330 430 480 Z\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"3\"/><path d=\"M130 330 Q250 280 370 330\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"8\" stroke-linecap=\"round\" class=\"pulse\" data-in=\"4\"/><text x=\"250\" y=\"545\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"4.5\">Calm and smooth</text><path d=\"M550 480 Q740 410 930 480 Z\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-linejoin=\"round\" data-in=\"7.5\"/><path d=\"M600 130 L650 190 L610 220 L680 290 L640 320 L690 380\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-in=\"8.5\"/><path d=\"M880 130 L830 190 L870 220 L800 290 L840 320 L790 380\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-in=\"8.8\"/><path d=\"M740 110 V365 M710 335 L740 375 L770 335\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"flow\" data-in=\"9.3\"/><text x=\"740\" y=\"545\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"10\">Jerk! Air in fast</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 8.68
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

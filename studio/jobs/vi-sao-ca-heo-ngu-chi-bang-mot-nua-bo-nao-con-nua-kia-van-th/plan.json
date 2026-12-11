@@ -1,0 +1,807 @@
+{
+  "title": "Vì sao cá heo ngủ bằng nửa bộ não? | Hỏi Huy",
+  "question": "Vì sao cá heo ngủ chỉ bằng một nửa bộ não, còn nửa kia vẫn thức để nổi lên thở?",
+  "answer": "Cá heo là động vật có vú, thở bằng phổi qua lỗ thở trên đỉnh đầu, nên phải nổi lên mặt nước để lấy không khí. Các nhà khoa học cho rằng việc thở của cá heo không tự động như ở người mà là việc chúng phải tự làm, nên cả bộ não không thể cùng ngủ say. Vì vậy hai nửa não thay phiên nhau ngủ. Một nửa nghỉ, nửa kia thức để bơi lên thở, canh chừng nguy hiểm và ở cạnh bầy.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Ban đêm trên chiếc thuyền nhỏ ngoài biển Nha Trang, Huy, Hùng, Bối và Beo nhìn xuống một con cá heo nổi gần mặt nước, một mắt nhắm, một mắt mở tròn xoe."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Anh Huy ơi, con cá heo kia đang ngủ mà sao một mắt vẫn mở thao láo vậy?"
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Nó nháy mắt với Beo đó!"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Không phải nháy mắt đâu Beo. Nó đang ngủ thật đấy, nhưng chỉ ngủ bằng một nửa bộ não thôi."
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng trên thuyền nói với khán giả, bên cạnh là hình vẽ bộ não chia đôi, một nửa có chữ Z Z Z, một nửa sáng đèn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Chào các bạn! Một nửa não ngủ, nửa kia vẫn thức. Nghe như phép thuật, đúng không?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Hôm nay chúng ta sẽ cùng tìm hiểu cá heo thở thế nào, vì sao chúng không thể ngủ say như mình, và chúng ngủ nửa não ra sao."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối giơ tay đoán, trong bong bóng nghĩ có con cá heo bơi mãi không nghỉ dưới mặt trăng. Beo ôm cái phao bơi, trong bong bóng nghĩ có cá heo nằm trên phao ôm gối."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "quyết tâm",
+          "text": "Em đoán cá heo chẳng bao giờ ngủ cả. Chúng bơi suốt ngày suốt đêm luôn!"
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Còn Beo đoán cá heo ngủ trên cái phao bơi, ôm gối nữa."
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Hai bạn đoán hay lắm! Đoán chính là cách các nhà khoa học bắt đầu đấy."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "compare",
+        "what": "Hai khung cạnh nhau. Khung trái là cá heo bơi đêm, có dấu tích xanh nhỏ ghi Đúng một phần. Khung phải là cá heo trên phao ôm gối, có dấu hỏi to."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Bối nói đúng một phần. Cá heo đúng là bơi gần như cả ngày lẫn đêm. Nhưng chúng vẫn cần ngủ, vì bộ não con vật nào cũng cần được nghỉ."
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Còn phao và gối thì cá heo không có tay để ôm đâu Beo."
+        },
+        {
+          "who": "Beo",
+          "how": "buồn rầu",
+          "text": "Tội nghiệp cá heo quá."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Muốn hiểu thật sự, mình phải bắt đầu từ một chuyện rất quan trọng. Đó là chuyện thở."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "Một con cá heo vẽ to, có ghi tên các phần: lỗ thở trên đỉnh đầu, phổi bên trong, vây lưng, vây ngực, vây đuôi nằm ngang."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cá heo trông giống cá, nhưng thật ra cá heo là động vật có vú, giống như con trâu, con mèo, và cả chúng mình nữa."
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Vậy cá heo không phải là cá ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đúng rồi. Con cá thở bằng mang, lấy hơi ngay trong nước. Còn cá heo thở bằng phổi, phải hít không khí giống như mình."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "Hùng giơ con cá heo nhựa, khung phóng to vào cái lỗ nhỏ trên đỉnh đầu nó. Bên cạnh là hình cái ấm trà có lỗ nhỏ trên nắp."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mũi của cá heo không nằm ở đầu mõm đâu. Nó là một cái lỗ nhỏ trên đỉnh đầu, gọi là lỗ thở."
+        },
+        {
+          "who": "Hùng",
+          "how": "tự hào",
+          "text": "Anh Huy, em mang con cá heo nhựa đến rồi. Lỗ thở đây này, ngay chỗ đỉnh đầu!"
+        },
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Giống cái lỗ trên nắp ấm trà của bà!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "Mũi tên cong cho thấy cá heo bơi lên mặt nước, phụt một làn hơi nhỏ qua lỗ thở, hít hơi mới vào, rồi lặn xuống."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mỗi lần thở, cá heo bơi lên mặt nước, phụt mạnh hơi cũ ra qua lỗ thở, rồi hít hơi mới vào phổi, rồi lại lặn xuống."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Khi trời lạnh, có lúc mình còn thấy một làn hơi nhỏ bay lên, giống hơi thở của mình vào buổi sáng mùa đông."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Bên trái là một bạn nhỏ đang học bơi ở hồ bơi, ngoi đầu lên lấy hơi. Bên phải là cá heo ngoi lên mặt biển, trên trời có cả mặt trời và mặt trăng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giống như khi các bạn học bơi, cứ một lúc lại phải ngoi đầu lên lấy hơi. Cá heo phải làm như vậy cả đời, cả ngày lẫn đêm."
+        },
+        {
+          "who": "Bối",
+          "how": "lo lắng",
+          "text": "Thế lúc cá heo ngủ thì sao ạ?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ một ngón tay, bên cạnh hiện tấm bảng nhỏ vẽ cá heo ngoi lên mặt nước có số 1."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Bối hỏi đúng chỗ rồi! Các bạn nhớ bước một nhé. Cá heo thở bằng phổi, nên cứ một lúc lại phải nổi lên mặt nước để lấy không khí."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Phòng ngủ ban đêm, Beo ngủ khò khò trên giường, ngực phồng lên xẹp xuống. Bối ngồi cạnh nhìn em."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn thử nghĩ xem. Đêm qua các bạn ngủ say, các bạn có phải nhớ để thở không?"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Beo ngủ khò khò, có nhớ gì đâu!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đúng thế. Ở người, bộ não tự lo việc thở, kể cả lúc mình ngủ say. Mình chẳng cần nghĩ gì cả."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Hai bộ não cạnh nhau. Não người có mũi tên tới phổi ghi chữ tự động. Não cá heo có mũi tên tới lỗ thở ghi chữ phải tự làm, kèm hình bàn tay giơ lên."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các nhà khoa học cho rằng cá heo thì khác. Với cá heo, mỗi hơi thở giống như một việc nó phải tự làm, như khi mình quyết định giơ tay vậy."
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Tức là cá heo phải nhớ để thở ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đúng vậy. Phải nhớ bơi lên, nhớ mở lỗ thở, nhớ hít vào."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hình tưởng tượng một con cá heo ngủ say với chữ Z Z Z, bên cạnh có cái đồng hồ báo thức và một dấu hỏi to. Hùng gãi đầu ngượng ngùng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Vậy nếu cá heo ngủ say cả bộ não như mình, thì ai sẽ nhắc nó bơi lên thở đây?"
+        },
+        {
+          "who": "Hùng",
+          "how": "lo lắng",
+          "text": "Giống em hôm trước, ngủ quên mà không ai gọi dậy đi làm!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Em ngủ quên thì chỉ bị muộn thôi. Còn cá heo thì không được phép quên việc thở."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Bên trái là bạn nhỏ nằm trên giường êm có gối và chăn. Bên phải là cá heo giữa biển rộng mênh mông, không có bờ, không có giường."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mà cá heo cũng không có giường. Giữa biển rộng, chẳng có chỗ nào để nằm cả. Nó luôn ở trong nước."
+        },
+        {
+          "who": "Bối",
+          "how": "lo lắng",
+          "text": "Khó quá đi! Vừa phải ngủ, lại vừa phải thức."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ hai ngón tay, bên cạnh hiện tấm bảng nhỏ vẽ cá heo với bong bóng nghĩ nhớ thở có số 2."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhớ bước hai nhé. Cá heo phải tự nhớ để thở, nên không thể để cả bộ não cùng ngủ say một lúc."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Bộ não nhìn từ trên xuống, chia rõ nửa trái và nửa phải, bên cạnh là hai múi bưởi dính vào nhau."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Bây giờ đến phần kì diệu. Bộ não của mình và của cá heo đều có hai nửa, nửa trái và nửa phải."
+        },
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Giống hai múi bưởi!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Đúng rồi, như hai múi bưởi nằm sát nhau."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Cá heo bơi chậm, trong đầu vẽ bộ não. Nửa phải tối màu có chữ Z Z Z, nửa trái sáng vàng có mũi tên chỉ lên mặt nước."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Khi ngủ, cá heo cho một nửa não nghỉ, nửa kia vẫn thức. Nửa thức lo việc bơi lên thở và để ý xung quanh."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các nhà khoa học gọi kiểu ngủ này là ngủ nửa não."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Hai hình cá heo nối nhau bằng mũi tên vòng tròn. Hình đầu nửa phải ngủ, nửa trái thức. Hình sau đổi ngược lại."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ngủ một lúc, hai nửa đổi phiên. Nửa vừa ngủ thì thức dậy làm việc, nửa vừa làm việc thì đi ngủ. Cứ thế nhiều lần trong ngày."
+        },
+        {
+          "who": "Bối",
+          "how": "vui vẻ",
+          "text": "Giống hai bạn trực nhật thay phiên nhau ạ!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Chiếc xe khách giường nằm chạy đêm trên quốc lộ, một bác tài cầm lái, bác kia ngủ ở giường phía sau. Hùng ngồi trên xe giơ ngón cái."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Hay giống chiếc xe khách giường nằm chạy đêm từ Hà Nội vào Sài Gòn. Xe có hai bác tài. Một bác lái, một bác ngủ, rồi đổi nhau. Xe chạy suốt đêm mà bác nào cũng được nghỉ."
+        },
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Em đi xe đó rồi, hai bác thay nhau lái thật đấy!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Đầu cá heo nhìn từ trên xuống. Đường kẻ chéo nối mắt trái với nửa não phải, mắt phải với nửa não trái. Nửa phải sáng, mắt trái mở."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Còn con mắt mở thì sao? Mắt bên trái do nửa não bên phải điều khiển, và mắt bên phải do nửa não bên trái điều khiển."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nên khi nửa não phải thức, mắt trái thường mở. Khi nửa não trái thức, mắt phải mở."
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Vậy con cá heo lúc nãy đang nhìn mình bằng nửa não còn thức!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Cá heo trong bể nghiên cứu gắn vài máy đo nhỏ. Màn hình bên cạnh có hai đường sóng, một đường sóng to và chậm, một đường sóng nhỏ và nhanh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Làm sao các nhà khoa học biết điều này? Họ gắn những máy đo nhỏ để xem sóng não, tức là những tín hiệu điện rất nhỏ trong não."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Trên màn hình, một nửa não hiện sóng to và chậm của giấc ngủ, nửa kia hiện sóng nhỏ và nhanh của lúc thức."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ ba ngón tay, bên cạnh hiện tấm bảng nhỏ vẽ bộ não một nửa tối một nửa sáng có số 3."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhớ bước ba nhé. Hai nửa não cá heo thay phiên nhau ngủ, nên lúc nào cũng có một nửa thức để lo việc thở."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Một bầy cá heo bơi chậm sát bên nhau gần mặt biển dưới ánh trăng, một con nổi lơ lửng như khúc gỗ. Mũi tên nhỏ chỉ hướng bơi chậm rãi."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lúc ngủ, cá heo thường bơi thật chậm gần mặt nước, hoặc nổi lơ lửng như một khúc gỗ."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cá heo sống thành đàn, gọi là bầy. Có khi cả bầy vừa ngủ vừa bơi sát bên nhau."
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Ngủ mà vẫn đi chơi với bạn!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Biển đêm, một cái bóng to mờ ở rất xa. Con cá heo mở một mắt nhìn thấy, cả bầy bình tĩnh bơi sang hướng khác."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Nửa não thức còn làm người canh gác. Nửa não thức vẫn để ý xung quanh, nên cá heo vẫn nhận ra nếu có gì lạ đến gần."
+        },
+        {
+          "who": "Bối",
+          "how": "vui vẻ",
+          "text": "Giống bác bảo vệ trường em, đêm nào cũng thức canh."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai nửa não vẽ như hai bạn nhỏ. Một bạn đang ngủ và cầm chổi quét dọn bụi, một bạn đang thức và làm việc. Hùng ngồi bên bàn học ngáp dài."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Thế nửa não thức có mệt không? Khi ngủ, não dùng ít sức hơn và tranh thủ dọn dẹp, giống như mình quét nhà sau một ngày dài."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Vì hai nửa thay phiên nhau, nên nửa nào cũng đến lượt được nghỉ và dọn dẹp."
+        },
+        {
+          "who": "Hùng",
+          "how": "mệt",
+          "text": "Ước gì não em cũng biết thay phiên, để vừa ngủ vừa làm việc."
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Không được đâu em. Người mình cần cả bộ não ngủ say mới khỏe."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ bốn ngón tay, bên cạnh hiện tấm bảng nhỏ vẽ bầy cá heo bơi bên nhau dưới trăng có số 4."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhớ bước bốn nhé. Ngủ nửa não giúp cá heo vừa được nghỉ, vừa thở được, vừa canh chừng và ở bên bầy của mình."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Trên bàn có hai cái đèn bàn, dán chữ nửa trái và nửa phải, ở giữa là con cá heo nhựa. Hùng bật một đèn, tắt một đèn, Bối đứng chờ đến lượt."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "quyết tâm",
+          "text": "Để em làm mô hình! Hai cái đèn này là hai nửa não. Đèn sáng là thức, đèn tắt là ngủ."
+        },
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Bây giờ đèn phải tắt, đèn trái sáng. Cá heo vẫn bơi lên thở được!"
+        },
+        {
+          "who": "Bối",
+          "how": "vui vẻ",
+          "text": "Đến lượt em đổi phiên nhé! Đèn trái tắt, đèn phải sáng."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng lỡ tay tắt cả hai đèn, bàn tối om, con cá heo nhựa nghiêng sang một bên. Beo chỉ tay, mắt tròn xoe."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "lo lắng",
+          "text": "Ơ, em lỡ tắt cả hai đèn rồi!"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Cá heo ngủ hết rồi, ai nhắc nó thở?"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Đúng đấy Beo. Vì thế cá heo thật không tắt cả hai đèn cùng lúc. Lúc nào cũng có một đèn sáng."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng ngồi bên bát phở, nhắm một mắt, mở một mắt, đôi đũa gắp trượt sợi phở. Bối và Beo cười."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Thử tưởng tượng nếu các bạn ngủ như cá heo. Một mắt nhắm, một mắt mở, vẫn ngồi ăn hết bát phở!"
+        },
+        {
+          "who": "Hùng",
+          "how": "cười",
+          "text": "Em thử nhắm một mắt ăn phở đây. Ối, gắp trượt sợi phở rồi!"
+        },
+        {
+          "who": "Bối",
+          "how": "cười",
+          "text": "Người mình thì phải ngủ say thôi anh Hùng ơi."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Buổi tối trong nhà, một bạn nhỏ ngồi nhẹ nhàng cạnh em bé đang ngủ, nhìn ngực em phồng lên xẹp xuống, bên cạnh có hình cá heo nhỏ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Tối nay, các bạn thử nhẹ nhàng ngắm em bé hay bố mẹ lúc ngủ. Để ý ngực phồng lên, xẹp xuống thật đều."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mình thở đều như thế mà chẳng cần nhớ. Còn cá heo thì phải tự lo từng hơi thở đấy."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "Cá heo ngoi lên thở, trong đầu một nửa não tối có chữ Z Z Z, nửa kia sáng vàng, mắt bên đối diện mở."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Tóm lại nhé. Cá heo thở bằng phổi và phải tự nhớ bơi lên thở, nên hai nửa não thay phiên nhau ngủ. Một nửa nghỉ, một nửa thức để thở và canh chừng."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "Một hàng vịt ngủ trên bờ ao cạnh ruộng lúa, con vịt đứng ở rìa hàng mở một mắt nhìn ra ngoài. Beo vỗ tay."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Thêm một điều thú vị nữa. Không chỉ cá heo đâu. Các nhà khoa học thấy vịt cũng ngủ nửa não được. Con vịt ở rìa hàng hay mở một mắt nhìn ra ngoài để canh gác."
+        },
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Vịt cũng làm bác bảo vệ!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Cả bốn người vẫy tay trên thuyền, dưới nước có cá heo nhô lên, trên trời hiện logo trống đồng và chữ Huy Kể Chuyện cùng nút đăng ký."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lần sau, mình sẽ hỏi một câu khác. Cá heo trò chuyện với nhau bằng tiếng huýt và tiếng lách cách như thế nào?"
+        },
+        {
+          "who": "Bối",
+          "how": "mừng rỡ",
+          "text": "Em muốn biết lắm!"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Các bạn nhớ đăng ký kênh Huy Kể Chuyện để cùng xem nhé. Chào các bạn!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Cá heo là động vật có vú, sống ở biển và sông.",
+      "source": "Cá heo"
+    },
+    {
+      "claim": "Cá heo thở bằng một lỗ ở trên đầu (lỗ thở).",
+      "source": "Cá heo"
+    },
+    {
+      "claim": "Khi thở, cá heo phụt mạnh hơi cũ ra qua lỗ thở, rồi hít hơi mới vào phổi; khi trời lạnh có thể thấy làn hơi.",
+      "source": "Dolphin"
+    },
+    {
+      "claim": "Cá thở bằng mang, động vật có vú thở bằng phổi.",
+      "source": "Kiến thức phổ thông (sinh học tiểu học)"
+    },
+    {
+      "claim": "Cá heo có vây lưng, vây ngực và vây đuôi nằm ngang.",
+      "source": "Dolphin"
+    },
+    {
+      "claim": "Cá heo sống thành đàn (bầy).",
+      "source": "Dolphin"
+    },
+    {
+      "claim": "Ở người, việc thở diễn ra tự động cả khi ngủ say.",
+      "source": "Kiến thức phổ thông"
+    },
+    {
+      "claim": "Các nhà khoa học cho rằng ở cá heo, thở là việc chúng phải chủ động làm chứ không tự động như ở người.",
+      "source": "Kiến thức khoa học phổ biến về giấc ngủ cá heo (không có trong các nguồn đã cho, nên nói dưới dạng các nhà khoa học cho rằng)"
+    },
+    {
+      "claim": "Cá heo ngủ nửa não: một nửa não ngủ, nửa kia thức, hai nửa thay phiên nhau; mắt bên đối diện nửa não đang thức thường mở.",
+      "source": "Kiến thức khoa học phổ biến về giấc ngủ cá heo (không có trong các nguồn đã cho)"
+    },
+    {
+      "claim": "Mỗi bên mắt do nửa não bên kia điều khiển.",
+      "source": "Kiến thức khoa học phổ biến (không có trong các nguồn đã cho)"
+    },
+    {
+      "claim": "Lúc ngủ cá heo thường bơi chậm gần mặt nước hoặc nổi lơ lửng.",
+      "source": "Kiến thức khoa học phổ biến về giấc ngủ cá heo (không có trong các nguồn đã cho)"
+    },
+    {
+      "claim": "Sóng não được đo bằng máy đo tín hiệu điện của não (điện não đồ, EEG); giấc ngủ có những loại sóng khác với lúc thức, như sóng chậm.",
+      "source": "Sleep"
+    },
+    {
+      "claim": "Khi ngủ, não dùng ít năng lượng hơn lúc thức.",
+      "source": "Sleep"
+    },
+    {
+      "claim": "Giấc ngủ giúp não dọn dẹp chất thải.",
+      "source": "Sleep"
+    },
+    {
+      "claim": "Một số loài chim như vịt cũng ngủ nửa não, con ở rìa hàng mở một mắt nhìn ra ngoài.",
+      "source": "Kiến thức khoa học phổ biến (không có trong các nguồn đã cho)"
+    },
+    {
+      "claim": "Cá heo phát ra nhiều âm thanh như tiếng lách cách và tiếng huýt.",
+      "source": "Dolphin"
+    }
+  ],
+  "shorts": [
+    1,
+    16,
+    17,
+    19,
+    31
+  ],
+  "thumbnail": "Cá heo ngủ nửa não?!",
+  "description": "Vì sao cá heo ngủ mà vẫn mở một mắt? Cùng anh Huy, anh Hùng, Bối và Beo tìm hiểu cách cá heo thở bằng phổi qua lỗ thở và để hai nửa bộ não thay phiên nhau ngủ. Video dành cho các bạn nhỏ từ 6 đến 12 tuổi, lời lẽ đơn giản, ví dụ gần gũi, bố mẹ có thể cùng xem với con.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 17.73,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 12.41,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Fir cones are candles</text><path d=\"M40 500 Q300 440 520 470 Q700 490 800 430\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"12\" data-in=\"1\" class=\"draw\"/><path d=\"M120 480 L90 420 M200 470 L170 410 M280 460 L250 400 M360 462 L330 402\" fill=\"none\" stroke=\"#43a047\" stroke-width=\"14\" data-in=\"1.5\"/><ellipse cx=\"120\" cy=\"380\" rx=\"34\" ry=\"60\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\"/><ellipse cx=\"215\" cy=\"370\" rx=\"34\" ry=\"60\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3.5\"/><ellipse cx=\"310\" cy=\"360\" rx=\"34\" ry=\"60\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"4\"/><path d=\"M120 310 Q105 280 120 262 Q135 280 120 310Z\" fill=\"#ffd23f\" stroke=\"#fb8c00\" stroke-width=\"4\" data-in=\"5\" class=\"pulse\"/><path d=\"M215 300 Q200 270 215 252 Q230 270 215 300Z\" fill=\"#ffd23f\" stroke=\"#fb8c00\" stroke-width=\"4\" data-in=\"5\" class=\"pulse\"/><path d=\"M310 290 Q295 260 310 242 Q325 260 310 290Z\" fill=\"#ffd23f\" stroke=\"#fb8c00\" stroke-width=\"4\" data-in=\"5\" class=\"pulse\"/><ellipse cx=\"600\" cy=\"430\" rx=\"34\" ry=\"60\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-dasharray=\"10 8\" data-in=\"9\"/><path d=\"M670 330 L700 290 L720 340 Z\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"11\" class=\"float\"/><path d=\"M760 250 L790 210 L810 260 Z\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"11.5\" class=\"float\"/><path d=\"M850 340 L880 300 L900 350 Z\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"12\" class=\"float\"/><path d=\"M660 520 L900 520\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"8\" stroke-dasharray=\"20 14\" data-in=\"10.5\" class=\"flow\"/><text x=\"760\" y=\"570\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"12.5\">winged seeds</text></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 10.64
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

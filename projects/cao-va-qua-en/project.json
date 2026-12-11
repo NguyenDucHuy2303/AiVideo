@@ -1,0 +1,55 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_lewis",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "co_tich_lang_que",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Crow": {
+      "voice": "af_alloy"
+    },
+    "Fox": "am_fenrir",
+    "Rabbit": {
+      "voice": "af_bella",
+      "pitch": 3
+    },
+    "Deer": {
+      "voice": "af_heart",
+      "pitch": 1
+    },
+    "Rooster": {
+      "voice": "af_bella",
+      "pitch": 1
+    }
+  },
+  "speakers": {
+    "Crow": [
+      "qua"
+    ],
+    "Fox": [
+      "cao"
+    ],
+    "Rabbit": [
+      "tho"
+    ],
+    "Deer": [
+      "huou"
+    ],
+    "Rooster": [
+      "ga"
+    ]
+  },
+  "thumbnail": {
+    "title": "The Fox and the Crow",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "mau_nuoc",
+  "brand": {
+    "intro": "sach_truyen",
+    "outro": "dong_que"
+  }
+}

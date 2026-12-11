@@ -1,0 +1,124 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.83,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "huy",
+      "at": 7.58,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 7.58,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "cheer",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "worry",
+      "face": "scared"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0\" x=\"60\" y=\"90\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Germs Multiply</text><g data-in=\"1\"><polygon points=\"40,330 70,315 85,340 60,355\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"130\" cy=\"280\" r=\"50\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"115\" cy=\"270\" r=\"6\" fill=\"#3a2a20\"/><circle cx=\"145\" cy=\"270\" r=\"6\" fill=\"#3a2a20\"/><path d=\"M115 295 Q130 310 145 295\" stroke=\"#3a2a20\" stroke-width=\"4\" fill=\"none\"/><text x=\"115\" y=\"430\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#2a2a40\">1</text></g><g data-in=\"2.5\"><path class=\"flow\" d=\"M200 280 L265 280\" stroke=\"#3a2a20\" stroke-width=\"6\" stroke-dasharray=\"14 10\" fill=\"none\"/><polygon points=\"262,262 292,280 262,298\" fill=\"#3a2a20\"/></g><g data-in=\"3.5\"><circle cx=\"335\" cy=\"280\" r=\"35\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"405\" cy=\"280\" r=\"35\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"355\" y=\"430\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#2a2a40\">2</text></g><g data-in=\"4.5\"><path class=\"flow\" d=\"M450 280 L485 280\" stroke=\"#3a2a20\" stroke-width=\"6\" stroke-dasharray=\"14 10\" fill=\"none\"/><polygon points=\"482,262 512,280 482,298\" fill=\"#3a2a20\"/></g><g data-in=\"5.5\"><circle cx=\"550\" cy=\"250\" r=\"30\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"610\" cy=\"250\" r=\"30\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"550\" cy=\"312\" r=\"30\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"610\" cy=\"312\" r=\"30\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"565\" y=\"430\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#2a2a40\">4</text></g><g data-in=\"6.2\"><path class=\"flow\" d=\"M650 280 L675 280\" stroke=\"#3a2a20\" stroke-width=\"6\" stroke-dasharray=\"14 10\" fill=\"none\"/><polygon points=\"672,262 702,280 672,298\" fill=\"#3a2a20\"/></g><g data-in=\"7\"><circle cx=\"750\" cy=\"250\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"805\" cy=\"250\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"860\" cy=\"250\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"915\" cy=\"250\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"750\" cy=\"310\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"805\" cy=\"310\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"860\" cy=\"310\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"915\" cy=\"310\" r=\"25\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"815\" y=\"430\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#2a2a40\">8</text></g></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 6.5
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

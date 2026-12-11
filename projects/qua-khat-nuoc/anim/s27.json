@@ -1,0 +1,218 @@
+{
+  "narration": "Nước dâng lên sát miệng bình. Gà nghiêng mỏ uống, Kiến bám thành bình nhấp từng giọt nhỏ. Bác Quạ còn khéo léo nhỏ nước vào một chiếc lá đa to cho Ếch uống. Ếch (mừng rỡ): \"Mát quá đi! Cháu cảm ơn bác Quạ ạ!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "ga",
+        "place": "left",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "joy"
+      },
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "give",
+        "face": "happy",
+        "then": "give",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ech",
+        "place": "right",
+        "enter": "none",
+        "act": "eat",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "kien",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "hang_kien",
+      "count": 2,
+      "act": "eat",
+      "then": "eat"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.266666666666667,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ga",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#c9964a"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ech",
+      "type": "animal",
+      "look": {
+        "species": "frog",
+        "color": "#4f9a3c"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "kien",
+      "type": "animal",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 520,
+      "scale": 0.5,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_1",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 900,
+      "scale": 0.4275,
+      "facing": -1
+    },
+    {
+      "id": "hang_kien_2",
+      "type": "human",
+      "look": {
+        "species": "ant",
+        "color": "#8a3f22"
+      },
+      "x": 1220,
+      "scale": 0.459,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ga",
+      "at": 0,
+      "do": "eat",
+      "face": "happy"
+    },
+    {
+      "actor": "ga",
+      "at": 6.13,
+      "do": "eat",
+      "face": "joy"
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "qua",
+      "at": 6.13,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "ech",
+      "at": 0,
+      "do": "eat",
+      "face": "joy"
+    },
+    {
+      "actor": "ech",
+      "at": 6.13,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "kien",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "hang_kien_1",
+      "at": 0,
+      "do": "eat"
+    },
+    {
+      "actor": "hang_kien_1",
+      "at": 6.13,
+      "do": "eat"
+    },
+    {
+      "actor": "hang_kien_2",
+      "at": 0,
+      "do": "eat"
+    },
+    {
+      "actor": "hang_kien_2",
+      "at": 6.48,
+      "do": "eat"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "ga",
+      "at": 3.68,
+      "dur": 7.36
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ga",
+        "qua",
+        "ech",
+        "kien"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "narration": "Đợi Rùa bò được một quãng xa, Thỏ mới vươn vai, rồi phóng vút đi như một cơn gió. Chỉ chớp mắt, Thỏ đã vượt qua Rùa, bỏ xa tít phía sau. Sóc (sửng sốt): \"Ôi, Thỏ nhanh quá!\" Khỉ (hớn hở): \"Thấy chưa, tớ nói mà!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "from_left",
+        "act": "run",
+        "face": "proud",
+        "then": "run",
+        "thenFace": "proud"
+      },
+      {
+        "id": "rua",
+        "place": "left",
+        "enter": "none",
+        "act": "walk",
+        "face": "determined",
+        "then": "walk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "khi",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "soc",
+      "count": 3,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.433333333333334,
+  "time": "day",
+  "mood": "battle",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": -1900,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "khi",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#b8863b"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    },
+    {
+      "id": "soc_1",
+      "type": "human",
+      "look": {
+        "species": "rabbit",
+        "color": "#a0622d"
+      },
+      "x": 900,
+      "scale": 0.57,
+      "facing": -1
+    },
+    {
+      "id": "soc_2",
+      "type": "human",
+      "look": {
+        "species": "rabbit",
+        "color": "#a0622d"
+      },
+      "x": 1220,
+      "scale": 0.612,
+      "facing": -1
+    },
+    {
+      "id": "soc_3",
+      "type": "human",
+      "look": {
+        "species": "rabbit",
+        "color": "#a0622d"
+      },
+      "x": 1540,
+      "scale": 0.57,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 5.6,
+      "face": "proud"
+    },
+    {
+      "actor": "tho",
+      "at": 5.6,
+      "do": "still",
+      "face": "proud"
+    },
+    {
+      "actor": "tho",
+      "at": 6.22,
+      "do": "run",
+      "face": "proud",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 6.213333333333334
+    },
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "walk",
+      "face": "determined",
+      "move": {
+        "by": 540,
+        "ease": "linear"
+      },
+      "dur": 12.433333333333334
+    },
+    {
+      "actor": "rua",
+      "at": 6.22,
+      "do": "walk",
+      "face": "determined",
+      "move": {
+        "by": 630,
+        "ease": "in"
+      },
+      "dur": 6.213333333333334
+    },
+    {
+      "actor": "khi",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "soc_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "soc_1",
+      "at": 6.22,
+      "do": "cheer"
+    },
+    {
+      "actor": "soc_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "soc_2",
+      "at": 6.57,
+      "do": "cheer"
+    },
+    {
+      "actor": "soc_3",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "soc_3",
+      "at": 6.92,
+      "do": "cheer"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 14.433333333333334
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "tho",
+        "rua",
+        "khi"
+      ],
+      "push": 0.06
+    }
+  ]
+}

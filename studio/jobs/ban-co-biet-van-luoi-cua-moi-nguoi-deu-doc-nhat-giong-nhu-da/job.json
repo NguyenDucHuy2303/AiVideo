@@ -1,0 +1,99 @@
+{
+  "slug": "ban-co-biet-van-luoi-cua-moi-nguoi-deu-doc-nhat-giong-nhu-da",
+  "topic": "Bạn có biết vân lưỡi của mỗi người đều độc nhất, giống như dấu vân tay, và lưỡi là một khối cơ không có xương?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-29T13:38:14.769Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-29T13:39:08.280Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-06T10:00:39.681Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 5.5/10)"
+    },
+    {
+      "at": "2026-12-06T11:59:35.852Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-06T11:59:45.524Z",
+      "status": "failed",
+      "info": "/home/huynguyen/.nvm/versions/node/v22.23.3/bin/node exited with 1"
+    },
+    {
+      "at": "2026-12-09T01:38:31.531Z",
+      "status": "approved",
+      "info": "làm lại: bộ đọc VieNeu đã sửa (ghim bản mô hình đã thử)"
+    },
+    {
+      "at": "2026-12-09T02:55:59.333Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-09T03:18:05.284Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-09T16:16:34.295Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-09T16:24:56.610Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-09T18:13:22.468Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (43 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact-vi",
+  "summary": "Dễ kiểm chứng trên Wikipedia (lưỡi là cơ thủy tĩnh, không xương), trẻ có thể tự soi gương và thè lưỡi ra xem; hình minh họa đơn giản.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 5.5,
+    "why": "Mở đầu bằng câu hỏi gợi tò mò và nội dung đúng (lưỡi là khối cơ, có nhú vị giác, hỗ trợ nhai), nhưng tiêu đề \"Lưỡi bạn có vân riêng\" lại bị chính kịch bản phủ nhận (\"lưỡi không có vân như đầu ngón tay\") nên gây hụt hẫng và na ná clickbait; thông tin còn mỏng, thiếu điểm bất ngờ (thực tế vân lưỡi mỗi người có khác nhau, lưỡi có hàng nghìn chồi vị giác...), câu chốt gọi kênh \"Huy Kể Chuyện\" thay vì \"Ask Huy\" cần kiểm tra lại, và cảnh dựng chủ yếu là hội thoại ít hình ảnh đặc sắc.",
+    "hash": "cb6d72213e467ee9"
+  },
+  "autoPicked": true,
+  "longJob": "vi-sao-van-luoi-cua-moi-nguoi-deu-doc-nhat-giong-nhu-dau-van",
+  "inspect": {
+    "at": "2026-12-09T16:24:56.609Z",
+    "perMinute": 2,
+    "byKind": {
+      "head-cut": {
+        "count": 2,
+        "seconds": 1
+      }
+    }
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-12-09T18:13:22.463Z",
+    "mtimeMs": 1796833492397.2852,
+    "ok": true,
+    "problems": [],
+    "seconds": 43
+  },
+  "autoApproved": "2026-12-09T18:13:22.463Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Lưỡi bạn có vân riêng như vân tay!",
+        "publishAt": "2026-12-31T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.810Z"
+      }
+    ]
+  }
+}

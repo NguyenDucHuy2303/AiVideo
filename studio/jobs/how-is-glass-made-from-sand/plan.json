@@ -1,0 +1,822 @@
+{
+  "title": "How Is Glass Made From Sand? 🏖️➡️🪟 | Ask Huy",
+  "question": "How is glass made from sand?",
+  "answer": "Glass is mostly made from sand, which is mostly silica. Factories mix the sand with helpers called soda and lime, melt it all in a giant furnace at about 1,500 °C, shape the glowing glass (bottles are blown and pressed, windows float on a bath of melted tin), then cool it very slowly so it doesn't crack.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A sunny beach. Bối holds a clear glass jar up next to a pile of golden sand while Beo pours sand from his bucket. Huy stands between them pointing from the sand to the jar."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Look at this sand. Rough, grainy, and not see-through at all. Now look at this jar. Smooth and clear."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Wait. Are you saying this jar used to be sand?"
+        },
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "Mostly, yes! Almost every window and bottle you see started out as sand."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "My bucket is full of windows!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy faces the camera with a question mark floating between a pile of sand on one side and a shiny window on the other."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So how does gritty sand turn into clear glass? Today we will find out what is inside sand, what helpers it needs, how hot it must get, and how it becomes a window or a bottle."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối squeezes a fistful of sand very hard with a scrunched face. Beo points at a little crab running past on the beach."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "What do you think? How do we get from sand to glass?"
+        },
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "You squeeze the sand really, really hard until it sticks together!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "The crabs make it. At night. With tiny hammers."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiles at the camera. A thought bubble shows a cartoon crab with a tiny hammer, and next to it a hand squeezing sand."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "laughing": "",
+          "how": "laughing",
+          "text": "Crabs with hammers would be amazing! And squeezing is a smart guess, Bối. Pressing does help make some kinds of rock."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But squeezed sand stays grainy and cloudy. To make glass, the secret is heat. A lot of heat. Plus a few helpers. Let's find out how it works, step by step."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "A magnifying circle zooms into a pinch of sand, showing many little rough grains in different colours, some clear, some pink, some grey."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step one. What is sand, really? Let's zoom in."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Sand is made of very small pieces of rock. Wind, rain and rivers slowly break big rocks into smaller and smaller bits. That takes a very long time. The tiny bits end up on beaches and in deserts."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "One big cartoon sand grain with a label saying Silica, also called silicon dioxide, and a small label saying the most common kind of sand."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The most common kind of sand is made of something called silica. Silica is a hard, natural material. Its long science name is silicon dioxide."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Silica. It sounds like a superhero name."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "A window pane split into four equal parts. Three parts are coloured sandy yellow and labelled Silica, one part is labelled Other helpers."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And here is the big clue. Glass is mainly made of silica too! The glass in windows and bottles is about three quarters silica. That means if you split a window into four parts, about three of them come from sand."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng drags a huge sack of sand into the room. The sack rips and sand pours all over Huy's shoes. Beo laughs and points."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I brought sand for the show! Lots of sand!"
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Oh no. The bag. Huy, your shoes are now a beach."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Huy has sandy feet!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy, standing in a little pile of sand, holds up one grain on his fingertip. A banner at the bottom reads Step 1 takeaway."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Thanks, Hùng. Very helpful."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step one takeaway. Glass starts mostly as sand, and sand is mostly silica."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "A big mixing bowl with labelled heaps going in. Sand, soda ash, limestone, a pinch of other minerals, and a pile of broken old glass labelled cullet."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step two. The glass recipe. Factories don't use only sand. They mix in helpers. This mix is called the batch."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The batch has sand, soda ash, limestone, a few other minerals, and even old broken glass, called cullet. Broken glass melts back in nicely."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Two thermometers side by side. A short one labelled kitchen oven, about 250 degrees. A very tall one labelled pure sand melts, about 1,700 degrees."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Why do we need helpers? Why not just melt the sand?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Because pure silica sand is very stubborn. It needs about 1,700 degrees Celsius to melt. A hot kitchen oven only gets to about 250 degrees."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "A cartoon sun next to the tall sand thermometer. The sun's thermometer is much, much taller and goes off the top of the picture."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Is that hotter than the sun?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Great question! No, the sun is much hotter. Its surface is about 5,500 degrees. But 1,700 degrees is still super hard to reach. And very thick melted sand is hard to shape."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A cartoon soda helper wearing a cape pushes the sand thermometer down. The mixture starts to sag and go soft at a mark labelled about 700 degrees."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "That is where soda comes in. Soda is a helper that makes sand melt at a lower temperature. With soda and lime added, the mix starts to go soft at only about 700 degrees."
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "Soda is the melting helper!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Two windows in the rain. One labelled sand plus soda looks soggy and sad with drips. The other labelled sand plus soda plus lime is shiny and smiling, with a shield."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But soda has one problem. Glass with lots of soda can slowly be spoiled by water. Not great for a window in the rain!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So we add lime, which comes from limestone. Lime makes the glass strong against water. Some other minerals help a little too."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng wears an apron and a chef hat, stirring a giant pretend bowl with three labelled jars beside it. Sand, Soda, Lime. Bối reads the jars."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "One big scoop of sand, a smaller scoop of soda, a scoop of lime. Glass soup, coming up!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step two takeaway. Sand plus soda plus lime is the recipe for everyday glass. Soda helps it melt, lime makes it strong."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A giant glowing glass furnace drawn next to a row of about four yellow school buses parked end to end, the same length. Label says about 45 metres long."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step three. Melting! The batch goes into a furnace. A furnace is a giant, super hot oven. Inside, it reaches about 1,500 degrees."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A big window glass furnace is about 45 metres long. That's about as long as four school buses in a row!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A see-through furnace full of glowing orange glass on one side of a balance scale, and a crowd of more than a hundred cartoon elephants on the other side."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And it can hold more than 1,200 tonnes of melted glass. That is heavier than a hundred elephants."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Do the elephants get hot?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "No elephants inside, Beo. Only glass!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "Inside the furnace, sand grains slowly melt together into a glowing orange liquid, thick and gooey like honey dripping from a spoon."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "In the heat, the grains melt together. The sand, soda and lime become one glowing orange liquid. It is thick and gooey, a bit like hot honey."
+        },
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "That looks dangerous."
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "It is. Only trained workers with special gear work near it. Never try this at home."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "Split picture. Left, inside a sand grain, tiny balls lined up in neat rows like eggs in a box. Right, inside glass, tiny balls in a jumbled mess."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is something cool. Inside a sand grain, the tiny pieces it is made of are lined up in neat rows, like eggs in a box."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When it melts, the rows break up and get jumbled. When glass cools, the tiny pieces stay jumbled, frozen in place. Scientists call glass a non-crystalline solid. That just means a solid without neat rows."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "An old church window, thicker at the bottom. Next to it, an old glass maker making an uneven pane, with an arrow showing the thick edge being put at the bottom."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "I heard glass is secretly a liquid. Old windows are thicker at the bottom because the glass dripped down!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Lots of people believe that! But it's a myth. Long ago, glass makers made panes that were thicker on one side. Builders just put the thick side at the bottom. Some old windows even have it at the top!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy at the camera with a glowing blob of glass drawn behind a safety screen. A banner reads Step 3 takeaway."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step three takeaway. In a giant furnace, the batch melts into a glowing, gooey liquid, and glass is a solid with its tiny pieces in a jumble."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A blob of orange glass dropping into a bottle-shaped mould. Air puffs in and the glass stretches to fill the mould, making a bottle."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four. Shaping and cooling. As melted glass cools to about 900 degrees, it is soft and stretchy, like thick syrup. That is the perfect time to shape it."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "For bottles and jars, machines drop a blob of glass into a mould. A mould is a hollow shape. Then they press it, or blow air in, so the glass fills the mould."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A long shiny pool of silver melted tin. A ribbon of orange glass pours onto one end and spreads out flat, floating on top. Labels say Melted tin, Glass floats, about 50 metres long."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Windows are made in a really clever way. The glass is poured onto a long bath of melted tin. Tin is a metal. When it's this hot, it's a shiny liquid."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Glass is lighter than tin, so it floats on top, like oil on water. It spreads into a perfectly flat, smooth sheet. This is called float glass."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Beo in a bathtub with a toy rubber duck made of glass floating on silver water. Huy and Bối laugh nearby."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "A metal bath! Does the glass have a rubber duck?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Ha! No duck. But the glass does float just like one."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A simple timeline. Long ago, glass blown into big tubes and flattened. 1950s, a man in England named Alastair Pilkington and his team at a tin bath. Today, float glass windows everywhere."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Long ago, flat glass was hard to make. People blew big glass tubes, cut them open and flattened them. Or they polished big sheets for ages."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then in the 1950s, in England, Alastair Pilkington and his team made the floating tin bath work. Now most windows are made this way."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Arrows follow the glass ribbon from the tin bath onto rollers, then into a very long tunnel oven labelled cooling oven, about 100 metres, then to machines that cut it into panes."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "As the glass ribbon moves along, it cools down until rollers can lift it off the tin. Then comes a surprise. It goes into another oven!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "This cooling oven is about 100 metres long. It cools the glass slowly and gently. If glass cools too fast, it can crack. At the end, machines cut it into panes."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "labels",
+        "what": "Three bottles in a row. A blue one labelled a tiny bit of cobalt, a green one and a brown one labelled iron. Hùng holds the blue one proudly."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "And here is my favourite bottle. Blue!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Coloured glass gets a tiny bit of something extra. A pinch of cobalt makes it blue. Iron makes bottles green or brown."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a clear window pane up to the camera. A banner reads Step 4 takeaway."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four takeaway. Soft hot glass is blown and pressed into bottles, or floated on tin for windows, then cooled slowly so it doesn't crack."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng at a table with a magnifying glass over a pinch of sand on black paper. Bối and Beo lean in close. A circle shows grains of many colours and shapes."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Here is a safe thing you can try. Put a pinch of sand on dark paper and look with a magnifying glass."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "They're all different! Some are clear like tiny bits of glass."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Sand is tiny rocks!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Two spoons of honey. One from the cupboard drips quickly. One from the fridge is thick and barely moves. Hùng tilts both."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Now honey. This spoon is from the cupboard. This one is from the fridge."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The cold honey hardly moves!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Glass does the same thing, but with much bigger temperature changes. The cooler it gets, the thicker and stiffer it becomes, until it's hard. No heating at home, just cupboard and fridge!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "An imaginary house in the rain whose windows have no lime. The windows look a bit cloudy and droopy. Beo holds an umbrella over a window."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine if factories forgot the lime. Windows would slowly be spoiled by rain. Each window would need an umbrella!"
+        },
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "I will hold the umbrella!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "arrows",
+        "what": "A simple loop of pictures with arrows. Sand plus soda plus lime, into a furnace, glowing glass, shaped into a bottle and a window, then slowly cooled."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, how is glass made from sand? Sand is mostly silica. Mix it with soda and lime, melt it in a giant furnace at about 1,500 degrees, shape it, then cool it slowly. Hello, glass!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "arrows",
+        "what": "A circle of arrows. A used glass bottle goes into a recycling bin, gets crushed into cullet, melts in the furnace, and comes out as a new bottle, round and round."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Fun fact! Glass can be recycled over and over again. An old jar can be melted down and become a new jar, again and again."
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "So my jar might have been a bottle before!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Everyone waves at the camera. Hùng holds up a pair of glasses with a question mark, and a big Subscribe to Ask Huy button glows behind them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we'll ask another glass question. How do glasses help people see better? Subscribe to Ask Huy so you don't miss it!"
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "And please, someone help me sweep up this sand."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Bye bye, beach!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Glass is mainly made of silica.",
+      "source": "Glass"
+    },
+    {
+      "claim": "Sand is made of very small pieces of rock and minerals, formed when weathering and erosion break big rocks into smaller and smaller pieces; it is found mostly on beaches and in deserts.",
+      "source": "Sand"
+    },
+    {
+      "claim": "The most common types of sand are made of silica, or silicon dioxide.",
+      "source": "Sand"
+    },
+    {
+      "claim": "Window and bottle glass (soda-lime glass) is about 70–75% silica, roughly three quarters.",
+      "source": "Glass; Soda–lime glass"
+    },
+    {
+      "claim": "The mix of raw materials is called the batch; it includes sand, soda ash, limestone/dolomite and other minerals, plus cullet (waste glass).",
+      "source": "Soda–lime glass; Float glass"
+    },
+    {
+      "claim": "Pure silica has a very high melting temperature (about 1,700 °C) and is hard to work with.",
+      "source": "Soda–lime glass"
+    },
+    {
+      "claim": "A home kitchen oven reaches about 250 °C; the sun's surface is about 5,500 °C.",
+      "source": "Basic school knowledge"
+    },
+    {
+      "claim": "Soda and lime act as a flux, lowering the melting temperature, and the mixture starts to soften as low as about 700 °C.",
+      "source": "Soda–lime glass"
+    },
+    {
+      "claim": "Soda makes glass water-soluble; lime (from limestone) is added for better durability against water, and magnesium oxide and alumina also help.",
+      "source": "Soda–lime glass"
+    },
+    {
+      "claim": "In a float glass furnace the batch is heated to about 1,500 °C; furnaces are about 9 m wide, 45 m long and hold more than 1,200 tons of glass.",
+      "source": "Float glass"
+    },
+    {
+      "claim": "Glass is a non-crystalline solid.",
+      "source": "Glass"
+    },
+    {
+      "claim": "Old windows thicker at the bottom are due to old glass-making methods and how panes were installed, not glass flowing; some have the thick edge at the top.",
+      "source": "Glass"
+    },
+    {
+      "claim": "Soda-lime glass is easily formed into objects at around 900 °C, and it gets steadily thicker (more viscous) as it cools.",
+      "source": "Soda–lime glass"
+    },
+    {
+      "claim": "Containers are made by blowing and pressing; windows by the float process.",
+      "source": "Soda–lime glass"
+    },
+    {
+      "claim": "Float glass is made by floating molten glass on a bath of molten tin, which is denser than glass; the tin bath is about 50 m long, giving a flat, smooth sheet.",
+      "source": "Float glass"
+    },
+    {
+      "claim": "Earlier flat glass was made by blowing cylinders that were cut open and flattened, or by casting and polishing plate glass.",
+      "source": "Float glass"
+    },
+    {
+      "claim": "Alastair Pilkington and Kenneth Bickerstaff developed the float process in England between 1953 and 1957; most modern windows use float glass.",
+      "source": "Float glass"
+    },
+    {
+      "claim": "The glass ribbon cools on the tin until it can be lifted onto rollers, then passes through a cooling kiln (lehr) about 100 m long so it does not crack, then is cut by machines.",
+      "source": "Float glass"
+    },
+    {
+      "claim": "Cobalt oxide gives a blue colour; iron oxide gives green and brown bottles.",
+      "source": "Glass; Soda–lime glass"
+    },
+    {
+      "claim": "Glass can be recycled over and over; old bottles and jars can make new ones.",
+      "source": "Glass; Soda–lime glass"
+    }
+  ],
+  "shorts": [
+    1,
+    7,
+    13,
+    16,
+    23,
+    33,
+    34
+  ],
+  "thumbnail": "This Window Was SAND?!",
+  "description": "How does gritty beach sand turn into a clear window or a shiny bottle? Huy, Hùng, Bối and Beo find out about silica, the soda and lime helpers, a furnace as long as four school buses, and glass that floats on melted tin. A calm, fun science video for kids aged 6–12, with a safe magnifying glass and honey check to try at home.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

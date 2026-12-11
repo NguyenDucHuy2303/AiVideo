@@ -1,0 +1,128 @@
+{
+  "slug": "cao-muon-oai-ho",
+  "topic": "Cáo mượn oai hổ",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-10T09:22:30.287Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-10T09:24:52.076Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-10T10:00:22.751Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.1/10)"
+    },
+    {
+      "at": "2026-12-10T10:00:22.828Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-10T10:07:55.916Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-10T11:44:11.419Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-10T13:55:22.652Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-10T17:27:29.279Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-10T19:51:04.528Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (390 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "ngụ ngôn",
+  "era": "co_tich_lang_que",
+  "summary": "Cáo bị Hổ bắt được, bèn nói khoác rằng mình được Trời cử làm vua muôn thú, ai không tin cứ đi theo xem. Hổ đi sau Cáo, thấy các con vật nhỏ như thỏ, hươu, gà chạy tán loạn thì tưởng chúng sợ Cáo nên tin thật. Về sau Thỏ nhanh trí nhận ra các bạn đang sợ Hổ chứ không phải sợ Cáo và nói cho Hổ biết. Cáo bị lộ mặt, xấu hổ chạy mất. Bài học: không nên khoác lác hay dựa hơi người khác, sức mạnh thật sự đến từ chính mình.",
+  "by": "claude-opus",
+  "art": {
+    "style": "mau_nuoc",
+    "intro": "sach_truyen",
+    "outro": "dong_que",
+    "suggest": {
+      "style": "mau_nuoc",
+      "intro": "sach_truyen",
+      "outro": "dong_que",
+      "why": "Đây là truyện ngụ ngôn nhẹ nhàng về thú vật và rừng xanh nên tranh màu nước mềm mại hợp nhất, mở đầu bằng cuốn sách truyện và khép lại bằng cánh diều đồng quê.",
+      "by": "brain"
+    }
+  },
+  "score": {
+    "value": 8.1,
+    "why": "Điểm mạnh: truyện ngụ ngôn quen thuộc, nhiều người tìm, mạch lạc, nhân vật rõ (Cáo, Hổ, Thỏ), nhiều cảnh động vật dễ dựng và có bài học gần gũi, gắn thành ngữ \"cáo mượn oai hùm\"; điểm yếu: mở đầu bằng câu hỏi hơi chung chung, chưa có hook mạnh, truyện khá dài và lặp ba lần cảnh thú bỏ chạy, và nguồn gốc là ngụ ngôn Trung Quốc (Chiến quốc sách) nhưng lại gắn \"lũy tre làng\", \"ông ba mươi\" như truyện dân gian Việt mà không nói rõ.",
+    "hash": "fbc64df0326168bf"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-10T13:55:22.651Z",
+    "perMinute": 6.9,
+    "byKind": {
+      "speaker-off": {
+        "count": 43,
+        "seconds": 121.4
+      },
+      "head-cut": {
+        "count": 1,
+        "seconds": 0.8
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-10T19:51:04.527Z",
+    "mtimeMs": 1796910906140.8914,
+    "ok": true,
+    "problems": [],
+    "seconds": 390
+  },
+  "autoApproved": "2026-12-10T19:51:04.527Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Cáo Mượn Oai Hổ",
+      "publishAt": "2026-12-29T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.858Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Cáo Mượn Oai Hổ",
+        "publishAt": "2027-01-01T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.861Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Cáo Mượn Oai Hổ",
+        "publishAt": "2027-01-02T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.865Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Cáo Mượn Oai Hổ",
+        "publishAt": "2027-01-02T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.869Z"
+      }
+    ]
+  },
+  "english": "failed: tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Hùm is another word for tiger.\" (người dẫn) nghe ra \"Hum is another word for tiger.\""
+}

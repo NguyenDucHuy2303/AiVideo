@@ -1,0 +1,96 @@
+{
+  "narration": "Chạy được nửa đường, Thỏ ngoái lại. Con đường ven hồ vắng tanh, chẳng thấy Rùa đâu cả. Thỏ (cười): \"Rùa còn ở tít đằng sau. Giờ mà chạy về thắng cậu ta cũng chẳng vẻ vang gì.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "none",
+        "act": "stretch",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "rua",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.866666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "stretch",
+      "face": "laugh"
+    },
+    {
+      "actor": "tho",
+      "at": 4.93,
+      "do": "talk",
+      "face": "proud",
+      "talk": 1
+    },
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "tho",
+        "rua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

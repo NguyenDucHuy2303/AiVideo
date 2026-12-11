@@ -1,0 +1,759 @@
+{
+  "title": "How Do We Know What Is Inside the Earth?",
+  "question": "How do people know what is inside the Earth if no one has ever dug to the middle?",
+  "answer": "Scientists listen to earthquake waves. These waves travel through the whole Earth and are picked up by machines called seismographs all over the world. The waves speed up, slow down, bend, bounce, or go missing, and that shows scientists the layers: the crust, the mantle, a liquid outer core and a solid inner core.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A sunny backyard. Hùng stands in a hole that only reaches his knees, holding a shovel. Bối and Beo watch from the edge, and Huy holds a cup of tea."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Hùng, what are you doing?"
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I am digging to the middle of the Earth! I want to see what is down there."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "You have been digging all morning. The hole only comes up to your knees."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Is the middle down there? Can I see?"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands beside a big Earth with a slice cut out. A glowing ball sits in the middle with a giant question mark on it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is our question today. How do people know what is inside the Earth if no one has ever dug to the middle? And here is a surprise. Scientists say there is a giant ball of metal down there, about as hot as the surface of the Sun. Nobody has ever seen it. So how do they know? Let's find out."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "The living room. Bối pictures a giant drill going down into the ground in a thought bubble. Beo pictures a little mole with a backpack in his own thought bubble."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I know! They dug a super deep hole with a giant drill and looked inside."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Maybe a mole dug down and told them!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "A mole messenger! I love it. Moles are great diggers, but they only go a little way under the grass."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối points at a picture of a friendly cartoon volcano with orange lava coming out of the top. Huy nods and smiles."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Or maybe volcanoes. Hot lava comes up from inside, so scientists look at the lava."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That is real scientist thinking, Bối. Rocks from volcanoes and from deep holes do teach us a lot. But they only come from the top part of the Earth. To learn about the very middle, we need a cleverer trick."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "A tall drilling tower over a very long, thin hole going down. Labels say about 12 km and about 15 years, with a little sign saying stopped 1989."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "First, let's see how deep people have really dug. The deepest hole ever was made in the Soviet Union, a big country from the past. People drilled for about 15 years. They got about 12 kilometres down. Then they stopped, in 1989."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "12 kilometres! That is so deep!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "On the left, Earth cut in half with a tiny hole at the top and a long arrow to the centre labelled about 6,400 km. On the right, a peach cut open, with its thin skin labelled."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It sounds deep. But the middle of the Earth is about 6,400 kilometres down. Look at this. If the Earth were a peach, the deepest hole would not even get through the peach skin."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "A cartoon drill deep underground looks hot and squished, with a bent tip and a thermometer going up. Far away, a drilling ship floats on the sea."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Why not just drill more?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The deeper you go, the hotter the rock gets, and the harder everything presses down. Drills get stuck and break. Scientists still want to drill deeper. They even try from ships at sea, because the rocky outside is thinner under the ocean."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "Hùng holds up a photo of a green rock. Beside it is a small map with Australia and a dot labelled Macquarie Island, and an arrow showing rock pushed up from deep below."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I brought a picture of a special green rock. On Macquarie Island, near Australia, rock from deep down is being pushed up to the surface."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Rocks like this are great clues, but they still only come from the upper part of the Earth. So here is step one. We cannot dig to the middle, so scientists had to find another way to look."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng shakes a wrapped present next to his ear. Beo leans in, listening with big eyes, and little rattle lines come out of the box."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Guess what is in this present. Listen!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Rattle rattle! It is little blocks!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Beo found out without opening it, just by shaking and listening. Scientists do the same thing with the Earth. But their shake is much, much bigger. It is an earthquake."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "Earth cut in half with a star near the surface marking an earthquake. Rings of waves spread out from it through the whole inside, like ripples in a pond."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When an earthquake happens, it sends waves through the whole Earth, like ripples from a pebble dropped in a pond. These are called seismic waves. Seismic just means to do with earthquakes. The waves travel deep through the rock and come out far away."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A simple seismograph with a pen drawing a wiggly line on paper. Around a small globe, many little dots show seismograph stations all over the world."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Scientists catch these waves with a machine called a seismograph. It feels the ground shake and draws a wiggly line. There are seismographs all around the world, listening all the time."
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "So the waves are like messages from inside the Earth!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Exactly!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "On the left, a straw in a glass of water that looks bent at the waterline. On the right, a wave arrow that bends as it goes from one rock layer into a different one, and a small arrow bouncing back."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is the important part. Waves change speed when they go into a different kind of rock. When they change speed, they can bend, and some bounce back. It is a bit like a straw that looks bent in a glass of water, because light bends when it goes from air into water."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "count",
+        "what": "A timeline marker says 1909. Andrija Mohorovičić sits at a desk looking at a wiggly earthquake paper, with two arrows showing one wave going through the top rock and one going deeper."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "In 1909, a scientist named Andrija Mohorovičić studied earthquake wiggles. He saw waves coming in at different times. One wave had gone faster, because it went through deeper rock. So the deep rock must be different! He had found where the top layer, called the crust, ends and the next layer, called the mantle, begins."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A slice of the ground showing a thin crust on top of the mantle, with a dotted line between them labelled Moho. It is labelled about 30 to 40 km under land and thinner under the ocean."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "That line is called the Moho. It is about 30 to 40 kilometres under the land, and not as deep under the ocean floor."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Moho! That sounds like a name for a cat."
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "It does! Here is step two. Earthquake waves change speed in different rock, and that tells us where the layers are."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng and Bối hold the two ends of a long toy spring stretched along the floor. Hùng pushes his end, and a squeezed bunch of coils runs along the spring, labelled P wave."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "I brought a toy spring! Bối, hold that end. Watch, I push it."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "See the squeeze run along? That is like a P wave. P waves push and pull. They are the fastest, so they arrive first. And they can travel through solid rock, through liquid, even through air."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng shakes the spring side to side, and a snake-like wiggle runs along it, labelled S wave. His end of the spring has tangled around his arm."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Now I shake it side to side. Whoa, whoa!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Hùng, you are all tangled up!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "That side to side wiggle is like an S wave. S waves are slower. And here is the big secret. S waves can only travel through solids. They cannot go through liquid."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "On the left, a jelly on a plate wobbling all over when it is wiggled. On the right, a spoon moving side to side in a bowl of water, with the water just sliding around it."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Why not through liquid?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Wiggle a jelly, and the whole jelly wobbles, because it holds together. Wiggle a spoon in water, and the water just slides around it. A liquid cannot pass on a side to side shake."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth cut in half with an earthquake star at the top. S wave arrows go down but stop at the middle, leaving a dark shadow area on the far side, where seismographs show flat lines."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then scientists noticed something strange. After a big earthquake, seismographs on the far side of the Earth got P waves, but no S waves coming straight through. It was like a shadow. Something in the middle was blocking them."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối with a light bulb glowing over her head. Behind her, a small timeline shows 1906 with Richard Oldham and 1926 with Harold Jeffreys."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "S waves cannot go through liquid. So the middle must be liquid!"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Good thinking! Part of it is, the outer part of the core. In 1906, Richard Oldham found the first clear clue that the Earth has a core. That means a centre part. In 1926, Harold Jeffreys said that the core, or at least its outer part, is liquid."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "labels",
+        "what": "Earth with a glowing orange liquid layer labelled outer core, iron and nickel. Curved magnetic lines wrap around the planet like a bubble and push away little arrows coming from the Sun."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Like soup?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "A very hot soup of liquid metal, made of iron and nickel. And it does something wonderful. It makes the Earth's magnetic field, an invisible shield that protects us from harmful rays and wind from space. Step three. The missing S waves told us the outer core is liquid."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A timeline with 1906, 1909, 1926 and 1937. At 1937, Inge Lehmann studies a long wiggly earthquake paper with a magnifying glass."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But the story was not over. In 1937, a scientist named Inge Lehmann studied the earthquake wiggles very carefully. She found that inside the liquid outer core there is a solid ball. The inner core!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "A solid ball inside the soup?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "labels",
+        "what": "Earth cut open showing four layers with labels. A thin crust on the outside, a thick mantle, a liquid orange outer core, and a bright solid inner core in the middle."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Let's put it all together. On top is the crust, the thin rocky outside where we live. Under it is the mantle, a very thick layer of rock. Some of it can flow very, very slowly, like super thick toothpaste. Then comes the liquid outer core. And in the very middle is the solid inner core."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "A giant thermometer next to the Earth's glowing core, labelled about 5,000 to 6,000 degrees, beside a smiling Sun of the same colour. Hùng puts down his shovel."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Scientists think the core is about 5,000 to 6,000 degrees Celsius. That is about as hot as the surface of the Sun!"
+        },
+        {
+          "who": "Beo",
+          "how": "scared",
+          "text": "Too hot! Stop digging, Hùng!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Okay, okay, the shovel goes away."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Lots of seismograph dots around a globe, with lines crossing through the inside. A computer screen puts the lines together into a colourful map of the mantle, like puzzle pieces."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Today there are seismographs all over the world. Computers put their readings together like puzzle pieces and make maps of the mantle. It is a bit like a hospital scan that shows the inside of your body, but for a whole planet."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands beside the layered Earth, with small question marks floating around the deep layers."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Scientists still have questions. Deep down, the heat and squeezing are so strong that rocks change in strange ways. Scientists think some parts may be a changing mix of liquid and crystals. They are still finding out. Step four. Wave by wave, scientists drew a map of the whole inside of the Earth."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A kitchen table with a towel on it. Two eggs that look the same sit on the towel, one with a small R for raw and one with a C for cooked. Hùng smiles behind them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Can you find out what is inside something without opening it? Try this at home with a grown-up."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I have two eggs. A grown-up boiled one until it was hard. The other one is raw, still runny inside. They look the same! Spin them on a tray, and wash your hands after touching the raw egg."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "So how do we know which is which?"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Both eggs spin on the towel. The cooked one spins fast and smooth, and the raw one wobbles. One egg rolls toward the edge, and Beo catches it with both hands."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Spin them both! Oops, careful!"
+        },
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "I caught it!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Look. One spins fast and smooth. The other wobbles and slows down quickly."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng touches each spinning egg with one finger to stop it, then lets go. Curved motion lines show the raw egg starting to turn again by itself, with a peek inside showing swirling runny egg."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Now stop each egg with one finger for a moment, then let go. The raw egg starts turning again by itself! The runny inside was still swirling."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "The wobbly one has soup inside, like the Earth!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Yes, Beo! You found the liquid without cracking the egg. Scientists use earthquake waves instead of spinning, but the idea is the same. You can learn what is inside without opening it."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth cut open with all four layers labelled. Earthquake wave arrows pass through it and reach seismographs on the other side."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So how do we know what is inside the Earth? Not by digging. We listen to earthquake waves. When they speed up, slow down, bend, bounce or go missing, they tell scientists about every layer, all the way to the middle."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "count",
+        "what": "A smiling Earth shaped like a big bell, with gentle ringing lines around it. Next to it is a calendar with about 30 days ticked off."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And here is a fun fact. A really huge earthquake can make the whole Earth ring like a giant bell. You cannot hear it, but seismographs can feel it for up to a month!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The whole Earth rings? Wow!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo wave at the camera. Hùng holds a compass, and a big red button behind them says Subscribe to Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we will ask a new question. Why does a compass always point north?"
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I want to know!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "If you love questions, subscribe to Ask Huy. See you next time!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "The deepest hole ever, dug by the Soviet Union, reached about 12 km (12,260 m) over about 15 years and was stopped in 1989.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "The centre of the Earth is about 6,400 km down.",
+      "source": "Earth (the distance around the equator is about 40,000 km; a radius of about 6,400 km is basic school knowledge)"
+    },
+    {
+      "claim": "Rock gets hotter and pressure gets stronger the deeper you go inside the Earth.",
+      "source": "Basic school knowledge; Structure of the Earth (high temperature and pressure deep down)"
+    },
+    {
+      "claim": "Scientists still want to drill deeper, including from ships through the thinner ocean crust.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "On Macquarie Island, near Tasmania, Australia, material from deep in the mantle is being pushed up to the surface, and the rock is green.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "Earthquakes send seismic waves through the Earth, and seismographs record them as seismograms.",
+      "source": "Seismology; Seismic wave"
+    },
+    {
+      "claim": "Networks of seismographs all around the world record ground motion all the time.",
+      "source": "Seismology"
+    },
+    {
+      "claim": "Seismic waves change speed in different materials and can bend or bounce, a bit like light bending.",
+      "source": "Seismic wave"
+    },
+    {
+      "claim": "In 1909, Andrija Mohorovičić used earthquake waves to find the boundary between the crust and the mantle (the Moho).",
+      "source": "Structure of the Earth; Seismology"
+    },
+    {
+      "claim": "The Moho is about 30–40 km below the continents and not as deep under the ocean floor.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "P waves push and pull, are the fastest, arrive first, and can travel through solids, liquids and air.",
+      "source": "Seismology; Seismic wave"
+    },
+    {
+      "claim": "S waves shake side to side, are slower than P waves, and can only travel through solids, not liquids.",
+      "source": "Seismology; Seismic wave"
+    },
+    {
+      "claim": "A liquid outer core leaves a shadow on the far side of the Earth from an earthquake, where no direct S waves arrive.",
+      "source": "Seismology"
+    },
+    {
+      "claim": "In 1906, Richard Dixon Oldham found the first clear evidence of a core, and in 1926, Harold Jeffreys showed that the core below the mantle is liquid.",
+      "source": "Seismology"
+    },
+    {
+      "claim": "The core is made of iron and nickel.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "The liquid outer core creates a magnetic field that shields the Earth from harmful solar wind and cosmic radiation.",
+      "source": "Earth"
+    },
+    {
+      "claim": "In 1937, Inge Lehmann found that there is a solid inner core inside the liquid outer core.",
+      "source": "Seismology"
+    },
+    {
+      "claim": "The Earth's layers are the crust, the mantle (very thick and viscous, with parts that are semi-liquid), the liquid outer core and the solid inner core.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "The core is about 5,000–6,000 °C, about the temperature of the Sun's surface.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "By combining readings from many seismometers (seismic tomography), scientists have mapped the mantle.",
+      "source": "Seismology"
+    },
+    {
+      "claim": "Scientists are not yet sure about some deep effects, and the material may be a changing mix of liquid and crystals.",
+      "source": "Structure of the Earth"
+    },
+    {
+      "claim": "A spinning raw egg wobbles and starts turning again after being stopped briefly, because its liquid inside keeps moving, while a hard-boiled egg spins smoothly.",
+      "source": "Basic school science (inertia)"
+    },
+    {
+      "claim": "Very large earthquakes make the whole Earth ring like a bell, and the ringing can be measured for up to a month.",
+      "source": "Seismology"
+    }
+  ],
+  "shorts": [
+    2,
+    29,
+    30
+  ],
+  "thumbnail": "What's Inside Earth? Listen!",
+  "description": "Nobody has ever dug to the middle of the Earth, so how do scientists know about its crust, mantle and liquid metal core? Huy, Hùng, Bối and Beo find out how earthquake waves act like messages from deep inside the planet, using a toy spring and a fun egg test you can try at home with a grown-up. Each video on Ask Huy answers one big question for curious kids aged 6 to 12, in simple words based on real science.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

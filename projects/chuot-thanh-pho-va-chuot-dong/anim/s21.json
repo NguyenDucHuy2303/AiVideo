@@ -1,0 +1,166 @@
+{
+  "narration": "Hai chuột lại rón rén trèo lên mâm. Chuột Đồng vừa ghé miệng vào bát chè thì ngoài sân vang lên tiếng sủa ầm ầm. Chó (hô to): \"Gâu gâu! Gâu gâu! Có mùi chuột! Có mùi chuột!\"",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "eat",
+        "face": "worried",
+        "then": "fall",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "cho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "call",
+        "face": "shout",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.733333333333333,
+  "time": "night",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "cho",
+      "type": "animal",
+      "look": {
+        "species": "dog",
+        "color": "#d8a640"
+      },
+      "x": 2420,
+      "scale": 1.1,
+      "facing": -1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "eat",
+      "face": "worried"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 5.37,
+      "do": "fall",
+      "face": "surprised"
+    },
+    {
+      "actor": "cho",
+      "at": 0,
+      "do": "call",
+      "move": {
+        "to": 520,
+        "ease": "out"
+      },
+      "dur": 4.83,
+      "face": "shout"
+    },
+    {
+      "actor": "cho",
+      "at": 4.83,
+      "do": "still",
+      "face": "shout"
+    },
+    {
+      "actor": "cho",
+      "at": 5.37,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": -770.0000000000001,
+        "ease": "in"
+      },
+      "dur": 5.363333333333332
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "impact",
+      "on": "chuot_dong",
+      "at": 5.97,
+      "power": 0.3
+    },
+    {
+      "fx": "shake",
+      "at": 5.37,
+      "power": 0.5
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chuot_dong",
+        "cho",
+        "chuot_pho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

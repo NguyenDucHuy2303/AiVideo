@@ -1,0 +1,275 @@
+{
+  "narration": "Nhà vua hiểu ra tất cả. Mỵ Châu vì quá tin người mà lỡ để lộ bí mật của nước nhà. Mỵ Châu (khóc): \"Cha ơi, con có lỗi với cha, có lỗi với đất nước.\" An Dương Vương (thở dài): \"Cha cũng đã quá tin người, không giữ được thành.\" Câu chuyện của nàng Mỵ Châu kết thúc buồn, người đời thương xót mà kể lại. Còn nhà vua theo Rùa Vàng đi xuống biển, rồi biến mất giữa sóng nước.",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "my_chau",
+        "place": "left",
+        "enter": "none",
+        "act": "kneel",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      },
+      {
+        "id": "an_duong_vuong",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "idle",
+        "thenFace": "sad"
+      },
+      {
+        "id": "rua_vang",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "sad",
+        "then": "swim",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "au_lac",
+  "duration": 19.566666666666666,
+  "time": "dusk",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "my_chau",
+      "type": "human",
+      "look": {
+        "body": "woman",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#ecd98f",
+            "trim": "#c8553d",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#7a4a2a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8c15a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "earrings": true,
+        "bracelets": true,
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1.15
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "rua_vang",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#e0b432",
+            "trim": "#fff0a8",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#c99a20",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#fff0a8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#f0e6b8"
+        },
+        "beard": "#f0e6b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy",
+          "iris": "#4a3020",
+          "eyeScale": 1
+        },
+        "bracelets": true
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "my_chau",
+      "at": 0,
+      "do": "kneel",
+      "face": "sad"
+    },
+    {
+      "actor": "my_chau",
+      "at": 9.78,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 9.78,
+      "do": "idle",
+      "face": "sad"
+    },
+    {
+      "actor": "rua_vang",
+      "at": 0,
+      "do": "idle",
+      "face": "sad"
+    },
+    {
+      "actor": "rua_vang",
+      "at": 9.78,
+      "do": "swim",
+      "face": "sad"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 21.566666666666666
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "my_chau",
+        "an_duong_vuong",
+        "rua_vang"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.04,
+      "type": "close",
+      "on": [
+        "my_chau"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 13.31,
+      "type": "close",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.05
+    }
+  ]
+}

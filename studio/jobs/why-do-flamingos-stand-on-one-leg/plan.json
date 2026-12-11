@@ -1,0 +1,722 @@
+{
+  "title": "Why Do Flamingos Stand on One Leg? | Ask Huy",
+  "question": "Why do flamingos stand on one leg?",
+  "answer": "Scientists found that standing on one leg takes less energy for a flamingo than standing on two. Flamingos stand in water a lot, and water pulls heat away from their long, bare legs. Tucking one leg up into their warm feathers means they lose less heat, and blood vessels in their legs send heat back up to the body. Scientists are still working out exactly how the one-leg trick saves so much energy.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A sunny lakeside with a big flock of pink flamingos, each standing on one leg in shallow water. Huy, Hùng, Bối and Beo stand on the shore, Bối pointing in surprise."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, look! Every single flamingo is standing on one leg. Is it a game?"
+        },
+        {
+          "who": "Beo",
+          "how": "worried",
+          "text": "Oh no. Did they lose their other legs?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Don't worry, Beo. Every flamingo has two legs. One is just tucked up out of sight."
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to the camera next to a big picture of a flamingo on one leg, with a question mark above it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Here is a surprise. For us, standing on one leg is wobbly, hard work. But scientists found that for a flamingo, one leg is easier than two! Today we will find out why flamingos stand on one leg, and what it has to do with keeping warm."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối stands on the shore with a thought bubble showing a sleepy flamingo resting one leg, then the other."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I think their legs get tired. So they rest one leg, then the other, like taking turns."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That is a really good guess, Bối. Scientists found that one leg takes less energy for a flamingo. But why would one leg be less tiring than two?"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo points at the lake water with a serious face, while Hùng lifts one leg and flaps his arms like wings."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Maybe the water is too wet for two feet!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Ha! Believe it or not, Beo, the water really is part of the answer."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Or maybe it is just easy. Watch me be a flamingo!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng wobbles on one leg and tips over sideways into a soft pile of cushions, while Bối and Beo giggle."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Whoa, whoa... oops!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "For people, one leg is hard. So the flamingo must know something we don't. Let's find out, step by step."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A side view of a flamingo with labels: pink feathers, long neck, curved bill like a banana, long bare legs."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "First, let's meet the flamingo. It is a wading bird. That means it lives by water, like lakes, and walks around in it. It has very long legs and a curved bill shaped like a banana."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "On the left, a tall flamingo beside a ten-year-old child of about the same height. On the right, Hùng holds four one-litre water bottles next to a flamingo on a balance scale."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The biggest flamingos grow up to about 145 centimetres tall. That's about as tall as a ten-year-old child!"
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "And I brought four one-litre bottles of water. That's about how heavy the biggest flamingos are, up to about 4 kilograms."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "So tall, but so light!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A cutaway flamingo body with a small glowing stove inside. An arrow shows food going in and warm orange heat coming out, labelled food becomes heat."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Flamingos are birds, and all birds are warm-blooded. That means their body makes its own heat. It turns the food they eat into heat, a bit like a tiny stove inside."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "A flamingo outline with little wavy orange arrows leaving its body all over, showing heat leaking out."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But heat keeps leaking out through the outside of the body. To stay warm, the body has to make heat as fast as it loses it."
+        },
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "So the more heat leaks out, the more food it needs?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up one finger, with a small picture of a flamingo and a plate of food beside him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Exactly. Making heat uses energy, and energy comes from food. So here is step one. A flamingo makes its own heat, and every bit that leaks away costs energy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "Hùng holds a big fluffy feather next to a flamingo. Labels read feathers, a warm coat on the body and bare legs, no coat on the legs."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "I brought a feather! It's so fluffy it tickles my nose... achoo!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Bless you! Feathers are like a warm coat. They help keep heat inside the body. But look at the legs. No feathers at all. Long, thin and bare."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Flamingos standing in a shallow lake with their heads down and bills in the mud at the bottom."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And where does a flamingo spend its day? Standing in water! It feeds with its head down, in the mud at the bottom of lakes. So its long legs are in the water for a long time."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "Close-up of two bare flamingo legs standing in blue water, with orange heat arrows flowing out of the legs into the water."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "When I jump into the pool, the water feels cold at first."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Yes. Water pulls heat away from a warm body much faster than air does. So long, bare legs standing in water lose lots of heat."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A flamingo with one leg folded up and tucked into its belly feathers, labelled leg in a feather blanket. The other leg stands in the water."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now watch. When a flamingo lifts one leg and tucks it up into its feathers, that leg is wrapped in a warm feather blanket. Only one leg is left in the water."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Like when I put my cold foot under my blanket!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Two flamingos side by side. Left one on two legs in water with many heat arrows. Right one on one leg with only half as many heat arrows."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Less leg in the water means less heat leaking out. Many scientists think this helps the flamingo stay warm. They are still studying how big a part it plays."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up two fingers, with a small picture of a flamingo tucking one leg into its feathers."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Step two. Tucking one leg into warm feathers means less bare leg in the cold water."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối on the shore points at a flamingo's one leg in the water, looking puzzled. Huy smiles beside her."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "But the leg in the water still gets cold. Won't cold blood go up into the flamingo's tummy?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Great question! Bird legs have a clever trick for that."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Inside a bird's leg, two tubes lie side by side. A red tube carries blood down the leg, and a blue tube carries blood back up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Blood flows down the leg in one tube, and back up in another tube. These two tubes lie right next to each other, flowing in opposite directions."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "The same two tubes, with small orange heat arrows jumping across from the red tube going down to the blue tube going up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "The warm blood going down passes its heat across to the cool blood coming up. So the heat goes back into the body, instead of out into the water. Scientists call this countercurrent exchange. Counter means opposite, and current means flow. Opposite flows!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng with two toy trains on side-by-side tracks going opposite ways. The down train passes red balls to the up train, and one red ball bounces onto Hùng's head."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Here's my version! The down train carries warm red balls. As they pass, it hands them to the up train..."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "...and one ball jumped onto my head. Ow!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "The red balls are like heat, riding back up to the body."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "A flamingo with its legs and feet shaded cool blue and its body shaded warm orange."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "So the feet get cold, but the tummy stays warm?"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Exactly, Beo! The feet stay cool, and most of the heat stays in the body, where it's needed."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up three fingers, with a small drawing of the two tubes passing heat."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step three. A bird's legs pass heat back up to its body, so less heat is lost to the water."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối stands on two feet with her arms folded and a curious face, looking at a flamingo on one leg."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Okay, but why stand on one leg at all? Why not just stand on two legs?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Here comes the big discovery."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Two flamingos, each with an energy meter above it. The flamingo on two legs has a high meter. The flamingo on one leg has a lower meter."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Scientists found that standing on one leg takes less energy for a flamingo than standing on two. For us, one leg is harder. For a flamingo, it is easier!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to the camera with a scientist's notebook full of question marks floating beside him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So how does a flamingo's body make one leg so easy? Scientists are still working out all the details. That's how science works. Every answer leads to new questions."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A big flamingo on one leg with three labels: leg tucked in feathers, heat passed back up, less energy used."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now put it all together. One leg up in a feather blanket. One leg in the water, sending its heat back up. And a body that uses less energy standing this way."
+        },
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "It's a flamingo energy saver!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up four fingers, with a small picture of a flamingo on one leg and a low energy meter."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Step four. Standing on one leg takes less energy, so the flamingo saves more of its energy."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "A funny picture of Bối with super long, bare flamingo legs standing in a lake, tucking one leg up into a big fluffy pink jacket."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Imagine if you had super long, bare legs and had to stand in a lake all day."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "I'd tuck one leg into my jacket for sure!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng at a kitchen table with a bowl of cool tap water and a towel, with a grown-up standing nearby and smiling."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Let's try a safe check at home. Ask a grown-up first. You need a bowl of cool tap water and a towel. Not icy water, just cool water from the tap."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Bối with one hand in the bowl of water and the other hand tucked inside her sweater sleeve. Beo copies her, hiding one hand in his sleeve."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Put one hand in the water for a few seconds. Tuck the other hand inside your sleeve. Now take the wet hand out, dry it, and feel both hands."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The tucked hand is so much warmer!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "My sleeve hand is a flamingo leg!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng has knocked the bowl over and water has splashed on his shirt. He holds a towel while everyone laughs."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "And this is why we keep a towel close!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "The hand in the water got cold, and the hand in your sleeve stayed warm because it stayed out of the water. A flamingo's tucked-up leg is out of the water too. Remember to dry your hands when you finish."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands next to a flamingo on one leg with its tucked leg glowing warm in its feathers."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "So, why do flamingos stand on one leg? Scientists found it takes less energy than standing on two. Many scientists also think that tucking one leg into warm feathers helps them lose less heat while they stand in water."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "A big bright pink and red flock of flamingos by the lake, with a fun sign reading flamboyance. Beo and Bối cheer."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Fun fact! A group of flamingos is called a flamboyance. Both words, flamingo and flamboyance, come from old words about fire."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "A fire bird party!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo waving goodbye. Beside them a tiny hummingbird sleeps on a branch under the moon, and a big subscribe button reads Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, a tiny bird with a big secret. Why does a hummingbird go into a super deep sleep at night? Subscribe to Ask Huy so you don't miss it!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye, flamboyance!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Flamingos often stand on only one leg; scientists found this takes less energy than standing on two legs.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Flamingos are wading birds that live by water, such as lakes.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Flamingos are tall birds with long legs and a curved bill shaped like a banana.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Flamingos can be up to about 145 cm tall and weigh up to about 4 kg.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Flamingos feed in the mud at the bottom of lakes.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "The greater flamingo feeds with its head down.",
+      "source": "Greater flamingo"
+    },
+    {
+      "claim": "All birds are warm-blooded (endotherms); their heat comes from the chemical energy of their metabolism, that is, from food.",
+      "source": "Thermoregulation"
+    },
+    {
+      "claim": "Animals lose heat through their surface, and to keep warm they must make heat as fast as they lose it.",
+      "source": "Thermoregulation"
+    },
+    {
+      "claim": "Feathers are insulation that helps keep heat inside an animal.",
+      "source": "Thermoregulation"
+    },
+    {
+      "claim": "Water carries heat away from a warm body faster than air does.",
+      "source": "Basic school science"
+    },
+    {
+      "claim": "Birds use a countercurrent heat exchanger between blood vessels in their legs to keep heat within their bodies.",
+      "source": "Countercurrent exchange"
+    },
+    {
+      "claim": "Countercurrent exchange happens between two flows going in opposite directions, and passes heat from the warm flow to the cool one.",
+      "source": "Countercurrent exchange"
+    },
+    {
+      "claim": "Flamingos are pink or red; a group of flamingos is called a flamboyance, and both words come from words referring to fire.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Many hummingbirds go into a deep, sleep-like state called torpor at night.",
+      "source": "Thermoregulation"
+    }
+  ],
+  "shorts": [
+    1,
+    14,
+    32,
+    33
+  ],
+  "thumbnail": "Why Only ONE Leg?!",
+  "description": "Why do flamingos stand on one leg? Huy, Hùng, Bối and Beo find out how a flamingo makes its own heat, why tucking a leg into its warm feathers helps, and how bird legs send heat back up to the body. A gentle science lesson for kids aged 6–12, with a safe try-at-home check using only a bowl of cool tap water and a sleeve.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

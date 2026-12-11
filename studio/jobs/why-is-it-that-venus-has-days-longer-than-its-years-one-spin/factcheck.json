@@ -1,0 +1,10 @@
+{
+  "issues": [
+    {
+      "scene": 25,
+      "quote": "While you walk, turn your body very slowly, so you don't finish one full turn before you get back to the start.",
+      "problem": "The demo doesn't say which way to turn. If you turn the same way you walk, it shows a slow spin but not Venus's backward spin. Turning the same way would also make sunrise to sunrise longer, not shorter. That is the opposite of scenes 22 and 23.",
+      "fix": "Walk once around the chair. While you walk, turn your body very slowly the opposite way, so you don't finish one full turn before you get back to the start."
+    }
+  ]
+}

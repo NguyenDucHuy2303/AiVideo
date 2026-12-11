@@ -15,7 +15,7 @@
   };
 
   /** Layers back to front, with how much each follows the camera (parallax). */
-  const LAYERS = [["clouds", 0.04], ["far", 0.1], ["mid", 0.25], ["village", 0.55], ["ground", 1], ["back", 1], ["shadows", 1], ["actors", 1], ["fx", 1], ["front", 1.45]];
+  const LAYERS = [["clouds", 0.04], ["far", 0.1], ["mid", 0.25], ["village", 0.55], ["ground", 1], ["back", 1], ["shadows", 1], ["actors", 1], ["deck", 1], ["fx", 1], ["front", 1.45]];
   const HAZE_AFTER = { far: 0.1, mid: 0.07, village: 0.04 };
 
   /**
@@ -69,6 +69,7 @@
       <radialGradient id="dust"><stop offset="0" stop-color="#efd2a2" stop-opacity="0.85"/><stop offset="1" stop-color="#e0b98a" stop-opacity="0"/></radialGradient>
       <radialGradient id="smoke"><stop offset="0" stop-color="#5a4a48" stop-opacity="0.6"/><stop offset="1" stop-color="#5a4a48" stop-opacity="0"/></radialGradient>
       <radialGradient id="shadow"><stop offset="0" stop-color="#1e1006" stop-opacity="0.45"/><stop offset="1" stop-color="#1e1006" stop-opacity="0"/></radialGradient>
+      <radialGradient id="contact"><stop offset="0" stop-color="#140a04" stop-opacity="0.62"/><stop offset="0.45" stop-color="#140a04" stop-opacity="0.42"/><stop offset="1" stop-color="#140a04" stop-opacity="0"/></radialGradient>
       <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.78"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#160804" stop-opacity="0.55"/></radialGradient>
       <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff5c8" stop-opacity="0.9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></linearGradient>
       <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c4" stop-opacity="0.3"/><stop offset="1" stop-color="#fff1c4" stop-opacity="0"/></linearGradient>

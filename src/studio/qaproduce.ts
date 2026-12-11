@@ -93,7 +93,8 @@ const BOARD_RULES = [
   `- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600"> … </svg>; draw inside x 30–970, y 30–570; the card behind it is cream (#fffaf0), no background rect needed.`,
   "- Things (animals, food, objects, people, vehicles, weather, plants, places, the Sun, the Earth…) are pictures from the icon library, not drawn: <icon name=\"cat\" x=\"100\" y=\"150\" size=\"180\"/> (x, y: top left; size: width; name: the plain English word for the thing, one or two words, no colours: cat, red apple, honeybee, sun, rainbow, airplane, volcano, backpack). Draw yourself only what no icon shows: diagrams, arrows, waves, rays, layouts, labels, charts, cut-aways.",
   "- Simple shapes only (rect, circle, ellipse, path, polygon, line, text, g, icon). At most about 40 elements. No images, no scripts, no filters, no gradients, no foreignObject.",
-  "- Text: font-family=\"sans-serif\", font-size 28–48, short labels (1–4 words), dark (#2a2a40); at most one title of up to 6 words at the top. Never let text run past x 970.",
+  "- Text: font-family=\"sans-serif\", font-size 40–56 (children watch on phones), bold for the title, short labels (1–4 words), dark (#2a2a40); at most one title of up to 5 words at the top, nothing else above y 110. Never let text run past x 970; labels never touch each other or the title.",
+  "- Fill the card: the main thing big (icon size 260–420), the others 140–240, spread over the whole card, no empty half; 2–6 things, not a crowd. A label's line ends on the part it names.",
   "- Show exactly what the line explains (the visual note says what), like a good picture-book diagram: e.g. a smiling Sun, a prism, waves of different lengths, little molecule dots, arrows.",
   "- Icons take data-in and the motion classes too.",
   "- Animate with attributes only: data-in=\"seconds\" makes a part pop in at that time (the scene lasts the given seconds; bring parts in step by step, in the order the words mention them, the last one before 70% of the scene); class=\"float\" bobs, \"spin\" turns, \"pulse\" breathes, \"flow\" makes dashes run along a line (rays, arrows, currents), \"draw\" draws a line from start to end (with data-in). Use 1–3 kinds of motion per picture, not everything.",
@@ -113,7 +114,7 @@ function brief(P: QAProfile, plan: QAPlan, from: number, to: number, seconds: nu
     "Choosing the layout: place only for a real place that can be painted (a park, a beach, a rooftop, Mars); anything imagined, impossible or abstract (\"Bối imagines the sky as a pinball machine\", inside a molecule) is a board picture instead.",
     "Moves: point = at the board or at something in front; raise = pointing up at the sky or above; wave = hello or goodbye; cheer = delight; worry = puzzled.",
     "outfit: spacesuit in space, on the Moon or on another planet; everyday otherwise.",
-    `Direct scenes ${from + 1}–${to} of "${plan.title}". For each: layout (board for every scene whose visual is diagram, labels, arrows, map, compare, zoom, count or experiment; host when only the host talks to camera; place when the visual is somewhere else: then place = that place in a few words, e.g. "a sandy beach with gentle waves", the same words every time the same place comes back; for board and host, place = "studio"), time (of the place: day unless the visual says sunset/night/dawn), what Huy, Hùng, Bối and Beo do and their faces (all four are on screen in every scene; Hùng gives (give) or points at the board when he shows something; talk while speaking; point at the board when explaining it; the one not speaking listens and reacts: a happy, surprised or puzzled face, now and then a cheer or a worry), and the board SVG (empty string unless layout is board).`,
+    `Direct scenes ${from + 1}–${to} of "${plan.title}". For each: layout (board for every scene whose visual is diagram, labels, arrows, map, compare, zoom, count or experiment; host when only the host talks to camera; place when the visual is somewhere else: then place = that place in a few words, e.g. "a sandy beach with gentle waves", the same words every time the same place comes back; a place the four stand in (a room, a garden, a beach, a street), seen across from its far side, never one thing or a close view (not "a cat basket" but "a cosy living room with a cat basket in the corner": a thing painted alone fills the picture, as big as a house); for board and host, place = "studio"), time (of the place: day unless the visual says sunset/night/dawn), what Huy, Hùng, Bối and Beo do and their faces (all four are on screen in every scene; Hùng gives (give) or points at the board when he shows something; talk while speaking; point at the board when explaining it; the one not speaking listens and reacts: a happy, surprised or puzzled face, now and then a cheer or a worry), and the board SVG (empty string unless layout is board).`,
     "", BOARD_RULES, "",
     "Scenes (index, seconds, visual kind, visual note, lines):",
     ...plan.scenes.slice(from, to).map((s, k) => {
@@ -148,23 +149,70 @@ export function boardStyleOf(slug: string): (typeof BOARD_STYLES)[number] {
  *  one) and the score before it (formats.ts "gameshow"). */
 export interface SceneGame { pauses?: { at: number; seconds: number }[]; score?: { "Bối": number; "Beo": number; gain?: string } }
 
-function sceneOf(P: QAProfile, d: Directed, plan: QAPlan, i: number, seconds: number, style: (typeof BOARD_STYLES)[number] = "card", log: (s: string) => void = () => {}, game: SceneGame = {}): Record<string, unknown> {
+export type Who = "huy" | "hung" | "boi" | "beo";
+export interface Spot { x: number; y: number; scale?: number }
+const FOUR: Who[] = ["huy", "hung", "boi", "beo"];
+
+/**
+ * Where the four stand before the board: two rows, not a line-up (the user, 9/12/2026). The
+ * grown-ups behind, the children in front of them, a little lower and nearer the camera; whoever
+ * shows something on the board (points, hands something over) stands nearest to it.
+ */
+export const BOARD_SPOTS = {
+  near: { x: 0, y: 0 }, far: { x: -300, y: 0 },
+  kidNear: { x: -100, y: 48, scale: 1.04 }, kidFar: { x: -390, y: 48, scale: 1.04 },
+} satisfies Record<string, Spot>;
+export function boardSpots(d: Pick<Directed, Who>): Record<Who, Spot> {
+  const shows = (m: { do: string }) => m.do === "point" || m.do === "give";
+  const hungNear = shows(d.hung) && !shows(d.huy), beoNear = (shows(d.beo) || d.beo.do === "cheer") && !shows(d.boi);
+  const S = BOARD_SPOTS;
+  return { huy: hungNear ? S.far : S.near, hung: hungNear ? S.near : S.far, boi: beoNear ? S.kidFar : S.kidNear, beo: beoNear ? S.kidNear : S.kidFar };
+}
+
+/**
+ * Someone who stood elsewhere in the scene before walks to the new spot at the start (no jump
+ * between scenes), then turns to the board and goes on with the scene's moves.
+ */
+export function walkOver(actor: Who, from: Spot | undefined, to: Spot, moves: Record<string, unknown>[], seconds: number): { start: Spot; actions: Record<string, unknown>[] } {
+  const far = from ? Math.abs(from.x - to.x) : 0;
+  if (!from || far < 30 || seconds < 2.5) return { start: to, actions: moves };
+  const dur = Math.round(Math.min(1.3, Math.max(0.6, far / 260)) * 100) / 100;
+  const later = moves.map((a, k) => ({ ...a, at: Math.max(Number(a.at) || 0, dur), ...(k === 0 ? { set: { facing: 1 } } : {}) }));
+  return { start: from, actions: [{ actor, at: 0, do: "walk", set: { facing: to.x > from.x ? 1 : -1 }, move: { to: to.x }, dur }, ...later] };
+}
+
+function sceneOf(P: QAProfile, d: Directed, plan: QAPlan, i: number, seconds: number, style: (typeof BOARD_STYLES)[number] = "card", log: (s: string) => void = () => {}, game: SceneGame = {}, before?: Partial<Record<Who, Spot>>): Record<string, unknown> {
   const suit = d.outfit === "spacesuit" ? "_space" : "";
   const board = d.layout === "board", tag = d.layout === "tag" && !!d.board.trim();
-  // All four in every scene. Before the board they stand in a row on its left (Beo, Bối, Hùng,
-  // Huy nearest the board), turned to it; elsewhere Huy is in the middle (from the front when he
-  // talks to the viewer), Hùng on his left, Bối and Beo on his right, all turned to him. Never
-  // closer than 120 apart: the player spreads people standing on one spot.
-  const cast: Record<string, unknown>[] = [
-    { id: "huy", type: "human", look: `huy${suit}${d.layout === "host" ? "_front" : ""}`, x: 0 },
-    { id: "hung", type: "human", look: `hung${suit}`, x: board ? -135 : -250, facing: 1 },
-    { id: "boi", type: "human", look: `boi${suit}`, x: board ? -265 : 240, facing: board ? 1 : -1 },
-    { id: "beo", type: "human", look: `beo${suit}`, x: board ? -390 : 415, facing: board ? 1 : -1 },
-  ];
-  const actions: Record<string, unknown>[] = [...gestures("huy", d.huy, seconds), ...gestures("hung", d.hung, seconds), ...gestures("boi", d.boi, seconds), ...gestures("beo", d.beo, seconds)];
+  // All four in every scene. Before the board, two rows on its left, turned to it (boardSpots);
+  // elsewhere Huy is in the middle (from the front when he talks to the viewer), Hùng on his
+  // left, Bối and Beo on his right, all turned to him. Never closer than 120 apart in a row: the
+  // player spreads people standing on one spot.
+  const looks: Record<Who, string> = { huy: `huy${suit}${d.layout === "host" ? "_front" : ""}`, hung: `hung${suit}`, boi: `boi${suit}`, beo: `beo${suit}` };
+  const cast: Record<string, unknown>[] = [], actions: Record<string, unknown>[] = [];
+  if (board) {
+    const spots = boardSpots(d);
+    // The back row first: the children in front are drawn over the grown-ups.
+    for (const who of [...FOUR].sort((a, b) => spots[a].y - spots[b].y)) {
+      const { start, actions: mine } = walkOver(who, before?.[who], spots[who], gestures(who, d[who], seconds), seconds);
+      cast.push({ id: who, type: "human", look: looks[who], x: start.x, ...(start.y ? { y: start.y } : {}), ...(spots[who].scale ? { scale: spots[who].scale } : {}), facing: 1 });
+      actions.push(...mine);
+    }
+  } else {
+    cast.push(
+      { id: "huy", type: "human", look: looks.huy, x: 0 },
+      // (330 apart: at 250 a neighbour's pointing hand reached into the speaker's close-up)
+      { id: "hung", type: "human", look: looks.hung, x: -330, facing: 1 },
+      { id: "boi", type: "human", look: looks.boi, x: 320, facing: -1 },
+      { id: "beo", type: "human", look: looks.beo, x: 520, facing: -1 },
+    );
+    actions.push(...FOUR.flatMap((who) => gestures(who, d[who], seconds)));
+  }
   const on = ["huy", "hung", "boi", "beo"];
   // (beside the board: all four inside the left of the frame, never under the card; board.js)
-  const shot = board ? { at: 0, type: "full", on, region: BOARD_REGION, share: 0.5, gy: 0.9, push: 0.05 }
+  // (framed from where they end up: people walking to their places do not make it zoom)
+  const settled = Math.max(0, ...actions.filter((a) => a.do === "walk").map((a) => Number(a.dur) || 0));
+  const shot = board ? { at: 0, type: "full", on, region: BOARD_REGION, share: 0.5, gy: 0.85, push: 0.05, ...(settled ? { hold: settled } : {}) }
     : d.layout === "host" ? { at: 0, type: "full", on, push: 0.06 }
     : tag ? { at: 0, type: "full", on, region: TAG_REGION, share: 0.6, push: 0.04 }
     : { at: 0, type: "full", on, share: 0.62 };
@@ -183,6 +231,19 @@ function sceneOf(P: QAProfile, d: Directed, plan: QAPlan, i: number, seconds: nu
     ...(tag ? { board: { ...boardOf(tagSvg(d.board), style === "chalk" ? "card" : style, i, log), corner: true, reveal } } : {}),
     ...(Object.keys(overlay).length ? { overlay } : {}),
   };
+}
+
+/** Where the four end the scene before, when it is at the board too (they walk on from there). */
+async function spotsIn(file: string): Promise<Partial<Record<Who, Spot>> | undefined> {
+  const sc = await fs.readFile(file, "utf8").then((t) => JSON.parse(t) as { shots?: { region?: number[] }[]; cast?: { id: string; x?: number; y?: number }[]; actions?: { actor: string; move?: { to?: number } }[] }, () => undefined);
+  if (sc?.shots?.[0]?.region?.join() !== BOARD_REGION.join()) return undefined;
+  const out: Partial<Record<Who, Spot>> = {};
+  for (const c of sc.cast ?? []) {
+    if (!FOUR.includes(c.id as Who) || c.x === undefined) continue;
+    const to = sc.actions?.filter((a) => a.actor === c.id && a.move?.to !== undefined).at(-1)?.move?.to;
+    out[c.id as Who] = { x: to ?? c.x, y: c.y ?? 0 };
+  }
+  return out;
 }
 
 /** Where the presenters stand under a corner word card (it covers the top right). */
@@ -292,7 +353,8 @@ export async function prepareQA(slug: string, log: (s: string) => void = console
       if (i < from || i >= to) continue;
       const ts = timeline.scenes[i], game: SceneGame = { pauses: ts ? pausesOf(ts.captionCues ?? [], ts.durationFrames, timeline.fps) : [], score: scores[i] };
       const look = boardStyleOf(slug), dark = look === "chalk" && formatOf((plan as { format?: string }).format).id === "shadow";
-      await fs.writeFile(path.join(anim, `s${String(i + 1).padStart(2, "0")}.json`), JSON.stringify(sceneOf(P, d, plan, i, seconds[i] ?? 4, dark ? "card" : look, log, game), null, 2));
+      const before = await spotsIn(path.join(anim, `s${String(i).padStart(2, "0")}.json`));
+      await fs.writeFile(path.join(anim, `s${String(i + 1).padStart(2, "0")}.json`), JSON.stringify(sceneOf(P, d, plan, i, seconds[i] ?? 4, dark ? "card" : look, log, game, before), null, 2));
     }
   }
   // The paintings (the studio and every place), so the night only renders.

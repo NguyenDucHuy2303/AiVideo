@@ -1,0 +1,10 @@
+{
+  "issues": [
+    {
+      "scene": 20,
+      "quote": "Today the ice is, on average, about one and a half kilometres thick, and much thicker in some places. That is like about 15 football pitches stood end to end, pointing up to the sky!",
+      "problem": "The sources say the ice is \"at least\" 1.5 km thick on average, and they disagree on the number (1.6 km, \"at least 1,500 m\", and about 4 km). The script treats the minimum as the exact average, so it is misleading. The 15 pitches only work for 1.5 km.",
+      "fix": "Huy: Today the ice is, on average, at least one and a half kilometres thick, and much thicker in some places. That is like at least 15 football pitches stood end to end, pointing up to the sky!"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "kind": "story",
   "scenes": [
     {
-      "narration": "Mai (ngạc nhiên): \"Các bạn ơi, bạn có biết bạch tuộc có tới ba trái tim và máu màu xanh không?\"",
+      "narration": "Huy (ngạc nhiên): \"Các bạn có biết bạch tuộc có tới ba trái tim và máu màu xanh không?\" Beo (ngạc nhiên): \"Máu xanh hả? Như siêu nhân hả?\"",
       "chapter": "Bạch tuộc có 3 trái tim và máu màu xanh!",
       "onScreen": {},
       "visual": {
@@ -14,7 +14,7 @@
       "transition": "cut"
     },
     {
-      "narration": "Huy (vui vẻ): \"Thật đó Mai! Bạch tuộc sống dưới đáy biển, có tám cái tay dài.\"",
+      "narration": "Huy (vui vẻ): \"Hai trái tim bơm máu qua hai lá mang, nơi bạch tuộc lấy oxy từ nước.\" Bối (ngạc nhiên): \"Còn trái tim thứ ba thì sao ạ?\"",
       "chapter": "Bạch tuộc có 3 trái tim và máu màu xanh!",
       "onScreen": {},
       "visual": {
@@ -25,7 +25,7 @@
       "transition": "cut"
     },
     {
-      "narration": "Huy (vui vẻ): \"Bên trong người nó có ba trái tim. Hai trái tim bơm máu qua mang, là nơi lấy oxy từ nước.\" Huy (mừng rỡ): \"Trái tim thứ ba bơm máu đi khắp cơ thể.\"",
+      "narration": "Huy (mừng rỡ): \"Trái tim thứ ba bơm máu đi khắp cơ thể.\" Hùng (cười): \"Ba trái tim luôn! Tim em chỉ có một thôi.\"",
       "chapter": "Bạch tuộc có 3 trái tim và máu màu xanh!",
       "onScreen": {},
       "visual": {
@@ -36,7 +36,7 @@
       "transition": "cut"
     },
     {
-      "narration": "Mai (ngạc nhiên): \"Ồ, mỗi trái tim làm một việc riêng! Thế sao máu lại màu xanh hả anh?\"",
+      "narration": "Huy (vui vẻ): \"Máu bạch tuộc có một chất đặc biệt, làm máu thành màu xanh.\" Hùng (sợ hãi): \"Ôi, đổ rồi!\" Bối (vui vẻ): \"Còn máu của mình màu đỏ vì sao ạ?\"",
       "chapter": "Bạch tuộc có 3 trái tim và máu màu xanh!",
       "onScreen": {},
       "visual": {
@@ -47,7 +47,7 @@
       "transition": "cut"
     },
     {
-      "narration": "Huy (vui vẻ): \"Máu bạch tuộc chở oxy bằng một chất tên là hemocyanin. Chất này làm máu có màu xanh.\"",
+      "narration": "Huy (vui vẻ): \"Máu người đỏ vì có sắt trong hồng cầu.\"",
       "chapter": "Bạch tuộc có 3 trái tim và máu màu xanh!",
       "onScreen": {},
       "visual": {
@@ -58,18 +58,7 @@
       "transition": "cut"
     },
     {
-      "narration": "Huy (vui vẻ): \"Còn máu của chúng ta chở oxy bằng chất giàu sắt, nên có màu đỏ.\"",
-      "chapter": "Bạch tuộc có 3 trái tim và máu màu xanh!",
-      "onScreen": {},
-      "visual": {
-        "description": "studio",
-        "mood": "calm"
-      },
-      "camera": "ken_burns",
-      "transition": "cut"
-    },
-    {
-      "narration": "Mai (mừng rỡ): \"Ba trái tim và máu xanh, tuyệt quá!\" Huy (vui vẻ): \"Theo dõi kênh Huy Kể Chuyện để biết thêm nhiều điều lạ nhé!\"",
+      "narration": "Huy (tự hào): \"Ba trái tim, máu màu xanh, bạch tuộc đúng là siêu thật! Theo dõi kênh Huy Kể Chuyện để biết thêm nhé!\" Beo (mừng rỡ): \"Em thích bạch tuộc!\"",
       "chapter": "Bạch tuộc có 3 trái tim và máu màu xanh!",
       "onScreen": {},
       "visual": {

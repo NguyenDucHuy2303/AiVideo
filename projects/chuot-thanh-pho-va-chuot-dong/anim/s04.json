@@ -1,0 +1,390 @@
+{
+  "narration": "Buổi trưa, chú nằm dưới bóng tre, nghe gió thổi rì rào. Xa xa, bác nông dân dắt trâu về, các bạn nhỏ thả diều trên đê. Chuột Đồng (cười): \"Ở đây yên bình thật. Mình chẳng mong gì hơn.\"",
+  "plan": {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "none",
+        "act": "lie",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "happy",
+        "then": "walk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "trau",
+        "place": "center",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "neutral",
+        "then": "walk",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 3,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "bac_nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#7a5230",
+            "trim": "#5a3a20",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a3a20",
+            "length": "shin"
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "nonla",
+        "props": [
+          {
+            "type": "basket"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 2420,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "trau",
+      "type": "animal",
+      "look": {
+        "species": "buffalo",
+        "color": "#4a4a50"
+      },
+      "x": 1900,
+      "scale": 1.2,
+      "facing": -1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "tre_con_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_con_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_con_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#8d6e63",
+            "trim": "#5d4037",
+            "length": "waist",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5d4037",
+            "length": "knee"
+          }
+        },
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "lie",
+      "face": "happy"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 520,
+        "ease": "out"
+      },
+      "dur": 4.95,
+      "face": "happy"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 4.95,
+      "do": "still",
+      "face": "happy"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 5.5,
+      "do": "walk",
+      "face": "happy",
+      "move": {
+        "by": -700,
+        "ease": "in"
+      },
+      "dur": 5.5
+    },
+    {
+      "actor": "trau",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 4.95,
+      "face": "neutral"
+    },
+    {
+      "actor": "trau",
+      "at": 4.95,
+      "do": "still",
+      "face": "neutral"
+    },
+    {
+      "actor": "trau",
+      "at": 5.5,
+      "do": "walk",
+      "face": "neutral",
+      "move": {
+        "by": -840,
+        "ease": "in"
+      },
+      "dur": 5.5
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "tre_con_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_con_1",
+      "at": 5.5,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_con_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_con_2",
+      "at": 5.85,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_con_3",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_con_3",
+      "at": 6.2,
+      "do": "cheer"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "chuot_dong",
+        "bac_nong_dan",
+        "trau",
+        "chuot_pho"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.5,
+      "type": "full",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

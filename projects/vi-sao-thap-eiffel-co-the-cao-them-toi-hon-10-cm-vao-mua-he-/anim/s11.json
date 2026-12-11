@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.07,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 7.05,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Sự nở vì nhiệt</text><rect x=\"100\" y=\"130\" width=\"450\" height=\"110\" rx=\"20\" fill=\"#9ad0f0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.8\"/><g data-in=\"1.5\"><circle cx=\"150\" cy=\"185\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"240\" cy=\"185\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"330\" cy=\"185\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"420\" cy=\"185\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"510\" cy=\"185\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text x=\"590\" y=\"200\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\" data-in=\"1.8\">Nguội</text><rect x=\"100\" y=\"340\" width=\"700\" height=\"110\" rx=\"20\" fill=\"#ffb199\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"4\"/><g data-in=\"4.8\" class=\"pulse\"><circle cx=\"150\" cy=\"395\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"285\" cy=\"395\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"420\" cy=\"395\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"555\" cy=\"395\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"690\" cy=\"395\" r=\"30\" fill=\"#8aa0b0\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><path d=\"M810 395 L890 395\" stroke=\"#e53935\" stroke-width=\"8\" fill=\"none\" class=\"flow\" data-in=\"6\"/><polygon points=\"890,370 940,395 890,420\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"6\"/><path d=\"M90 395 L60 395\" stroke=\"#e53935\" stroke-width=\"8\" fill=\"none\" data-in=\"6\"/><polygon points=\"60,370 30,395 60,420\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"6\"/><text x=\"100\" y=\"520\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#2a2a40\" data-in=\"4.2\">Nóng: dài ra</text></svg>",
+    "style": "sketch",
+    "icons": {},
+    "reveal": 6.04
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,905 @@
+[
+  {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "nghia_quan",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "angry",
+        "then": "point",
+        "thenFace": "angry"
+      },
+      {
+        "id": "le_than",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "kneel",
+        "thenFace": "sad"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 3,
+      "act": "worry",
+      "then": "kneel"
+    },
+    "fx": [],
+    "objects": [
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "mountain",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "determined",
+        "then": "call",
+        "thenFace": "shout"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 5,
+      "act": "idle",
+      "then": "cheer"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "bamboo",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 4,
+      "act": "sit",
+      "then": "worry"
+    },
+    "fx": [],
+    "objects": [
+      "fire_pit"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "sky",
+    "time": "night",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "raise",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle",
+      "rays"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_than",
+        "place": "center",
+        "enter": "from_left",
+        "act": "swim",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "nong"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_than",
+        "place": "center",
+        "enter": "none",
+        "act": "carry",
+        "face": "happy",
+        "then": "swing",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "nong"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_than",
+        "place": "center",
+        "enter": "none",
+        "act": "carry",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [
+      "nong"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_than",
+        "place": "center",
+        "enter": "none",
+        "act": "raise",
+        "face": "joy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [
+      "nong",
+      "fire_pit"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_than",
+        "place": "left",
+        "enter": "from_left",
+        "act": "bow",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "le_loi",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 3,
+      "act": "march",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "night",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "left",
+        "enter": "from_left",
+        "act": "point",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "le_than",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 2,
+      "act": "idle",
+      "then": "worry"
+    },
+    "fx": [
+      "glow"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "left",
+        "enter": "none",
+        "act": "raise",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "le_than",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "idle",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "run",
+        "face": "worried",
+        "then": "call",
+        "thenFace": "worried"
+      },
+      {
+        "id": "nghia_quan",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "angry"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 4,
+      "act": "run",
+      "then": "run"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "bamboo",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "raise",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "mountain",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "raise",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "le_than",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "surprised",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 4,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [
+      "glow",
+      "flash"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "mountain",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_than",
+        "place": "left",
+        "enter": "none",
+        "act": "kneel",
+        "face": "determined",
+        "then": "give",
+        "thenFace": "determined"
+      },
+      {
+        "id": "le_loi",
+        "place": "right",
+        "enter": "none",
+        "act": "heroic",
+        "face": "determined",
+        "then": "raise",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 4,
+      "act": "kneel",
+      "then": "kneel"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "charge",
+        "face": "shout",
+        "then": "swing",
+        "thenFace": "shout"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 6,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [
+      "flash",
+      "embers"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "right",
+        "enter": "none",
+        "act": "swing",
+        "face": "determined",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "nghia_quan",
+        "place": "left",
+        "enter": "none",
+        "act": "cheer",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 4,
+      "act": "charge",
+      "then": "cheer"
+    },
+    "fx": [
+      "smoke",
+      "flash"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "nghia_quan",
+        "place": "left",
+        "enter": "from_left",
+        "act": "march",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "happy"
+      },
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "walk",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 4,
+      "act": "march",
+      "then": "eat"
+    },
+    "fx": [],
+    "objects": [
+      "bowls",
+      "rice"
+    ],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "give",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 3,
+      "act": "idle",
+      "then": "idle"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "happy",
+        "then": "raise",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 6,
+      "act": "cheer",
+      "then": "bow"
+    },
+    "fx": [
+      "rays",
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "ride",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 3,
+      "act": "ride",
+      "then": "idle"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "call",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "rua_vang",
+        "place": "right",
+        "enter": "none",
+        "act": "swim",
+        "face": "neutral",
+        "then": "idle",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 2,
+      "act": "point",
+      "then": "point"
+    },
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "shake",
+      "glow"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "rua_vang",
+        "place": "right",
+        "enter": "none",
+        "act": "swim",
+        "face": "neutral",
+        "then": "talk",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "le_loi",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "bow",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 2,
+      "act": "bow",
+      "then": "bow"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "left",
+        "enter": "none",
+        "act": "give",
+        "face": "determined",
+        "then": "bow",
+        "thenFace": "happy"
+      },
+      {
+        "id": "rua_vang",
+        "place": "right",
+        "enter": "none",
+        "act": "peck",
+        "face": "neutral",
+        "then": "swim",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 2,
+      "act": "worry",
+      "then": "cheer"
+    },
+    "fx": [
+      "flash",
+      "glow"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "point",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "sparkle",
+      "rays"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "rua_vang",
+        "place": "center",
+        "enter": "none",
+        "act": "swim",
+        "face": "happy",
+        "then": "swim",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "still",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 3,
+      "act": "idle",
+      "then": "idle"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "le_loi",
+        "place": "center",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "bow",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 4,
+      "act": "cheer",
+      "then": "wave"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  }
+]

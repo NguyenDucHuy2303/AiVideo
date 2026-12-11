@@ -1,0 +1,159 @@
+{
+  "narration": "Vua Quang Trung là một trong mười bốn vị anh hùng dân tộc tiêu biểu của Việt Nam. Khắp nơi có trường học, đường phố mang tên Quang Trung và Nguyễn Huệ.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "quang_trung",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      },
+      {
+        "id": "voi_chien",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  "era": "tay_son",
+  "duration": 9.4,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "quang_trung",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "vien_linh",
+            "color": "#8b1a2a",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a1a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#1a1a1a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#b22222"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 0,
+      "scale": 1.05,
+      "facing": -1
+    },
+    {
+      "id": "voi_chien",
+      "type": "animal",
+      "look": {
+        "species": "elephant",
+        "color": "#8a8580"
+      },
+      "x": 832,
+      "scale": 2,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "quang_trung",
+      "at": 0,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "quang_trung",
+      "at": 4.7,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "voi_chien",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "quang_trung",
+      "at": 2.82,
+      "dur": 5.64
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "quang_trung",
+        "voi_chien"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.7,
+      "type": "close",
+      "on": [
+        "quang_trung"
+      ],
+      "push": 0.06
+    }
+  ]
+}

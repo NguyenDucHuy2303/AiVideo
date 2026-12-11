@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 14.77,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "determined"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 1.4,
+      "do": "point",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 10.34,
+      "do": "talk",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#2a2a40\">Walk Around the Chair</text><circle class=\"draw\" data-in=\"0.5\" cx=\"500\" cy=\"310\" r=\"190\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"6\" stroke-dasharray=\"16 12\"/><icon name=\"chair\" x=\"440\" y=\"250\" size=\"120\" data-in=\"0.5\"/><ellipse data-in=\"2\" cx=\"690\" cy=\"310\" rx=\"14\" ry=\"22\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse data-in=\"3.5\" cx=\"634\" cy=\"444\" rx=\"14\" ry=\"22\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse data-in=\"5\" cx=\"500\" cy=\"500\" rx=\"22\" ry=\"14\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse data-in=\"6\" cx=\"366\" cy=\"444\" rx=\"14\" ry=\"22\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse data-in=\"7\" cx=\"310\" cy=\"310\" rx=\"14\" ry=\"22\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse data-in=\"8\" cx=\"366\" cy=\"176\" rx=\"14\" ry=\"22\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse data-in=\"9\" cx=\"500\" cy=\"120\" rx=\"22\" ry=\"14\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><path class=\"flow\" data-in=\"4\" d=\"M740 400 Q780 440 740 490\" fill=\"none\" stroke=\"#8e24aa\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/><polygon data-in=\"4\" points=\"724,480 756,490 734,508\" fill=\"#8e24aa\"/><path class=\"flow\" data-in=\"6\" d=\"M260 400 Q220 360 260 310\" fill=\"none\" stroke=\"#8e24aa\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/><polygon data-in=\"6\" points=\"244,322 276,312 256,296\" fill=\"#8e24aa\"/><path class=\"flow\" data-in=\"8.5\" d=\"M440 90 Q500 60 560 90\" fill=\"none\" stroke=\"#8e24aa\" stroke-width=\"6\" stroke-dasharray=\"10 8\"/><text data-in=\"2\" x=\"730\" y=\"260\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#2a2a40\">Start</text><text data-in=\"9.5\" x=\"780\" y=\"540\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#8e24aa\">turn slowly</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "chair": {
+        "body": "<g fill=\"none\"><path fill=\"#7d4533\" d=\"M13 8h-2v7h2zm8 0h-2v7h2zM6.79 28.38l1.58-7.795h2.82L8.597 28.38c-.756 2.464-2.097 1.48-1.805 0m16.838-7.795l1.58 7.795c.291 1.48-1.05 2.464-1.806 0l-2.595-7.795z\"/><path fill=\"#402a32\" d=\"m11 20.595l.122 5.387c.044 1.533 1.293 1.334 1.351 0l.537-5.387zm10 0l-.121 5.387c-.044 1.533-1.294 1.334-1.351 0l-.537-5.387z\"/><path fill=\"#a56953\" d=\"M11 3a2 2 0 0 0-2 2v1a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V5a2 2 0 0 0-2-2zm0 11c-2 0-4 3.5-4 5.25c0 .966.784 1.75 1.75 1.75h14.5A1.75 1.75 0 0 0 25 19.25C25 17.5 23 14 21 14z\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 8.86
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

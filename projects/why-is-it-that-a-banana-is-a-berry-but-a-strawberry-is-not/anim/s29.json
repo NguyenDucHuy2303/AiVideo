@@ -1,0 +1,106 @@
+{
+  "castFile": "cast.json",
+  "duration": 7.8,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "wave",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"46\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2a2a40\">Strawberry Up Close</text><icon name=\"strawberry\" x=\"60\" y=\"200\" size=\"250\"/><line data-in=\"1\" x1=\"740\" y1=\"440\" x2=\"900\" y2=\"550\" stroke=\"#3a2a20\" stroke-width=\"20\" stroke-linecap=\"round\"/><circle data-in=\"1\" cx=\"640\" cy=\"330\" r=\"170\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"8\"/><g data-in=\"3\" class=\"pulse\"><ellipse cx=\"570\" cy=\"270\" rx=\"22\" ry=\"30\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse cx=\"660\" cy=\"250\" rx=\"22\" ry=\"30\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse cx=\"720\" cy=\"330\" rx=\"22\" ry=\"30\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse cx=\"620\" cy=\"340\" rx=\"22\" ry=\"30\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse cx=\"560\" cy=\"400\" rx=\"22\" ry=\"30\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\"/><ellipse cx=\"680\" cy=\"420\" rx=\"22\" ry=\"30\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text data-in=\"4.5\" x=\"500\" y=\"560\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#e53935\">Every dot = a tiny fruit</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "strawberry": {
+        "body": "<g fill=\"none\"><path fill=\"#008463\" d=\"M15.98 2a1 1 0 0 1 1 1v4.41a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1\"/><path fill=\"#f8312f\" d=\"m18.18 29.01l5.27-5.97c5.67-6.43 1.11-16.55-7.47-16.55S2.84 16.61 8.51 23.04l5.27 5.97a2.94 2.94 0 0 0 4.4 0\"/><path fill=\"#1c1c1c\" d=\"M9.62 13.24c-.51 0-.93.42-.93.93v.93c0 .51.42.93.93.93s.93-.42.93-.93v-.93c0-.52-.42-.93-.93-.93m2.25 5.83c0-.51.42-.93.93-.93c.52 0 .93.42.93.93V20c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm6.37 0c0-.51.42-.93.93-.93c.52 0 .93.42.93.93V20c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm-3.18-4.9c0-.51.42-.93.93-.93s.93.41.93.93v.93c0 .51-.42.93-.93.93s-.93-.42-.93-.93zm.93 8.52c-.51 0-.93.42-.93.93v.93c0 .51.42.93.93.93s.93-.42.93-.93v-.93c0-.51-.42-.93-.93-.93m5.45-8.52c0-.51.42-.93.93-.93s.93.41.93.93v.93c0 .51-.42.93-.93.93s-.93-.42-.93-.93z\"/><path fill=\"#00d26a\" d=\"M6.14 11.44h5.54a5.43 5.43 0 0 0 4.296-2.103a5.43 5.43 0 0 0 4.293 2.103h5.54c0-3-2.43-5.44-5.44-5.44h-8.79c-3 0-5.44 2.44-5.44 5.44\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 4.68
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

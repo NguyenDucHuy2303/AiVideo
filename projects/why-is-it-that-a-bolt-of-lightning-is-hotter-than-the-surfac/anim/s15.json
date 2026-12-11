@@ -1,0 +1,123 @@
+{
+  "castFile": "cast.json",
+  "duration": 8.73,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 6.11,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Lightning Everywhere</text><icon name=\"globe\" x=\"90\" y=\"150\" size=\"360\" class=\"spin\" data-in=\"0.5\"/><icon name=\"lightning bolt\" x=\"60\" y=\"160\" size=\"90\" class=\"pulse\" data-in=\"2\"/><icon name=\"lightning bolt\" x=\"380\" y=\"200\" size=\"90\" class=\"pulse\" data-in=\"2.5\"/><icon name=\"lightning bolt\" x=\"230\" y=\"420\" size=\"90\" class=\"pulse\" data-in=\"3\"/><icon name=\"lightning bolt\" x=\"150\" y=\"280\" size=\"80\" class=\"pulse\" data-in=\"3.5\"/><rect x=\"540\" y=\"190\" width=\"420\" height=\"230\" rx=\"28\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"4\"/><text x=\"750\" y=\"320\" font-family=\"sans-serif\" font-size=\"72\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#e53935\" class=\"pulse\" data-in=\"4.5\">50–100</text><text x=\"750\" y=\"380\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5\">bolts every second</text></svg>",
+    "style": "sketch",
+    "icons": {
+      "globe": {
+        "body": "<path fill=\"#83cbff\" d=\"M2 16C2 8.28 8.28 2 16 2s14 6.28 14 14s-6.28 14-14 14S2 23.72 2 16m2.041-1h3.99a16 16 0 0 1 1.129-5H5.609a11.9 11.9 0 0 0-1.568 5m5.994 0H15v-5h-3.654a14 14 0 0 0-1.31 5M15 17h-4.965a14 14 0 0 0 1.31 5H15zm0 7h-2.494A14 14 0 0 0 15 26.73zm4.005 3.62A12 12 0 0 0 24.94 24h-3.074a16 16 0 0 1-2.86 3.62M22.84 22h3.55v.002A11.9 11.9 0 0 0 27.959 17h-3.99a16 16 0 0 1-1.13 5m-.875-5H17v5h3.654a14 14 0 0 0 1.31-5m2.004-2h3.99a11.9 11.9 0 0 0-1.569-5.002V10h-3.55a16 16 0 0 1 1.13 5m-3.315-5H17v5h4.965a14 14 0 0 0-1.31-5m1.212-2h3.073a12 12 0 0 0-5.926-3.618A16 16 0 0 1 21.865 8M17 5.27V8h2.494A14 14 0 0 0 17 5.27m-2 0A14 14 0 0 0 12.506 8H15zM17 24v2.73A14 14 0 0 0 19.494 24zM5.609 22h3.554a16 16 0 0 1-1.132-5H4.04c.15 1.81.703 3.506 1.568 5M13 27.621A16 16 0 0 1 10.14 24H7.06a12 12 0 0 0 5.941 3.621M10.134 8a16 16 0 0 1 2.853-3.617A12 12 0 0 0 7.061 8z\"/>",
+        "width": 32,
+        "height": 32
+      },
+      "lightning bolt": {
+        "body": "<g fill=\"none\"><path fill=\"#cdc4d6\" d=\"m7.797 12.747l4.95-4.95l16.617 16.617a2 2 0 0 1 0 2.829l-2.121 2.121a2 2 0 0 1-2.829 0z\"/><path fill=\"#b4acbc\" d=\"m5.263 9.01l3.74-3.73l4.288 1.378l.942 3.852l-3.74 3.74l-3.607-1.399zm10.99 11l3.74-3.74l4.786.605l.444 4.625l-3.74 3.74l-4.169-1.113z\"/><path fill=\"#998ea4\" d=\"m5.273 9.02l-2.95 2.95c-.43.43-.43 1.14 0 1.57l3.66 3.66c.43.43 1.14.43 1.57 0l2.95-2.95zm10.99 10.99l-2.95 2.95c-.43.43-.43 1.14 0 1.57l3.66 3.66c.43.43 1.14.43 1.57 0l2.95-2.95zm-4.35-3.16l4.13-5.95c.14-.19.11-.44-.05-.61a.482.482 0 0 0-.73.07l-4.13 5.95a.47.47 0 0 0 .05.61c.21.21.56.17.73-.07m1.699 1.7l4.13-5.95c.13-.19.11-.45-.05-.61a.482.482 0 0 0-.73.07l-4.13 5.95a.47.47 0 0 0 .05.61c.21.21.56.17.73-.07m5.821-4.26l-4.13 5.95c-.17.24-.52.28-.73.07a.47.47 0 0 1-.05-.61l4.13-5.95c.17-.24.52-.28.73-.07c.16.16.18.42.05.61m3.34 13.42l4.13-5.95a.47.47 0 0 0-.05-.61a.482.482 0 0 0-.73.07l-4.13 5.95a.47.47 0 0 0 .05.61c.21.21.56.17.73-.07m5.83-4.25l-4.13 5.95c-.17.24-.52.28-.73.07a.47.47 0 0 1-.05-.61l4.13-5.95c.17-.24.52-.28.73-.07c.16.16.18.42.05.61\"/><path fill=\"#cdc4d6\" d=\"m9.002 5.28l2.95-2.95c.43-.44 1.14-.44 1.57 0l3.66 3.66c.43.43.43 1.14 0 1.57l-2.95 2.95zm10.99 10.99l2.95-2.95c.43-.44 1.14-.44 1.57 0l3.66 3.66c.43.43.43 1.14 0 1.57l-2.95 2.95z\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 5.24
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

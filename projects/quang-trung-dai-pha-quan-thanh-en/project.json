@@ -1,0 +1,93 @@
+{
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "tay_son",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Quang Trung": "am_michael",
+    "Ngo Van So": "bm_lewis",
+    "Ngo Thi Nham": "am_adam",
+    "Admiral Tuyet": "am_puck",
+    "Admiral Long": {
+      "voice": "am_michael",
+      "pitch": -2
+    },
+    "Teacher Hien": "bm_george",
+    "Tay Son Soldier": {
+      "voice": "bm_lewis",
+      "pitch": -2
+    },
+    "Young Man": {
+      "voice": "am_puck",
+      "pitch": -2
+    },
+    "The Generals": {
+      "voice": "am_adam",
+      "pitch": -2
+    },
+    "Old Grandma": "af_heart",
+    "Little Child": {
+      "voice": "af_bella",
+      "pitch": 3
+    },
+    "Ton Si Nghi": "am_fenrir",
+    "Qing Soldier": "am_onyx"
+  },
+  "speakers": {
+    "Quang Trung": [
+      "quang_trung",
+      "quang_trung_king",
+      "nguyen_hue_tre"
+    ],
+    "Ngo Van So": [
+      "ngo_van_so"
+    ],
+    "Ngo Thi Nham": [
+      "ngo_thi_nham"
+    ],
+    "Admiral Tuyet": [
+      "do_doc_tuyet"
+    ],
+    "Admiral Long": [
+      "do_doc_long"
+    ],
+    "Teacher Hien": [
+      "thay_hien"
+    ],
+    "Tay Son Soldier": [
+      "linh_tay_son"
+    ],
+    "Young Man": [
+      "chang_trai"
+    ],
+    "The Generals": [
+      "cac_tuong"
+    ],
+    "Old Grandma": [
+      "ba_cu"
+    ],
+    "Little Child": [
+      "em_be"
+    ],
+    "Ton Si Nghi": [
+      "ton_si_nghi"
+    ],
+    "Qing Soldier": [
+      "linh_thanh"
+    ]
+  },
+  "thumbnail": {
+    "title": "Quang Trung Defeats the Qing Army",
+    "subtitle": "Vietnamese History for Kids"
+  },
+  "style": "son_mai",
+  "brand": {
+    "intro": "cuon_thu",
+    "outro": "cuon_thu"
+  }
+}

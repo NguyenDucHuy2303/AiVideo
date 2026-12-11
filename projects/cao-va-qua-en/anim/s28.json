@@ -1,0 +1,106 @@
+{
+  "narration": "Cáo nhảy lên mấy lần mà không với tới cành cao. Cáo (tức giận): \"Hừ! Lần này không lừa được rồi!\" Cáo cụp đuôi, lủi thủi bỏ đi. Quạ (cười): \"Tạm biệt anh Cáo nhé!\"",
+  "plan": {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "hop",
+        "face": "angry",
+        "then": "walk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "laugh",
+        "then": "wave",
+        "thenFace": "laugh"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9.2,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "hop",
+      "face": "angry"
+    },
+    {
+      "actor": "cao",
+      "at": 4.6,
+      "do": "walk",
+      "face": "sad",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 4.6
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "laugh"
+    },
+    {
+      "actor": "qua",
+      "at": 4.6,
+      "do": "wave",
+      "face": "laugh"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao",
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

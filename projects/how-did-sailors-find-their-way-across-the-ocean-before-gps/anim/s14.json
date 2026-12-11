@@ -1,0 +1,100 @@
+{
+  "castFile": "cast.json",
+  "duration": 22.17,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0\" x=\"500\" y=\"70\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#2a2a40\">The Sextant</text><icon data-in=\"1\" class=\"float\" name=\"sextant\" x=\"330\" y=\"120\" size=\"340\"/><text data-in=\"3\" x=\"50\" y=\"200\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Frame</text><line data-in=\"3\" x1=\"190\" y1=\"195\" x2=\"390\" y2=\"280\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"6\" x=\"720\" y=\"200\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Mirrors</text><line data-in=\"6\" x1=\"715\" y1=\"195\" x2=\"580\" y2=\"270\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"9\" x=\"720\" y=\"320\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Telescope</text><line data-in=\"9\" x1=\"715\" y1=\"315\" x2=\"600\" y2=\"330\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"12\" x=\"720\" y=\"440\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Sun filters</text><line data-in=\"12\" x1=\"715\" y1=\"435\" x2=\"560\" y2=\"360\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"15\" x=\"50\" y=\"500\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Number scale</text><line data-in=\"15\" x1=\"240\" y1=\"490\" x2=\"410\" y2=\"410\" stroke=\"#3a2a20\" stroke-width=\"4\"/></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 13.3
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

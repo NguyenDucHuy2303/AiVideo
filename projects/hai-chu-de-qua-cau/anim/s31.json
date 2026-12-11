@@ -1,0 +1,63 @@
+{
+  "narration": "Câu chuyện hai chú dê là một truyện ngụ ngôn. Truyện ngụ ngôn thường rất ngắn, mượn chuyện các con vật để dạy cho chúng ta một bài học hay. Ông bà ta cũng có nhiều truyện ngụ ngôn nổi tiếng như Thầy bói xem voi, Đẽo cày giữa đường. Các bạn đã nghe những truyện ấy chưa?",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "trau",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 16.333333333333332,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "trau",
+      "type": "animal",
+      "look": {
+        "species": "buffalo",
+        "color": "#5a5a60"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "trau",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "trau"
+      ],
+      "push": 0.06
+    }
+  ]
+}

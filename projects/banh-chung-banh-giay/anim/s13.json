@@ -1,0 +1,187 @@
+{
+  "narration": "Thần (vui vẻ): \"Con hãy lấy gạo nếp làm bánh hình tròn, tượng trưng cho Trời. Lấy lá gói bánh hình vuông, tượng trưng cho Đất. Ở giữa cho nhân thật ngon.\" Thần (dõng dạc): \"Bánh ấy nói lên công ơn cha mẹ sinh thành, nuôi dạy. Vua cha ắt sẽ vui lòng.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "than",
+        "place": "right",
+        "enter": "none",
+        "act": "point",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "vua_hung",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [
+      "rice",
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  "era": "van_lang",
+  "duration": 11.133333333333333,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      },
+      {
+        "type": "bowls",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "than",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "dongson",
+          "color": "#f6f2e8",
+          "skirt": "#ebe5d6",
+          "trim": "#d8d0b8"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#fafafa"
+        },
+        "beard": "#fafafa",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true
+        },
+        "build": "slim",
+        "cape": true,
+        "bracelets": false
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "vua_hung",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "plume",
+          "color": "#8a3a22",
+          "skirt": "#6a4a2a",
+          "trim": "#c9902a"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#ece8e0"
+        },
+        "headwear": "feather",
+        "beard": "#ece8e0",
+        "bracelets": true,
+        "earrings": true,
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick",
+          "wrinkles": true
+        },
+        "build": "average"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "than",
+      "at": 0,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "than",
+      "at": 5.57,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "vua_hung",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "than",
+      "at": 3.34,
+      "dur": 6.68
+    },
+    {
+      "fx": "sparkle",
+      "on": "than",
+      "at": 3.34,
+      "dur": 6.68
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "than",
+        "vua_hung"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.01,
+      "type": "close",
+      "on": [
+        "than"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 7.57,
+      "type": "close",
+      "on": [
+        "vua_hung"
+      ],
+      "push": 0.05
+    }
+  ]
+}

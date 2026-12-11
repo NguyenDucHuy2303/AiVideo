@@ -1,0 +1,136 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.4,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "walk",
+      "set": {
+        "facing": -1
+      },
+      "move": {
+        "to": -390
+      },
+      "dur": 1.12
+    },
+    {
+      "actor": "boi",
+      "at": 1.12,
+      "do": "idle",
+      "face": "surprised",
+      "set": {
+        "facing": 1
+      }
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "walk",
+      "set": {
+        "facing": 1
+      },
+      "move": {
+        "to": -100
+      },
+      "dur": 1.12
+    },
+    {
+      "actor": "beo",
+      "at": 1.12,
+      "do": "cheer",
+      "face": "surprised",
+      "set": {
+        "facing": 1
+      }
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05,
+      "hold": 1.12
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"85\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" fill=\"#2a2a40\" data-in=\"0.3\">Bóp gầy thì dài ra</text><g data-in=\"1\"><rect x=\"150\" y=\"330\" width=\"200\" height=\"150\" rx=\"40\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"6\"/><text x=\"60\" y=\"550\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Ngắn, béo</text></g><path class=\"flow\" d=\"M40 405 L125 405 M100 380 L130 405 L100 430 M460 405 L375 405 M400 380 L370 405 L400 430\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"9\" stroke-dasharray=\"12 6\" stroke-linecap=\"round\" data-in=\"3.5\"/><path d=\"M500 405 L620 405 M590 375 L625 405 L590 435\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"8\" stroke-linecap=\"round\" class=\"draw\" data-in=\"5.5\"/><g data-in=\"7\"><rect x=\"700\" y=\"190\" width=\"150\" height=\"290\" rx=\"40\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"6\"/><text x=\"680\" y=\"550\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Dài, gầy</text></g></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 6.24
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

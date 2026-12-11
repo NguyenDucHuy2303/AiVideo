@@ -1,0 +1,142 @@
+{
+  "narration": "Sáng nào cũng vậy, ngoài sân thái ấp, Quốc Toản chăm chỉ múa kiếm dưới bóng lũy tre xanh. Ông lão (vui vẻ): \"Cậu Hoài Văn múa kiếm đẹp quá!\" Trần Quốc Toản (cười): \"Ông ơi, chưa đủ đâu ạ. Cháu còn phải tập nhiều nữa!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "quoc_toan",
+        "place": "left",
+        "enter": "none",
+        "act": "swing",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "still",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "full"
+  },
+  "era": "ly_tran",
+  "duration": 10.266666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": -520,
+      "scale": 0.92,
+      "facing": 1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "swing",
+      "face": "determined"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 5.13,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "quoc_toan",
+        "ngua_toan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.13,
+      "type": "close",
+      "on": [
+        "quoc_toan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

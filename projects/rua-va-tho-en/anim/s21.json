@@ -1,0 +1,147 @@
+{
+  "narration": "Rùa bò tới gốc cây, nơi Thỏ đang nằm ngáy khò khò. Chim Sẻ sà xuống, thì thầm. Chim Sẻ (ngạc nhiên): \"Rùa ơi, Thỏ đang ngủ say kìa!\" Rùa (vui vẻ): \"Mình cứ đi đường của mình thôi, Sẻ ạ.\" Rùa nhẹ nhàng bò qua, không dừng lại một giây nào.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "rua",
+        "place": "left",
+        "enter": "from_left",
+        "act": "lie",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "determined"
+      },
+      {
+        "id": "chim_se",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "lie",
+        "face": "neutral",
+        "then": "lie",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.3,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "rua",
+      "type": "animal",
+      "look": {
+        "species": "turtle",
+        "color": "#6b7d4a"
+      },
+      "x": -2420,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "chim_se",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8b6b4a"
+      },
+      "x": 0,
+      "scale": 0.5,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -520,
+        "ease": "out"
+      },
+      "dur": 5.99,
+      "face": "happy"
+    },
+    {
+      "actor": "rua",
+      "at": 5.99,
+      "do": "lie",
+      "face": "happy"
+    },
+    {
+      "actor": "chim_se",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "chim_se",
+      "at": 6.65,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "lie",
+      "face": "neutral"
+    },
+    {
+      "actor": "tho",
+      "at": 6.65,
+      "do": "lie",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "rua",
+        "chim_se",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

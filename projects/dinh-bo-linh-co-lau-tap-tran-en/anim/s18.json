@@ -1,0 +1,127 @@
+{
+  "narration": "Có sách còn kể, có lần Bộ Lĩnh theo những người đánh cá, bắt được một viên ngọc lớn, cất dưới đáy giỏ. Đêm ấy, cậu xin ngủ nhờ trong chùa. Nhà sư (sửng sốt): \"Ánh sáng tròn từ trong giỏ cá! Chàng trai này ngày sau sẽ cao quý vô cùng.\"",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "nha_su",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "surprised",
+        "then": "bow",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 12.833333333333334,
+  "time": "night",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "nha_su",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5230",
+            "trim": "#5a3a20",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a3a20",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a3a20",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bald",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "wrinkles": true
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "nha_su",
+      "at": 0,
+      "do": "point",
+      "face": "surprised"
+    },
+    {
+      "actor": "nha_su",
+      "at": 6.42,
+      "do": "bow",
+      "face": "happy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "nha_su",
+      "at": 3.85,
+      "dur": 7.7
+    },
+    {
+      "fx": "sparkle",
+      "on": "nha_su",
+      "at": 3.85,
+      "dur": 7.7
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "nha_su"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 6.42,
+      "type": "close",
+      "on": [
+        "nha_su"
+      ],
+      "push": 0.06
+    }
+  ]
+}

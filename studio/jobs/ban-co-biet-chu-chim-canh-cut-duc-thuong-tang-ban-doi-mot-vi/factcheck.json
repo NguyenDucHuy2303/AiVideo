@@ -1,0 +1,22 @@
+{
+  "issues": [
+    {
+      "scene": 1,
+      "quote": "Chú chim cánh cụt đực có thể tặng bạn đời một viên đá nhỏ thật đẹp để tỏ tình đấy!",
+      "problem": "Nguồn đã cho không nói gì về việc cánh cụt tặng đá. Câu này cũng gán cho chim một hành động \"tỏ tình\" giống người, và dễ khiến trẻ nghĩ loài cánh cụt nào cũng làm vậy. Đây là chuyện chỉ có ở một vài loài.",
+      "fix": "Các bạn có biết không? Ở một vài loài, chú cánh cụt đực mang một viên đá nhỏ đến đặt trước mặt bạn đời, như một món quà làm quen đấy! (Chỉ giữ câu này nếu thêm nguồn về tập tính tặng đá.)"
+    },
+    {
+      "scene": 3,
+      "quote": "Ở một số loài, như cánh cụt Adélie, chú đực đi tìm viên đá đẹp nhất.",
+      "problem": "Nguồn không nhắc đến loài Adélie hay việc tìm đá. Cụm \"viên đá đẹp nhất\" nói như thể chim biết chọn đá theo vẻ đẹp, mà điều này chưa được nguồn nào xác nhận.",
+      "fix": "Ở một số loài, như cánh cụt Adélie, các nhà khoa học thấy chú đực đi tìm một viên đá nhỏ mang về. (Cần thêm nguồn về cánh cụt Adélie, hoặc bỏ tên loài.)"
+    },
+    {
+      "scene": 5,
+      "quote": "Đá còn được xếp thành tổ để trứng khỏi ướt khi tuyết tan.",
+      "problem": "Nguồn không nói về việc làm tổ bằng đá. Câu này còn nói chung chung như thể cánh cụt nào cũng xếp đá làm tổ, mà thực tế nhiều loài không làm vậy. Ví dụ cánh cụt hoàng đế để trứng trên chân.",
+      "fix": "Ở một số loài, đá còn được xếp thành tổ, để trứng nằm cao hơn chỗ nước tuyết tan. (Cần thêm nguồn về tập tính làm tổ bằng đá.)"
+    }
+  ]
+}

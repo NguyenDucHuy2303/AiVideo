@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 6.3,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 4.41,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Lưỡi là một khối cơ</text><ellipse cx=\"400\" cy=\"340\" rx=\"300\" ry=\"190\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"0.8\"/><path d=\"M130 340 Q400 230 670 340 Q560 500 400 500 Q240 500 130 340 Z\" fill=\"#f48fb1\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"1.5\"/><path d=\"M200 350 Q400 300 600 350\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"2.3\"/><path d=\"M230 400 Q400 350 570 400\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"2.6\"/><path d=\"M280 450 Q400 410 520 450\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\" data-in=\"2.9\"/><text x=\"720\" y=\"300\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"3.3\">Toàn cơ</text><text x=\"720\" y=\"430\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"3.9\">Không xương</text><path d=\"M740 460 L900 520 M900 460 L740 520\" stroke=\"#e53935\" stroke-width=\"10\" data-in=\"4.2\"/></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 3.78
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

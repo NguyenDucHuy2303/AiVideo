@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 5.8,
+  "duration": 6.83,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -14,6 +14,27 @@
       "type": "human",
       "look": "huy",
       "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
     }
   ],
   "actions": [
@@ -31,9 +52,27 @@
     },
     {
       "actor": "huy",
-      "at": 4.06,
+      "at": 4.78,
       "do": "talk",
       "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
     }
   ],
   "shots": [
@@ -41,17 +80,23 @@
       "at": 0,
       "type": "full",
       "on": [
-        "huy"
+        "huy",
+        "hung",
+        "boi",
+        "beo"
       ],
-      "dx": 0.33,
-      "share": 0.56,
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
       "gy": 0.9,
       "push": 0.05
     }
   ],
   "mood": "playful",
   "board": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><icon name=\"sun\" x=\"60\" y=\"170\" size=\"260\" class=\"pulse\" data-in=\"0.5\"/><g transform=\"rotate(23 700 320)\" data-in=\"1.8\"><icon name=\"earth\" x=\"570\" y=\"190\" size=\"260\"/><line x1=\"700\" y1=\"100\" x2=\"700\" y2=\"540\" stroke=\"#e53935\" stroke-width=\"6\"/></g><line x1=\"340\" y1=\"250\" x2=\"560\" y2=\"250\" stroke=\"#ffd23f\" stroke-width=\"10\" stroke-dasharray=\"20 12\" class=\"flow\" data-in=\"3\"/><text x=\"700\" y=\"80\" font-family=\"sans-serif\" font-size=\"48\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"2.5\">June</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"400\" y=\"70\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">June</text><icon name=\"sun\" x=\"80\" y=\"170\" size=\"260\" class=\"pulse\" data-in=\"0.5\"/><icon name=\"earth\" x=\"600\" y=\"220\" size=\"260\" data-in=\"2\"/><line x1=\"760\" y1=\"170\" x2=\"680\" y2=\"480\" stroke=\"#e53935\" stroke-width=\"6\" data-in=\"3\"/><path d=\"M560 260 Q540 340 580 420\" fill=\"none\" stroke=\"#ffd23f\" stroke-width=\"10\" class=\"flow\" stroke-dasharray=\"14 10\" data-in=\"4\"/><text x=\"540\" y=\"540\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"5\">top leans to Sun</text></svg>",
     "style": "grid",
     "icons": {
       "sun": {
@@ -64,7 +109,8 @@
         "width": 32,
         "height": 32
       }
-    }
+    },
+    "reveal": 4.1
   },
   "speakerShots": false,
   "backdrop": {

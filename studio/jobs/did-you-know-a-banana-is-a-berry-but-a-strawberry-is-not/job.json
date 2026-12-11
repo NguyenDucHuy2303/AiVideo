@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-a-banana-is-a-berry-but-a-strawberry-is-not",
   "topic": "Did you know a banana is a berry, but a strawberry is not?",
-  "status": "review",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.301Z",
@@ -31,15 +31,126 @@
     {
       "at": "2026-11-13T01:45:50.175Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-20T10:03:51.998Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.2/10)"
+    },
+    {
+      "at": "2026-11-20T10:28:17.533Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T10:31:24.554Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T11:01:33.979Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T11:02:38.360Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T11:32:38.419Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T11:33:42.513Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T12:03:46.821Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T12:04:50.980Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T15:58:38.458Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T15:59:02.195Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-20T15:59:02.225Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-20T16:04:40.293Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-20T19:07:28.230Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (56 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "fact",
   "summary": "Botanically, a berry is a fruit with seeds inside a fleshy wall, so bananas count and strawberries don't. It's a surprising reversal that kids can use to quiz their friends. It can be shown with a banana and a strawberry, one with a tick and one with a cross. It's on Wikipedia's Berry (botany) page.",
   "by": "claude-sonnet",
   "score": {
-    "value": 7.5,
-    "why": "Mở đầu gây tò mò mạnh, chủ đề được nhiều người tìm, kiến thức đúng và dễ dựng minh họa (chuối, dâu, hạt), nhưng giải thích hơi lặp ở đoạn dâu tây, câu \"red part does not grow from the ovary\" còn khó hiểu với trẻ 6–12 tuổi, thiếu ví dụ bất ngờ thêm (như dưa hấu, bí là quả mọng) và lời thoại chưa viết bằng tiếng Việt như kênh yêu cầu.",
-    "hash": "02046b73d9915369"
+    "value": 8.2,
+    "why": "Điểm mạnh: mở đầu bằng sự thật gây bất ngờ \"chuối là quả mọng, dâu tây thì không\", đúng khoa học, chủ đề được tìm nhiều, nhân vật đối đáp dễ dựng và có cà chua, nho làm ví dụ; điểm yếu: đoạn giải thích hơi dày chữ, \"quả mọng\" cần nói rõ hơn (vỏ ngoài mềm, nhiều hạt), chi tiết dâu lăn đi chỉ là hài phụ và chưa có thử thách hay gợi ý để trẻ nhớ.",
+    "hash": "5023396932b70c7e"
   },
-  "retryAt": "2026-11-12T11:25:55.171Z"
+  "retryAt": "2026-11-20T12:34:50.979Z",
+  "autoPicked": true,
+  "longJob": "why-is-it-that-a-banana-is-a-berry-but-a-strawberry-is-not",
+  "inspect": {
+    "at": "2026-11-20T16:04:40.293Z",
+    "perMinute": 0,
+    "byKind": {}
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-11-20T19:07:28.196Z",
+    "mtimeMs": 1795190678689.978,
+    "ok": true,
+    "problems": [],
+    "seconds": 56
+  },
+  "autoApproved": "2026-11-20T19:07:28.196Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/A banana is a berry, but a strawberry is not!",
+        "publishAt": "2026-12-25T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.453Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "A banana is a berry, but a strawberry is not!",
+    "mtime": 1795201648345.4124,
+    "at": "2026-11-20T19:10:48.904Z"
+  },
+  "social": {
+    "facebook:short:0": "2026-12-09T14:55:33.531Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "2967030623674736",
+      "postId": "122113967817556851",
+      "url": "https://www.facebook.com/reel/2967030623674736/",
+      "at": "2026-12-09T14:55:33.531Z"
+    }
+  }
 }

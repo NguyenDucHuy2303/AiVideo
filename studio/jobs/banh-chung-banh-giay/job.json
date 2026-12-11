@@ -1,7 +1,7 @@
 {
   "slug": "banh-chung-banh-giay",
   "topic": "Bánh chưng, bánh giầy",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,560 @@
     {
       "at": "2026-11-09T03:06:59.171Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-23T10:00:19.382Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-23T10:00:19.409Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T10:05:58.147Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets Nov 24, 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the "
+    },
+    {
+      "at": "2026-11-23T10:37:07.659Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T10:38:20.388Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets Nov 24, 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the "
+    },
+    {
+      "at": "2026-11-23T11:08:50.468Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T11:10:01.219Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets Nov 24, 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the "
+    },
+    {
+      "at": "2026-11-23T11:40:23.199Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T11:41:32.975Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets Nov 24, 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the "
+    },
+    {
+      "at": "2026-11-23T12:12:57.319Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T12:14:07.121Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets Nov 24, 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the "
+    },
+    {
+      "at": "2026-11-23T12:44:23.377Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T12:45:33.780Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets Nov 24, 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the "
+    },
+    {
+      "at": "2026-11-23T13:15:55.356Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T13:17:05.222Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T13:47:21.325Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T13:48:31.316Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T14:18:57.384Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T14:20:07.731Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T14:50:25.568Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T14:51:35.565Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T15:22:01.796Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T15:23:12.002Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T15:53:29.470Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T15:54:39.651Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T16:25:06.127Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T16:26:16.371Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T16:56:34.261Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T16:57:44.140Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T17:28:09.518Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T17:29:19.749Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T17:59:37.157Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T18:00:47.397Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T18:31:11.594Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T18:32:21.534Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T19:02:37.800Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T19:03:47.671Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T19:34:10.217Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T19:35:20.314Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T20:05:33.786Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T20:06:44.075Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T20:37:10.095Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T20:38:20.182Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T21:08:38.157Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T21:09:49.090Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T21:40:14.889Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T21:41:24.960Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T22:11:42.549Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T22:12:52.602Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T22:43:17.963Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T22:44:27.854Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T23:14:44.927Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T23:15:55.497Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-23T23:46:20.180Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-23T23:47:29.985Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T00:17:47.376Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T00:18:57.328Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T00:49:02.469Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T00:50:12.436Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T01:20:29.922Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T01:21:40.082Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T01:52:04.601Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T01:53:14.398Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T02:23:17.539Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T02:24:27.818Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T02:54:52.088Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T02:56:02.002Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T03:26:17.885Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T03:27:27.852Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T03:57:52.592Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T03:59:02.613Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T04:29:20.038Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T04:30:30.143Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T05:00:35.552Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T05:01:45.464Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T05:32:01.852Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T05:33:11.902Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T06:03:37.481Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T06:04:47.457Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T06:35:04.895Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T06:36:14.934Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T07:06:39.641Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T07:07:49.584Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T07:38:06.501Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T07:39:16.429Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T08:09:18.579Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T08:10:28.691Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T08:40:45.651Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T08:41:55.739Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T09:12:19.890Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T09:13:29.970Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T09:43:47.052Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T09:44:56.954Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T10:15:42.984Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T10:16:54.345Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T10:47:23.820Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T10:48:33.633Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T11:18:52.399Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T11:20:02.380Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T11:50:30.502Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T11:51:40.530Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T12:21:58.287Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T12:23:08.124Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T12:53:34.774Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T12:54:44.968Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on produce-chat-1: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work wai"
+    },
+    {
+      "at": "2026-11-24T14:45:59.660Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T14:52:09.296Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-24T14:52:09.319Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-24T16:06:36.505Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-24T16:27:14.557Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-24T17:47:47.828Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (367 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "truyền thuyết",
@@ -21,5 +575,97 @@
     "value": 8.3,
     "why": "Điểm mạnh: mở bài bằng câu hỏi gần gũi dịp Tết, cốt truyện truyền thuyết kinh điển, đúng tư liệu (Hùng Vương thứ sáu, Lang Liêu, giấc mơ thần, bánh vuông–tròn tượng trưng Đất–Trời), có ý nghĩa hiếu thảo, nhiều cảnh dễ dựng (nhà sàn, trống đồng, nồi bánh) và chủ đề rất nhiều người tìm quanh Tết và Giỗ Tổ; điểm yếu: hơi dài, đoạn giữa (Lang Liêu lo lắng, ngủ không được) chậm và lặp lại, câu mở chưa có \"móc\" thật bất ngờ, cuối bài hơi nhiều lời giảng và kêu gọi đăng ký, nên cần cắt gọn để giữ chân trẻ 4–10 tuổi.",
     "hash": "fbff6d4b8d1419c2"
+  },
+  "autoPicked": true,
+  "retryAt": "2026-11-24T13:24:44.967Z",
+  "inspect": {
+    "at": "2026-11-24T16:06:36.505Z",
+    "perMinute": 3.7,
+    "byKind": {
+      "faces-overlap": {
+        "count": 6,
+        "seconds": 5.9
+      },
+      "head-cut": {
+        "count": 13,
+        "seconds": 20.3
+      },
+      "still": {
+        "count": 3,
+        "seconds": 16
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-24T17:47:47.826Z",
+    "mtimeMs": 1795536373768.6665,
+    "ok": true,
+    "problems": [],
+    "seconds": 367
+  },
+  "autoApproved": "2026-11-24T17:47:47.826Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Bánh chưng, bánh giầy",
+      "publishAt": "2026-12-16T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.424Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Bánh chưng, bánh giầy",
+        "publishAt": "2026-12-18T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.426Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Bánh chưng, bánh giầy",
+        "publishAt": "2026-12-18T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.429Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Bánh chưng, bánh giầy",
+        "publishAt": "2026-12-18T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.430Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Bánh chưng, bánh giầy",
+    "mtime": 1795542467870.1672,
+    "at": "2026-11-24T17:51:54.617Z"
+  },
+  "english": "failed: tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Do you know why bánh chưng is square, but bánh giầy, a round rice cake, is round?\" (người dẫn) nghe ra \"Do you know why Ban Chung is square? But Ban Gi letter ",
+  "social": {
+    "facebook:short:0": "2026-12-09T06:44:23.486Z",
+    "facebook:short:1": "2026-12-09T08:32:58.476Z",
+    "facebook:short:2": "2026-12-09T10:48:10.473Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "3835187816628429",
+      "postId": "122117941611549373",
+      "url": "https://www.facebook.com/reel/3835187816628429/",
+      "at": "2026-12-09T06:44:23.486Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1554702973359425",
+      "postId": "122117964237549373",
+      "url": "https://www.facebook.com/reel/1554702973359425/",
+      "at": "2026-12-09T08:32:58.476Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1160479716678736",
+      "postId": "122117997939549373",
+      "url": "https://www.facebook.com/reel/1160479716678736/",
+      "at": "2026-12-09T10:48:10.473Z"
+    }
   }
 }

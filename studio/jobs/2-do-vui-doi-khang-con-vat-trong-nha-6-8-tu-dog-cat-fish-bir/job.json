@@ -1,7 +1,7 @@
 {
   "slug": "2-do-vui-doi-khang-con-vat-trong-nha-6-8-tu-dog-cat-fish-bir",
   "topic": "2. Đố vui đối kháng: «Con vật trong nhà» (6–8 từ): dog, cat, fish, bird, rabbit, duck, chicken, pig. Mỗi từ là một hình con vật dễ nhận ra.",
-  "status": "review",
+  "status": "failed",
   "notes": [],
   "history": [
     {
@@ -11,9 +11,31 @@
     {
       "at": "2026-11-17T04:33:58.530Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-25T10:00:45.772Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8/10)"
+    },
+    {
+      "at": "2026-11-25T10:00:45.835Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-25T10:10:35.744Z",
+      "status": "failed",
+      "info": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Fish!\" (Hùng) nghe ra \"Fishy.\"; \"Fish!\" (Beo) nghe ra \"Fashion.\"; \"Fish!\" (Bối) nghe ra \"That's your arm.\"; \"Chicken!\" (Bối) nghe ra \"Check in.\""
     }
   ],
   "kind": "lesson",
   "format": "gameshow",
-  "summary": "Con vật là chủ đề bé nào cũng thích và gặp hằng ngày, nên dễ nhớ, dễ đoán qua hình và bé thích thi đố với bạn."
+  "summary": "Con vật là chủ đề bé nào cũng thích và gặp hằng ngày, nên dễ nhớ, dễ đoán qua hình và bé thích thi đố với bạn.",
+  "score": {
+    "value": 8,
+    "why": "Điểm mạnh: mở đầu bằng bí ẩn \"cá mất tích\" gây tò mò, nhiều nhân vật vui nhộn, lặp từ có khoảng dừng cho bé nói theo, ôn lại cuối tập, rất dễ dựng; điểm yếu: chỉ 5 từ rất cơ bản và ít câu tiếng Anh, tình huống Hùng bỏ cá vào nồi hơi vô lý và hơi đáng lo với trẻ (cá bị nấu?), còn lời kêu gọi đăng ký và nhử tập sau hơi dài.",
+    "hash": "2adda42f90ee4508"
+  },
+  "autoPicked": true,
+  "error": "tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Fish!\" (Hùng) nghe ra \"Fishy.\"; \"Fish!\" (Beo) nghe ra \"Fashion.\"; \"Fish!\" (Bối) nghe ra \"That's your arm.\"; \"Chicken!\" (Bối) nghe ra \"Check in.\""
 }

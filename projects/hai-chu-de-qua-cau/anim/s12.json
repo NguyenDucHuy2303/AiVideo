@@ -1,0 +1,112 @@
+{
+  "narration": "Càng cãi, hai chú càng tức. Rồi cả hai cùng cúi đầu xuống, chĩa đôi sừng vào nhau. Dê Trắng (hô to): \"Xem sừng của tớ đây!\" Dê Đen (hô to): \"Sừng của tớ đây này!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "left",
+        "enter": "none",
+        "act": "kneel",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "shout"
+      },
+      {
+        "id": "de_den",
+        "place": "right",
+        "enter": "none",
+        "act": "kneel",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "shout"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 9,
+  "time": "dawn",
+  "mood": "battle",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    },
+    {
+      "id": "de_den",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#1f1f24"
+      },
+      "x": 520,
+      "scale": 0.85,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "kneel",
+      "face": "angry"
+    },
+    {
+      "actor": "de_trang",
+      "at": 4.5,
+      "do": "charge",
+      "face": "shout",
+      "move": {
+        "by": 595,
+        "ease": "in"
+      },
+      "dur": 4.5
+    },
+    {
+      "actor": "de_den",
+      "at": 0,
+      "do": "kneel",
+      "face": "angry"
+    },
+    {
+      "actor": "de_den",
+      "at": 4.5,
+      "do": "charge",
+      "face": "shout",
+      "move": {
+        "by": -595,
+        "ease": "in"
+      },
+      "dur": 4.5
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "de_trang",
+        "de_den"
+      ],
+      "push": 0.06
+    }
+  ]
+}

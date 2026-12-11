@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 9.53,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 6.67,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" data-in=\"0.3\">Hugging the water</text><rect x=\"90\" y=\"240\" width=\"130\" height=\"130\" rx=\"22\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><circle cx=\"130\" cy=\"290\" r=\"8\" fill=\"#3a2a20\" data-in=\"1\"/><circle cx=\"180\" cy=\"290\" r=\"8\" fill=\"#3a2a20\" data-in=\"1\"/><path d=\"M135 330 Q155 350 175 330\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" data-in=\"1\"/><text x=\"155\" y=\"420\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"1\">Sugar</text><rect x=\"90\" y=\"460\" width=\"130\" height=\"10\" fill=\"none\" data-in=\"1\"/><path d=\"M220 290 L290 290\" stroke=\"#3a2a20\" stroke-width=\"12\" stroke-linecap=\"round\" data-in=\"3\"/><path d=\"M220 340 L290 340\" stroke=\"#3a2a20\" stroke-width=\"12\" stroke-linecap=\"round\" data-in=\"3\"/><path d=\"M340 250 Q390 330 340 400 Q290 330 340 250 Z\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\" class=\"pulse\"/><path d=\"M340 250 Q390 330 340 400 Q290 330 340 250 Z\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3.5\" transform=\"translate(0 140)\" opacity=\"0\"/><circle cx=\"760\" cy=\"320\" r=\"70\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5\"/><circle cx=\"740\" cy=\"305\" r=\"9\" fill=\"#e53935\" data-in=\"5\"/><circle cx=\"785\" cy=\"305\" r=\"9\" fill=\"#e53935\" data-in=\"5\"/><path d=\"M730 345 Q760 330 790 345\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" data-in=\"5\"/><text x=\"760\" y=\"450\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\" data-in=\"5\">Germ</text><path d=\"M680 320 L460 320\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"20 12\" fill=\"none\" class=\"flow\" data-in=\"6.5\"/><text x=\"560\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#e53935\" data-in=\"7\">No!</text></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 5.72
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

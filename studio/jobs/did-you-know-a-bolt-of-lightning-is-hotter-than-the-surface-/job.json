@@ -1,0 +1,84 @@
+{
+  "slug": "did-you-know-a-bolt-of-lightning-is-hotter-than-the-surface-",
+  "topic": "Did you know a bolt of lightning is hotter than the surface of the Sun?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-29T13:37:30.085Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-29T13:38:10.759Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-02T10:00:34.317Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.2/10)"
+    },
+    {
+      "at": "2026-12-02T12:12:27.382Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-02T12:16:02.947Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-02T12:16:02.976Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-02T12:21:50.341Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-02T13:22:06.542Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (55 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Lightning heats the air to about 30,000 °C, roughly five times hotter than the Sun's surface (about 5,500 °C). It is easy to check on Wikipedia and easy to show: a storm cloud, a lightning bolt and a small Sun. Kids can repeat it, and the video can add that we stay safe indoors during storms.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 8.2,
+    "why": "Điểm mạnh: câu mở \"nóng hơn bề mặt Mặt Trời\" gây tò mò ngay, đúng sự thật (sét khoảng 30.000 °C so với khoảng 5.500 °C), ngắn gọn, dễ dựng hình (tia sét, Mặt Trời, bóng bay) và chủ đề sét/sấm được nhiều người tìm; điểm yếu: giải thích sấm hơi sơ lược (thiếu \"vì sao không bị cháy/chỉ chớp nhoáng\"), không nêu con số nhiệt độ của sét (~30.000 °C) nên \"nóng hơn\" thiếu sức nặng, ví dụ bóng bay tĩnh điện của Hùng hơi lệch và cuối bài lặp ý.",
+    "hash": "d43b4b33527a4023"
+  },
+  "autoPicked": true,
+  "longJob": "why-is-it-that-a-bolt-of-lightning-is-hotter-than-the-surfac",
+  "inspect": {
+    "at": "2026-12-02T12:21:50.340Z",
+    "perMinute": 0,
+    "byKind": {}
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-12-02T13:22:06.541Z",
+    "mtimeMs": 1796214108761.9316,
+    "ok": true,
+    "problems": [],
+    "seconds": 55
+  },
+  "autoApproved": "2026-12-02T13:22:06.541Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Lightning is hotter than the Sun's surface!",
+        "publishAt": "2027-01-06T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.774Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Lightning is hotter than the Sun's surface!",
+    "mtime": 1796217726645.323,
+    "at": "2026-12-02T13:22:33.106Z"
+  }
+}

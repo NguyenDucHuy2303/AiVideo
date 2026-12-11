@@ -1,0 +1,95 @@
+{
+  "narration": "Còn hổ, dù được gọi là chúa sơn lâm, vẫn không biết trèo cây giỏi như thầy mình. Mỗi lần thấy một chú mèo ngồi vắt vẻo trên cành cao, hổ chỉ đành đứng dưới gốc mà nhìn theo. Hổ (buồn rầu): \"Ôi, cây cao thế kia, ta chịu thôi.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "idle",
+        "thenFace": "sad"
+      },
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.833333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": 0,
+      "scale": 1.8,
+      "facing": -1
+    },
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "ho",
+      "at": 6.92,
+      "do": "idle",
+      "face": "sad"
+    },
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho",
+        "meo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "title": "Vì sao tháp Eiffel cao thêm hơn 10 cm vào mùa hè? | Hỏi Huy",
+  "question": "Vì sao tháp Eiffel có thể cao thêm tới hơn 10 cm vào mùa hè vì sắt nở ra khi trời nóng?",
+  "answer": "Trời nóng làm những hạt nhỏ xíu trong sắt rung mạnh hơn và đẩy nhau ra xa hơn một chút, nên sắt nở ra. Mỗi mét sắt chỉ dài thêm rất ít. Nhưng tháp Eiffel cao khoảng 300 mét, nên cộng lại cả tháp cao thêm hơn 10 cm vào mùa hè, rồi co lại khi trời lạnh.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Tháp Eiffel giữa nắng hè ở Pa-ri, trên đỉnh có một thước dây ghi +10 cm. Huy, Hùng, Bối và Beo đứng dưới chân tháp ngửa cổ nhìn lên."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Chào các bạn! Các bạn có biết không, tháp Eiffel ở nước Pháp vào mùa hè có thể cao thêm hơn 10 xăng-ti-mét đấy."
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Tháp bằng sắt mà cũng lớn lên được như cây lúa hả anh Huy?"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Tháp cũng uống sữa ạ?"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng cạnh một tháp Eiffel đồ chơi nhỏ, một bên có ông mặt trời, một bên có bông tuyết."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Tháp không uống sữa đâu Beo. Hôm nay chúng mình sẽ cùng tìm hiểu vì sao sắt nở ra khi trời nóng, và vì sao một cái tháp to như thế lại cao lên rồi thấp xuống theo mùa."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối chống cằm suy nghĩ, bong bóng ý nghĩ vẽ các chú công nhân đang gắn thêm một khúc sắt lên đỉnh tháp."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "quyết tâm",
+          "text": "Em đoán là mùa hè người ta xây thêm một khúc lên đỉnh tháp!"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Đoán hay đấy, Bối nghĩ giống một kỹ sư rồi. Nhưng nếu thế thì mùa đông ai tháo khúc đó xuống? Không ai tháo cả, vậy mà tháp vẫn thấp lại."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo kiễng chân nhìn ông mặt trời. Bên cạnh, Hùng cũng kiễng chân, người chao đảo, tay vung vẩy suýt ngã."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "tự hào",
+          "text": "Em biết! Tháp kiễng chân lên để ngắm ông mặt trời."
+        },
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Để anh thử kiễng chân xem cao thêm bao nhiêu nhé. Ối ối, suýt ngã!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Tháp không có chân để kiễng đâu. Nhưng Beo nói đúng một điều quan trọng, ông mặt trời có liên quan đấy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "Tháp Eiffel có ba nhãn: làm bằng sắt, cao khoảng 300 mét, xây xong năm 1889. Bên cạnh là ba sân bóng đá dựng đứng nối nhau, cao bằng tháp."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Trước hết, tháp Eiffel được làm bằng sắt và xây xong từ năm 1889, hơn 130 năm trước. Tháp cao khoảng 300 mét, bằng chừng ba sân bóng đá dựng đứng nối nhau."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng giơ một chiếc thìa sắt sáng bóng lên cho Bối và Beo xem, Huy cầm một chiếc kính lúp."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Em mang đến cái thìa sắt đây. Trông nó cứng và nằm im lắm."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhưng nếu nhìn thật gần, các bạn sẽ thấy một điều bất ngờ."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "Phóng to vào chiếc thìa, thấy những hạt tròn nhỏ xếp thành hàng ngay ngắn, mỗi hạt có vài nét rung nhỏ quanh mình."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mọi thứ quanh ta, kể cả sắt, đều được tạo nên từ những hạt nhỏ xíu gọi là nguyên tử. Chúng nhỏ đến mức không kính lúp nào nhìn thấy được. Và chúng không bao giờ đứng yên, chúng luôn rung rinh tại chỗ."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai ô cạnh nhau. Ô trái màu xanh lạnh, các hạt sắt rung nhẹ. Ô phải màu đỏ nóng, các hạt sắt rung mạnh với nhiều nét rung."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Khi sắt nóng lên, các hạt rung mạnh hơn, nhanh hơn. Khi sắt nguội đi, các hạt rung nhẹ lại. Thật ra, nhiệt độ chính là cách đo xem các hạt nhỏ ấy đang rung mạnh hay yếu."
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Vậy cái thìa lúc nào cũng đang nhảy múa mà mình không biết ạ?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ một ngón tay, bên cạnh hiện dòng chữ: Nóng lên, hạt rung mạnh hơn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Đúng thế! Nhớ điều đầu tiên nhé các bạn. Nóng lên thì các hạt nhỏ xíu trong sắt rung mạnh hơn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Sân trường buổi sáng. Trên, một hàng học sinh đứng nghiêm sát nhau. Dưới, cũng hàng ấy đang dang tay tập thể dục, đứng giãn ra nên hàng dài hơn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nhớ giờ tập thể dục ở sân trường không? Lúc đứng nghiêm, cả hàng đứng sát nhau. Đến lúc dang tay, vung chân, mỗi bạn phải nhích ra một chút, thế là cả hàng dài ra."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Một thanh sắt với hàng hạt bên trong. Trên là lúc nguội, các hạt sát nhau. Dưới là lúc nóng, các hạt cách xa hơn, thanh sắt dài hơn, có mũi tên chỉ ra hai đầu."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các hạt trong sắt cũng vậy. Rung mạnh hơn thì chúng đẩy nhau ra xa hơn một chút. Mỗi hạt cần thêm chỗ, nên cả thanh sắt dài ra. Hiện tượng này gọi là sự nở vì nhiệt."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng, Bối và Beo nắm tay nhau làm các hạt sắt. Lúc đầu đứng sát nhau, sau đó nhảy tung tăng và giãn ra thành một hàng dài."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "quyết tâm",
+          "text": "Nào, ba anh em mình làm các hạt sắt nhé. Bây giờ trời lạnh, đứng sát vào!"
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Giờ trời nóng! Nhảy, nhảy!"
+        },
+        {
+          "who": "Bối",
+          "how": "cười",
+          "text": "Hàng mình dài ra thật rồi này!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "Thanh sắt bên cạnh bông tuyết, hai mũi tên chỉ vào trong, thanh sắt ngắn lại một chút nhưng vẫn giữ nguyên hình dạng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ngược lại, khi trời lạnh, các hạt rung nhẹ đi, xích lại gần nhau, và sắt co lại. Sắt không bị méo hay chảy ra đâu. Nó vẫn giữ nguyên hình dạng, chỉ to lên hay nhỏ đi một chút xíu thôi."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ hai ngón tay, bên cạnh hiện ông mặt trời với chữ nở ra và bông tuyết với chữ co lại."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Điều thứ hai đây. Nóng thì nở ra, lạnh thì co lại. Hầu hết mọi vật đều như thế."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Chiếc thìa sắt nằm trên bậu cửa sổ đầy nắng, Beo cầm thước kẻ đo nó, vẻ mặt thắc mắc."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Nhưng cái thìa phơi nắng đâu có dài ra hơn 10 xăng-ti-mét đâu ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Câu hỏi hay quá Beo! Vì cái thìa thì ngắn, còn tháp thì rất cao."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Một thanh sắt dài 1 mét, đầu thanh có một mẩu dài thêm bé tí, đặt cạnh một sợi tóc to hơn nhiều. Nhãn ghi: nóng thêm 1 độ, dài thêm khoảng 1 phần 100 mi-li-mét."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Một thanh sắt dài một mét, nóng thêm một độ, chỉ dài thêm khoảng một phần trăm mi-li-mét. Chỗ đó mỏng hơn sợi tóc của Bối nhiều lần, mắt mình không thể thấy."
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Bé tí vậy thôi ạ?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "Tháp Eiffel được chia thành 300 khúc sắt một mét chồng lên nhau, mỗi khúc có một mẩu nhỏ, gom lại thành khoảng 4 mi-li-mét, đặt cạnh một hạt gạo."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhưng tháp Eiffel cao khoảng 300 mét, giống như 300 thanh sắt một mét chồng lên nhau. Mỗi thanh dài thêm một chút xíu, cộng lại thì cả tháp dài thêm khoảng 3 đến 4 mi-li-mét cho mỗi độ nóng thêm. Vẫn chưa dài bằng một hạt gạo."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "Hai nhiệt kế, một bên Pa-ri mùa đông có tuyết, một bên mùa hè nắng to, chênh nhau khoảng 30 độ. Dưới là 30 mẩu nhỏ xếp nối nhau thành hơn 10 cm, dài cỡ bàn tay Hùng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Mà mùa đông ở Pa-ri khá lạnh, mùa hè lại nóng, nên sắt của tháp có thể chênh nhau khoảng 30 độ giữa ngày lạnh nhất và ngày nóng nhất. Ba mươi lần 3 đến 4 mi-li-mét, cộng lại thành khoảng 10 xăng-ti-mét!"
+        },
+        {
+          "who": "Hùng",
+          "how": "ngạc nhiên",
+          "text": "Dài cỡ bàn tay của anh luôn!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Một chiếc xe máy đỗ ngoài nắng gắt, yên xe bốc hơi nóng, Bối đứng cách xa chỉ vào. Phía xa là tháp Eiffel lấp lánh dưới nắng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các nhà khoa học tính ra những con số hơi khác nhau, vì mỗi mùa hè nóng một kiểu. Sắt phơi nắng còn nóng hơn không khí, giống yên xe máy để ngoài nắng trưa vậy. Nhưng nhìn chung là hơn 10 xăng-ti-mét."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ ba ngón tay, bên cạnh là tháp Eiffel với mũi tên nhỏ chỉ lên và chữ hơn 10 cm."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "tự hào",
+          "text": "Điều thứ ba. Mỗi mét sắt chỉ dài thêm chút xíu, nhưng tháp rất cao nên cộng lại thành hơn 10 xăng-ti-mét."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối nhìn lên tháp Eiffel với vẻ lo lắng, đỉnh tháp vươn thẳng lên bầu trời trống, không có gì chặn."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "lo lắng",
+          "text": "Tháp cứ dài ra rồi co lại như thế thì có bị gãy không anh Huy?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Không đâu. Đỉnh tháp ở trên trời, chẳng có gì chặn lại, nên tháp cứ thoải mái vươn lên rồi hạ xuống. Năm nào cũng thế, như đang hít thở thật chậm theo mùa."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Một thanh sắt kẹt giữa hai bức tường, mũi tên đỏ đẩy mạnh vào hai bên, tường có vết nứt nhỏ. Nhãn ghi: bị chặn thì đẩy rất mạnh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhưng nếu một thanh sắt bị chặn hai đầu, không có chỗ để nở, nó sẽ đẩy vào hai bên rất mạnh. Lực đẩy ấy có thể làm cong, làm nứt những thứ xung quanh."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "labels",
+        "what": "Hai hình. Một đoạn đường ray tàu hỏa với khe hở nhỏ giữa hai thanh ray, nhãn khe hở. Một mặt cầu có khe hình răng lược, nhãn khe co giãn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Vì vậy các kỹ sư luôn chừa chỗ. Đường ray tàu hỏa có những khe hở nhỏ giữa các thanh ray. Nhiều cây cầu có những khe hình răng lược gọi là khe co giãn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Cả nhà ngồi trên ô tô đi qua một cây cầu, Hùng chỉ qua cửa kính vào khe răng lược trên mặt cầu, Beo áp mặt vào kính nhìn."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "tự hào",
+          "text": "Lần sau ngồi xe với bố mẹ đi qua cầu, các bạn nhìn kỹ sẽ thấy những cái khe ấy. Hồi bé anh còn tưởng là cầu bị hỏng cơ!"
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Cầu cũng có chỗ để thở ạ!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ bốn ngón tay, bên cạnh là hình khe hở đường ray với dấu tích xanh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Điều thứ tư. Sắt thép luôn nở ra rồi co lại, nên người ta phải chừa chỗ cho nó."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Ở bồn rửa bát, Hùng cố vặn nắp kim loại của một lọ thủy tinh, mặt đỏ lên. Mẹ đứng cạnh giúp đỡ."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "mệt",
+          "text": "Hự, cái nắp lọ chặt quá, anh không mở được!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Thử cách này nhé. Xả nước ấm từ vòi lên nắp một lúc. Nhớ là chỉ nước ấm thôi, không dùng nước sôi, và nhờ bố mẹ giúp nhé."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Nước ấm chảy lên nắp lọ, ô phóng to nhỏ cho thấy vòng nắp kim loại hơi giãn ra so với miệng lọ. Hùng mở được nắp, giơ cao."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nắp kim loại ấm lên, nở ra nhiều hơn miệng lọ thủy tinh một chút, nên nó lỏng ra."
+        },
+        {
+          "who": "Hùng",
+          "how": "mừng rỡ",
+          "text": "Mở được rồi! Cảm ơn sự nở vì nhiệt!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Bong bóng tưởng tượng, một đoạn đường ray không có khe hở cong vênh như sợi mì dưới nắng hè. Bối và Beo nhìn tròn mắt."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Thế nếu đường ray không có khe hở thì sao ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Hãy tưởng tượng xem. Trưa hè nắng gắt, các thanh ray nở ra mà không còn chỗ, chúng sẽ đẩy nhau và cong vênh lên. Vì thế khe hở nhỏ ấy quan trọng lắm."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Đường ray thành sợi mì luôn!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "compare",
+        "what": "Hai tháp Eiffel cạnh nhau, tháp mùa đông có tuyết và tháp mùa hè có nắng, tháp mùa hè cao hơn một chút với nhãn hơn 10 cm. Ô nhỏ cho thấy các hạt sắt rung mạnh."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Tóm lại nhé. Trời nóng làm các hạt nhỏ xíu trong sắt rung mạnh và đẩy nhau ra xa hơn. Mỗi mét sắt chỉ dài thêm một chút, nhưng tháp Eiffel cao khoảng 300 mét, nên mùa hè cả tháp cao thêm hơn 10 xăng-ti-mét."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "Một hòn thiên thạch bay qua bầu trời đêm, bên dưới một người Ai Cập cổ đang ngắm một hạt sắt nhỏ trên tay."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Và đây là một điều thú vị. Khoảng 6.000 năm trước, những miếng sắt đầu tiên con người dùng lại lấy từ thiên thạch, tức là những hòn đá rơi từ trên trời xuống!"
+        },
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Sắt từ trên trời rơi xuống ạ?"
+        },
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Vậy tháp Eiffel là tháp từ trên trời!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Không hẳn đâu Beo, sắt xây tháp được lấy từ quặng dưới lòng đất cơ."
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối và Beo vẫy tay chào, Bối cầm một cốc nước có viên đá nổi. Góc màn hình có nút đăng ký kênh Huy Kể Chuyện với logo trống đồng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Lần sau, mình sẽ cùng tìm hiểu vì sao viên nước đá lại nổi trên mặt nước. Nhớ đăng ký kênh Huy Kể Chuyện để không bỏ lỡ nhé. Tạm biệt các bạn!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Tháp Eiffel ở Pa-ri, nước Pháp, làm bằng sắt, xây xong năm 1889, cao khoảng 300 mét",
+      "source": "Kiến thức phổ thông (basic school knowledge)"
+    },
+    {
+      "claim": "Mọi vật, kể cả sắt, được tạo nên từ những hạt nhỏ xíu (nguyên tử) luôn chuyển động, rung động",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Nhiệt độ cho biết các hạt chuyển động nhanh hay chậm; nóng hơn thì các hạt chuyển động nhanh hơn",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Các nhà khoa học từ lâu đã thấy nhiệt liên quan chặt chẽ đến chuyển động của các hạt",
+      "source": "Heat"
+    },
+    {
+      "claim": "Khi bị nung nóng, các hạt rung mạnh hơn và thường cách xa nhau hơn, nên vật nở ra; khi lạnh đi thì vật co lại",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Vật rắn vẫn giữ nguyên hình dạng khi nở vì nhiệt",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Hầu hết mọi vật nở ra khi nóng (có vài ngoại lệ, như nước gần 4 độ C)",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Một mét sắt hay thép nóng thêm 1 độ dài thêm khoảng một phần trăm mi-li-mét (khối thép nở khoảng 0,2% thể tích khi nóng thêm 50 độ, tức chiều dài nở khoảng 0,0013% mỗi độ)",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Độ dài tăng thêm tỉ lệ với độ dài ban đầu và với độ nóng thêm, nên tháp cao 300 mét nóng thêm khoảng 30 độ sẽ cao thêm khoảng hơn 10 cm",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Nếu vật bị chặn không cho nở ra, bên trong sẽ sinh ra lực đẩy rất lớn",
+      "source": "Thermal expansion"
+    },
+    {
+      "claim": "Đường ray tàu hỏa có khe hở và cầu có khe co giãn để chừa chỗ cho sắt thép nở ra",
+      "source": "Kiến thức phổ thông (bài sự nở vì nhiệt, Vật lý THCS)"
+    },
+    {
+      "claim": "Vật để ngoài nắng có thể nóng hơn không khí xung quanh; nắp kim loại nở ra nhiều hơn lọ thủy tinh nên xả nước ấm làm nắp dễ mở",
+      "source": "Kiến thức phổ thông (basic school knowledge)"
+    },
+    {
+      "claim": "Khoảng 4000 năm trước Công Nguyên (khoảng 6.000 năm trước), người Sumeria và Ai Cập đã làm đồ vật nhỏ bằng sắt lấy từ thiên thạch",
+      "source": "Sắt"
+    },
+    {
+      "claim": "Sắt được tách ra từ quặng sắt",
+      "source": "Sắt"
+    }
+  ],
+  "shorts": [
+    1,
+    29,
+    30
+  ],
+  "thumbnail": "Tháp Eiffel tự cao lên?!",
+  "description": "Vì sao tháp Eiffel lại cao thêm hơn 10 cm mỗi mùa hè? Cùng anh Huy, anh Hùng, Bối và Beo khám phá sự nở vì nhiệt, từ những hạt nhỏ xíu rung rinh trong sắt đến khe hở trên đường ray và cầu. Có thêm một thử nghiệm an toàn với nắp lọ và nước ấm mà bé có thể làm cùng bố mẹ.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

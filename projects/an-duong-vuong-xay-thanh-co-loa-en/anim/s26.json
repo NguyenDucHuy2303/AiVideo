@@ -1,0 +1,191 @@
+{
+  "narration": "Mỵ Châu ngây thơ đâu biết, Trọng Thủy đã lén tráo lẫy thần bằng một chiếc lẫy thường. Trọng Thủy (vui vẻ): \"Ta về thăm cha ít hôm rồi sẽ quay lại với nàng.\" Mỵ Châu (buồn rầu): \"Chàng đi mau về nhé.\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "trong_thuy",
+        "place": "left",
+        "enter": "none",
+        "act": "give",
+        "face": "happy",
+        "then": "walk",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "my_chau",
+        "place": "right",
+        "enter": "none",
+        "act": "wave",
+        "face": "sad",
+        "then": "worry",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "au_lac",
+  "duration": 9.566666666666666,
+  "time": "dusk",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "trong_thuy",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#1e1e24",
+            "trim": "#9a2a2a",
+            "length": "shin",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#14141a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#9a2a2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "iris": "#2a1a10",
+          "eyeScale": 1
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "my_chau",
+      "type": "human",
+      "look": {
+        "body": "woman",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#ecd98f",
+            "trim": "#c8553d",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#7a4a2a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8c15a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "earrings": true,
+        "bracelets": true,
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "trong_thuy",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "trong_thuy",
+      "at": 4.78,
+      "do": "walk",
+      "face": "neutral",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 4.786666666666666
+    },
+    {
+      "actor": "my_chau",
+      "at": 0,
+      "do": "wave",
+      "face": "sad"
+    },
+    {
+      "actor": "my_chau",
+      "at": 4.78,
+      "do": "worry",
+      "face": "sad"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "trong_thuy",
+        "my_chau"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 3.44,
+      "type": "close",
+      "on": [
+        "trong_thuy"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 6.51,
+      "type": "close",
+      "on": [
+        "my_chau"
+      ],
+      "push": 0.05
+    }
+  ]
+}

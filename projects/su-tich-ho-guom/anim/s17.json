@@ -1,0 +1,512 @@
+{
+  "narration": "Từ đó, nghĩa quân ngày càng hăng hái. Lê Lợi cầm gươm thần xông pha trận mạc. Lưỡi gươm lóe sáng như tia chớp. Lê Lợi (hô to): \"Anh em, tiến lên!\" Nghĩa quân (hô to): \"Xông lên! Đuổi giặc cứu nước!\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "battle",
+    "actors": [],
+    "crowd": {
+      "id": "nghia_quan",
+      "count": 6,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [
+      "flash",
+      "embers"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "track"
+  },
+  "era": "le_so",
+  "duration": 10.966666666666667,
+  "time": "dusk",
+  "mood": "battle",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "nghia_quan_1",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "nghia_quan_2",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "nghia_quan_3",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "nghia_quan_4",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "nghia_quan_5",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 2180,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "nghia_quan_6",
+      "type": "human",
+      "look": {
+        "name": "Minh Thành Tổ",
+        "description": "The founder of the Ming Dynasty, driven by imperial ambitions and a desire to expand China's influence.",
+        "build": "average",
+        "skin": "#d0a070",
+        "hair": {
+          "style": "bun",
+          "color": "brown"
+        },
+        "headwear": "helmet",
+        "face": {
+          "shape": "square",
+          "eyes": "narrow",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#d9a06c"
+        },
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "brown"
+          }
+        },
+        "prop": {
+          "type": "sword",
+          "props": [
+            {
+              "type": "iron_whip",
+              "broken_whip": true
+            },
+            {
+              "type": "bamboo spear",
+              "color": "green"
+            },
+            {
+              "type": "bronze_axe",
+              "color": "brown"
+            },
+            {
+              "type": "shield",
+              "color": "brown"
+            },
+            {
+              "type": "horn",
+              "color": "brown"
+            }
+          ],
+          "scale": 1
+        }
+      },
+      "x": 2500,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "nghia_quan_1",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.966666666666667
+    },
+    {
+      "actor": "nghia_quan_1",
+      "at": 5.48,
+      "do": "charge"
+    },
+    {
+      "actor": "nghia_quan_2",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.966666666666667
+    },
+    {
+      "actor": "nghia_quan_2",
+      "at": 5.83,
+      "do": "charge"
+    },
+    {
+      "actor": "nghia_quan_3",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.966666666666667
+    },
+    {
+      "actor": "nghia_quan_3",
+      "at": 6.18,
+      "do": "charge"
+    },
+    {
+      "actor": "nghia_quan_4",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.966666666666667
+    },
+    {
+      "actor": "nghia_quan_4",
+      "at": 6.53,
+      "do": "charge"
+    },
+    {
+      "actor": "nghia_quan_5",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.966666666666667
+    },
+    {
+      "actor": "nghia_quan_5",
+      "at": 6.88,
+      "do": "charge"
+    },
+    {
+      "actor": "nghia_quan_6",
+      "at": 0,
+      "do": "charge",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 10.966666666666667
+    },
+    {
+      "actor": "nghia_quan_6",
+      "at": 7.23,
+      "do": "charge"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "flash",
+      "at": 5.48,
+      "power": 0.5
+    },
+    {
+      "fx": "embers",
+      "x": 600,
+      "at": 0,
+      "dur": 10.966666666666667,
+      "width": 2600
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "nghia_quan_1",
+        "nghia_quan_6"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.48,
+      "type": "full",
+      "on": [
+        "nghia_quan_1"
+      ],
+      "push": 0.06
+    }
+  ]
+}

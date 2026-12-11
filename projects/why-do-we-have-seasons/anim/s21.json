@@ -1,13 +1,13 @@
 {
   "castFile": "cast.json",
-  "duration": 14.97,
+  "duration": 19.3,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
   "set": {
     "name": "plain"
   },
-  "place": "a sunny backyard swimming pool",
+  "place": "an outdoor swimming pool on an early summer day",
   "cast": [
     {
       "id": "huy",
@@ -16,10 +16,24 @@
       "x": 0
     },
     {
-      "id": "mai",
+      "id": "hung",
       "type": "human",
-      "look": "mai",
-      "x": 250,
+      "look": "hung",
+      "x": -250,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": 240,
+      "facing": -1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": 415,
       "facing": -1
     }
   ],
@@ -31,10 +45,22 @@
       "face": "happy"
     },
     {
-      "actor": "mai",
+      "actor": "hung",
       "at": 0,
       "do": "worry",
       "face": "scared"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "laugh"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
     }
   ],
   "shots": [
@@ -43,14 +69,21 @@
       "type": "full",
       "on": [
         "huy",
-        "mai"
+        "hung",
+        "boi",
+        "beo"
       ],
       "share": 0.62
     }
   ],
   "mood": "playful",
+  "speakerShot": {
+    "type": "full",
+    "share": 0.6,
+    "push": 0.03
+  },
   "backdrop": {
-    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/c7c8f80426ac.png",
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/efe4fc9b68a2.png",
     "size": [
       768,
       448

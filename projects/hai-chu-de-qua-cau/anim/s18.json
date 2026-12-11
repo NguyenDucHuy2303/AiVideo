@@ -1,0 +1,74 @@
+{
+  "narration": "Mãi một lúc lâu, hai chú mới bò được lên bờ. Bộ lông bết lại, bộ râu nhỏ nước tong tong. Trông hai chú ướt như chuột lột.",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "left",
+        "enter": "none",
+        "act": "walk",
+        "face": "sad",
+        "then": "sit",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.6,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "walk",
+      "face": "sad",
+      "move": {
+        "by": 510,
+        "ease": "linear"
+      },
+      "dur": 8.6
+    },
+    {
+      "actor": "de_trang",
+      "at": 4.3,
+      "do": "sit",
+      "face": "sad"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "de_trang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

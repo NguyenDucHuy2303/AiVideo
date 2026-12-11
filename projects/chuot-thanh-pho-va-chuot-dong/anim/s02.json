@@ -1,0 +1,112 @@
+{
+  "narration": "Ngày xưa, ở một làng quê có lũy tre xanh bao quanh, có cánh đồng lúa chín vàng ươm. Dưới bờ ruộng có một cái hang nhỏ ấm áp. Đó là nhà của chú Chuột Đồng. Chuột Đồng (vui vẻ): \"Ôi, nắng sớm đẹp quá! Chào cánh đồng thân yêu nhé!\"",
+  "plan": {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "stretch",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.933333333333334,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "nong",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": 0,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "stretch",
+      "face": "joy"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 6.97,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 13.933333333333334,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "chuot_dong",
+        "chuot_pho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

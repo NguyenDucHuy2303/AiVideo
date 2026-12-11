@@ -1,0 +1,110 @@
+{
+  "narration": "Hổ (tức giận): \"Nhưng vẫn còn lão mèo kia. Lão biết hết các miếng võ của ta. Lão còn giỏi hơn ta!\" Thế là trong lòng hổ nảy ra một ý nghĩ thật xấu xa. Hổ (quát): \"Phải ăn thịt lão đi. Như thế thì chẳng còn ai giỏi hơn ta nữa!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "call",
+        "face": "angry",
+        "then": "raise",
+        "thenFace": "angry"
+      },
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11.366666666666667,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": 0,
+      "scale": 1.8,
+      "facing": -1
+    },
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "call",
+      "face": "angry",
+      "talk": 1,
+      "move": {
+        "by": -1080,
+        "ease": "linear"
+      },
+      "dur": 11.366666666666667
+    },
+    {
+      "actor": "ho",
+      "at": 5.68,
+      "do": "raise",
+      "face": "angry"
+    },
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 13.366666666666667
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho",
+        "meo"
+      ],
+      "push": 0.06
+    }
+  ]
+}

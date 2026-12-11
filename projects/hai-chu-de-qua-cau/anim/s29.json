@@ -1,0 +1,69 @@
+{
+  "narration": "Các bạn biết không, ngày xưa ở làng quê, ông bà ta nuôi sáu con vật quen thuộc gọi là lục súc, gồm dê, gà, chó, lợn, ngựa và trâu. Từ mấy trăm năm trước, đã có người tả cảnh làng quê có trâu bò, gà lợn, dê ngan thả khắp nơi. Trong mười hai con giáp, dê là con giáp Mùi, tượng trưng cho tính hiền hòa.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "trau",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 19.9,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "trau",
+      "type": "animal",
+      "look": {
+        "species": "buffalo",
+        "color": "#5a5a60"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "trau",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "trau",
+      "at": 9.95,
+      "do": "eat",
+      "face": "happy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "trau"
+      ],
+      "push": 0.06
+    }
+  ]
+}

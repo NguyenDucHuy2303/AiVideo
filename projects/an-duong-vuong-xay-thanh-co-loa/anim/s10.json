@@ -1,0 +1,226 @@
+{
+  "narration": "Ít lâu sau, vào một buổi sớm, mặt sông bỗng gợn sóng lăn tăn. Một con rùa lớn mai vàng óng ánh từ từ nổi lên. Rùa Vàng (dõng dạc): \"Ta là sứ giả của thần Thanh Giang, đến giúp nhà vua đây.\" An Dương Vương (mừng rỡ): \"Thật quý hóa quá! Xin mời sứ giả về thành.\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "rua_vang",
+        "place": "right",
+        "enter": "none",
+        "act": "swim",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "an_duong_vuong",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "joy",
+        "then": "bow",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle",
+      "glow"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "au_lac",
+  "duration": 13.866666666666667,
+  "time": "dawn",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "rua_vang",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#e0b432",
+            "trim": "#fff0a8",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dots"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#c99a20",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#fff0a8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#f0e6b8"
+        },
+        "beard": "#f0e6b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy",
+          "iris": "#4a3020",
+          "eyeScale": 1
+        },
+        "bracelets": true
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": -2420,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "rua_vang",
+      "at": 0,
+      "do": "swim",
+      "face": "proud"
+    },
+    {
+      "actor": "rua_vang",
+      "at": 6.93,
+      "do": "talk",
+      "face": "proud",
+      "talk": 1
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -520,
+        "ease": "out"
+      },
+      "dur": 6.24,
+      "face": "joy"
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 6.24,
+      "do": "still",
+      "face": "joy"
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 6.93,
+      "do": "bow",
+      "face": "joy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "rua_vang",
+      "at": 4.16,
+      "dur": 8.32
+    },
+    {
+      "fx": "glow",
+      "on": "rua_vang",
+      "at": 4.16,
+      "dur": 8.32
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "rua_vang",
+        "an_duong_vuong"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.99,
+      "type": "close",
+      "on": [
+        "rua_vang"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 9.43,
+      "type": "close",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.05
+    }
+  ]
+}

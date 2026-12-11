@@ -1,0 +1,744 @@
+{
+  "title": "How Did Sailors Find Their Way Before GPS?",
+  "question": "How did sailors find their way across the ocean before GPS?",
+  "answer": "Sailors looked for clues in nature, like clouds, waves and birds. They used the Sun and stars, especially the North Star, to find north and to tell how far north they were. A compass showed direction, and speed plus time told them how far they had gone. Later, a very accurate sea clock helped them work out how far east or west they were.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Bối and Beo stand on the deck of an old wooden sailing ship with blue ocean all around and no land anywhere. Beo leans over the rail looking down at a smiling fish."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Imagine you are on a wooden ship. Water in front, water behind, water everywhere. No phone. No map app. So which way is home?"
+        },
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "I would be totally lost!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "I would ask a fish!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to camera with a piece of wood tied to a long rope full of knots dangling from his hand, ocean behind him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is a surprise. Long ago, sailors measured how fast their ship was going with a piece of wood and a rope full of knots! Today we will find out how sailors found their way across the ocean before GPS. GPS is the helper in a phone or car that shows where you are."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối points proudly at an old paper sea map on a table. Next to it, a picture of open sea with no signs, just blue water."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "Easy. They used maps!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Great guess, and sailors did use maps. But a map only helps if you know where you are on it. In the middle of the sea there are no street signs and no houses. Just blue."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo hugs a toy sailboat that has a little thinking bubble with a house in it. Huy laughs beside him."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Maybe the boat remembers the way!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "A boat with a memory! I love that. But a boat just goes where the wind, the water and the sailors push it. So sailors needed clues. Finding your way like this is called navigation. The word comes from navis, an old Latin word for ship."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "map",
+        "what": "A map of the huge Pacific Ocean dotted with tiny islands. A Polynesian sailing canoe crosses the wide blue water between them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Our first clue hunters are the Polynesians. They are people from islands in the huge Pacific Ocean. Long ago, they crossed wide, open sea by reading the things all around them."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "An ocean view with an island hidden past the horizon. Labels point to a puffy cloud above it (cloud over land), birds, and waves."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Reading the sea? Like a book?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Kind of! Look up first. Some kinds of clouds form over land. So the right cloud far away can mean an island is hiding under it."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng kneels by a plastic tub of water with a brick island in the middle. He pushes small waves that bounce off the brick, and one splashes him in the face."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Watch my mini ocean. Waves hit the island and bounce back out. Whoops, right in my face!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Thanks, Hùng! Real waves do that too. They bounce off a shore and travel out to sea. So waves near land look different from waves far out."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "A Viking ship with a striped sail. A few birds fly ahead toward a faint line of land, and a whale tail splashes nearby. Beo points at the birds."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Animals are clues too. Some birds live only near land. The Vikings, sailors from the cold north of Europe, watched for birds like that. Sailors also knew that some fish and whales live only in certain places."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Follow the birdie!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "Four simple pictures in a row, a cloud, a wave, a bird and a fish, each with a big green tick and the label clue."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step one. The sea is full of clues, if you know how to read them."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "The ship deck at night under a sky full of stars and a moon. Bối looks up, a bit worried, at an empty sea with no birds."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "But what if there are no birds? Just water?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then sailors looked up at the Sun, the Moon and the stars. Finding your way with the sky is called celestial navigation. Celestial means of the sky."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A night sky where curved star trails circle around one still star labelled North Star. An arrow points straight down from it to the word north on the horizon."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "One star was extra special. Polaris, the North Star. Through the night, other stars seem to slowly turn across the sky. But the North Star stays in almost the same spot, right above the north."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Beo on Huy's shoulders, pointing at a big sparkly star. Huy points instead at a smaller, steady star."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Is it the biggest, shiniest star?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Good thinking, Beo! But no, it is not even the brightest. It is special because it stays put. So if you face it, you are facing north."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth with the equator drawn as a belt. A little sailor near the equator sees the North Star low near the horizon; a sailor farther north sees it high in the sky. The angle is marked."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is the clever part. The horizon is the line where the sea meets the sky. The higher the North Star is above it, the farther north you are. This tells sailors how far they are from the equator, the middle line around Earth. That is called latitude."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "Hùng holds up a brass sextant. Labels point to the frame shaped like a slice of a circle, the mirrors, the little telescope, the dark sun filters and the number scale."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Ta da! This is a sextant. It measures how high a star or the Sun is above the horizon."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It was invented about 300 years ago. Its frame is about one sixth of a circle, and its name comes from the Latin word for one sixth. It has dark filters for the Sun. Never look straight at the Sun yourself!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "A sailor on a tilting, rocking deck aims a sextant at a star and the horizon, both wobbling in a little view bubble but staying lined up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "A sextant even works on a rocking ship. Step two. The stars told sailors where north was and how far they were from the equator."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "A cloudy night with no stars at all. Sailors frown at the sky, and one holds up a small round compass that glows a little."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "Uh oh. What about cloudy nights?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then sailors needed a compass. Its needle is a tiny magnet. It turns until it points north, even when you cannot see a single star. The compass was first invented in China."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "labels",
+        "what": "A big compass circle with N, E, S and W, and the numbers 0, 90, 180 and 270 around the edge. Labels point to the needle and to the small marks called degrees."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Sailors split the compass circle into 360 tiny steps, called degrees. Then they could give an exact number for the direction to sail to each harbour. Their sea maps showed those numbers."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "At the back of a cartoon ship, Hùng throws a flat piece of wood tied to a rope with knots at equal gaps. The rope runs out over the side while Bối counts knots on her fingers."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Now speed! I throw this piece of wood into the water. It stays behind while the ship moves away."
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "The rope has knots tied at equal gaps. Sailors counted how many knots slid out over the side in a set amount of time. More knots in that time meant a faster ship."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng is wrapped up in the knotted rope like a parcel, grinning. Beo laughs and Bối looks surprised."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Wait, is that why boat speed is called knots?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes! Ships still measure speed in knots today."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Hùng is a knot too!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "A dot labelled known place, then a long arrow with three tags (which way, how fast, how long) ending at a dot labelled we are about here. A small bike rides along the arrow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now put it together. Start from a place you know. Then use which way you went, how fast, and for how long. Say you ride your bike about 10 kilometres each hour. After two hours, you are about 20 kilometres away. This is called dead reckoning."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A straight dotted line shows the planned path of a ship. A real path curves away from it, pushed by blue current arrows and wind arrows."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Christopher Columbus used dead reckoning to cross the Atlantic Ocean. But wind and ocean currents, which are like rivers inside the sea, push ships sideways. Small mistakes add up on a long trip. Step three. A compass shows the way, and speed plus time shows how far."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "map",
+        "what": "A globe with lines going across it, labelled north and south, and lines going from top to bottom, labelled east and west, with a big question mark on them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "One big puzzle was left. Sailors could find how far north or south they were. But how far east or west, called longitude, was very hard to know. Without seeing land, they could only make a good guess."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth spinning with the Sun on one side. One place has the Sun high overhead with a lunch plate; another place is still in the dark with a child asleep."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is the trick. Earth spins, so the Sun is highest in the sky at different times in different places."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Like when it is lunchtime here and still night somewhere far away!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "labels",
+        "what": "Hùng tiptoes, carrying a shiny clock in a wooden box. Labels point to the clock face, the wooden box and the name marine chronometer."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Careful, careful. This sea clock is very precious."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "In the 1700s, a clockmaker named John Harrison built a very accurate sea clock. It is called a marine chronometer. It kept the time from home, even on a rocking ship."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Left, a ship with the Sun high overhead, labelled noon on the ship. Right, the chronometer showing 2 o'clock, labelled time back home. A double arrow between them says difference."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When the Sun was highest over the ship, it was noon there. Sailors checked the home time on the clock. The difference between the two times told them how far east or west they had sailed."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "A clock that finds ships? Clever clock!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A timeline with simple icons from left to right: a canoe with birds, the North Star, a compass, a knotted rope, a sextant, a sea clock, a radio tower, and a satellite above Earth."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Later came radio navigation, in the early 1900s. Then, near the end of the 1900s, came GPS. Satellites, which are machines circling high above Earth, send signals to a small receiver. It works out where you are almost anywhere on Earth."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "A modern ship at sea with satellites high above. A screen on the ship shows a map with a blinking dot."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step four. A good clock solved east and west, and much later, satellites made it easy to find where you are almost anywhere on Earth."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A tidy living room. Hùng stands at the door with a notebook, counting steps toward the window. A grown-up watches from the sofa and a paper map lies on the floor."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Let's try dead reckoning at home! I start at the door, a place I know. Five steps toward the window. Turn. Three steps toward the table. I write it all down."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then draw your path on paper, one line for each part. Try it with a grown-up, in a clear room with nothing to trip on."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng ends up next to the sofa instead of the table, a cushion falling off. A dotted path on the floor slowly drifts away from the table."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Hmm. My paper says table. My feet say sofa."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "The sofa is an island!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Each step was a tiny bit off, and the small mistakes added up. Just like currents pushing a ship."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối stands at the table, crossing out the old path on the paper and drawing a fresh line starting from a little table drawing marked landmark."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "I know! When I see the table, I start counting again from there."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That is exactly what sailors did. When they spotted a landmark, like a mountain or a lighthouse, they knew where they were again and started fresh from there."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiles at the camera with five small icons around him, a bird, a star, a compass, a knotted rope and a sea clock."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So before GPS, sailors read nature's clues, used the Sun and stars, steered with a compass, counted speed and time, and later used a very good clock."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "A classroom at a sea school with a star chart on the wall. A student practises with a sextant, and Hùng proudly holds up his own sextant next to her."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Fun fact! Star navigation is still taught at sea schools today. Why? A sextant needs no electricity and no satellites. If everything else stops working, the stars still work."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "See? My sextant never needs charging!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "host",
+        "what": "Huy, Bối and Beo wave at the camera as a flock of birds flies across the sky in a V shape. A big Subscribe to Ask Huy button glows at the bottom."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Next time, a new question. Some birds fly very, very far without any map. How do they find their way? Subscribe to Ask Huy so you don't miss it!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Follow the birdie!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Navigation is the methods used to learn where you are and how to get to another place; the word comes from the Latin navis, meaning ship.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "GPS is a system of satellite transmitters; a small receiver finds your location almost anywhere on Earth. It replaced other radio methods in the late 20th century.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Radio navigation was invented in the early 20th century.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Polynesians used things found all around them to find their way across large areas of open ocean.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Some types of clouds form over land, and waves can bounce off a shore and travel out to sea; waves near land are different from those at high seas.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Some fish, whales or birds live only in one place or near land, so they told sailors whether land was near.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "The Vikings used Polaris (the North Star) to find north and used birds to tell if land was nearby.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Using the stars, Sun and Moon to find your way is called celestial navigation.",
+      "source": "Celestial navigation"
+    },
+    {
+      "claim": "Polaris stays in the same place and points north; the angle between Polaris and the horizon gives latitude, the distance from the equator.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Polaris is not the brightest star in the sky.",
+      "source": "Basic school knowledge"
+    },
+    {
+      "claim": "The Earth spins, so noon comes at different times in different places.",
+      "source": "Basic school knowledge"
+    },
+    {
+      "claim": "A sextant measures the angle between a star or the Sun and the horizon; its principle was first used around 1731 (about 300 years ago).",
+      "source": "Sextant"
+    },
+    {
+      "claim": "A sextant's frame is about one sixth of a circle and its name comes from the Latin word for one sixth; it has filters for looking at the Sun.",
+      "source": "Sextant"
+    },
+    {
+      "claim": "A sextant does not need a steady aim, so it works on a moving ship, and it needs no electricity or GPS signals.",
+      "source": "Sextant"
+    },
+    {
+      "claim": "A compass needle is magnetic and turns to line up with Earth's magnetic field, showing direction; the compass was first invented in China.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "The compass was divided into 360 degrees, and the first sea charts showed the bearing to sail from one harbour to another.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Sailors threw a log tied to a rope with knots at regular gaps and counted the knots to measure speed; that is why ship speed is measured in knots.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "Dead reckoning works out your position from a known starting place plus speed, direction and time; distance equals speed times time.",
+      "source": "Dead reckoning"
+    },
+    {
+      "claim": "Dead reckoning does not account for drift from wind and currents, and its small errors add up over long journeys.",
+      "source": "Dead reckoning"
+    },
+    {
+      "claim": "Seeing a known landmark part way through a journey gives a new, exact starting point.",
+      "source": "Dead reckoning"
+    },
+    {
+      "claim": "Christopher Columbus relied on dead reckoning on his trips across the Atlantic.",
+      "source": "Dead reckoning"
+    },
+    {
+      "claim": "Before accurate clocks, sailors could not know their longitude (east or west) without landmarks; an accurate clock made it possible.",
+      "source": "Navigation"
+    },
+    {
+      "claim": "John Harrison developed the marine chronometer in the 18th century.",
+      "source": "Dead reckoning"
+    },
+    {
+      "claim": "Star navigation is still taught in all sea schools because it does not need special electronics.",
+      "source": "Navigation"
+    }
+  ],
+  "shorts": [
+    1,
+    11,
+    16,
+    32
+  ],
+  "thumbnail": "Lost at Sea, No GPS?",
+  "description": "How did sailors cross huge oceans with no phones and no GPS? Huy, Hùng, Bối and Beo look at clouds, waves and birds, the North Star, the compass, a rope full of knots and a very special sea clock to find out. This is a gentle science and history lesson for kids aged 6 to 12, and it ends with a safe step-counting game you can try at home with a grown-up.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

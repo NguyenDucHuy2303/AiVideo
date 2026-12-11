@@ -1,0 +1,172 @@
+{
+  "narration": "Các con vật nhỏ sợ lắm. Chúng trốn hết vào hang, vào bụi, chẳng dám ra kiếm ăn. Khu rừng xanh bỗng vắng lặng, buồn hiu. Gà Trống (buồn rầu): \"Mấy hôm nay chẳng dám ra bới đất, đàn con đói cả rồi.\" Hươu (thở dài): \"Biết bao giờ rừng mình mới được yên vui như trước đây?\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "huou",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "crowd": {
+      "id": "ga_con",
+      "count": 3,
+      "act": "sit",
+      "then": "sit"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 13.966666666666667,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ga_trong",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#d9541e"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "huou",
+      "type": "animal",
+      "look": {
+        "species": "deer",
+        "color": "#b8803f"
+      },
+      "x": 520,
+      "scale": 1.1,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_1",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 900,
+      "scale": 0.38,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_2",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1220,
+      "scale": 0.40800000000000003,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_3",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1540,
+      "scale": 0.38,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ga_trong",
+      "at": 0,
+      "do": "sit",
+      "face": "sad"
+    },
+    {
+      "actor": "ga_trong",
+      "at": 6.98,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    },
+    {
+      "actor": "huou",
+      "at": 0,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "huou",
+      "at": 6.98,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    },
+    {
+      "actor": "ga_con_1",
+      "at": 0,
+      "do": "sit"
+    },
+    {
+      "actor": "ga_con_1",
+      "at": 6.98,
+      "do": "sit"
+    },
+    {
+      "actor": "ga_con_2",
+      "at": 0,
+      "do": "sit"
+    },
+    {
+      "actor": "ga_con_2",
+      "at": 7.33,
+      "do": "sit"
+    },
+    {
+      "actor": "ga_con_3",
+      "at": 0,
+      "do": "sit"
+    },
+    {
+      "actor": "ga_con_3",
+      "at": 7.68,
+      "do": "sit"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ga_trong",
+        "huou"
+      ],
+      "push": 0.06
+    }
+  ]
+}

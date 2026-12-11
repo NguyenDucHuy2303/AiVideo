@@ -1,0 +1,176 @@
+{
+  "title": "Candy canes were made to keep kids quiet?",
+  "question": "Did you know candy canes may come from a choir leader who wanted noisy kids to be quiet?",
+  "answer": "According to legend, a choir leader in Germany gave children candy sticks bent like a shepherd's hook to keep them quiet in church, and that may be where candy canes come from.",
+  "description": "A sweet legend says the candy cane began with a choir leader who wanted quiet children. Is it true? Nobody is sure, but it is a fun story!",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A big red and white candy cane hangs on a green Christmas tree. A small question mark floats above it, and a tiny choir of children peeks out from behind the tree."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Did you know candy canes may come from a choir leader who wanted noisy kids to be quiet?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "Long ago town in the 1600s. A candy maker holds up a plain, straight white candy stick. A small sign says 1600s."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Long ago, in the 1600s, white sticks of candy were popular. They were straight, with no stripes."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "A candy pencil!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "Inside a church in Germany. A choir leader waves his arms, while the children in the choir wriggle, yawn and whisper."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Legend says a choir leader in Germany had a problem. Church services were long, and the children got wriggly and noisy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "The choir leader hands a candy stick to each child. The children sit still with candy in their mouths and happy faces. Hùng stands at the side with a tray of candy, one stick stuck to his hand."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "So he asked the candy makers to bend the sticks. Then he gave them to the children to keep them quiet."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Mmm, I cannot talk, my hand is stuck to the candy!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "visual": {
+        "kind": "compare",
+        "what": "Left, a straight candy stick. Right, a candy cane bent at the top. Next to it, a shepherd with a long stick with a hook, catching a little sheep. Arrow from the straight stick to the bent one."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Legend says he asked the candy makers to bend the tops. The bent stick looked like a shepherd's hook, a long stick that helps catch sheep."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "visual": {
+        "kind": "scene",
+        "what": "A Christmas tree with candy canes hanging on the branches. A small label with a question mark and the word Legend. Bối and Beo look up at the tree."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Today we hang candy canes on Christmas trees. Nobody knows for sure if the story is true. That is why it is called a legend."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "A legend in my tree!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiles next to a big candy cane. Text on screen says Follow Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Wow, a quiet choir may be why we have candy canes! Follow Ask Huy for more surprising facts."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "In the 17th century, white sticks of candy were popular, but they were not colorful.",
+      "source": "Candy cane"
+    },
+    {
+      "claim": "According to legend, a choir leader in Germany asked candy makers to bend the sticks to look like shepherd's staffs.",
+      "source": "Candy cane"
+    },
+    {
+      "claim": "According to legend, he gave the candy canes to children to keep them quiet during church services.",
+      "source": "Candy cane"
+    },
+    {
+      "claim": "A shepherd's crook is a long stick with a hook at one end, used by a shepherd to manage and sometimes catch sheep.",
+      "source": "Shepherd's crook"
+    },
+    {
+      "claim": "The Christmas tree is a tradition of Christmas, decorated with lights and ornaments.",
+      "source": "Christmas tree"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

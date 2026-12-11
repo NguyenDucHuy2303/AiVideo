@@ -1,0 +1,204 @@
+{
+  "narration": "Từ đó, Bộ Lĩnh đánh đâu thắng đó, dễ như chẻ tre. Người ta gọi ông là Vạn Thắng Vương. Bác nông dân (hô to): \"Vạn Thắng Vương! Vạn Thắng Vương!\"",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "dinh_tien_hoang",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "shout",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 7.966666666666667,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "dinh_tien_hoang",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a1f1f",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1010",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "bac_nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c08850",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a7050",
+            "trim": "#5a4a30",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a3a28",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4a30",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#2a2a2a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 0,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 3.98,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 0,
+      "do": "cheer",
+      "face": "shout"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 3.98,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 7.966666666666667,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "dinh_tien_hoang",
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 2.87,
+      "type": "close",
+      "on": [
+        "dinh_tien_hoang"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 5.42,
+      "type": "close",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.05
+    }
+  ]
+}

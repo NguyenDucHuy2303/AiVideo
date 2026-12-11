@@ -1,0 +1,32 @@
+{
+  "slug": "su-tich-mai-an-tiem-va-qua-dua-hau",
+  "topic": "Sự tích Mai An Tiêm và quả dưa hấu",
+  "status": "review",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-10T09:30:07.967Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-10T09:39:32.161Z",
+      "status": "review"
+    }
+  ],
+  "kind": "truyền thuyết",
+  "era": "van_lang",
+  "summary": "Mai An Tiêm là người được vua Hùng quý mến, nhưng bị hiểu lầm là kiêu căng nên cùng vợ con bị đày ra đảo hoang. Nhờ theo dõi đàn chim, gia đình gieo hạt lạ và trồng được loại quả ruột đỏ ngọt mát gọi là dưa hấu. Nhờ chăm chỉ và không nản lòng, họ vượt qua gian khó và được vua Hùng cho về đất liền.",
+  "by": "claude-opus",
+  "art": {
+    "style": "dong_ho",
+    "intro": "trong_dong",
+    "outro": "trong_dong",
+    "suggest": {
+      "style": "dong_ho",
+      "intro": "trong_dong",
+      "outro": "trong_dong",
+      "why": "Đây là truyền thuyết thời Hùng Vương gắn với đời sống dân dã nên tranh Đông Hồ hợp nhất, còn trống đồng mở đầu và kết thúc đậm chất Văn Lang.",
+      "by": "brain"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "narration": "Các bạn nhỏ ơi, chúng mình không nên khoác lác, cũng đừng dựa hơi người khác để làm oai nhé. Sức mạnh thật sự đến từ chính mình, từ việc chăm ngoan, học giỏi và sống thật thà. Hãy giống như chú Thỏ, bình tĩnh, nhanh trí và dũng cảm nói ra sự thật. Nếu các bạn thích câu chuyện hôm nay, hãy nhấn đăng ký kênh Huy Kể Chuyện để nghe thật nhiều chuyện hay nữa nhé. Hẹn gặp lại các bạn!",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "cu_ong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 22.833333333333332,
+  "time": "dusk",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cu_ong",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "ngu_than",
+            "color": "#1f2430",
+            "trim": "#1f2430",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#f5f5f0",
+            "length": "ankle"
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#d9d9d9"
+        },
+        "headwear": "khan_xep",
+        "beard": "#e6e6e6",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#ffffff"
+      },
+      "x": 520,
+      "scale": 0.6,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cu_ong",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "cu_ong",
+      "at": 11.42,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "cu_ong",
+      "at": 6.85,
+      "dur": 13.7
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "cu_ong",
+        "tho"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 11.42,
+      "type": "close",
+      "on": [
+        "cu_ong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

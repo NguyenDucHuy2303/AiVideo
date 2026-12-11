@@ -15,6 +15,7 @@
  *          explainer board): the zoom is held down so the whole group fits, push or not
  *   follow: keep tracking the subject sideways (default: only "track" and moving subjects)
  *   ease:  seconds to move from the previous shot instead of cutting
+ *   hold:  seconds: frame everyone where they stand at that time, and keep still the whole shot
  *   sizeLag: the camera reacts to a change of size this late (default 0.5 s), like an
  *          operator: a growing giant first bursts out of the frame, then the camera pulls back
  */
@@ -52,8 +53,11 @@
       return { x, y: part[1] + (lift + (shot.dy || 0) * H) / z, z };
     }
     // Everything the shot is on must fit: the union of their boxes, sized a little late.
-    const sized = ids.map((id) => ctx.pointsAt(id, Math.max(shot.at, t - (shot.sizeLag ?? 0.5))));
-    const place = shot.follow || shot.type === "track" || moving || moved ? pts : ptsLock;
+    // hold: framed once, from where everyone stands at that time (people changing places at the
+    // start of a scene beside a board: the camera keeps still instead of breathing with them).
+    const held = shot.hold !== undefined ? ids.map((id) => ctx.pointsAt(id, shot.hold)) : null;
+    const sized = held || ids.map((id) => ctx.pointsAt(id, Math.max(shot.at, t - (shot.sizeLag ?? 0.5))));
+    const place = held || (shot.follow || shot.type === "track" || moving || moved ? pts : ptsLock);
     const boxH = Math.max(...sized.map((p) => p.box[3] - p.box[1]));
     const boxW = Math.max(...sized.map((p) => p.box[2] - p.box[0])) + (Math.max(...place.map((p) => p.feet[0])) - Math.min(...place.map((p) => p.feet[0])));
     const left = Math.min(...place.map((p) => p.box[0])), right = Math.max(...place.map((p) => p.box[2]));
@@ -73,6 +77,8 @@
     // Off the ground (flying): rise with the subject; followY < 1 lets it drift up the frame.
     const top = Math.min(...place.map((p) => p.box[1])), bottom = Math.max(...place.map((p) => p.box[3]));
     if ((shot.follow || shot.type === "track") && bottom < -40) y = Math.min(y, lerp(y, (top + bottom) / 2, shot.followY ?? 1));
+    // Whole people keep their feet in the frame, those standing nearer (lower) too.
+    if (shot.type !== "medium" && bottom > 0) y = Math.max(y, bottom - (H * 0.47) / z);
     // In a region: the group's middle at the region's middle (the screen's middle is the camera's x).
     const x = shot.region ? cx - (((shot.region[0] + shot.region[1]) / 2 - 0.5) * W) / z : cx + leadPx / z + ((shot.dx || 0) * W) / z;
     // (people at the sides, not in the shot: all in or all out, never cut through the head)

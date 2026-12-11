@@ -1,0 +1,106 @@
+{
+  "castFile": "cast.json",
+  "duration": 8.33,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><icon name=\"honey jar\" x=\"100\" y=\"150\" size=\"280\" data-in=\"0\"/><g fill=\"#fff\" stroke=\"#3a2a20\" stroke-width=\"3\" data-in=\"2\"><polygon points=\"180,340 200,330 210,350 190,360\"/><polygon points=\"240,380 260,370 270,390 250,400\"/><polygon points=\"280,330 300,325 305,345 285,350\"/><polygon points=\"210,410 230,405 235,425 215,430\"/></g><text x=\"240\" y=\"520\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" text-anchor=\"middle\" data-in=\"2\">Sugar crystals</text><path d=\"M440 320 H540\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"16 12\" class=\"flow\" data-in=\"4\"/><polygon points=\"540,295 580,320 540,345\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"4\"/><icon name=\"honey jar\" x=\"640\" y=\"130\" size=\"250\" data-in=\"5\"/><path d=\"M600 400 H880 Q870 500 740 500 Q610 500 600 400Z\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"5\"/><path d=\"M690 100 Q670 70 690 40 M760 100 Q740 70 760 40 M830 100 Q810 70 830 40\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"5\" class=\"pulse\" data-in=\"6\"/><text x=\"740\" y=\"550\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" text-anchor=\"middle\" data-in=\"5\">Warm and runny</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "honey jar": {
+        "body": "<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"m22 5l-6-1.141L10 5v1l6 1.394L22 6z\"/><path fill=\"#aeddff\" d=\"M7.895 6C6.296 6 5 7.226 5 8.738v18.524C5 28.774 6.296 30 7.895 30h16.21C25.704 30 27 28.774 27 27.262V8.738C27 7.226 25.704 6 24.105 6z\"/><path fill=\"#bebebe\" d=\"M8 3.5A1.5 1.5 0 0 1 9.5 2h13a1.5 1.5 0 0 1 0 3h-13A1.5 1.5 0 0 1 8 3.5\"/><rect width=\"2\" height=\"20\" x=\"22\" y=\"8\" fill=\"#fff\" rx=\"1\"/><path fill=\"#9b9b9b\" d=\"M9.999 14A1 1 0 0 0 9 15v5a1 1 0 0 0 .999 1H22a1 1 0 0 0 1-1v-5a1 1 0 0 0-.999-1z\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 5
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

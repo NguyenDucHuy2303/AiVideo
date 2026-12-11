@@ -1,0 +1,330 @@
+{
+  "narration": "Các cụ già trong vùng thấy vậy, ngồi dưới gốc cây bàn nhau. Cụ già (ngạc nhiên): \"Đứa bé này khí phách như thế, ắt sẽ làm nên việc lớn. Chúng ta không theo, sau này hối thì đã muộn!\" Cụ già (quyết tâm): \"Phải đấy, ta hãy dẫn con cháu đến theo cậu ấy!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "me",
+        "place": "left",
+        "enter": "none",
+        "act": "give",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "mat"
+    ],
+    "shot": "medium",
+    "crowd": {
+      "id": "cu_gia",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "ngo_dinh_le",
+  "duration": 11.433333333333334,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "mat",
+        "x": 260
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "me",
+      "type": "human",
+      "look": {
+        "body": "woman",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e3f6b",
+            "trim": "#1f2a4a",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#222c4a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#7a6a4a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "bracelets": true,
+        "prop": {
+          "type": "bowl"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "button",
+          "brows": "thin"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "cu_gia_1",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 900,
+      "scale": 0.9025,
+      "facing": -1
+    },
+    {
+      "id": "cu_gia_2",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 1220,
+      "scale": 0.969,
+      "facing": -1
+    },
+    {
+      "id": "cu_gia_3",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.9025,
+      "facing": -1
+    },
+    {
+      "id": "cu_gia_4",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a5a38",
+            "trim": "#4a3820",
+            "length": "ankle",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#4a3820",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#e8e8e8"
+        },
+        "beard": "#f0f0f0",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true,
+          "mustache": "droopy"
+        }
+      },
+      "x": 1860,
+      "scale": 0.969,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "me",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "cu_gia_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cu_gia_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cu_gia_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "cu_gia_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "me"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.72,
+      "type": "full",
+      "on": [
+        "me"
+      ],
+      "push": 0.06
+    }
+  ]
+}

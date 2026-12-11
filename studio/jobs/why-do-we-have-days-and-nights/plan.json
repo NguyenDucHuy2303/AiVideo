@@ -1,0 +1,708 @@
+{
+  "title": "Why Do We Have Days and Nights? | Ask Huy",
+  "question": "Why do we have days and nights?",
+  "answer": "Earth is a ball that spins around once in about 24 hours. The side facing the Sun has daytime and the side facing away has nighttime, so as Earth turns, every place moves from day into night and back again.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối and Beo in pajamas at a bedroom window, the sky outside changing from orange to dark blue, with Huy standing beside them."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, every evening the sky gets dark. Where does all the daylight go?"
+        },
+        {
+          "who": "Beo",
+          "how": "worried",
+          "text": "Did somebody switch off the sky?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Nobody switched it off, Beo. And here is a surprise. Right now, you are zooming along super fast, and you can't even feel it!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiling at the camera, with a small spinning Earth and a glowing Sun floating behind him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Hi friends, welcome to Ask Huy! Today we will find out why we have days and nights. Where does the Sun go at night? And why don't we feel ourselves zooming? Let's find out together!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối in a park pointing up at the Sun, with a dotted curved path drawn across the sky from one hill to another."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "I know! The Sun goes around the Earth. It comes up in the morning, travels across the sky, and goes down behind the hills at night."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That's a really smart guess, Bối. It truly looks like that! For thousands of years, many grown-up thinkers believed the same thing."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo imagining a cartoon Sun wearing a nightcap, snoring in a little bed, inside a thought bubble."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Maybe the Sun gets tired and goes to bed!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "A sleepy Sun in pajamas! I love it. But the Sun never sleeps. It keeps shining all the time. So if the Sun isn't going anywhere, something else must be moving. What could it be?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A big glowing Sun on the left and a much smaller Earth on the right. The side of Earth facing the Sun is bright, the back side is dark blue. Labels say Sun and Earth."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Let's start with two balls. The Sun is a giant ball of very hot, glowing gas. It is so big that about a million Earths could fit inside it. Our Earth is a ball too, made of rock and water, floating in space."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng in a dim room holding a desk lamp pointed at a big blue ball on a stand. Only the front of the ball is lit; the back is in shadow."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Ta-da! I brought a lamp and a ball. The lamp is the Sun, and the ball is the Earth."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Look closely. The lamp only lights up the side of the ball that faces it. The back of the ball stays in shadow."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The light can't shine around the corner!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "Earth split into a bright half labelled Daytime, with a child in a sun hat, and a dark half labelled Nighttime, with a child asleep in bed."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Our Earth works the same way. The side facing the Sun has daytime. The side facing away from the Sun has nighttime."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So right now, half of the whole world is in the dark?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes! About half of Earth is always having night."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holding up one finger, next to a small picture of a half-lit Earth."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Here is our first big idea. The Sun can only light up the half of Earth that is facing it."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng spinning a wooden top on a table, with Bối and Beo leaning in close to watch."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "joyfully",
+          "text": "Watch my spinning top go!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Earth spins too, just like this top. It turns around an invisible line through its middle. That line is called the axis. Axis just means the middle line that something spins around."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "Earth with a dotted line going through it from top to bottom. Labels read Axis, North Pole at the top, and South Pole at the bottom on icy white Antarctica."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Earth's axis comes out at two places. At the top is the North Pole. At the bottom is the South Pole, in a cold, icy land called Antarctica. There is no real stick there, of course. It's an imaginary line."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "count",
+        "what": "Hùng holding a huge round clock with the numbers 1 to 24; beside him, Earth with a circular arrow showing one full turn."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I brought the biggest clock I could find!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Perfect, because Earth takes about 24 hours to spin around one time. That's what one day is. One spin, with daytime and nighttime together."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "arrows",
+        "what": "A spinning Earth with a tiny house on it. Curved arrows show the house moving out of the dark side into the bright side, then around into the dark again."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now let's put a tiny house on Earth. As Earth turns, the house rolls out of the shadow into the sunlight. Good morning! Hours later, it turns away from the Sun. Good night!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "The house went all the way around!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holding up two fingers, next to a small Earth with a curved spinning arrow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Big idea number two. Earth spins, so your home keeps moving from the sunny side to the dark side, and back again."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối looking out of a car window, with the trees outside drawn blurry and streaking backward."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "But Huy, I can see the Sun moving across the sky. How can that be?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Remember riding in a car? The trees outside seem to rush backward. But the trees aren't running. You are the one moving!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Oh right, trees can't run!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "An old-time Indian scholar, Aryabhata, sitting in a small wooden boat on a calm river at dusk. Palm trees on the bank have little lines showing they seem to slide backward, and stars twinkle above."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "About 1,500 years ago, an astronomer from India named Aryabhata had this same idea. An astronomer is a person who studies the sky. He said a man in a boat sees the riverbank moving the other way. In the same way, Earth's turning makes the stars look like they move."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Earth with a big arrow showing it spins toward the east. A tiny person stands on Earth watching the Sun peek over the east edge. Hùng stands nearby holding a sign that says East."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "I'm holding the East sign!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Earth spins toward the east. So our side turns to meet the Sun from the east first. That's sunrise. In the evening, our side turns away, and the Sun seems to sink in the west. That's sunset."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Beo with his arms stretched out wide, staring at a picture of the Sun standing still while a small Earth turns beside it."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "So the Sun is just standing still?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "For days and nights, yes! The Sun stays in its place, and we do the turning. About 500 years ago, a scientist named Copernicus helped people start to understand this."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holding up three fingers, with a cartoon Sun sitting calmly behind him and a little Earth spinning."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Big idea number three. The Sun doesn't really race across the sky. We are the ones turning."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Earth's middle belt with a long speed arrow labelled about 1,670 km per hour, next to a small car with a short arrow labelled about 100 km per hour."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "So how fast are we turning? At the equator, the imaginary belt around Earth's middle, the ground moves about 1,670 kilometres every hour. That's more than 10 times faster than a fast car on a highway!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Whoa, that's so fast!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth with long arrows at the equator and shorter and shorter arrows toward the poles. In the corner, Hùng spins on the spot with dizzy swirls above his head."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "But at the North and South Poles, the ground hardly travels at all. You would just turn slowly on the spot."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Like this? Spin, spin, spin... whoa, I'm dizzy!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Hùng is a little Earth!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "The family sitting in a smooth train, with a cup of juice resting perfectly still on the table."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Then why don't I feel it?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Because Earth turns very smoothly, at almost exactly the same speed all the time. On a smooth train, your juice sits still in its cup. And the air, the houses and the oceans all spin along with us."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "map",
+        "what": "A world map with the Americas side dark and children asleep in bed, and the Vietnam side bright and sunny with children eating lunch."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "And because only half of Earth is lit at a time, when it's lunchtime in Vietnam, children on the east coast of America are fast asleep in the middle of the night!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "So somebody, somewhere, is always having breakfast!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "A night forest under the stars with an owl on a branch, a bat flying, and a moth near a flower, all wide awake."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Night is useful too. Some animals, like owls and bats, are nocturnal. That means they are awake at night and sleep in the day. And plants use food energy they saved up in the sunshine."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Night owls say hello!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holding up four fingers, next to a small Earth that is half day and half night."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Big idea number four. Earth spins fast but smoothly, and it is always day somewhere and night somewhere else."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A table with a torch, an orange and a small star sticker. Hùng lays them out neatly."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Want to try it at home? Ask a grown-up to help. You need a torch, an orange, and a little sticker."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Put the sticker on the orange. That's your home. Make the room a little dark, and shine the torch at the orange."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Bối holding the orange at its top and bottom and turning it slowly in the torch beam, with the sticker moving from shadow into light. Behind her, an orange rolls off the table."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "I'm turning it slowly. Look, the sticker comes into the light. Sunrise! Now it goes to the dark side. Sunset!"
+        },
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "My turn. Faster, faster... oops! My Earth rolled under the sofa!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Catch the planet!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "compare",
+        "what": "On the left, Earth with a short night bar. On the right, yellow Venus with a very long night bar labelled about 58 Earth days."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine if Earth turned super slowly. Some planets really do! On Venus, one night lasts about 58 Earth days. That's almost two whole months of darkness."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "That's a really long bedtime!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth spinning beside the Sun, with a curved arrow, the facing half bright, the other half dark, and a small 24-hour clock."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "So why do we have days and nights? Because Earth is a spinning ball. The side facing the Sun has day, the side facing away has night, and one whole spin takes about 24 hours."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "count",
+        "what": "A simple timeline from long, long ago, with a short day bar, to today, with a slightly longer day bar. The Moon gently tugs Earth with a soft arrow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And here's a fun fact. The Moon gently pulls on Earth, and that slows Earth's spin a tiny, tiny bit. So long, long ago, a day was shorter than it is today!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "I want a longer day, for more playing!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "You'd have to wait a very, very long time, Beo!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "All four waving under a night sky with a row of Moon shapes, from thin crescent to full Moon, and a Subscribe to Ask Huy button."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we'll answer a new question. Why does the Moon change its shape? Subscribe to Ask Huy so you don't miss it!"
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "And I'll bring a new experiment!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Bye bye!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Earth spins around its own middle line, called an axis.",
+      "source": "Earth's spin"
+    },
+    {
+      "claim": "The axis meets Earth at the North Pole and the South Pole; the South Pole is in Antarctica.",
+      "source": "Earth's spin"
+    },
+    {
+      "claim": "Earth spins once in about 24 hours compared to the Sun; that is one day, including daytime and nighttime.",
+      "source": "Day"
+    },
+    {
+      "claim": "The side of Earth facing the Sun has daytime; the side facing away has nighttime.",
+      "source": "Day"
+    },
+    {
+      "claim": "Daylight lights one side of Earth, leaving the other in darkness.",
+      "source": "Night"
+    },
+    {
+      "claim": "Earth's rotation causes sunrise and sunset to appear.",
+      "source": "Night"
+    },
+    {
+      "claim": "Earth spins toward the east.",
+      "source": "Earth's spin"
+    },
+    {
+      "claim": "The Sun appears to rise in the east and set in the west.",
+      "source": "basic school knowledge"
+    },
+    {
+      "claim": "The Sun is a huge ball of hot glowing gas; about a million Earths could fit inside it.",
+      "source": "basic school knowledge"
+    },
+    {
+      "claim": "For a long time, most thinkers (following Aristotle and Ptolemy) believed the sky turned around a still Earth.",
+      "source": "Earth's rotation"
+    },
+    {
+      "claim": "In 499 CE (about 1,500 years ago) the Indian astronomer Aryabhata said Earth rotates and used the boat analogy for the stars' apparent motion.",
+      "source": "Earth's rotation"
+    },
+    {
+      "claim": "The modern understanding of Earth's rotation began to be established with Copernicus in 1543 (about 500 years ago).",
+      "source": "Earth's rotation"
+    },
+    {
+      "claim": "At the equator, Earth's surface moves at about 1,670 km/h; the speed drops to zero at the poles.",
+      "source": "Earth's rotation"
+    },
+    {
+      "claim": "A fast car on a highway goes about 100 km/h, so 1,670 km/h is about 16 times faster.",
+      "source": "basic school knowledge"
+    },
+    {
+      "claim": "When it is midday in Vietnam it is the middle of the night in much of America (different time zones).",
+      "source": "basic school knowledge"
+    },
+    {
+      "claim": "Nocturnal animals are active at night; bats and moths are nocturnal.",
+      "source": "Night"
+    },
+    {
+      "claim": "Plants store energy made in sunlight as starch to use at night.",
+      "source": "Night"
+    },
+    {
+      "claim": "On Venus, night lasts about 58 Earth days.",
+      "source": "Night"
+    },
+    {
+      "claim": "Earth's spin is slowing because the Moon pulls on Earth, so long ago a day was shorter.",
+      "source": "Earth's spin"
+    }
+  ],
+  "shorts": [
+    1,
+    29,
+    30
+  ],
+  "thumbnail": "Where Does The Sun Go?",
+  "description": "Where does the Sun go at night? Huy, Hùng, Bối and Beo find out that Earth is a giant spinning ball, and that's why we get days and nights. Kids can try a simple, safe experiment at home with a torch, an orange and a sticker, helped by a grown-up.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

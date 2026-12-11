@@ -1,0 +1,196 @@
+{
+  "title": "The Food That Never Goes Bad",
+  "question": "Did you know honey can stay good to eat for thousands of years?",
+  "answer": "Honey almost never spoils, because most microbes cannot grow in it, so honey found in ancient Egyptian tombs was still edible after thousands of years.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A golden jar of honey glowing in the middle of the picture, with a big question mark above it and a sparkling clock behind it spinning fast."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Did you know a jar of honey can stay good for thousands of years?"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Thousands? My cake goes yucky in one day!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Inside an ancient Egyptian tomb with painted walls, Hùng holds a lantern next to old clay jars. One jar is open and shows golden honey."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Look! Scientists found jars of honey inside ancient Egyptian tombs."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Could people still eat it?"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Yes! It was still edible after thousands of years."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "A zoom into a slice of bread with tiny cartoon microbes happily munching and growing on it. Beside it, a drop of honey with the same microbes looking stuck and sad."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Food goes bad when tiny living things called microbes grow in it. Most microbes cannot grow in honey."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "A honey drop shown as a cross-section filled with many sugar cubes and just one tiny water droplet. Thirsty microbes with tongues out stand outside."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Honey is very sugary and has very little water."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "So the microbes get thirsty and give up!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "A cartoon honeybee flies from a flower to a honeycomb with six-sided cells filling with golden honey."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "Bees make honey from flower nectar and keep it safe in their honeycomb."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "compare",
+        "what": "Left, a jar of grainy, hard honey with sugar crystals. Right, the same jar sitting in a bowl of warm water, with the honey smooth and runny again."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "My honey went hard and grainy. Is it bad?"
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "No! Those are just sugar crystals. Warming it makes it runny again."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo wave beside a giant honey jar wearing a golden crown. A Follow Ask Huy banner with a bell floats above."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "Honey, the sweet treat that can wait thousands of years! Follow Ask Huy for more amazing facts."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye, honey!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Most microorganisms cannot grow in honey, so packed honey does not spoil.",
+      "source": "Honey (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Honey found in archaeological sites in Egypt and other countries was still edible after thousands of years, and some of the world's oldest jars of honey were found in ancient Egyptian tombs.",
+      "source": "Honey (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Honey is made by honeybees from nectar and stored in a honeycomb.",
+      "source": "Honey (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Crystallized honey, where some glucose has formed crystals, can become liquid again by warming.",
+      "source": "Honey (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Food spoils mainly because of microorganisms, and large amounts of sugar help food last longer.",
+      "source": "Food preservation (Simple English Wikipedia)"
+    }
+  ],
+  "description": "Honey almost never spoils, and jars found in ancient Egyptian tombs were still edible after thousands of years. Find out why in under a minute!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

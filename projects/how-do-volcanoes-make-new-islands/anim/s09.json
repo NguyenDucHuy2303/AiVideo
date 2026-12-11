@@ -1,0 +1,124 @@
+{
+  "castFile": "cast.json",
+  "duration": 20.07,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "neutral"
+    },
+    {
+      "actor": "huy",
+      "at": 14.05,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 14.05,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"250\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Where Magma Rises</text><rect x=\"40\" y=\"120\" width=\"930\" height=\"300\" fill=\"#4aa3e0\" opacity=\"0.5\"/><rect x=\"40\" y=\"420\" width=\"450\" height=\"90\" fill=\"#a1887f\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"510\" y=\"420\" width=\"460\" height=\"90\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"40\" y=\"510\" width=\"930\" height=\"60\" fill=\"#ffb74d\" stroke=\"#3a2a20\" stroke-width=\"5\"/><g data-in=\"2\" class=\"pulse\"><line x1=\"500\" y1=\"550\" x2=\"500\" y2=\"390\" stroke=\"#fb8c00\" stroke-width=\"18\"/><polygon points=\"465,395 535,395 500,335\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text data-in=\"3\" x=\"330\" y=\"260\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Plates meet</text><g data-in=\"8\" class=\"pulse\"><line x1=\"800\" y1=\"550\" x2=\"800\" y2=\"280\" stroke=\"#fb8c00\" stroke-width=\"18\"/><polygon points=\"765,290 835,290 800,220\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text data-in=\"9\" x=\"700\" y=\"190\" font-family=\"sans-serif\" font-size=\"38\" fill=\"#e53935\">Hotspot</text><text data-in=\"14\" x=\"60\" y=\"552\" font-family=\"sans-serif\" font-size=\"30\" fill=\"#2a2a40\">Hot rock 3,000 km down</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 12.04
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 7.37,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 5.16,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\" text-anchor=\"middle\" data-in=\"0.3\">Inside a berry</text><circle cx=\"420\" cy=\"320\" r=\"190\" fill=\"#5c6bc0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.8\"/><circle cx=\"420\" cy=\"320\" r=\"140\" fill=\"#c5cae9\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"1.5\"/><ellipse cx=\"370\" cy=\"300\" rx=\"16\" ry=\"24\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"2.5\"/><ellipse cx=\"450\" cy=\"340\" rx=\"16\" ry=\"24\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3\"/><ellipse cx=\"410\" cy=\"380\" rx=\"16\" ry=\"24\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3.5\"/><path d=\"M700 300 L470 310\" stroke=\"#e53935\" stroke-width=\"6\" fill=\"none\" class=\"flow\" data-in=\"4\"/><path d=\"M700 400 L470 385\" stroke=\"#e53935\" stroke-width=\"6\" fill=\"none\" class=\"flow\" data-in=\"4.5\"/><text x=\"720\" y=\"365\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\" data-in=\"5\">seeds inside</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 4.42
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

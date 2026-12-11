@@ -1,0 +1,186 @@
+{
+  "title": "Tuần lộc của ông già Noel có thể là con cái!",
+  "question": "Bạn có biết những chú tuần lộc kéo xe ông già Noel rất có thể là tuần lộc cái không?",
+  "answer": "Vì nhiều tuần lộc đực rụng gạc vào cuối thu, còn nhiều tuần lộc cái giữ gạc suốt mùa đông, nên những chú tuần lộc có gạc kéo xe dịp Giáng sinh nhiều khả năng là con cái.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Đêm tuyết, xe trượt tuyết của ông già Noel bay trên bầu trời sao, bốn chú tuần lộc có gạc lớn kéo xe. Một dấu hỏi lớn sáng lên bên cạnh đàn tuần lộc."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "ngạc nhiên",
+          "text": "Bạn có biết tuần lộc cái cũng có gạc, nên biết đâu những chú tuần lộc kéo xe ông già Noel trong truyện lại là tuần lộc cái không?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "Cận cảnh đầu một chú tuần lộc, gạc được tô sáng, mũi tên nhỏ chỉ vào gạc có nhãn gạc. Bên cạnh là vòng mũi tên tròn: gạc rụng rồi mọc lại."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Sao lại là con cái ạ anh Huy?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Vì sừng tuần lộc, gọi là gạc, rụng và mọc lại mỗi năm."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai bên: một chú hươu cái bình thường không có gạc, và một chú tuần lộc cái có gạc nhỏ hơn con đực. Dấu sao nhỏ ở tuần lộc cái."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Tuần lộc là loài hươu nai duy nhất mà con cái thường cũng mọc gạc, dù có một số con cái không có gạc."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Cảnh lá vàng rơi cuối thu. Một chú tuần lộc đực đứng giữa rừng, hai chiếc gạc nằm dưới đất. Chú trông ngơ ngác, đầu trống trơn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Các con đực rụng gạc mỗi năm, thường là sau mùa thu hoặc đầu mùa đông, tùy từng con."
+        },
+        {
+          "who": "Hùng",
+          "how": "cười",
+          "text": "Trời ơi, đầu trọc luôn!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Cảnh tuyết mùa đông. Một chú tuần lộc cái đứng giữa trời tuyết, gạc vẫn còn trên đầu, vui vẻ thở ra làn hơi trắng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Còn nhiều con cái giữ gạc lâu hơn con đực, nhưng không phải con cái nào cũng có gạc."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Chị Bối ơi, gạc to ghê!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "diagram",
+        "what": "Dòng thời gian ngang từ thu sang đông. Tuần lộc đực mất gạc ở mốc cuối thu. Tuần lộc cái vẫn có gạc ở mốc Giáng sinh, có cây thông Noel nhỏ."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Vào dịp Giáng sinh, nhiều con đực đã rụng gạc, còn nhiều con cái vẫn còn gạc. Nên trong tranh vẽ, những chú tuần lộc có gạc có thể là con cái. Nhưng đó chỉ là một cách đoán vui thôi nhé!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy, Bối, Beo và Hùng đứng cạnh nhau trước nền tuyết, Beo chỉ lên đàn tuần lộc nhỏ bay phía trên. Hiện biểu tượng chuông nhắc theo dõi kênh Huy Kể Chuyện."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "mừng rỡ",
+          "text": "Bất ngờ chưa nào? Theo dõi kênh Huy Kể Chuyện để biết thêm nhé!"
+        },
+        {
+          "who": "Bối",
+          "how": "mừng rỡ",
+          "text": "Wow, tuyệt quá!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Antlers (gạc) are shed and regrown each year in deer, and in most Arctic and temperate species this is controlled by the length of daylight.",
+      "source": "Antler (Wikipedia)"
+    },
+    {
+      "claim": "Reindeer are unique among deer in that females may have antlers, though how common this is varies by subspecies. Antlers are typically larger on males.",
+      "source": "Reindeer (Wikipedia); Antler (Wikipedia)"
+    },
+    {
+      "claim": "Both male and female reindeer grow antlers, though a few females have none at all.",
+      "source": "Tuần lộc (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "In some traditional Christmas legends, Santa Claus's reindeer pull a sleigh through the night sky on Christmas Eve. This is a legend, not a real event.",
+      "source": "Reindeer (Wikipedia); Ông già Noel (Wikipedia tiếng Việt)"
+    },
+    {
+      "claim": "Many bulls drop their antlers in late autumn, and many cows keep theirs through winter. The sources given do not state this timing, so it comes from common zoology knowledge. Check it against a reindeer biology source before publishing.",
+      "source": "Không có trong nguồn được cấp (kiến thức động vật học phổ biến)"
+    }
+  ],
+  "description": "Vì sao những chú tuần lộc kéo xe ông già Noel rất có thể là con cái? Chỉ 50 giây để khám phá chuyện gạc tuần lộc nhé!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

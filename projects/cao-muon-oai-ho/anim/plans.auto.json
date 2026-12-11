@@ -1,0 +1,1044 @@
+[
+  {
+    "set": "village",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cu_ong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      },
+      {
+        "id": "tre_con",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 2,
+      "act": "sit",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "huou",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "ga_mai",
+      "count": 3,
+      "act": "peck",
+      "then": "peck"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "angry",
+        "then": "call",
+        "thenFace": "shout"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "heroic",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "neutral",
+        "then": "walk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "still",
+        "face": "determined",
+        "then": "still",
+        "thenFace": "angry"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "charge",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "fall",
+        "face": "surprised",
+        "then": "call",
+        "thenFace": "shout"
+      }
+    ],
+    "fx": [
+      "pop",
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "idle",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "worried",
+        "then": "idle",
+        "thenFace": "worried"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "idle",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "determined",
+        "then": "walk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "laugh",
+        "then": "walk",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "run",
+        "thenFace": "shout"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "proud",
+        "then": "walk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "determined",
+        "then": "walk",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "run",
+        "face": "shout",
+        "then": "run",
+        "thenFace": "worried"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "proud",
+        "then": "point",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "huou",
+        "place": "left",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "run",
+        "thenFace": "shout"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "proud",
+        "then": "walk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "determined",
+        "then": "walk",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "heroic",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "run",
+        "thenFace": "shout"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "walk",
+        "face": "proud",
+        "then": "walk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "walk",
+        "face": "determined",
+        "then": "walk",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "ga_mai",
+      "count": 5,
+      "act": "run",
+      "then": "run"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "worried",
+        "then": "bow",
+        "thenFace": "sad"
+      },
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "proud",
+        "then": "call",
+        "thenFace": "angry"
+      },
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "sad",
+        "then": "walk",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "bamboo",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "huou",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "crowd": {
+      "id": "ga_con",
+      "count": 3,
+      "act": "sit",
+      "then": "sit"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "none",
+        "act": "sit",
+        "face": "worried",
+        "then": "worry",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "none",
+        "act": "point",
+        "face": "surprised",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "from_left",
+        "act": "run",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "joy"
+      },
+      {
+        "id": "huou",
+        "place": "right",
+        "enter": "none",
+        "act": "sit_up",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "bamboo",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "proud",
+        "then": "walk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "neutral",
+        "then": "idle",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "point",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "worried",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "worried",
+        "then": "idle",
+        "thenFace": "worried"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "still",
+        "face": "determined",
+        "then": "still",
+        "thenFace": "determined"
+      },
+      {
+        "id": "cao",
+        "place": "center",
+        "enter": "none",
+        "act": "walk",
+        "face": "worried",
+        "then": "walk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "huou",
+        "place": "right",
+        "enter": "none",
+        "act": "eat",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ga_trong",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "talk",
+        "thenFace": "laugh"
+      }
+    ],
+    "crowd": {
+      "id": "ga_mai",
+      "count": 3,
+      "act": "peck",
+      "then": "peck"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "call",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "shout"
+      },
+      {
+        "id": "cao",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "worry",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "shout"
+      },
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "angry",
+        "then": "point",
+        "thenFace": "angry"
+      }
+    ],
+    "fx": [
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "sad",
+        "then": "walk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "hop",
+        "thenFace": "happy"
+      },
+      {
+        "id": "huou",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "ga_trong",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "ga_mai",
+      "count": 3,
+      "act": "hop",
+      "then": "hop"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "village",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cu_ong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "proud",
+        "then": "point",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 4,
+      "act": "sit",
+      "then": "sit"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "cu_ong",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "tre_con",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_con",
+      "count": 3,
+      "act": "sit",
+      "then": "cheer"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  }
+]

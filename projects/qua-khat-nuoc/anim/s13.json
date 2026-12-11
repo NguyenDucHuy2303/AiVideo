@@ -1,0 +1,77 @@
+{
+  "narration": "Bác ghé mắt nhìn vào trong. Dưới đáy bình, nước còn một ít, trong veo và mát rượi. Quạ (hớn hở): \"Nước kìa! Bác được uống nước rồi!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "point",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.966666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "point",
+      "face": "joy"
+    },
+    {
+      "actor": "qua",
+      "at": 3.98,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "qua",
+      "at": 2.39,
+      "dur": 4.78
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "narration": "Quân Thanh vào Thăng Long mà không phải đánh. Tôn Sĩ Nghị đóng dinh trong thành, rồi làm lễ phong vương cho Lê Chiêu Thống. Tưởng mình đã thắng, quân Thanh chỉ lo ăn uống chơi bời, chẳng thèm canh phòng cẩn thận. Tôn Sĩ Nghị (cười): \"Cứ ăn Tết cho vui. Qua Tết, ta sẽ đánh thẳng vào Phú Xuân!\" Lính Thanh (hớn hở): \"Dạ! Quân Tây Sơn sợ quá chạy mất cả rồi!\"",
+  "plan": {
+    "set": "mountain",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ton_si_nghi",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "eat",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "linh_thanh",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "happy",
+        "then": "eat",
+        "thenFace": "happy"
+      },
+      {
+        "id": "linh_tay_son",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "crowd": {
+      "id": "quan_thanh",
+      "count": 3,
+      "act": "eat",
+      "then": "eat"
+    },
+    "fx": [],
+    "objects": [
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  "era": "tay_son",
+  "duration": 18.9,
+  "time": "dusk",
+  "mood": "tense",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "bowls",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "ton_si_nghi",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#1f2f5f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "cape": true,
+        "beard": "#2a2a2a",
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": -520,
+      "scale": 1.05,
+      "facing": 1
+    },
+    {
+      "id": "linh_thanh",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "linh_tay_son",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#b03a2a",
+            "trim": "#5a4028",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2e22",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4028",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#c0392b"
+        },
+        "headwear": "non_chop",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thick",
+          "iris": "#2b1a0e",
+          "eyeScale": 1.1
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "quan_thanh_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "quan_thanh_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "quan_thanh_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#e0aa74",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2f4f7f",
+          "trim": "#c0392b"
+        },
+        "headwear": "enemy_helmet",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#2b1a0e",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ton_si_nghi",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh",
+      "talk": 1
+    },
+    {
+      "actor": "ton_si_nghi",
+      "at": 9.45,
+      "do": "eat",
+      "face": "laugh"
+    },
+    {
+      "actor": "linh_thanh",
+      "at": 0,
+      "do": "cheer",
+      "face": "happy"
+    },
+    {
+      "actor": "linh_thanh",
+      "at": 9.45,
+      "do": "eat",
+      "face": "happy"
+    },
+    {
+      "actor": "linh_tay_son",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "quan_thanh_1",
+      "at": 0,
+      "do": "eat"
+    },
+    {
+      "actor": "quan_thanh_1",
+      "at": 9.45,
+      "do": "eat"
+    },
+    {
+      "actor": "quan_thanh_2",
+      "at": 0,
+      "do": "eat"
+    },
+    {
+      "actor": "quan_thanh_2",
+      "at": 9.8,
+      "do": "eat"
+    },
+    {
+      "actor": "quan_thanh_3",
+      "at": 0,
+      "do": "eat"
+    },
+    {
+      "actor": "quan_thanh_3",
+      "at": 10.15,
+      "do": "eat"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ton_si_nghi",
+        "linh_thanh",
+        "linh_tay_son"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 9.45,
+      "type": "full",
+      "on": [
+        "ton_si_nghi"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "narration": "Cáo ngẩng lên, thấy con cá trong mỏ Quạ. Mắt Cáo sáng rực. Cáo (mừng rỡ): \"Ồ hô! Một con cá thơm lừng!\" Cáo (lo lắng): \"Nhưng cây cao thế này, mình không trèo lên được. Phải nghĩ cách mới được.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "cao",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "joy",
+        "then": "worry",
+        "thenFace": "worried"
+      },
+      {
+        "id": "qua",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "happy",
+        "then": "sit",
+        "thenFace": "happy"
+      },
+      {
+        "id": "ca",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.233333333333333,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#d9822b"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1c1b2e"
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": -520,
+      "scale": 0.4,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "point",
+      "face": "joy"
+    },
+    {
+      "actor": "cao",
+      "at": 5.12,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "happy"
+    },
+    {
+      "actor": "qua",
+      "at": 5.12,
+      "do": "sit",
+      "face": "happy"
+    },
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "cao",
+        "qua",
+        "ca"
+      ],
+      "push": 0.06
+    }
+  ]
+}

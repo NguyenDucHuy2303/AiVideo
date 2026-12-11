@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 15.13,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 10.59,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"300\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Inside a Volcano</text><rect x=\"80\" y=\"450\" width=\"640\" height=\"120\" rx=\"20\" fill=\"#a1887f\" stroke=\"#3a2a20\" stroke-width=\"5\"/><polygon points=\"200,450 360,200 440,200 600,450\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"5\"/><ellipse data-in=\"1\" class=\"pulse\" cx=\"400\" cy=\"520\" rx=\"140\" ry=\"45\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect data-in=\"3\" x=\"385\" y=\"205\" width=\"30\" height=\"275\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\"/><path data-in=\"7\" class=\"draw\" d=\"M370 205 Q320 260 330 340 Q335 400 290 450\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"16\" stroke-linecap=\"round\"/><line data-in=\"2\" x1=\"540\" y1=\"520\" x2=\"640\" y2=\"520\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"2\" x=\"650\" y=\"530\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Magma chamber</text><line data-in=\"4\" x1=\"415\" y1=\"340\" x2=\"640\" y2=\"340\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"4\" x=\"650\" y=\"350\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Pipe</text><line data-in=\"5.5\" x1=\"440\" y1=\"200\" x2=\"640\" y2=\"200\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"5.5\" x=\"650\" y=\"210\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Crater</text><line data-in=\"8\" x1=\"150\" y1=\"300\" x2=\"322\" y2=\"310\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"8\" x=\"40\" y=\"300\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#e53935\">Lava</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 9.08
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

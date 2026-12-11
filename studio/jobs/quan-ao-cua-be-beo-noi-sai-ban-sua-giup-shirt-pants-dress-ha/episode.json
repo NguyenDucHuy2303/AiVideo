@@ -1,0 +1,655 @@
+{
+  "title": "Quần áo của Beo",
+  "youtubeTitle": "Beo mặc nhầm quần áo! hat, shoes, socks, scarf, jacket | Học tiếng Anh",
+  "words": [
+    {
+      "en": "shoes",
+      "vi": "đôi giày",
+      "thing": "shoes"
+    },
+    {
+      "en": "hat",
+      "vi": "cái mũ",
+      "thing": "hat"
+    },
+    {
+      "en": "socks",
+      "vi": "đôi tất",
+      "thing": "socks"
+    },
+    {
+      "en": "scarf",
+      "vi": "khăn quàng cổ",
+      "thing": "scarf"
+    },
+    {
+      "en": "jacket",
+      "vi": "áo khoác",
+      "thing": "jacket"
+    }
+  ],
+  "things": [
+    {
+      "id": "shoes",
+      "kind": "item",
+      "icon": "running shoe",
+      "speaker": "Giày"
+    },
+    {
+      "id": "hat",
+      "kind": "item",
+      "icon": "top hat",
+      "speaker": "Mũ"
+    },
+    {
+      "id": "socks",
+      "kind": "item",
+      "icon": "socks"
+    },
+    {
+      "id": "scarf",
+      "kind": "item",
+      "icon": "scarf"
+    },
+    {
+      "id": "jacket",
+      "kind": "item",
+      "icon": "coat"
+    }
+  ],
+  "places": {
+    "living": "a bright cozy modern Vietnamese living room: a sofa, a rug, a big window, a front door, no people",
+    "garden": "a sunny modern Vietnamese home garden: green grass, flower beds, a small tree, a low fence, no people"
+  },
+  "scenes": [
+    {
+      "place": "living",
+      "say": "Bối (cười): \"Beo ơi, sao em đội giày lên đầu vậy?\" Beo (vui vẻ): \"Em đội mũ đi chơi mà!\" [2s] Huy (cười): \"Ôi Beo, đó đâu phải cái mũ.\" Hùng (tinh nghịch): \"Anh thấy em đội nhầm cả buổi sáng rồi!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Huy",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Hùng",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Bối",
+          "from": "right"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Beo",
+          "from": "right"
+        },
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "shoes"
+        },
+        {
+          "line": 1,
+          "do": "point",
+          "who": "Bối",
+          "to": "Beo"
+        },
+        {
+          "line": 2,
+          "do": "hop",
+          "who": "Beo",
+          "face": "happy"
+        },
+        {
+          "line": 4,
+          "do": "laugh",
+          "who": "Huy"
+        },
+        {
+          "line": 5,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Huy (vui vẻ): \"Beo, giày mang ở chân nhé. Nghe giày nói nè.\" Giày (tinh nghịch): \"Hello! We are shoes! Put us on your feet!\" Beo (ngạc nhiên): \"*Shoes!* Là đôi giày!\" Bối (vui vẻ): \"Các bạn nói cùng Beo nào: *Shoes!*\" [3s] Huy (tự hào): \"Giỏi quá! Giày mang ở chân.\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "shoes"
+        },
+        {
+          "line": 2,
+          "do": "shake",
+          "what": "shoes"
+        },
+        {
+          "line": 3,
+          "do": "pick_up",
+          "who": "Beo",
+          "what": "shoes",
+          "face": "surprised"
+        },
+        {
+          "line": 4,
+          "do": "point",
+          "who": "Bối"
+        },
+        {
+          "line": 6,
+          "do": "cheer",
+          "who": "Huy",
+          "face": "proud"
+        },
+        {
+          "line": 6,
+          "do": "clap",
+          "who": "Hùng"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Hùng (tinh nghịch): \"Beo ơi, thử cái này đi!\" [2s] Beo (vui vẻ): \"Ồ, *socks* đẹp quá! Em đội liền!\" Mũ (vui vẻ): \"Hello! I am a hat! I go on your head!\" Beo (ngạc nhiên): \"*Hat!* Là cái mũ!\" Bối (vui vẻ): \"Các bạn nói cùng Bối nào: *Hat!*\" [3s] Huy (tự hào): \"Đúng rồi! Mũ đội trên đầu.\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "carry",
+          "who": "Hùng",
+          "what": "hat"
+        },
+        {
+          "line": 1,
+          "do": "walk_to",
+          "who": "Hùng",
+          "to": "Beo"
+        },
+        {
+          "line": 2,
+          "do": "give",
+          "who": "Hùng",
+          "what": "hat",
+          "to": "Beo"
+        },
+        {
+          "line": 3,
+          "do": "pick_up",
+          "who": "Beo",
+          "what": "hat",
+          "face": "happy"
+        },
+        {
+          "line": 4,
+          "do": "shake",
+          "what": "hat"
+        },
+        {
+          "line": 5,
+          "do": "nod",
+          "who": "Beo"
+        },
+        {
+          "line": 6,
+          "do": "point",
+          "who": "Bối"
+        },
+        {
+          "line": 8,
+          "do": "clap",
+          "who": "Huy",
+          "face": "proud"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Beo (vui vẻ): \"Em đeo *hat* vào tay nè!\" [2s] Bối (cười): \"Đó là tất, Beo ơi! Mang vào chân.\" Huy (vui vẻ): \"Tiếng Anh là *socks*. Beo nói đi.\" Beo (vui vẻ): \"*Socks!* Tất mang ở chân!\" Hùng (tinh nghịch): \"Các bạn nói cùng Hùng nào: *Socks!*\" [3s] Bối (tự hào): \"Các bạn giỏi quá!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "socks"
+        },
+        {
+          "line": 1,
+          "do": "pick_up",
+          "who": "Beo",
+          "what": "socks"
+        },
+        {
+          "line": 3,
+          "do": "laugh",
+          "who": "Bối"
+        },
+        {
+          "line": 5,
+          "do": "crouch",
+          "who": "Beo",
+          "face": "happy"
+        },
+        {
+          "line": 6,
+          "do": "point",
+          "who": "Hùng"
+        },
+        {
+          "line": 8,
+          "do": "clap",
+          "who": "Bối",
+          "face": "proud"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Hùng (tinh nghịch): \"Beo, đây là *jacket* của em đó.\" Beo (ngạc nhiên): \"Ồ! Em buộc vào bụng nhé.\" [2s] Huy (cười): \"Không phải đâu. Đây là khăn, quàng ở cổ.\" Huy (vui vẻ): \"Tiếng Anh là *scarf*. Bối nói thử.\" Bối (vui vẻ): \"*Scarf!* Khăn quàng cổ!\" Beo (vui vẻ): \"Các bạn nói cùng Beo nào: *Scarf!*\" [3s] Hùng (cười): \"Giỏi quá, anh đùa thôi mà!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "scarf"
+        },
+        {
+          "line": 1,
+          "do": "give",
+          "who": "Hùng",
+          "what": "scarf",
+          "to": "Beo"
+        },
+        {
+          "line": 2,
+          "do": "pick_up",
+          "who": "Beo",
+          "what": "scarf"
+        },
+        {
+          "line": 3,
+          "do": "hop",
+          "who": "Beo"
+        },
+        {
+          "line": 4,
+          "do": "laugh",
+          "who": "Huy"
+        },
+        {
+          "line": 7,
+          "do": "point",
+          "who": "Beo"
+        },
+        {
+          "line": 9,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Beo (lo lắng): \"Hắt xì! Em lạnh quá!\" Huy (vui vẻ): \"Mặc áo khoác vào đi em.\" Beo (ngạc nhiên): \"Em cho chân vào tay áo!\" [2s] Bối (cười): \"Tay mới vào tay áo chứ!\" Beo (vui vẻ): \"*Jacket!* Áo khoác!\" Huy (vui vẻ): \"Các bạn nói cùng Huy nào: *Jacket!*\" [3s] Hùng (vui vẻ): \"Giỏi lắm, mặc ấm rồi!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "jacket"
+        },
+        {
+          "line": 1,
+          "do": "worry",
+          "who": "Beo",
+          "face": "worried"
+        },
+        {
+          "line": 2,
+          "do": "give",
+          "who": "Huy",
+          "what": "jacket",
+          "to": "Beo"
+        },
+        {
+          "line": 3,
+          "do": "crouch",
+          "who": "Beo",
+          "face": "surprised"
+        },
+        {
+          "line": 5,
+          "do": "laugh",
+          "who": "Bối"
+        },
+        {
+          "line": 6,
+          "do": "pick_up",
+          "who": "Beo",
+          "what": "jacket",
+          "face": "happy"
+        },
+        {
+          "line": 9,
+          "do": "cheer",
+          "who": "Hùng"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Bối (vui vẻ): \"Beo, cái nào đội trên đầu?\" Beo (tự hào): \"*Hat!* Em biết rồi!\" Huy (vui vẻ): \"Còn giày thì mang ở đâu?\" Beo (tự hào): \"Ở chân! Em mang *shoes* nè!\" [2s] Hùng (vui vẻ): \"Beo mặc đẹp quá, ra vườn chơi thôi!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "hat"
+        },
+        {
+          "line": 2,
+          "do": "jump",
+          "who": "Beo",
+          "face": "proud"
+        },
+        {
+          "line": 4,
+          "do": "point",
+          "who": "Beo"
+        },
+        {
+          "line": 5,
+          "do": "dance",
+          "who": "Beo",
+          "face": "happy"
+        },
+        {
+          "line": 6,
+          "do": "cheer",
+          "who": "Hùng"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Beo (vui vẻ): \"Vườn đẹp quá! Chạy thôi!\" [2s] Mũ (sợ hãi): \"Help! The wind is blowing me away!\" Beo (sợ hãi): \"Mũ của em bay rồi!\" Bối (lo lắng): \"Hùng ơi, đuổi theo nó!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Huy",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Hùng",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Bối",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Beo",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "hat"
+        },
+        {
+          "line": 2,
+          "do": "shake",
+          "what": "hat"
+        },
+        {
+          "line": 3,
+          "do": "vanish",
+          "what": "hat",
+          "after": true
+        },
+        {
+          "line": 3,
+          "do": "startle",
+          "who": "Beo"
+        },
+        {
+          "line": 4,
+          "do": "point",
+          "who": "Bối"
+        },
+        {
+          "line": 4,
+          "do": "run_off",
+          "who": "Hùng"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Hùng (lo lắng): \"Mũ bay lên cây rồi!\" Beo (lo lắng): \"Hu hu, mũ của em!\" Bối (tự hào): \"Đừng sợ. Bối trèo giỏi lắm.\" [2s] Mũ (vui vẻ): \"Thank you! You are kind!\" Beo (vui vẻ): \"Mũ về với em rồi!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Hùng",
+          "from": "right"
+        },
+        {
+          "line": 1,
+          "do": "worry",
+          "who": "Hùng"
+        },
+        {
+          "line": 2,
+          "do": "worry",
+          "who": "Beo",
+          "face": "sad"
+        },
+        {
+          "line": 3,
+          "do": "jump",
+          "who": "Bối",
+          "face": "determined"
+        },
+        {
+          "line": 4,
+          "do": "appear",
+          "what": "hat"
+        },
+        {
+          "line": 5,
+          "do": "give",
+          "who": "Bối",
+          "what": "hat",
+          "to": "Beo"
+        },
+        {
+          "line": 6,
+          "do": "hug",
+          "who": "Beo",
+          "what": "hat",
+          "face": "joy"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Huy (ngạc nhiên): \"Beo, sao tất của em nằm ngoài giày?\" Beo (tự hào): \"Để giày không bị bẩn mà!\" Giày (tinh nghịch): \"Hey! I am under the socks!\" [2s] Hùng (cười): \"Em là siêu nhân tất rồi!\" Bối (cười): \"Thôi, mình sửa lại nhé.\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "shoes"
+        },
+        {
+          "line": 0,
+          "do": "appear",
+          "what": "socks"
+        },
+        {
+          "line": 1,
+          "do": "point",
+          "who": "Huy"
+        },
+        {
+          "line": 3,
+          "do": "shake",
+          "what": "shoes"
+        },
+        {
+          "line": 4,
+          "do": "fall",
+          "who": "Beo",
+          "face": "surprised"
+        },
+        {
+          "line": 5,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        },
+        {
+          "line": 6,
+          "do": "get_up",
+          "who": "Beo"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Huy (vui vẻ): \"Tất mang trước, giày mang sau.\" [2s] Beo (tự hào): \"Xong rồi! Em mặc đúng hết nè!\" Bối (vui vẻ): \"Mũ, khăn, áo khoác, tất, giày!\" Hùng (vui vẻ): \"Beo giỏi nhất nhà!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "crouch",
+          "who": "Huy"
+        },
+        {
+          "line": 2,
+          "do": "stand",
+          "who": "Beo",
+          "face": "proud"
+        },
+        {
+          "line": 3,
+          "do": "dance",
+          "who": "Beo"
+        },
+        {
+          "line": 4,
+          "do": "clap",
+          "who": "Bối"
+        },
+        {
+          "line": 5,
+          "do": "cheer",
+          "who": "Hùng"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Mũ (vui vẻ): \"Hat!\" Giày (vui vẻ): \"Shoes!\" Huy (vui vẻ): \"*Socks!*\" Bối (vui vẻ): \"*Scarf!*\" Beo (vui vẻ): \"*Jacket!*\" Hùng (tinh nghịch): \"Cả nhà nhắc lại nào: *Hat, shoes, socks, scarf, jacket!*\" Beo (vui vẻ): \"*Hat, shoes, socks, scarf, jacket!*\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "appear",
+          "what": "hat"
+        },
+        {
+          "line": 2,
+          "do": "appear",
+          "what": "shoes"
+        },
+        {
+          "line": 3,
+          "do": "appear",
+          "what": "socks"
+        },
+        {
+          "line": 4,
+          "do": "appear",
+          "what": "scarf"
+        },
+        {
+          "line": 5,
+          "do": "appear",
+          "what": "jacket"
+        },
+        {
+          "line": 6,
+          "do": "clap",
+          "who": "Hùng"
+        },
+        {
+          "line": 6,
+          "do": "clap",
+          "who": "Bối"
+        },
+        {
+          "line": 7,
+          "do": "dance",
+          "who": "Beo",
+          "face": "joy"
+        },
+        {
+          "line": 7,
+          "do": "hop",
+          "who": "Huy"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Huy (vui vẻ): \"Các bạn nhớ bấm đăng ký kênh Huy Kể Chuyện để xem tập sau nhé!\" Hùng (tinh nghịch): \"Tập sau Beo sẽ nấu ăn, bỏ muối vào kem đó!\" Beo (ngạc nhiên): \"Ơ, kem cũng mặn hả?\" [2s] Bối (cười): \"Hẹn gặp lại các bạn nhé!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "wave",
+          "who": "Huy"
+        },
+        {
+          "line": 2,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        },
+        {
+          "line": 3,
+          "do": "look",
+          "who": "Beo",
+          "to": "Hùng",
+          "face": "surprised"
+        },
+        {
+          "line": 4,
+          "do": "wave",
+          "who": "Bối"
+        },
+        {
+          "line": 4,
+          "do": "wave",
+          "who": "Beo"
+        }
+      ]
+    }
+  ],
+  "thumbnail": "Beo đội giày lên đầu!",
+  "description": "Beo mặc nhầm quần áo: đội giày lên đầu, đeo tất vào tay, buộc khăn ngang bụng. Cả nhà giúp bé sửa lại cho đúng. Các bé học các từ tiếng Anh: shoes, hat, socks, scarf, jacket.",
+  "englishReviewed": [
+    "cảnh 8: \"Help! The wind is taking me!\" → \"Help! The wind is blowing me away!\" (A native speaker would say the wind is blowing a hat away, not taking it.)"
+  ]
+}

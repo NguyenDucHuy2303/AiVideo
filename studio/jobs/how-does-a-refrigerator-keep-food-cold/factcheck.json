@@ -1,0 +1,10 @@
+{
+  "issues": [
+    {
+      "scene": 32,
+      "quote": "That's heavier than a thousand blue whales!",
+      "problem": "The math is wrong. A blue whale weighs about 150 to 200 tons, so 100,000 tons is about 500 to 700 blue whales. It is not over a thousand. The sources give only the ice figure, not the whale comparison.",
+      "fix": "In the year 1856, the city of New York used about 100,000 tons of ice. That's heavier than about 500 blue whales!"
+    }
+  ]
+}

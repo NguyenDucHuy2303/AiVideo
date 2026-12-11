@@ -17,9 +17,10 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { renderSoundtrack, type MusicMood, type MusicSection, type SfxEvent } from "../audio/soundtrack.ts";
 import { ambienceOf, mergeSections, renderAmbience } from "../audio/ambience.ts";
-import { AUDIO_SAMPLE_RATE, FFMPEG, FONTS_DIR, ROOT } from "../config.ts";
+import { AUDIO_SAMPLE_RATE, FFMPEG, FONTS_DIR, ROOT, TO_BT709 } from "../config.ts";
 import { exists, slugify } from "../utils/fs.ts";
 import { run } from "../utils/process.ts";
+import { parseLoudness } from "../renderer/ffmpeg/audio.ts";
 import { probe } from "../utils/probe.ts";
 import { capture } from "./capture.ts";
 import { brandClip, brandStills, loadBrand, thumbnail, type Brand } from "./brand/brand.ts";
@@ -166,6 +167,45 @@ export function visemesOf(text: string): string[] {
   });
 }
 
+/** Rhubarb's mouth shapes (A–H, X) as the player's: closed m, i, e, a, o, u. */
+const RHUBARB: Record<string, string> = { A: "m", B: "i", C: "e", D: "a", E: "o", F: "u", G: "i", H: "e", X: "m" };
+const RHUBARB_BIN = path.join(ROOT, "vendor", "rhubarb", "rhubarb");
+
+/**
+ * The mouth shapes of the voice track in time (film seconds), from Rhubarb Lip Sync (MIT, on the
+ * CPU; its phonetic recogniser works for Vietnamese as for English): the shape a mouth makes at
+ * each moment of the real voice, where the word vowels were only spread evenly over the line.
+ * About 10 times faster than the voice plays; kept by the track's hash. Empty without Rhubarb.
+ */
+export async function mouthCues(voice: string, work: string, log: (s: string) => void = () => {}): Promise<[number, string][]> {
+  if (!(await exists(RHUBARB_BIN))) return [];
+  const hash = createHash("sha1").update(await fs.readFile(voice)).digest("hex").slice(0, 16);
+  const cache = path.join(work, `mouth-${hash}.json`);
+  try { return JSON.parse(await fs.readFile(cache, "utf8")); } catch {}
+  try {
+    const wav = path.join(work, "voice16k.wav"), json = path.join(work, "mouth.rhubarb.json");
+    await run(FFMPEG, ["-hide_banner", "-nostdin", "-y", "-v", "error", "-i", voice, "-ac", "1", "-ar", "16000", wav], { timeoutMs: 2 * 60_000 });
+    await run(RHUBARB_BIN, ["-r", "phonetic", "-f", "json", "-q", wav, "-o", json], { timeoutMs: 20 * 60_000 });
+    const out = (JSON.parse(await fs.readFile(json, "utf8")) as { mouthCues: { start: number; value: string }[] }).mouthCues.map((c) => [c.start, RHUBARB[c.value] ?? "m"] as [number, string]);
+    await fs.writeFile(cache, JSON.stringify(out));
+    return out;
+  } catch (e) {
+    log(`⚠ lip sync: Rhubarb failed (${(e as Error).message.split("\n")[0]}); the vowels of the words instead`);
+    return [];
+  }
+}
+
+/** The mouth shapes from `from` to `to` (film seconds), timed from `from`: [seconds, shape]. */
+export function mouthsIn(cues: [number, string][], from: number, to: number): [number, string][] {
+  const out: [number, string][] = [];
+  for (let i = 0; i < cues.length; i++) {
+    const [at, v] = cues[i]!, end = cues[i + 1]?.[0] ?? Infinity;
+    if (end <= from || at >= to) continue;
+    out.push([Math.round(Math.max(0, at - from) * 100) / 100, v]);
+  }
+  return out;
+}
+
 /** Loudness of the voice track per video frame, 0–1 (for lip-sync). */
 async function envelope(wav: string, work: string): Promise<number[]> {
   const raw = path.join(work, "voice.s16");
@@ -185,6 +225,8 @@ export interface StoryOptions {
   vertical?: boolean;
   /** Frames a second (default project.json "fps", else 30). */
   fps?: number;
+  /** Clips rendered at once (default WATA_RENDER_JOBS, else 3): one Chrome uses ~1.5 of 6 cores. */
+  jobs?: number;
   anim?: string;
   /** Mark the chapters (title cards, fades through black, a chime). Off: one seamless film. */
   chapters?: boolean;
@@ -287,6 +329,7 @@ export async function renderStory(projectDir: string, opts: StoryOptions = {}): 
   const dialogue = cues.filter((c) => c.who);
   if (dialogue.length) {
     const env = await envelope(voice, work);
+    const mouths = await mouthCues(voice, work, log);
     let clipStart = 0;
     for (const s of scripts) {
       const D = s.scene.duration, ts = s.scene.timeScale ?? 1;
@@ -299,7 +342,8 @@ export async function renderStory(projectDir: string, opts: StoryOptions = {}): 
         const actor = (speakers[c.who!] ?? []).find((id) => ids.has(id));
         if (!actor) { if (!speakers[c.who!]) log(`⚠ no actor for "${c.who}" (project.json "speakers")`); continue; }
         const f0 = Math.round((clipStart + from) * ENV_RATE), f1 = Math.round((clipStart + to) * ENV_RATE);
-        speech.push({ actor, from, to, env: env.slice(f0, f1).map((v) => Math.round(v * 100) / 100), visemes: visemesOf(c.text), ...(c.mood ? { face: c.mood } : {}) });
+        const mouth = mouthsIn(mouths, clipStart + from, clipStart + to);
+        speech.push({ actor, from, to, env: env.slice(f0, f1).map((v) => Math.round(v * 100) / 100), visemes: visemesOf(c.text), ...(mouth.length ? { mouth } : {}), ...(c.mood ? { face: c.mood } : {}) });
       }
       if (speech.length) {
         s.scene.speech = speech;
@@ -330,8 +374,13 @@ export async function renderStory(projectDir: string, opts: StoryOptions = {}): 
   const cache = path.join(dir, "build", "anim", shape);
   await fs.mkdir(cache, { recursive: true });
   const rt = await runtimeHash();
-  const clips: string[] = [];
-  for (const s of scripts) {
+  // Several clips at once (11/12/2026): one Chrome + x264 keeps ~1.5 of the 6 cores busy, so 3
+  // together fill the CPU (~1.1 GB of RAM each). The film keeps the scripts' order.
+  const clips: string[] = new Array(scripts.length);
+  const jobs = Math.max(1, Math.min(6, opts.jobs ?? (Number(process.env.WATA_RENDER_JOBS) || 3)));
+  let nextClip = 0;
+  const one = async (i: number) => {
+    const s = scripts[i]!;
     const key = createHash("sha256").update(rt).update(JSON.stringify(s.scene)).update(shape).update(FPS === 30 ? "" : `fps${FPS}`).digest("hex").slice(0, 12);
     const clip = path.join(cache, `${s.name}-${key}.mp4`);
     // (a clip cut off by a stop can look finished: a broken one dropped the end of a Short, 16/11;
@@ -347,8 +396,15 @@ export async function renderStory(projectDir: string, opts: StoryOptions = {}): 
       await fs.rename(`${clip}.part.mp4`, clip);
       log(`  ${s.name}: ${s.scene.duration.toFixed(1)} s rendered in ${((Date.now() - t0) / 1000).toFixed(0)} s`);
     } else log(`  ${s.name}: cached`);
-    clips.push(clip);
-  }
+    clips[i] = clip;
+  };
+  // (one clip failing stops the others taking new ones; the error is the film's)
+  let failed = false;
+  await Promise.all(Array.from({ length: Math.min(jobs, scripts.length) }, async () => {
+    while (!failed && nextClip < scripts.length) {
+      try { await one(nextClip++); } catch (err) { failed = true; throw err; }
+    }
+  }));
   const list = path.join(work, "clips.txt");
   await fs.writeFile(list, clips.map((c) => `file '${c.replace(/'/g, "'\\''")}'`).join("\n"));
   const picture = path.join(work, "picture.mp4");
@@ -397,12 +453,17 @@ export async function renderStory(projectDir: string, opts: StoryOptions = {}): 
   // The channel's brand: project.json "brandId" for another channel's own (Ask Huy), else the first.
   const brand = opts.brand === false ? undefined : await loadBrand(opts.lang, project.brandId);
   const esc = (p: string) => p.replace(/\\/g, "\\\\").replace(/:/g, "\\:").replace(/'/g, "\\'");
-  const mix = [
-    "[1:a]apad,asplit=2[voice][key]",
-    "[2:a]volume=0.5[bedq]",
+  // Voice over the ducked music, then brought to -14 LUFS by one measured gain: loudnorm in one
+  // pass squeezes speech with pauses and the films came out near -16 (10/12/2026).
+  const mixed = path.join(work, "mix.wav");
+  await run(FFMPEG, ["-hide_banner", "-nostdin", "-y", "-v", "error", "-i", voice, "-i", bed, "-filter_complex", [
+    "[0:a]apad,asplit=2[voice][key]",
+    "[1:a]volume=0.5[bedq]",
     "[bedq][key]sidechaincompress=threshold=0.015:ratio=6:attack=20:release=450[ducked]",
-    `[voice][ducked]amix=inputs=2:normalize=0,alimiter=limit=0.95,atrim=0:${total.toFixed(3)},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=${AUDIO_SAMPLE_RATE}`,
-  ];
+    `[voice][ducked]amix=inputs=2:normalize=0,alimiter=limit=0.95,atrim=0:${total.toFixed(3)}[a]`,
+  ].join(";"), "-map", "[a]", "-c:a", "pcm_s24le", mixed], { timeoutMs: 5 * 60_000 });
+  const loud = await loudTo(mixed, -14, path.join(work, "mix-14.wav"));
+  const mix = ["", "", "", `[1:a]aresample=${AUDIO_SAMPLE_RATE}`];
   const caption = `[0:v]subtitles='${esc(subs)}':fontsdir='${esc(FONTS_DIR)}'`;
   let inputs: string[] = [], graph: string[], length = total;
   if (brand) {
@@ -420,14 +481,15 @@ export async function renderStory(projectDir: string, opts: StoryOptions = {}): 
       `${caption}[cap]`,
       `[3:v]scale=${mark}:${mark},format=rgba,colorchannelmixer=aa=0.6[mark]`,
       `[cap][mark]overlay=W-w-${pad}:${pad}:shortest=1,setsar=1,fps=${FPS}[film]`,
-      ...mix.slice(0, 3), `${mix[3]},${norm}[filma]`,
+      `${mix[3]},${norm}[filma]`,
       `[4:v]scale=${W}:${H},setsar=1,fps=${FPS}[ov]`, `[4:a]${norm}[oa]`,
-      ...(intro ? [`[5:v]scale=${W}:${H},setsar=1,fps=${FPS}[iv]`, `[5:a]${norm}[ia]`, "[iv][ia][film][filma][ov][oa]concat=n=3:v=1:a=1[v][a]"] : ["[film][filma][ov][oa]concat=n=2:v=1:a=1[v][a]"]),
+      ...(intro ? [`[5:v]scale=${W}:${H},setsar=1,fps=${FPS}[iv]`, `[5:a]${norm}[ia]`, "[iv][ia][film][filma][ov][oa]concat=n=3:v=1:a=1[pv][a]"] : ["[film][filma][ov][oa]concat=n=2:v=1:a=1[pv][a]"]),
     ];
     length = total + (intro?.seconds ?? 0) + outro.seconds;
-  } else graph = [`${caption}[v]`, ...mix.slice(0, 3), `${mix[3]}[a]`];
+  } else graph = [`${caption}[pv]`, `${mix[3]}[a]`];
+  graph.push(`[pv]${TO_BT709}[v]`);
   await run(FFMPEG, [
-    "-hide_banner", "-nostdin", "-y", "-v", "error", "-i", picture, "-i", voice, "-i", bed, ...inputs,
+    "-hide_banner", "-nostdin", "-y", "-v", "error", "-i", picture, "-i", loud, "-i", bed, ...inputs,
     "-filter_complex", graph.join(";"),
     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-t", length.toFixed(3), "-movflags", "+faststart", out,
   ], { timeoutMs: 20 * 60_000 });
@@ -497,4 +559,32 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
 export async function clipOk(file: string, seconds: number): Promise<boolean> {
   const p = await probe(file).catch(() => undefined);
   return !!p && p.streams.some((x) => x.codec_type === "video") && p.durationSec >= seconds - 0.07;
+}
+
+/** The integrated loudness (LUFS) of a track, or undefined for silence. */
+async function loudnessOf(file: string): Promise<number | undefined> {
+  const { stderr } = await run(FFMPEG, ["-hide_banner", "-nostdin", "-v", "info", "-nostats", "-i", file, "-af", "loudnorm=print_format=json", "-f", "null", "-"], { timeoutMs: 5 * 60_000 });
+  const i = Number(parseLoudness(stderr).input_i);
+  return Number.isFinite(i) && i > -70 ? i : undefined;
+}
+
+/**
+ * A track brought to the target loudness by one steady gain (no pumping between words), its peaks
+ * held under -1.5 dB true peak by a limiter working at 4x the sample rate. The limiter takes a
+ * little loudness off, so the result is measured again and the gain corrected (at most 3 times).
+ */
+export async function loudTo(file: string, lufs: number, out: string): Promise<string> {
+  const level = await loudnessOf(file);
+  if (level === undefined) return file;
+  const apply = (db: number) => run(FFMPEG, ["-hide_banner", "-nostdin", "-y", "-v", "error", "-i", file, "-af",
+    `volume=${db.toFixed(2)}dB,aresample=192000,alimiter=limit=0.8:attack=2:release=60:level=false,aresample=${AUDIO_SAMPLE_RATE}`, "-c:a", "pcm_s24le", out], { timeoutMs: 5 * 60_000 });
+  let gain = Math.max(-20, Math.min(20, lufs - level));
+  await apply(gain);
+  for (let k = 0; k < 3; k++) {
+    const after = await loudnessOf(out);
+    if (after === undefined || Math.abs(lufs - after) <= 0.15) break;
+    gain = Math.min(24, gain + (lufs - after));
+    await apply(gain);
+  }
+  return out;
 }

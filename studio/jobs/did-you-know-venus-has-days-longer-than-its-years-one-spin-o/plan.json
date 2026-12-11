@@ -1,0 +1,193 @@
+{
+  "title": "A day on Venus is longer than its year!",
+  "question": "Did you know a day on Venus lasts longer than a year on Venus?",
+  "answer": "Venus spins so slowly that one spin takes about 243 Earth days, but one trip around the Sun takes only about 225 Earth days.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Big, bright Venus with a calendar page and a clock floating beside it, question marks around. Stars in the background."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Did you know a day on Venus is longer than a year on Venus?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth spinning like a top with an arrow around it and a clock showing 24 hours. Label: one spin = one day."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "A day is one spin of a planet. Earth spins once in about 24 hours."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Like a spinning top!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Earth travelling along a circle around the Sun, with a calendar showing about 365 days. Label: one trip = one year."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "A year is one trip around the Sun. Earth takes about 365 days."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Venus turning very slowly, a snail beside it. Hùng spinning slowly on a chair, nodding off with a little Zzz."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Venus spins very, very slowly. One spin takes about 243 Earth days."
+        },
+        {
+          "who": "Hùng",
+          "how": "tired",
+          "text": "I tried to spin like Venus. I fell asleep!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "map",
+        "what": "The Sun with Venus on a small circle close to it and Earth on a bigger circle farther out. Label: Venus about 225 days."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Venus is closer to the Sun, so its trip is short. It takes about 225 Earth days."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "compare",
+        "what": "Two bars side by side. A long bar labelled one Venus day 243 and a shorter bar labelled one Venus year 225."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "243 is more than 225. So one day on Venus lasts longer than its year!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So you could have a birthday before your day ends!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy waves in front of Venus, with the Ask Huy channel logo and a follow button. Hùng and Beo wave beside him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "Wow, a day longer than a year! Follow Ask Huy for more space surprises."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Venus is the only planet in the Solar System with a day longer than its year.",
+      "source": "Venus (Simple English Wikipedia)"
+    },
+    {
+      "claim": "The year on Venus is about 225 Earth days. It orbits the Sun every 224.7 days.",
+      "source": "Venus (Simple English Wikipedia)"
+    },
+    {
+      "claim": "The day on Venus is about 243 Earth days.",
+      "source": "Venus (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Venus spins very slowly on its axis.",
+      "source": "Venus (Simple English Wikipedia)"
+    },
+    {
+      "claim": "A rotation period is the time an object takes to spin once around its axis.",
+      "source": "Rotation period (Simple English Wikipedia)"
+    },
+    {
+      "claim": "On Earth a day is about 24 hours.",
+      "source": "Day (Wikipedia)"
+    },
+    {
+      "claim": "Earth takes about 365 days to go around the Sun.",
+      "source": "Day (Wikipedia)"
+    },
+    {
+      "claim": "Venus is closer to the Sun than Earth is (basic school knowledge). The Venus page gives its average distance as about 108 million km.",
+      "source": "Venus (Simple English Wikipedia)"
+    }
+  ],
+  "description": "Venus spins so slowly that one day there lasts longer than its whole year. Find out why in under a minute!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

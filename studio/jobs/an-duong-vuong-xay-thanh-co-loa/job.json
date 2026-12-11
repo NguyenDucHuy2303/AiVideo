@@ -1,7 +1,7 @@
 {
   "slug": "an-duong-vuong-xay-thanh-co-loa",
   "topic": "An Dương Vương xây thành Cổ Loa",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,40 @@
     {
       "at": "2026-11-09T03:57:52.259Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-27T10:00:30.933Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-27T10:00:31.055Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-27T10:41:52.420Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-27T10:41:52.519Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-27T12:09:14.256Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-27T12:31:20.512Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-27T14:02:02.029Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (415 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "truyền thuyết",
@@ -21,5 +55,96 @@
     "value": 8.3,
     "why": "Điểm mạnh: mở đầu bằng câu hỏi và hình ảnh lạ (thành vỏ ốc, rùa vàng biết nói) rất cuốn, chủ đề kinh điển nhiều người tìm, mạch truyện đủ ý và cảnh dễ dựng (thành đổ, Rùa Vàng đánh gà trắng, mưa tên đồng, cảnh biển), có bài học và phần dấu tích khảo cổ đúng tư liệu; điểm yếu: kịch bản khá dài so với trẻ 4–10 tuổi, hơi nhiều thoại \"vui vẻ/dõng dạc\" lặp lại, đoạn Mỵ Châu/Trọng Thủy bị lược bỏ chi tiết lông ngỗng và cái chết nên mất đi cao trào cảm xúc, và bài học \"đừng kể bí mật gia đình\" hơi gượng so với ý nghĩa lịch sử.",
     "hash": "e23bfff164a8140e"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-27T12:09:14.255Z",
+    "perMinute": 1.5,
+    "byKind": {
+      "head-cut": {
+        "count": 3,
+        "seconds": 5.5
+      },
+      "faces-overlap": {
+        "count": 2,
+        "seconds": 12.3
+      },
+      "still": {
+        "count": 5,
+        "seconds": 28.7
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-27T14:02:02.027Z",
+    "mtimeMs": 1795781334313.8323,
+    "ok": true,
+    "problems": [],
+    "seconds": 415
+  },
+  "autoApproved": "2026-11-27T14:02:02.027Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/An Dương Vương xây thành Cổ Loa",
+      "publishAt": "2026-12-19T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.527Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/An Dương Vương xây thành Cổ Loa",
+        "publishAt": "2026-12-21T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.529Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/An Dương Vương xây thành Cổ Loa",
+        "publishAt": "2026-12-21T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.534Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/An Dương Vương xây thành Cổ Loa",
+        "publishAt": "2026-12-22T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.536Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "An Dương Vương xây thành Cổ Loa",
+    "mtime": 1795788122068.8315,
+    "at": "2026-11-27T14:08:53.179Z"
+  },
+  "english": "failed: tiếng Anh đọc sai sau 3 lượt đổi giọng: \"Co Loa Citadel fell.\" (người dẫn) nghe ra \"Koloa Citadel Fell.\"",
+  "social": {
+    "facebook:short:0": "2026-12-09T13:17:48.778Z",
+    "facebook:short:1": "2026-12-09T14:55:20.418Z",
+    "facebook:short:2": "2026-12-10T01:17:29.129Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "4633935296882826",
+      "postId": "122118034119549373",
+      "url": "https://www.facebook.com/reel/4633935296882826/",
+      "at": "2026-12-09T13:17:48.778Z"
+    },
+    "facebook:short:1": {
+      "videoId": "984600001140756",
+      "postId": "122118060141549373",
+      "url": "https://www.facebook.com/reel/984600001140756/",
+      "at": "2026-12-09T14:55:20.418Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1482561976540702",
+      "postId": "122118210279549373",
+      "url": "https://www.facebook.com/reel/1482561976540702/",
+      "at": "2026-12-10T01:17:29.129Z"
+    }
   }
 }

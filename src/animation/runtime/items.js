@@ -7,7 +7,7 @@
  *   { id, icon: { body, width, height }, x, lift = 0, size = 120, behind = false,
  *     from, until,                         pops in at `from`, out at `until`
  *     shakes: [{ at, dur, amp = 12 }],     wobbles (something inside wants out)
- *     carry: { by, from, until, dy = 0.5 }, held by an actor in front of the chest (`by`)
+ *     carry: { by, from, until, dy = 0.5, palm }, held by an actor in front of the chest (`by`), or in a free palm
  *     moves: [{ at, dur, to: [x, lift], arc = 0 }],  slides or hops to another spot
  *     burst: at,                           swells, bursts in confetti, gone
  *     pops: [at, …],                       opens: a jump, a squash and confetti, and it stays
@@ -89,6 +89,8 @@
       hold = Math.min(1, (h * 0.32) / I.size);
       const chin = p.head ? p.head[1] + (p.headR || 0) * 1.05 : -Infinity;
       lift = -Math.max(b[1] + h * (c.dy ?? 0.5) + I.size * 0.5, chin + I.size * hold);
+      // A small thing (an orange, a coin) sits in a free palm instead of floating at the chest.
+      if (c.palm && p.palm) { x = p.palm[0]; lift = -(p.palm[1] + I.size * hold * 0.3); }
       // picked up: it rises into the hands and shrinks to fit them, no jump
       if (c.from > 0 && t < c.from + 0.3) { const k = smooth(seg(t, c.from, c.from + 0.3)); x = lerp(x0, x, k); lift = lerp(lift0, lift, k); hold = lerp(1, hold, k); }
     }

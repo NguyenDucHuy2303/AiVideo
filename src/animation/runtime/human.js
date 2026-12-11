@@ -31,9 +31,9 @@
 
   function build(S, parent, look, seed = 1) {
     const B = { ...BODIES[look.body || "man"] };
-    // Build: slim, average, heavy (a belly, thicker limbs) — so a crowd is not all one shape.
+    // Build: slim, average, broad (wide shoulders, sturdy), heavy (a belly, thicker limbs) — so a crowd is not all one shape.
     const shapeOf = look.build || (look.body === "man" ? ["average", "average", "slim", "heavy"][seed % 4] : "average");
-    const build = { slim: [0.86, 0.9, 0], heavy: [1.28, 1.15, 0.22] }[shapeOf] || [1, 1, 0];
+    const build = { slim: [0.86, 0.9, 0], broad: [1.16, 1.1, 0.05], heavy: [1.28, 1.15, 0.22] }[shapeOf] || [1, 1, 0];
     B.torsoW *= build[0]; B.legW *= build[1]; B.armW *= build[1]; B.belly = build[2];
     const skin = look.skin || (look.body === "child" || look.body === "small" ? "#f3c590" : "#e8b27c");
     const outfit = look.outfit || { type: "tunic", color: "#8a5a2a" };
@@ -109,6 +109,9 @@
       const sh = g(P.front ? (front ? P.torso : g(P.torso, { transform: "scale(-1,1)" })) : front ? P.torso : P.torsoBack);
       front = near;
       WA.human.limb(S, sh, B.upper, B.armW, front ? sleeveHex : far(sleeveHex));
+      // A band round the end of a short sleeve (polo shirts, sports shirts): top.cuff.
+      const cuff = G && outfit.top.cuff && outfit.top.sleeves === "short" ? outfit.top.cuff : null;
+      if (cuff) el("rect", { x: f2(-B.armW * 0.5 - 1), y: f2(B.upper - 9), width: f2(B.armW + 2), height: 7, rx: 2, fill: front ? cuff : far(cuff), ...OUT, "stroke-width": 2 }, sh);
       const elbow = g(sh);
       const foreHex = G ? G.foreHex : outfit.type === "armor" || outfit.type === "enemy" ? skin : outfit.type === "robe" || outfit.type === "dress" ? outfit.color : skin;
       WA.human.limb(S, elbow, B.fore, B.armW * 0.92, front ? foreHex : far(foreHex), 0.66, 0.08, 0.28);
@@ -295,6 +298,52 @@
     }
   }
 
+  /**
+   * Fringes (look.hair.fringe), so that people with the same short hair are not one person:
+   *   straight  bangs cut straight across, down to the brows (with style "bob": a girl's bob)
+   *   messy     thick hair, long pointed locks falling over the forehead
+   *   swept     parted on one side, one big lock sweeping across, the forehead free on the other
+   *   spiky     short, cut in little points
+   * Front view: the fringe edge from the viewer's right temple to the left ([x, y] in head radii,
+   * an optional bend [.., qx, qy]); top: how high the hair stands over the crown.
+   */
+  const FRINGE_FRONT = {
+    straight: { lines: true, locks: [[0.86, -0.3], [0.6, -0.36], [0.36, -0.34], [0.12, -0.37], [-0.12, -0.34], [-0.36, -0.37], [-0.6, -0.34], [-0.86, -0.3]] },
+    messy: { top: 1.2, ox: 1.08, locks: [[0.86, -0.34], [0.66, -0.6, 0.8, -0.5], [0.48, -0.28, 0.6, -0.42], [0.3, -0.58, 0.36, -0.36], [0.12, -0.26, 0.24, -0.42], [-0.08, -0.56, 0.0, -0.34], [-0.28, -0.3, -0.14, -0.44], [-0.46, -0.58, -0.4, -0.38], [-0.64, -0.36, -0.52, -0.5], [-0.86, -0.38, -0.74, -0.52]] },
+    swept: { top: 1.16, locks: [[0.86, -0.3], [0.6, -0.4, 0.76, -0.3], [0.34, -0.5, 0.48, -0.4], [0.18, -0.46, 0.27, -0.5], [-0.1, -0.68, 0.04, -0.54], [-0.42, -0.8, -0.26, -0.76], [-0.84, -0.46, -0.72, -0.8]] },
+    spiky: { lines: true, top: 1.14, locks: [[0.82, -0.46], [0.66, -0.64], [0.52, -0.46], [0.36, -0.66], [0.2, -0.48], [0.04, -0.68], [-0.12, -0.5], [-0.28, -0.67], [-0.44, -0.48], [-0.6, -0.64], [-0.82, -0.46]] },
+  };
+
+  /** Three-quarter hair cap for the fringes above and the bob (null: the usual locks). */
+  function sideHair(hair, cx, cy, R) {
+    const X = (x) => f2(cx + R * x), Y = (y) => f2(cy + R * y);
+    const bob = hair.style === "bob";
+    // From the back of the head (behind the ear, or the end of the bob at the jaw) over the crown.
+    const back = bob ? `M ${X(-1.04)} ${Y(0.78)} Q ${X(-1.16)} ${Y(-1.14)} ${X(0.15)} ${Y(-1.1)}` : null;
+    // ... and from the last lock down past the ear (a bob: in front of the ear down to the jaw).
+    const down = bob ? ` Q ${X(-0.3)} ${Y(0.3)} ${X(-0.16)} ${Y(0.82)} Q ${X(-0.6)} ${Y(0.96)} ${X(-1.04)} ${Y(0.78)} Z` : ` Q ${X(-0.6)} ${Y(-0.25)} ${X(-0.66)} ${Y(0.18)} Z`;
+    switch (bob ? hair.fringe || "straight" : hair.fringe) {
+      case "straight":
+        return (back || `M ${X(-0.97)} ${Y(0.12)} Q ${X(-1.08)} ${Y(-1.14)} ${X(0.15)} ${Y(-1.1)}`)
+          + ` Q ${X(0.9)} ${Y(-1.04)} ${X(0.97)} ${Y(-0.5)} L ${X(0.97)} ${Y(-0.34)} L ${X(0.7)} ${Y(-0.38)} L ${X(0.46)} ${Y(-0.34)} L ${X(0.2)} ${Y(-0.38)} L ${X(-0.06)} ${Y(-0.34)} L ${X(-0.3)} ${Y(-0.36)}` + down;
+      case "messy":
+        return (back || `M ${X(-0.98)} ${Y(0.14)} Q ${X(-1.14)} ${Y(-1.24)} ${X(0.15)} ${Y(-1.2)}`)
+          + ` Q ${X(0.98)} ${Y(-1.12)} ${X(1.0)} ${Y(-0.5)} Q ${X(0.98)} ${Y(-0.38)} ${X(0.9)} ${Y(-0.28)} Q ${X(0.82)} ${Y(-0.48)} ${X(0.68)} ${Y(-0.6)}`
+          + ` Q ${X(0.66)} ${Y(-0.42)} ${X(0.52)} ${Y(-0.27)} Q ${X(0.46)} ${Y(-0.48)} ${X(0.32)} ${Y(-0.6)} Q ${X(0.28)} ${Y(-0.44)} ${X(0.14)} ${Y(-0.32)}`
+          + ` Q ${X(0.06)} ${Y(-0.5)} ${X(-0.06)} ${Y(-0.58)} Q ${X(-0.12)} ${Y(-0.44)} ${X(-0.24)} ${Y(-0.36)} Q ${X(-0.3)} ${Y(-0.5)} ${X(-0.4)} ${Y(-0.5)}` + down;
+      case "swept":
+        // The big lock comes over the crown and falls towards the face, its tip at the temple.
+        return (back || `M ${X(-0.97)} ${Y(0.12)} Q ${X(-1.1)} ${Y(-1.18)} ${X(0.15)} ${Y(-1.16)}`)
+          + ` Q ${X(0.96)} ${Y(-1.1)} ${X(0.98)} ${Y(-0.56)} Q ${X(0.94)} ${Y(-0.4)} ${X(0.84)} ${Y(-0.32)} Q ${X(0.62)} ${Y(-0.52)} ${X(0.44)} ${Y(-0.56)}`
+          + ` Q ${X(0.2)} ${Y(-0.62)} ${X(0.06)} ${Y(-0.76)} Q ${X(-0.16)} ${Y(-0.62)} ${X(-0.36)} ${Y(-0.52)}` + down;
+      case "spiky":
+        return (back || `M ${X(-0.97)} ${Y(0.12)} Q ${X(-1.1)} ${Y(-1.16)} ${X(0.15)} ${Y(-1.14)}`)
+          + ` Q ${X(0.9)} ${Y(-1.06)} ${X(0.94)} ${Y(-0.56)} L ${X(0.86)} ${Y(-0.44)} L ${X(0.72)} ${Y(-0.64)} L ${X(0.58)} ${Y(-0.44)} L ${X(0.42)} ${Y(-0.66)} L ${X(0.26)} ${Y(-0.46)}`
+          + ` L ${X(0.1)} ${Y(-0.68)} L ${X(-0.06)} ${Y(-0.48)} L ${X(-0.2)} ${Y(-0.64)} L ${X(-0.34)} ${Y(-0.5)}` + down;
+    }
+    return null;
+  }
+
   function drawHead(S, P, h, B, look, skin, seed) {
     const R = B.headR, round = !!B.round, hair = look.hair || { style: round ? "traidao" : "short" };
     const hairHex = hair.color || "#2a1a12";
@@ -330,11 +379,12 @@
       // The fringe falls in a few locks along the hairline (not one straight edge, which read as
       // a wig); strands and a soft shine on the crown give the hair its volume.
       const lo = hair.style === "long" ? 0.08 : 0;
-      const fringe = el("path", { d: `M ${f2(cx - R * 0.97)} ${f2(cy + R * 0.12)} Q ${f2(cx - R * 1.06)} ${f2(cy - R * 1.12)} ${f2(cx + R * 0.15)} ${f2(cy - R * 1.08)} Q ${f2(cx + R * 0.86)} ${f2(cy - R * 1.0)} ${f2(cx + R * 0.9)} ${f2(cy - R * 0.55)}`
+      const sideD = sideHair(hair, cx, cy, R) || `M ${f2(cx - R * 0.97)} ${f2(cy + R * 0.12)} Q ${f2(cx - R * 1.06)} ${f2(cy - R * 1.12)} ${f2(cx + R * 0.15)} ${f2(cy - R * 1.08)} Q ${f2(cx + R * 0.86)} ${f2(cy - R * 1.0)} ${f2(cx + R * 0.9)} ${f2(cy - R * 0.55)}`
         + ` Q ${f2(cx + R * 0.74)} ${f2(cy - R * (0.42 - lo))} ${f2(cx + R * 0.5)} ${f2(cy - R * 0.7)}`
         + ` Q ${f2(cx + R * 0.32)} ${f2(cy - R * (0.5 - lo))} ${f2(cx + R * 0.08)} ${f2(cy - R * 0.72)}`
         + ` Q ${f2(cx - R * 0.08)} ${f2(cy - R * (0.46 - lo))} ${f2(cx - R * 0.32)} ${f2(cy - R * 0.5)}`
-        + ` Q ${f2(cx - R * 0.6)} ${f2(cy - R * 0.25)} ${f2(cx - R * 0.66)} ${f2(cy + R * 0.18)} Z`, fill: S.mat(hairHex, true), ...OUT }, h);
+        + ` Q ${f2(cx - R * 0.6)} ${f2(cy - R * 0.25)} ${f2(cx - R * 0.66)} ${f2(cy + R * 0.18)} Z`;
+      const fringe = el("path", { d: sideD, fill: S.mat(hairHex, true), ...OUT }, h);
       // Cel shadow of the fringe on the forehead: the same locks, a little lower, cut to the head.
       if (!S.flat) h.insertBefore(el("path", { d: fringe.getAttribute("d"), transform: `translate(0 ${f2(R * 0.09)})`, fill: shade(skin, -0.3), opacity: 0.45, "clip-path": `url(#${P.face.clip})` }, h), fringe);
       const strand = WA.core.mixColor(hairHex, parseInt(hairHex.slice(1), 16) > 0x888888 ? "#7a7068" : "#ffffff", 0.28);
@@ -391,16 +441,23 @@
     P.face = WA.face.build(S, h, { cx, cy, R, skin, face, child: round, female: look.body === "woman", front: true, hairColor: hairHex, browColor: hair.style === "bald" ? shade(skin, -0.5) : undefined, browTop: hair.style === "bald" ? undefined : cy - R * 0.44 }, seed);
     if (hair.style !== "bald") {
       // The cap of hair over the crown, down the temples to the ears; the fringe in five locks.
-      const ox = rx * 1.05, top = cy - ry * 1.1, side = cy + R * (hair.style === "long" ? 0.42 : 0.05);
       const lo = hair.style === "long" ? 0.06 : 0;
-      const locks = [[0.8, -0.42], [0.56, -0.66], [0.3, -0.5 + lo], [0.06, -0.7], [-0.2, -0.5 + lo], [-0.44, -0.68], [-0.66, -0.46 + lo], [-0.8, -0.42]];
+      const F = FRINGE_FRONT[hair.fringe] || {};
+      const bob = hair.style === "bob";
+      // A bob hangs to the jaw on both sides, flaring a little at the ends, over the ears.
+      const ox = rx * (bob ? 1.14 : F.ox || 1.05), top = cy - ry * (F.top || 1.1), side = cy + R * (bob ? 0.86 : hair.style === "long" ? 0.42 : 0.05);
+      const inner = bob ? 0.74 : 0.84;
+      const locks = F.locks || [[0.8, -0.42], [0.56, -0.66], [0.3, -0.5 + lo], [0.06, -0.7], [-0.2, -0.5 + lo], [-0.44, -0.68], [-0.66, -0.46 + lo], [-0.8, -0.42]];
       let d = `M ${f2(cx - ox)} ${f2(side)} Q ${f2(cx - ox * 1.04)} ${f2(top - ry * 0.02)} ${f2(cx)} ${f2(top)} Q ${f2(cx + ox * 1.04)} ${f2(top - ry * 0.02)} ${f2(cx + ox)} ${f2(side)}`;
-      d += ` Q ${f2(cx + rx * 0.96)} ${f2(side + R * 0.1)} ${f2(cx + rx * 0.84)} ${f2(side - R * 0.04)} Q ${f2(cx + rx * 0.8)} ${f2(cy - R * 0.2)} ${f2(cx + rx * locks[0][0])} ${f2(cy + R * locks[0][1])}`;
+      d += ` Q ${f2(cx + rx * 0.96)} ${f2(side + R * 0.1)} ${f2(cx + rx * inner)} ${f2(side - R * 0.04)} Q ${f2(cx + rx * (bob ? 0.84 : 0.8))} ${f2(cy - R * 0.2)} ${f2(cx + rx * locks[0][0])} ${f2(cy + R * locks[0][1])}`;
       for (let i = 1; i < locks.length; i++) {
-        const [x0, y0] = locks[i - 1], [x1, y1] = locks[i], hi = Math.min(y0, y1) - 0.02;
-        d += ` Q ${f2(cx + rx * (x0 + x1) / 2)} ${f2(cy + R * (y1 < y0 ? hi + 0.24 : hi))} ${f2(cx + rx * x1)} ${f2(cy + R * y1)}`;
+        const [x0, y0] = locks[i - 1], [x1, y1, qx, qy] = locks[i], hi = Math.min(y0, y1) - 0.02;
+        // A lock may give its own bend (qx, qy); "lines" fringes are cut in straight points.
+        if (qx !== undefined) d += ` Q ${f2(cx + rx * qx)} ${f2(cy + R * qy)} ${f2(cx + rx * x1)} ${f2(cy + R * y1)}`;
+        else if (F.lines) d += ` L ${f2(cx + rx * x1)} ${f2(cy + R * y1)}`;
+        else d += ` Q ${f2(cx + rx * (x0 + x1) / 2)} ${f2(cy + R * (y1 < y0 ? hi + 0.24 : hi))} ${f2(cx + rx * x1)} ${f2(cy + R * y1)}`;
       }
-      d += ` Q ${f2(cx - rx * 0.8)} ${f2(cy - R * 0.2)} ${f2(cx - rx * 0.84)} ${f2(side - R * 0.04)} Q ${f2(cx - rx * 0.96)} ${f2(side + R * 0.1)} ${f2(cx - ox)} ${f2(side)} Z`;
+      d += ` Q ${f2(cx - rx * (bob ? 0.84 : 0.8))} ${f2(cy - R * 0.2)} ${f2(cx - rx * inner)} ${f2(side - R * 0.04)} Q ${f2(cx - rx * 0.96)} ${f2(side + R * 0.1)} ${f2(cx - ox)} ${f2(side)} Z`;
       const fringe = el("path", { d, fill: S.mat(hairHex, true), ...OUT }, h);
       if (!S.flat) h.insertBefore(el("path", { d, transform: `translate(0 ${f2(R * 0.09)})`, fill: shade(skin, -0.3), opacity: 0.45, "clip-path": `url(#${P.face.clip})` }, h), fringe);
       const strand = WA.core.mixColor(hairHex, parseInt(hairHex.slice(1), 16) > 0x888888 ? "#7a7068" : "#ffffff", 0.28);
@@ -734,7 +791,15 @@
     // The head follows the lean of the torso (a bow brings it forward and down).
     const neck = (T + B.headR * (B.round ? 1 : 1.3)) * s, lean2 = lean + ((p.rot || 0) * Math.PI) / 180;
     const head = [p.x + (8 * s + Math.sin(lean2) * neck) * f, hipY - Math.cos(lean2) * neck];
-    return { feet: [p.x, p.y], hips: [p.x, hipY], head, headR: B.headR * s, hand: [p.x + tip[0] * s * f, hipY + tip[1] * s], top, height: P.height * s, box };
+    // The palms themselves (not the tip of what is held): small things sit in a free one.
+    const palmF = [elbow[0] + (B.fore + 4) * dir(a2)[0], elbow[1] + (B.fore + 4) * dir(a2)[1]];
+    const b1 = ((p.armB?.[0] || 0) * Math.PI) / 180 - lean, b2 = b1 + ((p.armB?.[1] || 0) * Math.PI) / 180;
+    const shB = [-10 * Math.cos(lean) + (T - 14) * Math.sin(lean), -(T - 14) * Math.cos(lean) - 10 * Math.sin(lean)];
+    const elB = [shB[0] + B.upper * dir(b1)[0], shB[1] + B.upper * dir(b1)[1]];
+    const palmB = [elB[0] + (B.fore + 4) * dir(b2)[0], elB[1] + (B.fore + 4) * dir(b2)[1]];
+    const at = (q) => [p.x + q[0] * s * f, hipY + q[1] * s];
+    const holding = !!(p.prop !== undefined ? p.prop : P.activeProp);
+    return { feet: [p.x, p.y], hips: [p.x, hipY], head, headR: B.headR * s, hand: [p.x + tip[0] * s * f, hipY + tip[1] * s], palm: at(holding ? palmB : palmF), top, height: P.height * s, box };
   }
 
   WA.human = { build, apply, points, limb, prop, dongsonBand, BODIES };

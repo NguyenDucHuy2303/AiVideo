@@ -1,0 +1,272 @@
+{
+  "narration": "An Dương Vương không chút đề phòng, vui vẻ nhận lời. Trọng Thủy ở lại thành Cổ Loa. An Dương Vương (vui vẻ): \"Hai nước kết thân, từ nay khỏi phải đánh nhau nữa.\" Mỵ Châu (hớn hở): \"Chàng ơi, để thiếp dẫn chàng đi xem thành Cổ Loa nhé!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "an_duong_vuong",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "trong_thuy",
+        "place": "center",
+        "enter": "from_right",
+        "act": "bow",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "my_chau",
+        "place": "right",
+        "enter": "none",
+        "act": "wave",
+        "face": "joy",
+        "then": "point",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "au_lac",
+  "duration": 10.866666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "trong_thuy",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#1e1e24",
+            "trim": "#9a2a2a",
+            "length": "shin",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#14141a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#9a2a2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thin",
+          "mustache": "thin",
+          "iris": "#2a1a10",
+          "eyeScale": 1
+        }
+      },
+      "x": 1900,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "my_chau",
+      "type": "human",
+      "look": {
+        "body": "woman",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#ecd98f",
+            "trim": "#c8553d",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#7a4a2a",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8c15a",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "long",
+          "color": "#1a1a1a"
+        },
+        "earrings": true,
+        "bracelets": true,
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1.15
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "talk",
+      "face": "happy",
+      "talk": 1
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 5.43,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "trong_thuy",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 4.89,
+      "face": "happy"
+    },
+    {
+      "actor": "trong_thuy",
+      "at": 4.89,
+      "do": "bow",
+      "face": "happy"
+    },
+    {
+      "actor": "trong_thuy",
+      "at": 5.43,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "my_chau",
+      "at": 0,
+      "do": "wave",
+      "face": "joy"
+    },
+    {
+      "actor": "my_chau",
+      "at": 5.43,
+      "do": "point",
+      "face": "joy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "an_duong_vuong",
+        "trong_thuy",
+        "my_chau"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 3.91,
+      "type": "close",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 7.39,
+      "type": "close",
+      "on": [
+        "trong_thuy"
+      ],
+      "push": 0.05
+    }
+  ]
+}

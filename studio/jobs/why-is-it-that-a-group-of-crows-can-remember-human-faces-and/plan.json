@@ -1,0 +1,704 @@
+{
+  "title": "How Do Crows Remember Faces and Warn Their Friends?",
+  "question": "Why is it that a group of crows can remember human faces, and they can even teach their friends who to be careful of?",
+  "answer": "Crows have sharp eyes and big brains for their size, and they see the same people every day, so remembering who is safe helps them survive. When crows spot a danger, the group can gather and make a loud fuss. Other crows watch that fuss and learn who to be careful of. This is learning by watching, and it can pass from bird to bird.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A sunny town park path. A black crow on a lamp post caws down at Hùng, who wears a big silly green hat, while three more crows land on the post beside it."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Huy, that crow keeps cawing at me. Only me! Every single day!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "And look, three more crows just came to shout at you too."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Hùng is famous with the birds!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands in the park smiling at the camera, a row of curious crows on a wire behind him, a big question mark floating above them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is today's big question. How can crows remember a human face, and even help their friends learn who to be careful of? People who watch crows say a whole group can seem to know one person. Today we will find out how crows notice us, why they remember, and how the news spreads from crow to crow."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối points at Hùng's silly green hat while a thought bubble above a crow shows only a green hat and no face."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I think the crows just remember Hùng's silly hat, not his face."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That is a smart guess. Scientists test guesses just like that. Maybe the hat helps the crows, but we will look at what else a crow can notice."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "A thought bubble above Beo shows a tiny crow holding a tiny notebook full of people's pictures, and a second bubble above Bối shows a crow speaking with a word balloon."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "I think crows have tiny notebooks with our pictures inside!"
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Or they talk with words. Watch out for the boy in the green hat!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "A crow notebook would be amazing! Crows do make lots of sounds, but they do not use words like we do. Let's find the real answer, step by step."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A big friendly drawing of a crow with labels pointing to its sharp eyes, strong beak, black feathers and a glowing brain inside its head."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step one. Look closely at a crow. Crows have keen eyesight. Keen means very sharp. From a high branch, a crow can spot small things far below."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Side by side, a small crow with its brain drawn inside and a big ape with its brain drawn inside, with a label saying big for its body size under the crow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Crows also have a big brain for their body size. For their size, their brains are as big as some apes' brains. Apes are animals like chimpanzees."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "A bird brain as big as an ape brain?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Not as big in total. Big for the size of the bird. Like a small school bag that is packed very full."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng kneels at a table with a clear tube holding a toy treat, poking a twig inside, while the twig slips and falls into the tube."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Some crows use sticks like this to get food out of holes. Some crows even make their own tools!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Oops, I dropped my stick in. A crow would do better than me."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "experiment",
+        "what": "A thirsty cartoon crow drops pebbles into a tall jar, and the water level rises step by step until the crow can drink."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "There is an old story called The Crow and the Pitcher. A thirsty crow drops pebbles into a jar until the water rises high enough to drink. Scientists say this is quite close to what real crows can understand."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Smarter than my goldfish!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up a card showing a crow's eye and a crow's brain joined by a plus sign."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Crows are thought to be, with parrots, among the cleverest birds in the world. Sharp eyes spot details, and a clever brain keeps them. Crows have sharp eyes and big brains, so scientists think they are good at noticing and remembering things, maybe even people. Step one in one line. Crows have sharp eyes and big brains for their size."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "A crow sits high on a tall tree at the edge of an open field, turning its head to look all around."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step two. Why would a crow want to remember people? Crows are shy and wary. Wary means careful, always watching for danger. They like open places where they can see far, and safe high spots to sit."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "map",
+        "what": "A simple town map with a school, a park, a market and houses, with the same little crow icons staying at the same trees all year, shown by a small calendar with all four seasons."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Many crows live near people, in towns and cities. And most crows are resident birds. That means they stay in the same place all year round. So they see the same people again and again."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "A street corner with a small shop. Hùng walks by with a shopping bag while the same two crows sit on the same wire above, and Bối and Beo wave at the shop lady."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "I walk past these two crows every morning."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Just like the lady at our corner shop knows us, because she sees us every day!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "She gives me a sweet!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "A crow with a thought bubble holding two faces, a calm smiling person with a green tick and a person waving arms at birds with a red cross, and an arrow showing the crow flying away early."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now think like a crow. Most people are fine. But someone who once scared you might do it again. If you remember that face, you can fly away early. That helps you survive. Survive means stay alive and safe."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands next to the town map, pointing at the crow's home tree."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step two in one line. Crows meet the same people every day, so remembering who is safe helps them stay safe."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "A row of tall trees with many stick nests at the top, lots of crows flying and cawing around them, and Beo covering his ears below."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step three. Many crows live in big groups. Rooks, a kind of crow, build lots of nests together at the tops of trees. This is called a rookery. And big groups of crows are often noisy!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Too loud!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Several small birds fly together with arrows chasing a crow away from their nest full of eggs."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Birds have a team trick called mobbing. Mobbing is when birds group together to chase off a danger. Small birds often team up to chase a crow away from their nest."
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "So even crows get chased by a team!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng sets toy crows on a play wire, all turned toward a toy owl, with big cartoon sound lines coming from their open beaks."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Crows can make a fuss like this too. Lots of loud cawing, all at the danger."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "The noise is like a big alarm bell. Every bird nearby looks up to see what is going on."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "A school playground where a whole class of children points and shouts at a playful dog running off with a ball."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Like when our whole class shouts, Teacher, the dog took the ball!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Exactly! Everybody looks, and everybody learns where the trouble is."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a toy crow with little sound lines drawn around its beak."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step three in one line. When crows spot a danger, the group can gather and make a loud fuss."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A baby watching a parent wave goodbye, then copying the wave, with an eye symbol and an arrow between them labelled learning by watching."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four, the teaching part. Scientists call it observational learning. That is a long name for learning by watching others. You do it all the time. You learned to wave bye-bye by watching people wave."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "A young crow on a low branch watches older crows cawing at a cartoon man in a red cap, and a second picture shows the young crow alone, leaning away carefully when the same man walks by."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "In birds, watching others mob can switch on the same careful feeling in the watcher. Scientists think a young crow may see the grown-ups make a fuss at one person. Next time, it may be careful of that person too."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So nobody explains anything. It just watches!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "A chain of crows in a line, with arrows passing a small red cap symbol from the first crow to the second, third and fourth."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "In people, a lesson can pass from one learner to the next like this. It is called a diffusion chain. Scientists think something like it may happen with crows, too. Diffusion means spreading out, like a drop of juice spreading in water."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng sets toy crows in a long row on a table, bumps the first one, and they all tip over like dominoes while Beo laughs."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Oops, that lesson spread a bit too fast!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Crow dominoes!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối imagines a crow in glasses at a tiny blackboard, and Huy gently crosses it out and draws a crow simply watching other crows instead."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "So are crows like teachers in a school?"
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Scientists are careful here. An old rule says, pick the simplest explanation that fits. It is easy to imagine animals think just like us. That has a giant name, anthropomorphism, giving animals human thoughts. So crows probably don't plan a lesson. Their friends learn by watching and listening."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands beside the chain of crows with arrows, smiling at the camera."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Step four in one line. Crows learn who to be careful of by watching other crows, and the lesson can spread from bird to bird."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "A kitchen table with one red cup and one blue cup upside down. Bối makes a scared face at the blue cup while Beo watches closely."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "happily",
+          "text": "Let's try a safe watch-and-learn game. Bối, pretend the blue cup is scary. Don't say a word!"
+        },
+        {
+          "who": "Bối",
+          "how": "scared",
+          "text": "Ooh!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Beo proudly lifts the red cup, staying far away from the blue cup."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "I won't touch blue. Bối looked scared of it!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Nobody told you with words. You learned by watching, just like a young crow."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng, holding a snack, lifts the blue cup and a squeaky rubber chicken pops up, making him jump while Bối laughs."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "surprised",
+          "text": "Wait, what did I miss? Whoa, a rubber chicken!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "You weren't watching!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "And that's the secret. You can't learn by watching unless you pay attention."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "The family stands calmly on a pavement, waving softly at crows on a far-away wire, with a big gap between them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine you are a crow on a wire, watching your whole street. Who is gentle? Who is loud? So be the kind face crows like to see. Watch them from far away, and never chase or bother them."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "Four simple pictures in a row joined by arrows, a sharp crow eye, a town street with the same people, a group of cawing crows, and a young crow watching."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "So here is the answer. Crows have sharp eyes and clever brains, and they see the same people every day. When they spot a danger, the group makes a loud fuss. Scientists think other crows may watch that fuss and learn who to be careful of, so the lesson can spread."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "A girl in a garden smiles as crows land near her and leave tiny shiny gifts on the ground beside her."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Fun fact. There is a story of a girl who fed crows, and the crows brought her tiny gifts! Remember, always ask a grown-up before feeding any wild bird."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "I want a crow friend!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo wave goodbye in the park as a bee buzzes past a flower, with a big Ask Huy subscribe button glowing in the corner."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, a new question. How do bees tell their friends where the flowers are? If you love questions like this, subscribe to Ask Huy, and keep asking!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Buzz buzz!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Crows have keen eyesight.",
+      "source": "Crow"
+    },
+    {
+      "claim": "Crows are shy and wary, and prefer open areas with good visibility and safe places to perch.",
+      "source": "Crow"
+    },
+    {
+      "claim": "Crows have a brain size, adjusted for body size, as large as some apes.",
+      "source": "Crow"
+    },
+    {
+      "claim": "Crows are thought to be, with parrots, among the world's most intelligent birds.",
+      "source": "Crow"
+    },
+    {
+      "claim": "Some crow species use tools and some also make tools, such as sticks or twigs.",
+      "source": "Crow; Corvidae"
+    },
+    {
+      "claim": "Aesop's fable The Crow and the Pitcher, where a crow drops pebbles into water to drink, is a fairly accurate reflection of what corvids can understand.",
+      "source": "Animal cognition"
+    },
+    {
+      "claim": "Many crows live near humans in towns and cities.",
+      "source": "Corvidae"
+    },
+    {
+      "claim": "Most crows are resident birds, living in the same place all year round.",
+      "source": "Corvidae"
+    },
+    {
+      "claim": "Many crows live in large groups; rooks nest together at the tops of trees in a rookery; crows in big groups are often noisy.",
+      "source": "Corvidae"
+    },
+    {
+      "claim": "Mobbing is when birds group together to chase off a danger; other birds may mob crows that threaten their nests.",
+      "source": "Corvidae"
+    },
+    {
+      "claim": "Observational learning is learning by watching others; in animals it is often when an instinctive behaviour like mobbing in birds is set off by watching another.",
+      "source": "Observational learning"
+    },
+    {
+      "claim": "A behaviour can pass from one learner to the next in a diffusion chain.",
+      "source": "Observational learning"
+    },
+    {
+      "claim": "Paying attention is needed to learn by watching.",
+      "source": "Observational learning"
+    },
+    {
+      "claim": "Morgan's Canon says to prefer the simplest explanation of an animal's behaviour; anthropomorphism means reading human thoughts and feelings into animals.",
+      "source": "Animal cognition"
+    },
+    {
+      "claim": "Scientists think crows can tell one person from another. This is the premise of the question; the sources support the keen eyesight, intelligence and learning by watching behind it.",
+      "source": "Crow; Observational learning"
+    },
+    {
+      "claim": "There is a story of a girl who fed crows and they brought her tiny gifts.",
+      "source": "Crow"
+    },
+    {
+      "claim": "Crows do not use words the way people do.",
+      "source": "Basic school knowledge"
+    }
+  ],
+  "shorts": [
+    2,
+    30,
+    31
+  ],
+  "thumbnail": "Crows Never Forget Your Face?",
+  "description": "Why do crows seem to know who is who, and how do they warn their friends? Huy, Hùng, Bối and Beo look at crows' sharp eyes, clever brains, noisy group warnings and learning by watching, with a safe watch-and-learn game to try at home. It's a gentle science video for kids aged 6 to 12 that also teaches them to watch wild birds kindly from a distance.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

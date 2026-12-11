@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 9.3,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 6.51,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "raise",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "worry",
+      "face": "scared"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><icon name=\"dark storm cloud\" x=\"200\" y=\"60\" size=\"600\" data-in=\"0.5\"/><polygon points=\"380,230 430,230 405,280 450,280 360,370 385,300 345,300\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2\" class=\"pulse\"/><polygon points=\"560,200 600,200 580,245 620,245 540,320 560,260 530,260\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"3\" class=\"pulse\"/><circle cx=\"480\" cy=\"150\" r=\"12\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3.5\" class=\"pulse\"/><circle cx=\"680\" cy=\"260\" r=\"12\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"4\" class=\"pulse\"/><text x=\"500\" y=\"520\" font-family=\"sans-serif\" font-size=\"48\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#e53935\" data-in=\"5\">up to 100 million volts</text></svg>",
+    "style": "sketch",
+    "icons": {
+      "dark storm cloud": {
+        "body": "<g fill=\"none\"><path fill=\"#b4acbc\" d=\"M27.938 8.838c-3.896-3.797-10.104-3.78-13.963.026a5.036 5.036 0 0 0-5.987 2.065A7.457 7.457 0 0 0 1 18.374a7.47 7.47 0 0 0 1.62 4.644a7.48 7.48 0 0 0 5.96 2.946h12.69a9.37 9.37 0 0 0 7.634-3.925c3.012-3.956 2.677-9.635-.965-13.2z\"/><path fill=\"#f3eef8\" d=\"M14.55 9.704c3.46-3.55 9.14-3.61 12.69-.15c3.28 3.21 3.58 8.33.86 11.89a8.37 8.37 0 0 1-6.83 3.52H8.58c-2.11 0-3.98-1-5.17-2.56A6.47 6.47 0 0 1 2 18.374a6.457 6.457 0 0 1 6.589-6.458a4.04 4.04 0 0 1 5.624-1.849q.163-.184.337-.363\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 5.58
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

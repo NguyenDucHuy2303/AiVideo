@@ -1,0 +1,305 @@
+{
+  "narration": "Cuối cùng, mười hai sứ quân đều được dẹp yên. Đất nước lại liền một dải. Bác nông dân (mừng rỡ): \"Hết loạn rồi bà con ơi! Lại được cày cấy yên vui rồi!\"",
+  "plan": {
+    "set": "mountain",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bac_nong_dan",
+        "place": "center",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "wave",
+        "thenFace": "laugh"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 3,
+      "act": "cheer",
+      "then": "none"
+    },
+    "fx": [
+      "sparkle",
+      "rays"
+    ],
+    "objects": [
+      "rice",
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 8.4,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "mountain",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      },
+      {
+        "type": "nong",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "bac_nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#c08850",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a7050",
+            "trim": "#5a4a30",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a3a28",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a4a30",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#2a2a2a"
+        },
+        "prop": {
+          "type": "bamboo"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "tre_thon_ben_1",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "tre_thon_ben_2",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "tre_thon_ben_3",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a8478",
+            "trim": "#5a5448",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a4438",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#5a5448",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "bac_nong_dan",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 4.2,
+      "do": "wave",
+      "face": "laugh"
+    },
+    {
+      "actor": "tre_thon_ben_1",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_thon_ben_2",
+      "at": 0,
+      "do": "cheer"
+    },
+    {
+      "actor": "tre_thon_ben_3",
+      "at": 0,
+      "do": "cheer"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "bac_nong_dan",
+      "at": 2.52,
+      "dur": 5.04
+    },
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 8.4,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.2,
+      "type": "full",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

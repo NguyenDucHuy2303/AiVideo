@@ -1,0 +1,180 @@
+{
+  "narration": "Các bạn nhỏ ơi, bình yên và giản dị quý hơn giàu sang mà lúc nào cũng lo sợ. Hãy yêu ngôi nhà nhỏ, yêu bữa cơm bố mẹ nấu, và biết ơn những bác nông dân làm ra hạt gạo nhé. Chuột Đồng (vui vẻ): \"Tạm biệt các bạn nhỏ nhé! Nhớ ngủ thật ngon nha!\" Nếu thích truyện này, các bạn hãy đăng ký kênh Huy Kể Chuyện để nghe thêm thật nhiều truyện hay nhé!",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "center",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "bow",
+        "thenFace": "joy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "right",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "rays",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 19.633333333333333,
+  "time": "dusk",
+  "mood": "majestic",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": 0,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "bac_nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#7a5230",
+            "trim": "#5a3a20",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a3a20",
+            "length": "shin"
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "nonla",
+        "props": [
+          {
+            "type": "basket"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 9.82,
+      "do": "bow",
+      "face": "joy"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 19.633333333333333,
+      "scale": 2.4
+    },
+    {
+      "fx": "sparkle",
+      "on": "chuot_dong",
+      "at": 5.89,
+      "dur": 11.78
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "chuot_dong",
+        "chuot_pho",
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 9.82,
+      "type": "close",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

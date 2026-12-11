@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 14.87,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 10.41,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">Storm cloud battery</text><icon name=\"dark storm cloud\" x=\"80\" y=\"110\" size=\"520\" class=\"float\" data-in=\"1\"/><text x=\"180\" y=\"430\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#e53935\" data-in=\"4\">+</text><text x=\"260\" y=\"450\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#4aa3e0\" data-in=\"5\">−</text><text x=\"340\" y=\"430\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#e53935\" data-in=\"5\">+</text><text x=\"420\" y=\"450\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#4aa3e0\" data-in=\"6\">−</text><text x=\"500\" y=\"430\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#e53935\" data-in=\"6\">+</text><rect x=\"700\" y=\"220\" width=\"200\" height=\"240\" rx=\"24\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"8\"/><rect x=\"775\" y=\"190\" width=\"50\" height=\"30\" fill=\"#3a2a20\" data-in=\"8\"/><rect x=\"720\" y=\"240\" width=\"160\" height=\"50\" fill=\"#43a047\" data-in=\"9\"/><rect x=\"720\" y=\"300\" width=\"160\" height=\"50\" fill=\"#43a047\" data-in=\"9\"/><rect x=\"720\" y=\"360\" width=\"160\" height=\"80\" fill=\"#43a047\" data-in=\"9\"/><text x=\"800\" y=\"520\" font-family=\"sans-serif\" font-size=\"38\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"10\">100 million V</text></svg>",
+    "style": "sketch",
+    "icons": {
+      "dark storm cloud": {
+        "body": "<g fill=\"none\"><path fill=\"#b4acbc\" d=\"M27.938 8.838c-3.896-3.797-10.104-3.78-13.963.026a5.036 5.036 0 0 0-5.987 2.065A7.457 7.457 0 0 0 1 18.374a7.47 7.47 0 0 0 1.62 4.644a7.48 7.48 0 0 0 5.96 2.946h12.69a9.37 9.37 0 0 0 7.634-3.925c3.012-3.956 2.677-9.635-.965-13.2z\"/><path fill=\"#f3eef8\" d=\"M14.55 9.704c3.46-3.55 9.14-3.61 12.69-.15c3.28 3.21 3.58 8.33.86 11.89a8.37 8.37 0 0 1-6.83 3.52H8.58c-2.11 0-3.98-1-5.17-2.56A6.47 6.47 0 0 1 2 18.374a6.457 6.457 0 0 1 6.589-6.458a4.04 4.04 0 0 1 5.624-1.849q.163-.184.337-.363\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 8.92
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

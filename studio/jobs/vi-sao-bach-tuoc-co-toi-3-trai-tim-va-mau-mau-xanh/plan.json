@@ -1,0 +1,662 @@
+{
+  "title": "Vì sao bạch tuộc có 3 trái tim và máu màu xanh? | Hỏi Huy",
+  "question": "Vì sao bạch tuộc có tới 3 trái tim và máu màu xanh?",
+  "answer": "Máu bạch tuộc màu xanh dương vì chất chở ô-xy trong máu của nó là hemocyanin. Chất này chứa đồng chứ không chứa sắt như máu đỏ của người. Hemocyanin chở ô-xy kém hơn máu đỏ, nên bạch tuộc có hai trái tim nhỏ bơm máu qua hai cái mang để lấy ô-xy, và một trái tim lớn bơm máu đi khắp thân.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Bối and Beo stand in front of a big aquarium tank where a friendly orange octopus waves its eight arms; Bối points at it, Beo presses his nose to the glass."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Anh Huy ơi, con bạch tuộc này có tám cái chân, mà em nghe nói nó còn có ba trái tim nữa. Thật không ạ?"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Ba trái tim! Vậy nó thương được ba người hả anh?"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Thật đấy Bối. Mà còn lạ hơn nữa, máu của bạch tuộc có màu xanh dương!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy smiles at the camera; beside him float a cartoon octopus with three little hearts above it and a drop of blue blood."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Ba trái tim, máu màu xanh. Nghe như quái vật trong phim hoạt hình phải không các bạn? Nhưng đó là chuyện thật. Hôm nay chúng mình sẽ cùng tìm hiểu vì sao bạch tuộc cần tới ba trái tim, và vì sao máu của nó lại xanh."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối thinks with a bubble showing an octopus in blue sea water; Beo holds up a glass of green pennywort juice (nước rau má) with a big grin."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "quyết tâm",
+          "text": "Em đoán nhé. Bạch tuộc có tám chân, chắc nó cần nhiều tim để chân nào cũng có máu. Còn máu xanh là vì nó sống trong nước biển xanh."
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Em đoán bạch tuộc uống nước rau má nên máu xanh!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy laughs kindly; next to him a cartoon fish swims in the blue sea with a small red drop label; Hùng proudly holds two glasses of rau má juice."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Đoán hay lắm! Bối nghĩ tới chuyện máu phải chạy khắp cơ thể, đúng là máu phải đi tới cả các tua. Nhưng ba trái tim không phải để mỗi chân có một tim đâu. Và nước biển cũng không nhuộm xanh máu đâu. Cá cũng sống dưới biển mà máu cá vẫn đỏ. Còn rau má thì anh Hùng uống suốt mà máu vẫn đỏ."
+        },
+        {
+          "who": "Hùng",
+          "how": "cười",
+          "text": "Anh uống hai cốc một ngày luôn đó Beo."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A simple child outline with roads of blood vessels; tiny delivery trucks carry boxes labelled ô-xy from the chest to the hands and feet."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Trước hết, máu để làm gì? Máu giống như những chiếc xe chở hàng chạy khắp cơ thể. Món hàng quan trọng nhất là ô-xy, một chất có trong không khí mà mình hít vào mỗi ngày."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Schoolyard: Bối just finished a running race, panting with hands on knees; little ô-xy bubbles go into her nose; Huy gives a thumbs up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mỗi phần cơ thể, từ cái tay đến cái chân, đều cần ô-xy để có sức chạy nhảy. Thiếu ô-xy là mệt ngay."
+        },
+        {
+          "who": "Bối",
+          "how": "mệt",
+          "text": "Vậy lúc em chạy thi, em thở hổn hển là để lấy thêm ô-xy hả anh?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Đúng rồi Bối!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "Side view of an octopus: water arrows flow into its body and pass through two feathery gills, one on each side, labelled mang, with thin blood vessels wrapped inside."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Bạch tuộc sống dưới nước, không có phổi như mình. Nó hút nước vào trong thân, cho nước chảy qua mang. Mang là bộ phận lấy ô-xy từ nước, giống như một cái lưới lọc."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Mang giống mang cá hả anh?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Giống lắm Beo. Bạch tuộc có hai cái mang, bên trong có nhiều mạch máu nhỏ quấn quanh."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up one finger; a small card beside him shows a truck labelled máu carrying ô-xy and a gill icon."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Điều đầu tiên cần nhớ. Máu là xe chở ô-xy, và bạch tuộc lấy ô-xy từ nước qua hai cái mang."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Two test tubes side by side: left red blood labelled người with tiny round red cells inside, each with a small iron symbol Fe; right blue blood labelled bạch tuộc."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Máu người có màu đỏ. Đó là vì trong máu mình có rất nhiều hồng cầu, những hạt nhỏ xíu màu đỏ. Bên trong hồng cầu có một chất chứa sắt, chuyên giữ ô-xy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng proudly holds up an old rusty brown-red iron nail; Bối remembers grandma's rusty iron gate in a thought bubble."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "tự hào",
+          "text": "Anh mang tới cái đinh sắt cũ đây. Sắt để lâu bị gỉ, ra màu nâu đỏ đúng không các em?"
+        },
+        {
+          "who": "Bối",
+          "how": "vui vẻ",
+          "text": "Đúng rồi, giống cái cổng sắt nhà bà ngoại."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Màu đỏ của máu mình cũng có liên quan tới chất sắt ấy đấy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "Magnifying circle inside an octopus blood vessel: no red cells, just clear liquid with tiny blue specks dissolved in it, like sugar dissolving in a glass of water shown in a small inset."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Còn máu bạch tuộc thì khác. Chất chở ô-xy của nó có tên khoa học là hemocyanin, đọc là hê-mô-xi-a-nin. Chất này không nằm trong hồng cầu, mà tan luôn vào phần nước của máu, như đường tan trong cốc nước."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng shows a small model bronze drum with Đông Sơn patterns covered in a blue-green patina; Beo leans in, surprised."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Còn đây là cái trống đồng mô hình để lâu năm. Các em thấy lớp gỉ xanh xanh không?"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Ơ, cái trống bị mốc màu xanh!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Không phải mốc đâu Beo, đó là gỉ đồng. Chất hemocyanin chứa đồng chứ không chứa sắt. Khi nó ôm lấy ô-xy, máu bạch tuộc ngả màu xanh dương."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up two fingers; beside him a red drop with an iron icon and a blue drop with a copper icon."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Điều thứ hai. Máu người đỏ nhờ sắt, còn máu bạch tuộc xanh nhờ chất hemocyanin có đồng."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A big red truck loaded with many ô-xy boxes beside a small blue motorbike carrying only a few ô-xy boxes."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Nhưng có một chuyện. Các nhà khoa học thấy chất hemocyanin chở ô-xy kém hơn máu đỏ của người và các loài có xương sống. Giống như một chiếc xe máy chở hàng so với một chiếc xe tải."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Underwater picture: an octopus slowly crawling on the sea floor among rocks; in a corner Beo runs toward a dinner tray with a bowl of rice."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "lo lắng",
+          "text": "Vậy bạch tuộc có bị thiếu ô-xy không anh?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Bạch tuộc mau mệt lắm. Các nhà khoa học kể rằng nó chủ yếu bò chậm rãi dưới đáy biển, chỉ lao nhanh khi đói hoặc khi gặp nguy hiểm."
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Giống em, chỉ chạy nhanh khi mẹ gọi ăn cơm!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "An octopus shoots forward: arrows show water sucked into its body, then pushed out behind it; small inset of a balloon zooming away as air rushes out."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lúc cần chạy trốn, bạch tuộc hút nước vào thân rồi đẩy mạnh ra, phóng vèo đi như quả bóng bay xì hơi. Nhưng nó không làm thế được lâu."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up three fingers; beside him the small blue motorbike with few boxes and a question mark."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Điều thứ ba. Máu xanh chở ô-xy kém hơn máu đỏ. Các nhà khoa học nghĩ ba trái tim giúp máu chạy cho đủ."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "labels",
+        "what": "See-through cartoon octopus showing one big heart in the middle labelled tim chính and two small hearts next to the two gills labelled tim mang."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Và đây là cách đó, ba trái tim! Một trái tim lớn ở giữa, gọi là tim chính. Hai trái tim nhỏ nằm sát hai cái mang, gọi là tim mang."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Blood flow loop: blue arrows go from the two small gill hearts through the gills, then to the big main heart, then out to the body and all eight arms and back."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Hai tim mang bơm máu đi qua mang để lấy ô-xy. Máu đã đầy ô-xy chảy về tim chính. Tim chính bơm máu đi khắp thân và tám cái tua."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối imagines a football pitch: two little heart players pass the ball to a big heart player who kicks it into the goal."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "mừng rỡ",
+          "text": "À, giống một đội bóng! Hai bạn chuyền bóng, rồi một bạn sút."
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Ví dụ hay lắm Bối!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Left: a child with one red heart; right: an octopus with one big and two small blue-tinted hearts, with a small push arrow at the gills."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Mình chỉ có một trái tim, nhưng máu đỏ của mình chở ô-xy rất giỏi. Các nhà khoa học nghĩ rằng hai tim mang giúp đẩy máu qua mang cho mạnh, để chất hemocyanin nhặt được nhiều ô-xy hơn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng pedals a bicycle up a steep bridge slope, sweating; tiny Beo pushes from behind with all his might."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "mệt",
+          "text": "Giống anh đạp xe lên dốc cầu, có người đẩy phía sau thì nhẹ hẳn."
+        },
+        {
+          "who": "Beo",
+          "how": "quyết tâm",
+          "text": "Để em đẩy anh Hùng!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up four fingers; beside him the three octopus hearts with small labels: 2 tim mang, 1 tim chính."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Điều thứ tư. Hai tim nhỏ bơm máu qua mang lấy ô-xy, tim lớn bơm máu đi khắp người. Ba tim cùng làm việc, và các nhà khoa học nghĩ như vậy giúp bù cho máu xanh chở ô-xy kém."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "On a tray: two small soft plastic bottles labelled tim mang, a kitchen sponge labelled mang, and one big soft bottle labelled tim chính, all filled with blue-tinted water; Hùng in an apron gets ready."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "quyết tâm",
+          "text": "Anh làm mô hình nhé. Hai chai nhỏ là tim mang, miếng bọt biển là mang, chai to là tim chính. Nước màu xanh là máu bạch tuộc."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng squeezes the big bottle too hard and a splash of blue water hits his face; Beo and Bối laugh."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "ngạc nhiên",
+          "text": "Ối! Bóp mạnh quá, máu bạch tuộc bắn vào mặt anh rồi!"
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Anh Hùng thành người máu xanh!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối and Beo sit quietly on a mat with a hand on the left side of their chest, counting; little thump marks float up; Huy sits beside them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn có thể thử một việc rất an toàn ở nhà. Đặt tay lên ngực trái, ngồi yên và lắng nghe. Thình thịch, thình thịch. Đó là trái tim duy nhất của các bạn đang bơm máu đỏ."
+        },
+        {
+          "who": "Bối",
+          "how": "mừng rỡ",
+          "text": "Em nghe thấy rồi!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Còn bạch tuộc thì có ba trái tim cùng đập đấy."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo daydreams of himself with three hearts on his shirt running around a rice field all day; Huy smiles beside him."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Nếu Beo có ba trái tim, Beo chạy cả ngày không mệt!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Nhưng nếu máu Beo lại xanh như bạch tuộc thì chở ô-xy kém hơn đấy. Máu đỏ với một trái tim của mình là vừa khéo rồi."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "Summary picture: an octopus with a blue drop and a copper icon, two small hearts at the gills and one big heart in the middle, arrows of blood flow."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Tóm lại, máu bạch tuộc xanh vì chất chở ô-xy của nó chứa đồng chứ không phải sắt. Chất này chở ô-xy kém hơn. Bạch tuộc có hai tim nhỏ bơm máu qua mang và một tim lớn bơm máu khắp thân, và các nhà khoa học nghĩ điều đó giúp máu lấy đủ ô-xy."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom into an octopus arm showing many glowing little nerve cells along it; a small pie chart shows about two thirds in the arms."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Thêm một điều thú vị nữa. Khoảng hai phần ba tế bào thần kinh của bạch tuộc nằm ở các tua. Tế bào thần kinh là những tế bào giúp con vật cảm nhận và cử động."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Vậy cái chân của nó cũng biết nghĩ hả?"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Các tua tự phản ứng rất giỏi. Các nhà khoa học vẫn đang tìm hiểu thêm đấy."
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "The whole group waves goodbye; an octopus puffs a dark ink cloud with a question mark; Hùng wipes his blue face with a towel; a subscribe button with the Đông Sơn drum logo reads Huy Kể Chuyện."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "vui vẻ",
+          "text": "Anh Huy ơi, bạch tuộc còn biết phun mực nữa đúng không?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Đúng rồi. Lần sau mình sẽ tìm hiểu vì sao bạch tuộc phun mực để trốn kẻ thù. Các bạn nhớ đăng ký kênh Huy Kể Chuyện để không bỏ lỡ nhé!"
+        },
+        {
+          "who": "Hùng",
+          "how": "cười",
+          "text": "Còn anh đi rửa mặt đây!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Bạch tuộc có tám tua (tám chi dạng xúc tu).",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Bạch tuộc có ba trái tim; hai trái tim bơm máu qua hai mang, trái tim thứ ba bơm máu đi khắp thân thể.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Máu bạch tuộc chứa hemocyanin chuyên chở ô-xy; hemocyanin hòa tan trong huyết tương chứ không nằm trong hồng cầu, và tạo ra màu xanh cho máu.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Hemocyanin chở ô-xy kém hiệu quả hơn huyết cầu giàu sắt của động vật có xương sống.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Bạch tuộc đưa nước vào khoang rồi qua mang; mang có mạch máu quấn bên trong.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Bạch tuộc chủ yếu bò, ít khi bơi; chỉ di chuyển nhanh khi đói hoặc bị đe dọa, bằng cách hút nước vào rồi đẩy ra; sức chịu đựng khá kém.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Khoảng hai phần ba nơron của bạch tuộc nằm trong các tua; các tua có phản xạ phức tạp.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Trí thông minh và khả năng học hỏi của bạch tuộc vẫn đang được các nhà khoa học nghiên cứu, tranh luận.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Bạch tuộc có thể phun mực để thoát khỏi kẻ thù.",
+      "source": "Bạch tuộc"
+    },
+    {
+      "claim": "Hemocyanin chứa đồng; nó có màu xanh dương khi gắn với ô-xy.",
+      "source": "Kiến thức sinh học phổ thông"
+    },
+    {
+      "claim": "Máu người đỏ vì hồng cầu chứa chất có sắt (hemoglobin) giữ ô-xy; cá cũng có máu đỏ.",
+      "source": "Kiến thức sinh học phổ thông"
+    },
+    {
+      "claim": "Con người có một trái tim; máu đưa ô-xy đến mọi phần cơ thể; ô-xy có trong không khí ta hít vào.",
+      "source": "Kiến thức sinh học phổ thông"
+    },
+    {
+      "claim": "Sắt để lâu bị gỉ màu nâu đỏ; đồng để lâu có lớp gỉ màu xanh.",
+      "source": "Kiến thức khoa học phổ thông"
+    },
+    {
+      "claim": "Hai tim mang giúp đẩy máu qua mang để lấy đủ ô-xy, bù cho máu chở ô-xy kém (được nói là điều các nhà khoa học nghĩ).",
+      "source": "Bạch tuộc (suy ra từ chức năng của ba tim và hiệu quả thấp của hemocyanin)"
+    }
+  ],
+  "shorts": [
+    1,
+    28,
+    29
+  ],
+  "thumbnail": "3 TRÁI TIM, MÁU XANH?",
+  "description": "Vì sao bạch tuộc có tới ba trái tim và máu lại màu xanh dương? Cùng anh Huy, anh Hùng, Bối và Beo khám phá cách máu chở ô-xy, vì sao máu người đỏ còn máu bạch tuộc xanh, và ba trái tim của bạch tuộc chia nhau làm việc ra sao. Video dành cho các bạn nhỏ 6–12 tuổi, lời giải thích đơn giản, đúng khoa học, có trò thử nghe nhịp tim an toàn tại nhà để bố mẹ cùng con làm.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

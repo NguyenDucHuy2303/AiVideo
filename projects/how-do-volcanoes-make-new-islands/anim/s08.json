@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 13,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 9.1,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"300\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Earth's Plates</text><circle cx=\"300\" cy=\"330\" r=\"200\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"6\"/><path data-in=\"2\" class=\"draw\" d=\"M140 240 Q300 290 460 210\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"8\"/><path data-in=\"3\" class=\"draw\" d=\"M300 130 L320 340 L230 490\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"8\"/><path data-in=\"4\" class=\"draw\" d=\"M320 340 L485 430\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"8\"/><path data-in=\"5\" class=\"draw\" d=\"M115 390 Q200 410 230 490\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"8\"/><text data-in=\"6\" x=\"60\" y=\"580\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Giant plates</text><icon data-in=\"8\" class=\"float\" name=\"boiled egg\" x=\"660\" y=\"200\" size=\"220\"/><path data-in=\"9\" class=\"draw\" d=\"M700 250 L740 280 L710 310 L760 340\" fill=\"none\" stroke=\"#3a2a20\" stroke-width=\"6\"/><text data-in=\"9\" x=\"640\" y=\"500\" font-family=\"sans-serif\" font-size=\"34\" fill=\"#2a2a40\">Cracked egg</text></svg>",
+    "style": "card",
+    "icons": {
+      "boiled egg": {
+        "body": "<g fill=\"none\"><path fill=\"#A6704C\" d=\"M16.331 2c-2.57 0-4.98 1.28-6.42 3.4l-.13.19A21.92 21.92 0 0 0 6.101 20l.08.8c.5 5.21 4.88 9.18 10.11 9.18c5.25 0 9.63-3.99 10.11-9.22l.09-.93a21.9 21.9 0 0 0-3.78-14.48A7.77 7.77 0 0 0 16.331 2\"/><path fill=\"url(#itx3hIN)\" d=\"M16.331 2c-2.57 0-4.98 1.28-6.42 3.4l-.13.19A21.92 21.92 0 0 0 6.101 20l.08.8c.5 5.21 4.88 9.18 10.11 9.18c5.25 0 9.63-3.99 10.11-9.22l.09-.93a21.9 21.9 0 0 0-3.78-14.48A7.77 7.77 0 0 0 16.331 2\"/><path fill=\"url(#icY9Jbz)\" d=\"M16.331 2c-2.57 0-4.98 1.28-6.42 3.4l-.13.19A21.92 21.92 0 0 0 6.101 20l.08.8c.5 5.21 4.88 9.18 10.11 9.18c5.25 0 9.63-3.99 10.11-9.22l.09-.93a21.9 21.9 0 0 0-3.78-14.48A7.77 7.77 0 0 0 16.331 2\"/><defs><radialGradient id=\"itx3hIN\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(89.708 6.161 16.62)scale(24.5003 16.2938)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".092\" stop-color=\"#FFCA7F\"/><stop offset=\".562\" stop-color=\"#E5945B\"/><stop offset=\".838\" stop-color=\"#B87241\"/><stop offset=\"1\" stop-color=\"#9A6240\"/></radialGradient><radialGradient id=\"icY9Jbz\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(97.431 3.208 12.778)scale(22.5645 27.4892)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".553\" stop-color=\"#974668\" stop-opacity=\"0\"/><stop offset=\".904\" stop-color=\"#984663\"/></radialGradient></defs></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 7.8
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

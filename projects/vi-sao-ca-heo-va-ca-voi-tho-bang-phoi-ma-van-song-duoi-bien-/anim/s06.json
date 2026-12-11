@@ -1,0 +1,106 @@
+{
+  "castFile": "cast.json",
+  "duration": 13,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"46\" fill=\"#2a2a40\" data-in=\"0.3\">Cá thở bằng mang</text><icon name=\"fish\" x=\"250\" y=\"200\" size=\"480\" data-in=\"1\"/><path d=\"M60 330 L250 330\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-dasharray=\"20 14\" fill=\"none\" class=\"flow\" data-in=\"3\"/><polygon points=\"250,305 290,330 250,355\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"3\"/><text x=\"60\" y=\"290\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"3.5\">Nước vào</text><path d=\"M330 340 Q420 340 470 250\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-dasharray=\"20 14\" fill=\"none\" class=\"flow\" data-in=\"5.5\"/><text x=\"430\" y=\"170\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#e53935\" data-in=\"6.5\">Mang</text><path d=\"M500 400 Q600 480 700 500\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-dasharray=\"20 14\" fill=\"none\" class=\"flow\" data-in=\"7.5\"/><text x=\"620\" y=\"560\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#2a2a40\" data-in=\"8.5\">Nước ra</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "fish": {
+        "body": "<g fill=\"none\"><path fill=\"#00a6ed\" d=\"M16.406 5.866c-2.686 0-3.792 2.517-3.842 4.822h-.908a8.66 8.66 0 0 0-8.315 6.242a1.055 1.055 0 0 0-.622 2.015a1.055 1.055 0 0 0 .438 2.05a8.66 8.66 0 0 0 8.5 7.005h1.783c.036.965.51 1.997 1.631 1.997h2.205c.106.018.308-.046.265-.45c-.043-.407-.231-1.236-1.233-1.547h.036a8.66 8.66 0 0 0 8.578-7.488v4.176c0 2.25 4.922 4.625 4.922 2.437v-4.5c0-1.205-2.039-3.26-3.304-3.281c1.265-.021 3.304-2.076 3.304-3.282v-4.5c0-2.187-4.922.188-4.922 2.438v4.176a8.66 8.66 0 0 0-7.03-7.35c3.617-.276 4.209-2.776 4.327-3.9c.1-.95-.375-1.103-.625-1.06z\"/><path fill=\"#0074ba\" d=\"M11.726 13.804a.5.5 0 0 1 .704-.062c3.05 2.555 3.211 7.049.043 10.398a.5.5 0 1 1-.727-.687c2.832-2.994 2.587-6.812.042-8.945a.5.5 0 0 1-.062-.704\"/><path fill=\"#1c1c1c\" d=\"M9.078 17.5a.61.61 0 1 1-1.219 0a.61.61 0 0 1 1.22 0\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 7.8
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

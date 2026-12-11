@@ -1,0 +1,213 @@
+{
+  "narration": "Sáng hôm sau, hai bạn chuột nhảy lên gánh rau của một bác nông dân đi chợ phố huyện. Đôi quang gánh đung đưa, đung đưa, qua cổng làng, qua cây đa, lên đường đê. Chuột Đồng (lo lắng): \"Ối, lắc quá! Cậu bám chặt nhé!\" Chuột Phố (cười): \"Sắp đến rồi, cậu đừng sợ!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "left",
+        "enter": "from_left",
+        "act": "ride",
+        "face": "worried",
+        "then": "ride",
+        "thenFace": "worried"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "center",
+        "enter": "from_left",
+        "act": "ride",
+        "face": "laugh",
+        "then": "ride",
+        "thenFace": "laugh"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "right",
+        "enter": "from_left",
+        "act": "carry",
+        "face": "neutral",
+        "then": "carry",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 14.366666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": -2420,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": -1900,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "bac_nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#7a5230",
+            "trim": "#5a3a20",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a3a20",
+            "length": "shin"
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "nonla",
+        "props": [
+          {
+            "type": "basket"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": -1380,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -520,
+        "ease": "out"
+      },
+      "dur": 6.47,
+      "face": "worried"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 6.47,
+      "do": "ride",
+      "face": "worried"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 7.18,
+      "do": "ride",
+      "face": "worried"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 6.47,
+      "face": "laugh"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 6.47,
+      "do": "ride",
+      "face": "laugh"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 7.18,
+      "do": "ride",
+      "face": "laugh"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 0,
+      "do": "carry",
+      "move": {
+        "to": 520,
+        "ease": "out"
+      },
+      "dur": 6.47,
+      "face": "neutral"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 6.47,
+      "do": "still",
+      "face": "neutral"
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 7.18,
+      "do": "carry",
+      "face": "neutral",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 7.186666666666667
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "chuot_dong",
+        "chuot_pho",
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.18,
+      "type": "close",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

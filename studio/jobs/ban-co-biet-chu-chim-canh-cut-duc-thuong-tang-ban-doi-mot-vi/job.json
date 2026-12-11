@@ -1,0 +1,84 @@
+{
+  "slug": "ban-co-biet-chu-chim-canh-cut-duc-thuong-tang-ban-doi-mot-vi",
+  "topic": "Bạn có biết chú chim cánh cụt đực thường tặng bạn đời một viên đá nhỏ đẹp để \"tỏ tình\"?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-19T16:34:58.356Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-19T16:35:56.365Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-03T10:00:11.657Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 7.2/10)"
+    },
+    {
+      "at": "2026-12-03T12:32:48.571Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-03T12:41:44.048Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-03T12:41:44.101Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-03T12:46:41.710Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-03T14:33:09.734Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (45 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "fact-vi",
+  "summary": "Có thật: chim cánh cụt Adélie đực tìm viên đá đẹp tặng chim cái để làm tổ và tỏ tình (có trên Wikipedia). Dễ minh họa bằng một hai tranh vẽ dễ thương, trẻ em thích kể lại cho bạn bè.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 7.2,
+    "why": "Mở đầu hấp dẫn, chủ đề chim cánh cụt tặng đá (Adélie) đúng sự thật, dễ thương, dễ dựng hình và có nhân vật phụ vui nhộn; nhưng mạch hơi rời rạc (câu \"chim không bay được, nửa đời trên cạn\" lạc ý), thiếu chi tiết gây bất ngờ như việc chim cái nhận đá rồi cặp đôi ghép đôi hay trộm đá, lời thoại của Hùng \"rơi mất\" không đóng góp thông tin, kết bài hơi nhạt và \"tỏ tình\" trong tiêu đề hơi nhân hóa với trẻ.",
+    "hash": "5f8e9857699f4177"
+  },
+  "autoPicked": true,
+  "longJob": "vi-sao-chu-chim-canh-cut-duc-thuong-tang-ban-doi-mot-vien-da",
+  "inspect": {
+    "at": "2026-12-03T12:46:41.709Z",
+    "perMinute": 0,
+    "byKind": {}
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-12-03T14:33:09.733Z",
+    "mtimeMs": 1796302000232.4744,
+    "ok": true,
+    "problems": [],
+    "seconds": 45
+  },
+  "autoApproved": "2026-12-03T14:33:09.733Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Chim cánh cụt tặng đá để tỏ tình!",
+        "publishAt": "2026-12-29T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.735Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Chim cánh cụt tặng đá để tỏ tình!",
+    "mtime": 1796308389848.1045,
+    "at": "2026-12-03T14:38:32.568Z"
+  }
+}

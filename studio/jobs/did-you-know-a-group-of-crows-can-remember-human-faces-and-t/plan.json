@@ -1,0 +1,167 @@
+{
+  "answer": "Crows can remember human faces, and scientists found that other crows seem to learn from them who to be careful of.",
+  "question": "Did you know a group of crows can remember human faces, and even teach their friends who to be careful of?",
+  "title": "Crows Remember Your Face and Tell Their Friends!",
+  "description": "Crows are very smart birds. Scientists found they can remember a face and pass the news to other crows. Watch to see how!",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A big black crow on a fence looks straight at the viewer, with a glowing picture of a human face floating above its head and a question mark."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Did you know scientists think crows can remember a face? They may even pass the news on to other crows!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A crow with a see-through head showing a big, bright brain, next to a small scale showing a big brain for a small body."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Crows are some of the smartest birds in the world. Their brains are big for their small bodies."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "A scientist in a funny rubber mask gently holds a crow, then opens their hands to let it fly away. Beo watches from the side."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Scientists once wore a scary mask while they caught some crows to study them. Then they let the crows go."
+        },
+        {
+          "who": "Beo",
+          "how": "worried",
+          "text": "Poor crows!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Two panels. Left, a person with a plain face walks by and the crows ignore them. Right, the same person wears the mask and many crows swoop and squawk at them."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Later, the crows scolded people wearing that mask. Some still did it years later, scientists say."
+        },
+        {
+          "who": "Hùng",
+          "how": "scared",
+          "text": "Why is that crow staring at me?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Crow A points a wing at the mask and calls out. Arrows go from crow A to crow B and then to a baby crow, each with a little angry face and the mask in a thought bubble."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Even crows that were never caught scolded the mask! Scientists think they learned by watching other crows. Learning by watching others is called observational learning."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo wave at the viewer, a flock of cartoon crows on the fence behind them, and a subscribe button labelled Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "joyfully",
+          "text": "Wow! Scientists think crows can remember faces, and other crows may learn by watching them!"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Follow Ask Huy for more amazing facts!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Caw caw!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Crows are among the most intelligent birds in the world and have large brains for their body size.",
+      "source": "Crow (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Crows have keen eyesight.",
+      "source": "Crow (Simple English Wikipedia)"
+    },
+    {
+      "claim": "Animals can learn by watching others, and in birds mobbing (groups chasing off a danger) is an example of this kind of learning.",
+      "source": "Observational learning (Wikipedia)"
+    },
+    {
+      "claim": "In a well-known University of Washington study, crows scolded people who wore a mask worn when the crows were briefly caught and released, for years afterward, and crows that were never caught joined in. This claim is not in the given sources. It comes from published research by John Marzluff and colleagues, so check it before release.",
+      "source": "Marzluff et al., 2010 (outside the given sources, please verify)"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

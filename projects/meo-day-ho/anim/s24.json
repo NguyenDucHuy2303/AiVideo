@@ -1,0 +1,78 @@
+{
+  "narration": "Hổ gầm gừ, đi vòng quanh gốc cây hết vòng này đến vòng khác. Trời tối dần, bụng đói cồn cào, hổ đành cụp đuôi lủi thủi quay vào rừng sâu. Hổ (thở dài): \"Giá mà ta biết ơn thầy, thì giờ ta đã học được cả bài leo cây rồi.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "walk",
+        "face": "angry",
+        "then": "walk",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.6,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": 0,
+      "scale": 1.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "walk",
+      "face": "angry",
+      "move": {
+        "by": 1080,
+        "ease": "linear"
+      },
+      "dur": 12.6
+    },
+    {
+      "actor": "ho",
+      "at": 6.3,
+      "do": "walk",
+      "face": "sad",
+      "move": {
+        "by": 1260,
+        "ease": "in"
+      },
+      "dur": 6.3
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

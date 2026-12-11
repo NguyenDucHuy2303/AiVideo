@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 12.77,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 8.94,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"300\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Inside a wombat</text><ellipse cx=\"500\" cy=\"320\" rx=\"400\" ry=\"170\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"6\" data-in=\"0.5\"/><path d=\"M170 320 C270 220 380 420 490 320 S680 240 740 330\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"30\" stroke-linecap=\"round\" class=\"draw\" data-in=\"1.5\"/><circle cx=\"590\" cy=\"260\" r=\"14\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"4.5\"/><circle cx=\"640\" cy=\"220\" r=\"14\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"float\" data-in=\"5\"/><text x=\"560\" y=\"180\" font-family=\"sans-serif\" font-size=\"32\" fill=\"#4aa3e0\" data-in=\"5\">water out</text><rect x=\"730\" y=\"315\" width=\"60\" height=\"60\" rx=\"8\" fill=\"#8d5a2b\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"7\"/><text x=\"330\" y=\"520\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#e53935\" data-in=\"3\">large intestine</text><line x1=\"500\" y1=\"490\" x2=\"600\" y2=\"340\" stroke=\"#e53935\" stroke-width=\"5\" class=\"draw\" data-in=\"3.5\"/></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 7.66
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

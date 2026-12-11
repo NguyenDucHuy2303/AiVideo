@@ -1,0 +1,100 @@
+{
+  "castFile": "cast.json",
+  "duration": 23.8,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0.5\" x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\">Why Cubes?</text><icon data-in=\"2\" name=\"toothpaste\" x=\"40\" y=\"190\" size=\"200\"/><rect data-in=\"4\" x=\"250\" y=\"250\" width=\"60\" height=\"60\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect data-in=\"6\" x=\"330\" y=\"255\" width=\"50\" height=\"50\" fill=\"#43a047\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text data-in=\"8\" class=\"pulse\" x=\"430\" y=\"305\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#e53935\">?</text><text data-in=\"9\" x=\"260\" y=\"450\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\">Square hole</text><line x1=\"500\" y1=\"140\" x2=\"500\" y2=\"540\" stroke=\"#3a2a20\" stroke-width=\"4\"/><icon data-in=\"12\" name=\"wombat\" x=\"530\" y=\"150\" size=\"400\"/><path data-in=\"13\" class=\"draw\" d=\"M600 330 C650 280 700 400 750 340 S850 300 890 350\" fill=\"none\" stroke=\"#fb8c00\" stroke-width=\"8\"/><rect data-in=\"15\" x=\"790\" y=\"322\" width=\"36\" height=\"36\" fill=\"#8d5a3b\" stroke=\"#3a2a20\" stroke-width=\"4\"/><polygon data-in=\"16\" class=\"pulse\" points=\"808,268 814,284 831,284 817,294 822,311 808,301 794,311 799,294 785,284 802,284\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\"/><text data-in=\"16.5\" x=\"750\" y=\"520\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\">Cube forms inside!</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 14.28
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

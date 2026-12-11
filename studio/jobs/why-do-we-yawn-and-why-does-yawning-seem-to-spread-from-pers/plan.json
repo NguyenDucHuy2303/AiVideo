@@ -1,0 +1,762 @@
+{
+  "title": "Why Do We Yawn, and Why Are Yawns Catching?",
+  "question": "Why do we yawn, and why does yawning seem to spread from person to person?",
+  "answer": "A yawn is a reflex. It is a big breath in, a wide-open jaw and a breath out. We often yawn when we are tired, bored or stressed, but scientists still don't know for sure what yawning is for. Yawns spread because our brains like to copy what we see and hear. Scientists think brain cells called mirror neurons may help with this copying, but they are not sure yet.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A cosy living room in the evening. Bối yawns, then Beo, then Hùng, then Huy. Little curved arrows jump from one open mouth to the next."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It's a quiet evening. Bối yawns. Then Beo yawns. Then Hùng yawns. And then... oh no... me too!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "The yawn is jumping from mouth to mouth!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy faces the camera. Next to him the word YAWN floats in big letters with sleepy half-closed eyes drawn on the O... and the A."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Here is something surprising. Just reading the word yawn, or even thinking about a yawn, can make you yawn. Are you yawning right now? Today we will find out what a yawn is, why we yawn, and why yawns spread from person to person."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy, Hùng, Bối and Beo on the sofa. Bối raises her hand with a confident smile. A thought bubble above her shows a bed."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "proudly",
+          "text": "I know! We yawn because we are tired."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Great guess, Bối. Being tired is a big reason. But people also yawn when they are bored or stressed. And just now, you yawned right after Beo did. Was that because you were tired?"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Hmm. Maybe not!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối thinks, with a thought bubble full of puffy air clouds. Beo pats his tummy with his mouth wide open."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Maybe our body needs more air?"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Maybe my mouth is hungry!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "A hungry mouth! I love it."
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Lots of people think yawning is about air. But scientists still do not know for sure what yawning is for. And being tired cannot explain why a yawn jumps from one person to another. So let's look closer."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A big drawing of Hùng's face in the middle of a yawn, with labels pointing to the parts: big breath in, jaw opens wide, eardrums stretch, breath out."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "First, what is a yawn? A yawn is a reflex. A reflex is something your body does all by itself, without you deciding. A sneeze is a reflex too."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "A side view of a head. A blue arrow of air goes in, the jaw drops open, then a second arrow of air comes out. Small numbers 1, 2 and 3 mark each part."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A yawn has three parts. One, a big, long breath in. Two, your jaw opens wide. Three, a breath out. Sometimes it's a loud one!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "A zoom into the ear shows the eardrum as a thin round skin, like the top of a tiny drum, gently stretching while the jaw opens."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When your jaw opens wide, something tiny moves inside your ears. Your eardrums stretch. An eardrum is a thin piece of skin inside your ear, like the top of a little drum. It helps you hear."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng does a huge yawn and stretches his arms high. His cap flies off and lands on Beo's head."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Watch my super yawn and stretch! Aaaaah!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Your hat landed on me!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Yawning and stretching at the same time has a long science name. Pandiculation."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Panda-what?"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Pan-dic-u-la-tion. And no, it has nothing to do with pandas."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "A row of yawners side by side: a cat yawning and stretching, a dog yawning, a chimpanzee yawning and a child yawning."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "People are not the only yawners. Cats yawn and stretch, though not always at the same time. Dogs and chimpanzees yawn too."
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "So, step one. A yawn is a reflex. It's a big breath in, a wide-open jaw and a breath out."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Four small pictures side by side: a sleepy child in bed (tired), a child staring at a dripping tap (bored), a child with a worried face before a test (stressed), a child behind a giant pile of homework (worked too hard)."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So when do we yawn? When we are tired. When we are bored and nothing interesting is happening. When we are stressed, which means worried and tense. And when we have worked too hard."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối at a desk with a giant question mark above her head. Huy shrugs kindly beside her."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "But what is a yawn for? Why does our body do it?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "That is the big puzzle. Nobody knows for sure!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Not even scientists?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Not even scientists. Isn't that exciting? There is still a mystery waiting to be solved."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "count",
+        "what": "A timeline from the 1800s to today. At the 1800s end, Charles Darwin with a notebook looks at a row of yawning animals."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A famous scientist called Charles Darwin lived in the 1800s, and he thought about this. He said that if lots of different animals do something, it probably has a use. Scientists have come up with ideas for yawning. But none of them explains why so many animals do it."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Beo yawns at bedtime. A speech bubble with a sleeping moon floats from his yawn to Mom standing at the bedroom door."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "One idea is that a yawn might be a message. A way of talking without words."
+        },
+        {
+          "who": "Beo",
+          "how": "tired",
+          "text": "Like when I yawn at bedtime and Mom says, time for bed!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Exactly, Beo! Your yawn told Mom something without a single word."
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step two. We yawn when we are tired, bored or stressed, and scientists are still finding out why."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "A timeline arrow going back to the year 1508. An old writer, Erasmus, with a feather pen watches one man yawn, and then a second man yawns too."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "People noticed yawns spreading a very long time ago. In the year 1508, more than 500 years ago, a writer named Erasmus wrote, One man's yawning makes another yawn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "A chain of yawning faces. One face has arrows to two faces, then arrows to four faces, like a snowball rolling downhill and growing bigger."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "In France there is an old saying. One good yawner makes two others yawn. Then those two make more, and more, like a snowball rolling downhill!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Scientists call this contagious yawning. Contagious means it spreads from person to person. Don't worry, a yawn is harmless."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng holds up a big picture of a cartoon face yawning. Bối looks at the picture's eyes and starts to yawn."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Test number one. Look at this picture, Bối."
+        },
+        {
+          "who": "Bối",
+          "how": "tired",
+          "text": "Oh no... aaaah!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Seeing someone yawn can make you yawn, especially when you look at their eyes. Even a picture of a yawn can work."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng on the phone. A wavy yawn sound comes out of the phone from Grandma, and Hùng yawns back."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "You don't even need to see it. Hearing someone yawn on the phone can do it. So can reading about yawning, or just thinking about it."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Grandma yawned on the phone, and now I can't stop!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "Two pairs side by side. One chimpanzee yawns and the chimpanzee next to it yawns. One dog yawns and the dog next to it yawns."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "And it's not just people. Scientists have seen chimpanzees and dogs catch yawns too."
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step three. Seeing, hearing, reading or even thinking about a yawn can make you yawn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "zoom",
+        "what": "A zoom into a brain shows tiny branching cells called neurons, passing little sparks of messages to each other."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So why do yawns spread? Let's zoom into the brain. Your brain is made of billions of tiny cells called neurons. Neurons pass messages to each other, like tiny messengers."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "A friendly science lab in Italy. A small macaque monkey reaches for a peanut while a scientist watches a screen with a wiggly line."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "In the 1980s and 1990s, scientists in Italy studied macaque monkeys. They used special tools to listen to the monkeys' brain cells while the monkeys reached for food."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Two panels. Left, the monkey picks up a peanut and one brain cell lights up. Right, the monkey only watches a person pick up a peanut, and the same cell lights up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Some cells lit up when the monkey picked up food. And the same cells lit up when the monkey only watched a person pick up food!"
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "The same cells? Just from watching?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Yes! Scientists called them mirror neurons, because they copy what they see, like a mirror."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng rips a sheet of paper. Beo jumps in surprise. Next to them, a little sound wave points to a monkey brain icon that lights up."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Later, scientists found that mirror neurons work with sounds too. A cell that fires when a monkey rips paper can also fire when it only hears paper ripping."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Like this! Rrrrip!"
+        },
+        {
+          "who": "Beo",
+          "how": "scared",
+          "text": "Whoa! Too loud!"
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Oops. Sorry, Beo."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "A simple head with arrows. The eyes see a yawn, an arrow goes to a copy area in the brain that lights up, and then the child's own mouth opens in a yawn."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Many scientists think mirror neurons help us copy each other. Copying helps us learn lots of things, even how to talk. So when you see a yawn, maybe the yawning part of your own brain wakes up too. And then, you yawn!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối smiles at Beo and Beo smiles back, with little smile sparkles between them. In the corner, a monkey, a dog and a chicken look on happily."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "It's a bit like smiling. If someone smiles at you, you often smile back. When feelings spread like this, scientists call it emotional contagion. It has been found in people, apes and monkeys, dogs and even chickens!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Chickens?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy faces the camera next to a small balance scale. One side says sure and the other says not sure yet, and it tips toward not sure yet."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Some scientists link catching yawns to empathy. Empathy means understanding and sharing what someone else feels. But here is the honest part. Scientists still argue about mirror neurons. They may be part of the answer, but nobody is sure yet."
+        },
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Step four. Your brain loves to copy what it sees and hears, and a yawn may be one of the things it copies."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "The family at the dinner table. Hùng stands up as the yawn starter. Bối holds a clipboard, ready to count."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Here is a safe test you can try at home. At dinner, one person does a big yawn. Then everyone watches to see who catches it."
+        },
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "I am the yawn starter! Ready? Aaaaaah!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "count",
+        "what": "A tally chart on Bối's clipboard. Bối has one mark, Beo one, Dad one and Hùng five. In the background, Hùng is asleep on the sofa."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "I caught it, Beo caught it, Dad caught it... and Hùng kept yawning until he fell asleep!"
+        },
+        {
+          "who": "Hùng",
+          "how": "tired",
+          "text": "Zzzz... test... complete..."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "A huge football stadium. One yawn rolls around the stands like a wave of wide-open mouths."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now imagine one person yawning in a huge football stadium, and the yawn rolling around the stands like a wave!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Then the whole stadium goes to bed!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy faces the camera, with three small pictures around him: a yawning face, a big question mark, and a brain holding a little mirror."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "So, why do we yawn? A yawn is a reflex. It often comes when we are tired, bored or stressed, and nobody knows its job for sure. Yawns may spread because our brains love to copy others. Scientists think mirror neurons might help, but they are still not sure."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "count",
+        "what": "A big fun fact card with the word YAWN on it. Next to it are counters showing how many times Bối and Beo yawned during the video."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Fun fact! Just reading about a yawn or thinking about one can make you yawn. Did you yawn during this video?"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "I yawned four times!"
+        },
+        {
+          "who": "Beo",
+          "how": "proudly",
+          "text": "I yawned five!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Huy waves goodbye next to a big red subscribe button that says Ask Huy. Beo hiccups, with a little bubble popping out."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Next time, we will find out why we get hiccups. Subscribe to Ask Huy so you don't miss it!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Bye-bye... hic!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A yawn is a reflex.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "A yawn is a big, long breath in, the jaw opens wide and the eardrums stretch, then a breath out that is sometimes loud.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Yawning and stretching at the same time is called pandiculation.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Cats yawn and stretch, though not always at the same time. Dogs and chimpanzees yawn too.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Yawning is linked to being tired, stressed, working too hard, not having much going on, and being bored.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Nobody knows for sure what yawning is for. It may be a way of communicating.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Charles Darwin thought that something found in many kinds of animals probably has a use. The ideas suggested for yawning do not explain why so many mammals yawn.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "In 1508 Erasmus wrote, One man's yawning makes another yawn. A French saying says one good yawner makes two others yawn.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Yawns are contagious. One yawn can cause more yawns, which scientists call positive feedback.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Seeing a yawning face, especially the eyes, hearing someone yawn on the phone, reading or thinking about yawning, or looking at a picture of a yawn can make a person yawn.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Scientists have seen chimpanzees and dogs catch yawns.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "In the 1980s and 1990s, scientists at the University of Parma in Italy studied macaque monkeys. They found brain cells that fired both when the monkey picked up food and when it watched a person pick up food.",
+      "source": "Mirror neuron"
+    },
+    {
+      "claim": "Mirror neurons fire both when an animal does an action and when it sees another do the same action.",
+      "source": "Mirror neuron"
+    },
+    {
+      "claim": "A mirror neuron that fires when a monkey rips paper can also fire when the monkey only hears paper ripping.",
+      "source": "Mirror neuron"
+    },
+    {
+      "claim": "Mirror neurons may be the cause of contagious yawning. They have been suggested as a driver of copying, which helps with learning such as learning a language.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "Scientists still argue about mirror neurons, and there is no widely accepted model of how they work.",
+      "source": "Mirror neuron"
+    },
+    {
+      "claim": "Some scientists have argued that mirror neurons are linked to empathy.",
+      "source": "Mirror neuron"
+    },
+    {
+      "claim": "Empathy means being able to share or understand what another person feels.",
+      "source": "Empathy"
+    },
+    {
+      "claim": "Catching a yawn is often described as empathetic yawning.",
+      "source": "Yawn"
+    },
+    {
+      "claim": "If someone smiles at you, you often smile back. This spreading of emotions is called emotional contagion and has been found in humans, other primates, dogs and chickens.",
+      "source": "Emotional contagion"
+    },
+    {
+      "claim": "The brain is made of billions of nerve cells called neurons that pass messages to each other. The eardrum is a thin skin in the ear that helps us hear. Charles Darwin lived in the 1800s.",
+      "source": "Basic school knowledge"
+    }
+  ],
+  "shorts": [
+    1,
+    2,
+    29,
+    30
+  ],
+  "thumbnail": "Why Are Yawns Catching?",
+  "description": "Why do we yawn, and why does one yawn make everyone else yawn too? Join Huy, Hùng, Bối and Beo to learn what a yawn is, why scientists still can't say for sure what it's for, and how brain cells called mirror neurons may help yawns spread. It includes a safe yawn-catching test the whole family can try at the dinner table, and it's an honest look at how science works when the answer isn't settled yet.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

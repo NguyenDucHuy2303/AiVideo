@@ -1,0 +1,200 @@
+{
+  "narration": "Bác Gà Trống vẫn còn ngần ngại. Gà Trống (lo lắng): \"Nhưng ai dám nói cho bác Hổ biết bây giờ?\" Thỏ (quyết tâm): \"Để em! Em sẽ nói cho bác Hổ hiểu.\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "worried"
+      },
+      {
+        "id": "tho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium",
+    "crowd": {
+      "id": "ga_con",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    }
+  },
+  "era": "co_tich_lang_que",
+  "duration": 7.3,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ga_trong",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#d9541e"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#ffffff"
+      },
+      "x": 520,
+      "scale": 0.6,
+      "facing": -1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8923a"
+      },
+      "x": -832,
+      "scale": 2,
+      "facing": 1
+    },
+    {
+      "id": "ga_con_1",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 900,
+      "scale": 0.38,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_2",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1220,
+      "scale": 0.40800000000000003,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_3",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1540,
+      "scale": 0.38,
+      "facing": -1
+    },
+    {
+      "id": "ga_con_4",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#f5d742"
+      },
+      "x": 1860,
+      "scale": 0.40800000000000003,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ga_trong",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "ga_trong",
+      "at": 3.65,
+      "do": "talk",
+      "face": "worried",
+      "talk": 1
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "tho",
+      "at": 3.65,
+      "do": "heroic",
+      "face": "determined"
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "idle",
+      "face": "neutral"
+    },
+    {
+      "actor": "ga_con_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "ga_con_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "ga_con_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "ga_con_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ga_trong",
+        "tho",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

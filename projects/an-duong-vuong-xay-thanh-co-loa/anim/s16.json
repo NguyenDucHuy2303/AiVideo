@@ -1,0 +1,320 @@
+{
+  "narration": "Tòa thành có nhiều vòng uốn lượn như vỏ ốc, nên người ta gọi là Loa Thành, tức thành Cổ Loa. Mặt ngoài dốc đứng, mặt trong thoai thoải. Thuyền bè đi lại trên những vòng hào nối với sông. An Dương Vương (tự hào): \"Vòng trong vòng ngoài, giặc mà vào đây thì lạc lối như vào mê cung!\"",
+  "plan": {
+    "set": "palace",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "an_duong_vuong",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "point",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "giac_tan",
+      "count": 4,
+      "act": "idle",
+      "then": "none"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "stone"
+    ],
+    "shot": "full"
+  },
+  "era": "au_lac",
+  "duration": 15.833333333333334,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "palace",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "an_duong_vuong",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "chui",
+            "color": "#8b3a22",
+            "trim": "#d4a537",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "dongson"
+          },
+          "lower": {
+            "type": "skirt",
+            "color": "#5a3a1e",
+            "length": "shin"
+          },
+          "belt": {
+            "color": "#d4a537",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "feather",
+        "beard": "#1a1a1a",
+        "cape": true,
+        "bracelets": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "long",
+          "brows": "thick",
+          "mustache": "thin",
+          "iris": "#3b2414",
+          "eyeScale": 1
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "giac_tan_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "enemy",
+          "color": "#3a3a3a",
+          "trim": "#7a1f1f"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "flag"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "giac_tan_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "enemy",
+          "color": "#3a3a3a",
+          "trim": "#7a1f1f"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "flag"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "giac_tan_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "enemy",
+          "color": "#3a3a3a",
+          "trim": "#7a1f1f"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "flag"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "giac_tan_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "enemy",
+          "color": "#3a3a3a",
+          "trim": "#7a1f1f"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "flag"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "an_duong_vuong",
+      "at": 0,
+      "do": "heroic",
+      "face": "proud"
+    },
+    {
+      "actor": "an_duong_vuong",
+      "at": 7.92,
+      "do": "point",
+      "face": "proud"
+    },
+    {
+      "actor": "giac_tan_1",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "giac_tan_2",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "giac_tan_3",
+      "at": 0,
+      "do": "idle"
+    },
+    {
+      "actor": "giac_tan_4",
+      "at": 0,
+      "do": "idle"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 15.833333333333334,
+      "scale": 2.4
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7.92,
+      "type": "full",
+      "on": [
+        "an_duong_vuong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

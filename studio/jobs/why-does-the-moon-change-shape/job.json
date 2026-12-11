@@ -1,7 +1,7 @@
 {
   "slug": "why-does-the-moon-change-shape",
   "topic": "Why does the Moon change shape?",
-  "status": "review",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.272Z",
@@ -631,6 +631,80 @@
     {
       "at": "2026-11-16T02:08:17.930Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-20T10:01:43.288Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-20T10:16:01.329Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T10:28:17.432Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T10:58:29.263Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T10:59:33.510Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T11:29:33.924Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T11:30:38.058Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T12:00:41.816Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T12:01:46.278Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your 5-hour limit · resets 7:10pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits"
+    },
+    {
+      "at": "2026-11-20T14:40:56.459Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-20T14:54:40.811Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-20T14:54:40.981Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-20T15:44:06.894Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-20T15:57:58.742Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-20T19:07:24.425Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (440 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "qa",
@@ -640,5 +714,101 @@
     "value": 8.3,
     "why": "Mở bài hay (mặt trăng \"bị cắn\" thành quả chuối), khoa học chính xác, cấu trúc 4 bước rõ ràng, có thí nghiệm đèn pin – quả bóng dễ dựng và chủ đề nhiều người tìm; điểm yếu là hơi dài, đoạn giữa (quỹ đạo, tidal locking, thuật ngữ terminator/gibbous/waxing/waning) khá nặng chữ và có chỗ hơi lặp, cần dựng hình minh họa tốt để trẻ 6–12 không rớt nhịp.",
     "hash": "5e115b5f32dcf5b6"
+  },
+  "autoPicked": true,
+  "retryAt": "2026-11-20T12:31:46.277Z",
+  "inspect": {
+    "at": "2026-11-20T15:44:06.892Z",
+    "perMinute": 1.1,
+    "byKind": {
+      "still": {
+        "count": 3,
+        "seconds": 25.8
+      },
+      "head-cut": {
+        "count": 5,
+        "seconds": 9.2
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-20T19:07:24.421Z",
+    "mtimeMs": 1795189436521.697,
+    "ok": true,
+    "problems": [],
+    "seconds": 440
+  },
+  "autoApproved": "2026-11-20T19:07:24.421Z",
+  "exported": {},
+  "drive": {
+    "folder": "Why Does the Moon Change Shape",
+    "mtime": 1795201648321.4124,
+    "at": "2026-11-20T19:10:41.113Z"
+  },
+  "social": {
+    "facebook:short:0": "2026-12-09T06:44:34.197Z",
+    "facebook:short:1": "2026-12-09T08:33:26.537Z",
+    "facebook:short:2": "2026-12-09T10:48:20.933Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1486104069621558",
+      "postId": "122113788213556851",
+      "url": "https://www.facebook.com/reel/1486104069621558/",
+      "at": "2026-12-09T06:44:34.197Z"
+    },
+    "facebook:short:1": {
+      "videoId": "1041562911534952",
+      "postId": "122113823397556851",
+      "url": "https://www.facebook.com/reel/1041562911534952/",
+      "at": "2026-12-09T08:33:26.537Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1464671049201366",
+      "postId": "122113874619556851",
+      "url": "https://www.facebook.com/reel/1464671049201366/",
+      "at": "2026-12-09T10:48:20.933Z"
+    }
+  },
+  "published": {
+    "long": {
+      "videoId": "v275IGxuwvM",
+      "url": "https://youtu.be/v275IGxuwvM",
+      "publishAt": "2026-12-14T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T04:20:17.944Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "SbAW1M8y-4Q",
+        "url": "https://youtube.com/shorts/SbAW1M8y-4Q",
+        "publishAt": "2026-12-17T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:21:18.965Z",
+        "manual": true
+      },
+      {
+        "videoId": "myJIDM4cZuI",
+        "url": "https://youtube.com/shorts/myJIDM4cZuI",
+        "publishAt": "2026-12-17T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:22:13.035Z",
+        "manual": true
+      },
+      {
+        "videoId": "C3RUk8cqNuw",
+        "url": "https://youtube.com/shorts/C3RUk8cqNuw",
+        "publishAt": "2026-12-18T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T04:23:04.978Z",
+        "manual": true
+      }
+    ]
   }
 }

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 20.87,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 14.61,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0\" x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#2a2a40\">Is glass a liquid?</text><g data-in=\"1\"><rect x=\"70\" y=\"130\" width=\"300\" height=\"400\" rx=\"20\" fill=\"#8d6e63\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path d=\"M105 170 L335 170 L335 500 L105 500 Z\" fill=\"#d6efff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path d=\"M105 440 L335 440 L335 500 L105 500 Z\" fill=\"#9fd3f5\" stroke=\"#3a2a20\" stroke-width=\"5\"/></g><text data-in=\"2\" x=\"220\" y=\"565\" font-family=\"sans-serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#2a2a40\">Old window</text><icon data-in=\"6\" name=\"glassblower\" x=\"600\" y=\"130\" size=\"260\"/><path data-in=\"6\" d=\"M520 400 L920 400 L920 480 L520 480 Z\" fill=\"#9fd3f5\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path data-in=\"6\" d=\"M520 400 L920 400 L920 440 L520 480 Z\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path class=\"flow\" data-in=\"14\" d=\"M900 330 L900 440\" stroke=\"#e53935\" stroke-width=\"8\" stroke-dasharray=\"16 10\" fill=\"none\"/><text data-in=\"15\" x=\"720\" y=\"540\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\">Thick side down</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 12.52
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

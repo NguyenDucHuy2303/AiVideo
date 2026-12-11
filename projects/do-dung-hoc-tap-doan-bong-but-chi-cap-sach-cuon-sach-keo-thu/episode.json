@@ -1,0 +1,557 @@
+{
+  "title": "Đoán bóng tìm cặp sách",
+  "youtubeTitle": "Đoán bóng tìm cặp sách! Học tiếng Anh: pencil, ruler, book, clock | Huy Kể Chuyện",
+  "words": [
+    {
+      "en": "clock",
+      "vi": "đồng hồ",
+      "thing": "clock"
+    },
+    {
+      "en": "pencil",
+      "vi": "bút chì",
+      "thing": "pencil"
+    },
+    {
+      "en": "ruler",
+      "vi": "thước kẻ",
+      "thing": "ruler"
+    },
+    {
+      "en": "scissors",
+      "vi": "cái kéo",
+      "thing": "scissors"
+    },
+    {
+      "en": "book",
+      "vi": "cuốn sách",
+      "thing": "book"
+    },
+    {
+      "en": "backpack",
+      "vi": "ba lô, cặp sách",
+      "thing": "backpack"
+    }
+  ],
+  "things": [
+    {
+      "id": "clock",
+      "kind": "item",
+      "icon": "alarm clock"
+    },
+    {
+      "id": "pencil",
+      "kind": "item",
+      "icon": "yellow pencil",
+      "speaker": "Bút chì"
+    },
+    {
+      "id": "ruler",
+      "kind": "item",
+      "icon": "ruler"
+    },
+    {
+      "id": "scissors",
+      "kind": "item",
+      "icon": "scissors"
+    },
+    {
+      "id": "book",
+      "kind": "item",
+      "icon": "closed book"
+    },
+    {
+      "id": "backpack",
+      "kind": "item",
+      "icon": "school backpack",
+      "speaker": "Cặp sách"
+    }
+  ],
+  "places": {
+    "living": "a bright cozy modern Vietnamese living room: a sofa, a rug, a big window, a front door, no people",
+    "kitchen": "a bright modern Vietnamese kitchen: a wooden table, a fridge, shelves, a window, no people",
+    "garden": "a sunny green garden of a Vietnamese house: a bench, flower beds, a small tree, a fence, no people"
+  },
+  "scenes": [
+    {
+      "place": "living",
+      "say": "Beo (lo lắng): \"Ôi không! Cặp sách của em biến mất rồi!\" Bối (ngạc nhiên): \"Sắp trễ học rồi! Tìm nhanh lên!\" Huy (vui vẻ): \"Bình tĩnh nào. Cả nhà cùng tìm nhé.\" [2s] Hùng (tinh nghịch): \"Anh thấy một cái bóng lạ trên tường kìa!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "worry",
+          "who": "Beo",
+          "face": "worried"
+        },
+        {
+          "line": 2,
+          "do": "search",
+          "who": "Bối"
+        },
+        {
+          "line": 3,
+          "do": "nod",
+          "who": "Huy",
+          "face": "happy"
+        },
+        {
+          "line": 5,
+          "do": "point",
+          "who": "Hùng",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Hùng (tinh nghịch): \"Đoán nhé! Bóng tròn, có kim, kêu tích tắc!\" Beo (ngạc nhiên): \"Là mặt trời bé xíu hả anh?\" Bối (vui vẻ): \"Là đồng hồ! *Clock!*\" Beo (vui vẻ): \"*Clock!*\" Huy (vui vẻ): \"Các bạn nói cùng Beo nào: *Clock!*\" [3s] Huy (tự hào): \"Các bạn giỏi quá!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "point",
+          "who": "Hùng",
+          "face": "happy"
+        },
+        {
+          "line": 3,
+          "do": "appear",
+          "what": "clock"
+        },
+        {
+          "line": 3,
+          "do": "jump",
+          "who": "Bối",
+          "face": "joy"
+        },
+        {
+          "line": 4,
+          "do": "hop",
+          "who": "Beo",
+          "face": "happy"
+        },
+        {
+          "line": 7,
+          "do": "clap",
+          "who": "Huy",
+          "face": "proud"
+        }
+      ]
+    },
+    {
+      "place": "kitchen",
+      "say": "Huy (vui vẻ): \"Bóng này dài và nhọn. Là gì nhỉ?\" [2s] Bút chì (vui vẻ): \"Hi! I am a pencil!\" Beo (ngạc nhiên): \"*Pencil!* Bút chì biết nói kìa!\" Bối (vui vẻ): \"Các bạn nói cùng Bối nào: *Pencil!*\" [3s] Huy (tự hào): \"Giỏi lắm!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Huy",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Bối",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Beo",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Hùng",
+          "from": "left"
+        },
+        {
+          "line": 2,
+          "do": "appear",
+          "what": "pencil"
+        },
+        {
+          "line": 4,
+          "do": "startle",
+          "who": "Beo",
+          "face": "surprised"
+        },
+        {
+          "line": 5,
+          "do": "cheer",
+          "who": "Bối",
+          "face": "joy"
+        }
+      ]
+    },
+    {
+      "place": "kitchen",
+      "say": "Bút chì (vui vẻ): \"Come with me!\" Beo (ngạc nhiên): \"Bút chì dẫn đường hả?\" Hùng (tinh nghịch): \"Đi thôi! Chắc vui lắm!\" [2s] Bối (vui vẻ): \"Ra vườn kìa, có cái bóng nữa!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "jump",
+          "who": "Bối"
+        },
+        {
+          "line": 2,
+          "do": "look",
+          "who": "Beo",
+          "to": "pencil"
+        },
+        {
+          "line": 3,
+          "do": "walk_to",
+          "who": "Hùng",
+          "to": "home"
+        },
+        {
+          "line": 5,
+          "do": "point",
+          "who": "Bối",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Bối (ngạc nhiên): \"Cái bóng dài thẳng tắp, có nhiều vạch số!\" Beo (vui vẻ): \"Là cầu thang cho kiến!\" Huy (cười): \"Không phải đâu. Là thước kẻ!\" [2s] Bối (vui vẻ): \"*Ruler!*\" Beo (vui vẻ): \"*Ruler!*\" Hùng (vui vẻ): \"Các bạn nói cùng Hùng nào: *Ruler!*\" [3s] Huy (tự hào): \"Các bạn giỏi quá!\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Bối",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Beo",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Huy",
+          "from": "left"
+        },
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Hùng",
+          "from": "left"
+        },
+        {
+          "line": 4,
+          "do": "appear",
+          "what": "ruler"
+        },
+        {
+          "line": 5,
+          "do": "hop",
+          "who": "Bối",
+          "face": "happy"
+        },
+        {
+          "line": 9,
+          "do": "clap",
+          "who": "Huy",
+          "face": "proud"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "[2s] Beo (sợ hãi): \"Tách tách! Cái gì cắn vậy?\" Hùng (tinh nghịch): \"Ha ha, có hai lưỡi đó!\" Huy (vui vẻ): \"Là cái kéo. *Scissors!* Kéo sắc, bé đừng tự cầm nhé.\" Beo (vui vẻ): \"*Scissors!*\" Bối (vui vẻ): \"Các bạn nói cùng Bối nào: *Scissors!*\" [3s] Hùng (tự hào): \"Giỏi quá!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "appear",
+          "what": "scissors"
+        },
+        {
+          "line": 2,
+          "do": "startle",
+          "who": "Beo",
+          "face": "scared"
+        },
+        {
+          "line": 3,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        },
+        {
+          "line": 4,
+          "do": "point",
+          "who": "Huy",
+          "face": "happy"
+        },
+        {
+          "line": 7,
+          "do": "cheer",
+          "who": "Hùng",
+          "face": "proud"
+        }
+      ]
+    },
+    {
+      "place": "garden",
+      "say": "Bối (ngạc nhiên): \"Ghế đá có cái bóng hình chữ nhật!\" Hùng (tinh nghịch): \"Mở ra là có chữ và hình đó!\" Beo (vui vẻ): \"Là cuốn sách! *Book!*\" [2s] Huy (vui vẻ): \"Các bạn nói cùng Beo nào: *Book!*\" [3s] Bối (tự hào): \"Các bạn giỏi lắm!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "look",
+          "who": "Bối",
+          "to": "home"
+        },
+        {
+          "line": 3,
+          "do": "appear",
+          "what": "book"
+        },
+        {
+          "line": 3,
+          "do": "hop",
+          "who": "Beo",
+          "face": "joy"
+        },
+        {
+          "line": 4,
+          "do": "pick_up",
+          "who": "Bối",
+          "what": "book"
+        },
+        {
+          "line": 7,
+          "do": "clap",
+          "who": "Bối",
+          "face": "proud"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Hùng (cười): \"Anh bày trò đoán bóng cho Beo chơi đó!\" Bối (vui vẻ): \"Hay quá! Còn một cái bóng nữa!\" Beo (lo lắng): \"Nhưng cặp của em vẫn mất mà!\" Huy (vui vẻ): \"Beo thử xoay một vòng xem.\"",
+      "beats": [
+        {
+          "line": 0,
+          "do": "enter",
+          "who": "Hùng",
+          "from": "right"
+        },
+        {
+          "line": 1,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        },
+        {
+          "line": 3,
+          "do": "worry",
+          "who": "Beo",
+          "face": "worried"
+        },
+        {
+          "line": 4,
+          "do": "nod",
+          "who": "Huy",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Beo (lo lắng): \"Em xoay đây... Cặp ơi, cặp đâu?\" [2s] Cặp sách (vui vẻ): \"Hi! I am a backpack!\" Beo (ngạc nhiên): \"*Backpack!* Cặp ở sau lưng em từ nãy!\" Huy (cười): \"Các bạn nói cùng Beo nào: *Backpack!*\" [3s] Bối (tự hào): \"Các bạn giỏi quá!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "dance",
+          "who": "Beo",
+          "face": "worried"
+        },
+        {
+          "line": 2,
+          "do": "appear",
+          "what": "backpack"
+        },
+        {
+          "line": 4,
+          "do": "startle",
+          "who": "Beo",
+          "face": "shock"
+        },
+        {
+          "line": 5,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        },
+        {
+          "line": 7,
+          "do": "clap",
+          "who": "Bối",
+          "face": "proud"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Cặp sách (vui vẻ): \"You are funny!\" Beo (cười): \"Cặp khen em ngộ nghĩnh kìa!\" Huy (vui vẻ): \"Cho đồ vào cặp thôi nào.\" [2s] Hùng (tinh nghịch): \"Anh bỏ đồng hồ vào, kẻo Beo trễ giờ!\"",
+      "beats": [
+        {
+          "line": 2,
+          "do": "laugh",
+          "who": "Beo",
+          "face": "laugh"
+        },
+        {
+          "line": 3,
+          "do": "give",
+          "who": "Bối",
+          "what": "book",
+          "to": "Beo"
+        },
+        {
+          "line": 4,
+          "do": "give",
+          "who": "Huy",
+          "what": "ruler",
+          "to": "Beo"
+        },
+        {
+          "line": 5,
+          "do": "give",
+          "who": "Hùng",
+          "what": "clock",
+          "to": "Beo"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Beo (tự hào): \"Em có sách, thước, đồng hồ rồi!\" Bối (vui vẻ): \"Còn bút chì nữa. Đừng quên nhé!\" [2s] Huy (vui vẻ): \"Giờ cả nhà đưa Beo đến trường thôi.\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "hug",
+          "who": "Beo",
+          "what": "backpack",
+          "face": "proud"
+        },
+        {
+          "line": 2,
+          "do": "pick_up",
+          "who": "Bối",
+          "what": "pencil"
+        },
+        {
+          "line": 4,
+          "do": "wave",
+          "who": "Huy",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Beo (vui vẻ): \"Cảm ơn cả nhà đã tìm cặp giúp em!\" Huy (vui vẻ): \"Trò đoán bóng vui nhỉ?\" Hùng (cười): \"Mai mình chơi tiếp nhé!\" [2s]",
+      "beats": [
+        {
+          "line": 1,
+          "do": "hug",
+          "who": "Beo",
+          "what": "backpack",
+          "face": "joy"
+        },
+        {
+          "line": 2,
+          "do": "nod",
+          "who": "Huy",
+          "face": "happy"
+        },
+        {
+          "line": 3,
+          "do": "laugh",
+          "who": "Hùng",
+          "face": "laugh"
+        },
+        {
+          "line": 4,
+          "do": "cheer",
+          "who": "Bối",
+          "face": "joy"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Huy (vui vẻ): \"Cả nhà đọc to theo nhịp nào!\" Bối (vui vẻ): \"*Clock!*\" Beo (vui vẻ): \"*Clock!*\" Bút chì (vui vẻ): \"Pencil!\" Hùng (vui vẻ): \"*Pencil!*\" Huy (vui vẻ): \"*Ruler!*\" Bối (vui vẻ): \"*Ruler!*\"",
+      "beats": [
+        {
+          "line": 2,
+          "do": "appear",
+          "what": "clock"
+        },
+        {
+          "line": 2,
+          "do": "dance",
+          "who": "Bối",
+          "face": "joy"
+        },
+        {
+          "line": 4,
+          "do": "appear",
+          "what": "pencil"
+        },
+        {
+          "line": 6,
+          "do": "appear",
+          "what": "ruler"
+        },
+        {
+          "line": 6,
+          "do": "clap",
+          "who": "Beo",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "place": "living",
+      "say": "Hùng (vui vẻ): \"*Scissors!*\" Beo (vui vẻ): \"*Scissors!*\" Bối (vui vẻ): \"*Book!*\" Huy (vui vẻ): \"*Book!*\" Cặp sách (vui vẻ): \"Backpack!\" Beo (vui vẻ): \"*Backpack!*\" Huy (vui vẻ): \"Các bạn nhớ bấm đăng ký kênh Huy Kể Chuyện để xem tập sau nhé!\" Bối (tinh nghịch): \"Tập sau có bóng con khủng long đó!\" Beo (sợ hãi): \"Khủng long hả? Em sợ lắm!\"",
+      "beats": [
+        {
+          "line": 1,
+          "do": "appear",
+          "what": "scissors"
+        },
+        {
+          "line": 3,
+          "do": "appear",
+          "what": "book"
+        },
+        {
+          "line": 5,
+          "do": "appear",
+          "what": "backpack"
+        },
+        {
+          "line": 7,
+          "do": "wave",
+          "who": "Huy",
+          "face": "happy"
+        },
+        {
+          "line": 9,
+          "do": "startle",
+          "who": "Beo",
+          "face": "scared"
+        }
+      ]
+    }
+  ],
+  "thumbnail": "Đoán bóng! Cặp sách đâu?",
+  "description": "Beo làm mất cặp sách trước giờ học, cả nhà cùng chơi trò đoán bóng để đi tìm, rồi phát hiện cặp ở ngay sau lưng bé. Các bé học 6 từ tiếng Anh: clock, pencil, ruler, scissors, book, backpack. Cha mẹ có thể cùng bé nhắc lại các từ trong bài hát ngắn ở cuối tập.",
+  "englishReviewed": []
+}

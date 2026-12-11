@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-o-sao-kim-mot-ngay-con-dai-hon-ca-mot-nam",
   "topic": "Bạn có biết ở sao Kim, một ngày còn dài hơn cả một năm?",
-  "status": "producing",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.306Z",
@@ -84,6 +84,20 @@
       "at": "2026-11-18T06:39:51.014Z",
       "status": "producing",
       "info": "bạn: render lại với phong cách / intro / outro mới"
+    },
+    {
+      "at": "2026-11-18T13:46:46.641Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-18T13:51:53.630Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-18T17:52:03.230Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (44 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "fact-vi",
@@ -96,36 +110,50 @@
   },
   "autoPicked": true,
   "inspect": {
-    "at": "2026-11-16T11:10:02.944Z",
+    "at": "2026-11-18T13:51:53.627Z",
     "perMinute": 0,
     "byKind": {}
   },
   "autoCheck": {
-    "at": "2026-11-16T13:13:42.039Z",
-    "mtimeMs": 1794827401200.6238,
-    "ok": false,
-    "problems": [
-      "hình đứng yên 11 giây"
-    ],
+    "at": "2026-11-18T17:52:03.229Z",
+    "mtimeMs": 1795009912015.0752,
+    "ok": true,
+    "problems": [],
     "seconds": 44
   },
-  "autoApproved": "2026-11-15T11:09:00.535Z",
-  "exported": {
-    "shorts": [
-      {
-        "dir": "/home/huynguyen/youtube/Ở sao Kim, một ngày dài hơn cả một năm!",
-        "publishAt": "2026-11-21T10:00:00.000Z",
-        "channel": "huy-ke-chuyen",
-        "at": "2026-11-16T13:13:45.409Z"
-      }
-    ]
-  },
+  "autoApproved": "2026-11-18T17:52:03.229Z",
+  "exported": {},
   "drive": {
     "folder": "Ở sao Kim, một ngày dài hơn cả một năm!",
-    "mtime": 1794834825409.1604,
-    "at": "2026-11-17T01:43:52.871Z"
+    "mtime": 1795073306553.5576,
+    "at": "2026-11-19T07:37:34.582Z"
   },
   "longJob": "vi-sao-o-sao-kim-mot-ngay-con-dai-hon-ca-mot-nam",
   "shorts": [],
-  "stage": "ready"
+  "published": {
+    "shorts": [
+      {
+        "videoId": "s4fh_9AWk1U",
+        "url": "https://youtube.com/shorts/s4fh_9AWk1U",
+        "publishAt": "2026-11-21T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-11-19T07:28:26.539Z",
+        "manual": true
+      }
+    ]
+  },
+  "social": {
+    "facebook:short:0": "2026-11-21T10:00:08.082Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "2693118404528674",
+      "postId": "122106650133549373",
+      "url": "https://www.facebook.com/reel/2693118404528674/",
+      "at": "2026-11-21T10:00:08.082Z"
+    }
+  },
+  "pruned": {
+    "video.mp4": "2026-12-11T04:36:37.013Z"
+  }
 }

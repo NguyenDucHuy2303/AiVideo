@@ -1,0 +1,34 @@
+{
+  "issues": [
+    {
+      "scene": 26,
+      "quote": "Vậy là lưỡi các bạn có họ hàng xa với vòi voi đấy!",
+      "problem": "Misleading. The source says tongues, elephant trunks and octopus arms work on the same principle (muscular hydrostat). It doesn't say they are relatives. An octopus is not related to us in this way, and kids may take it literally.",
+      "fix": "Vậy là lưỡi các bạn hoạt động giống vòi voi đấy, vì cả hai đều là khối cơ không xương!"
+    },
+    {
+      "scene": 5,
+      "quote": "Những đường vân này giúp tay bám chắc hơn, kể cả lúc tay ướt. Chúng còn giúp ngón tay cảm nhận rõ mặt nào nhám, mặt nào trơn.",
+      "problem": "Overstated. The source only says the ridges may help grip rough surfaces and may improve contact when wet. It also says they help carry vibrations to the nerves. It doesn't say they always grip better, and scientists are still studying this.",
+      "fix": "Các nhà khoa học nghĩ những đường vân này có thể giúp tay bám tốt hơn, kể cả lúc tay ướt. Chúng còn giúp ngón tay cảm nhận mặt nào nhám, mặt nào trơn."
+    },
+    {
+      "scene": 15,
+      "quote": "Lưỡi không có vân như đầu ngón tay mà có gai lưỡi luôn thay mới, nên chuyện vân lưỡi độc nhất như vân tay vẫn chưa chắc chắn.",
+      "problem": "Unsupported reasoning. The sources say only that taste buds are replaced about every 10 days. They don't say the tongue's papillae or surface keep changing, and they don't say that this is why tongue-print uniqueness is uncertain. It is uncertain because the sources give no proof.",
+      "fix": "Lưỡi không có vân như đầu ngón tay mà có gai lưỡi, và chồi vị giác được thay mới khoảng mười ngày một lần. Các nguồn anh đọc chưa cho biết vân lưỡi có độc nhất như vân tay không, nên chuyện này vẫn chưa chắc chắn."
+    },
+    {
+      "scene": 31,
+      "quote": "Lưỡi có gai lưỡi luôn thay mới, nên chuyện vân lưỡi độc nhất như vân tay vẫn chưa chắc chắn.",
+      "problem": "Same unsupported cause-and-effect link. The sources only say the taste buds are replaced. They don't say that is the reason tongue prints are uncertain.",
+      "fix": "Lưỡi có gai lưỡi chứ không có đường vân như đầu ngón tay, và các nguồn chưa cho biết vân lưỡi có độc nhất như vân tay không, nên chuyện này vẫn chưa chắc chắn."
+    },
+    {
+      "scene": 13,
+      "quote": "Còn lưỡi thì ướt, mềm, cử động liên tục, và lớp mặt lưỡi luôn được thay mới.",
+      "problem": "The sources only say the taste buds are replaced about every 10 days. They don't say the whole surface layer of the tongue is always replaced.",
+      "fix": "Còn lưỡi thì ướt, mềm, cử động liên tục, và chồi vị giác trên lưỡi cứ khoảng mười ngày lại được thay mới."
+    }
+  ]
+}

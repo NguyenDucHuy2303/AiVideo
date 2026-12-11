@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 9.17,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 6.42,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.2\">Vi khuẩn trong mật ong</text><rect x=\"60\" y=\"130\" width=\"880\" height=\"420\" rx=\"40\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.6\"/><ellipse cx=\"300\" cy=\"340\" rx=\"110\" ry=\"80\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1.2\"/><path d=\"M210 250 L120 190\" stroke=\"#4aa3e0\" stroke-width=\"8\" fill=\"none\" class=\"flow\" data-in=\"2.5\"/><path d=\"M300 250 L300 170\" stroke=\"#4aa3e0\" stroke-width=\"8\" fill=\"none\" class=\"flow\" data-in=\"3\"/><path d=\"M390 250 L480 190\" stroke=\"#4aa3e0\" stroke-width=\"8\" fill=\"none\" class=\"flow\" data-in=\"3.5\"/><text x=\"300\" y=\"500\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"2.5\">Nước bị hút ra</text><path d=\"M640 340 L720 280 L800 340 L860 300 L800 400 L700 410 Z\" fill=\"#8e24aa\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"5.5\"/><text x=\"740\" y=\"500\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"6\">Khô như nho</text></svg>",
+    "style": "chalk",
+    "icons": {},
+    "reveal": 5.5
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

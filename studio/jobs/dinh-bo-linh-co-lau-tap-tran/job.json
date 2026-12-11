@@ -1,7 +1,7 @@
 {
   "slug": "dinh-bo-linh-co-lau-tap-tran",
   "topic": "Đinh Bộ Lĩnh cờ lau tập trận",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,50 @@
     {
       "at": "2026-11-09T04:10:29.922Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-04T10:00:32.104Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-12-04T10:00:32.171Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-04T11:15:40.131Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-04T11:15:40.172Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-04T12:45:30.723Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-04T13:05:28.173Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-04T14:06:12.685Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (438 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-04T14:58:18.232Z",
+      "status": "done",
+      "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-12-04T16:59:12.882Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
     }
   ],
   "kind": "truyền thuyết",
@@ -21,5 +65,99 @@
     "value": 8.3,
     "why": "Điểm mạnh: mở đầu gần gũi (trẻ chơi đánh trận), cốt truyện rõ từ cậu bé chăn trâu đến Đinh Tiên Hoàng, nhiều hình ảnh dễ dựng (cờ lau, rồng vàng, cầu gãy), thoại sinh động, bám truyền thuyết và địa danh Ninh Bình; điểm yếu: hơi dài, nửa sau (đánh sứ quân, lên ngôi, địa danh, lễ hội) thiên về liệt kê và thiếu kịch tính, có chi tiết khó (viên ngọc trong giỏ cá) và vài chỗ cần kiểm chứng (ngày sinh, chi tiết chú Dự, tên Đại Cồ Việt), nên nên cắt gọn phần cuối.",
     "hash": "478215f0cdc0d7b6"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-04T12:45:30.722Z",
+    "perMinute": 4.6,
+    "byKind": {
+      "head-cut": {
+        "count": 18,
+        "seconds": 33.2
+      },
+      "still": {
+        "count": 3,
+        "seconds": 16
+      },
+      "faces-overlap": {
+        "count": 7,
+        "seconds": 12.5
+      },
+      "talk-covered": {
+        "count": 5,
+        "seconds": 2.5
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-04T14:06:12.685Z",
+    "mtimeMs": 1796388309970.9316,
+    "ok": true,
+    "problems": [],
+    "seconds": 438
+  },
+  "autoApproved": "2026-12-04T14:06:12.685Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Đinh Bộ Lĩnh cờ lau tập trận",
+      "publishAt": "2026-12-25T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.708Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Đinh Bộ Lĩnh cờ lau tập trận",
+        "publishAt": "2026-12-28T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.709Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Đinh Bộ Lĩnh cờ lau tập trận",
+        "publishAt": "2026-12-28T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.711Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Đinh Bộ Lĩnh cờ lau tập trận",
+        "publishAt": "2026-12-28T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.712Z"
+      }
+    ],
+    "en": {
+      "dir": "/home/huynguyen/youtube/Đinh Bộ Lĩnh cờ lau tập trận",
+      "publishAt": "2026-12-26T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.714Z"
+    }
+  },
+  "drive": {
+    "folder": "Đinh Bộ Lĩnh cờ lau tập trận",
+    "mtime": 1796403556711.918,
+    "at": "2026-12-04T17:03:47.466Z"
+  },
+  "english": "done",
+  "social": {
+    "facebook:short:0": "2026-12-10T10:48:38.560Z",
+    "facebook:short:1": "2026-12-11T01:30:26.263Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1568822991716042",
+      "postId": "122118350595549373",
+      "url": "https://www.facebook.com/reel/1568822991716042/",
+      "at": "2026-12-10T10:48:38.560Z"
+    },
+    "facebook:short:1": {
+      "videoId": "2412014826226846",
+      "postId": "122118602721549373",
+      "url": "https://www.facebook.com/reel/2412014826226846/",
+      "at": "2026-12-11T01:30:26.263Z"
+    }
   }
 }

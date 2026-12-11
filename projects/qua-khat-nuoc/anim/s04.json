@@ -1,0 +1,73 @@
+{
+  "narration": "Bác Quạ vỗ cánh bay qua cánh đồng làng. Bác nhìn xuống thật kỹ. Ruộng khô, mương cạn, chẳng thấy chỗ nào lấp lánh ánh nước. Quạ (thở dài): \"Mương cạn hết rồi. Mình phải bay tiếp vậy.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "from_left",
+        "act": "idle",
+        "face": "worried",
+        "then": "none",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "track"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.866666666666667,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": -1900,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": 0,
+        "ease": "out"
+      },
+      "dur": 4.89,
+      "face": "worried"
+    },
+    {
+      "actor": "qua",
+      "at": 4.89,
+      "do": "idle",
+      "face": "worried"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "track",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

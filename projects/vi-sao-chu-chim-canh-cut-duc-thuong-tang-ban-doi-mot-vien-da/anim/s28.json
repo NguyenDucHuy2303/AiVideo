@@ -1,0 +1,123 @@
+{
+  "castFile": "cast.json",
+  "duration": 8.23,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "talk",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 1.4,
+      "do": "point",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 5.76,
+      "do": "talk",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text data-in=\"0.3\" x=\"500\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#2a2a40\">Đổ nước vào khay</text><icon data-in=\"0.5\" class=\"float\" name=\"glass of water\" x=\"440\" y=\"110\" size=\"110\"/><rect x=\"60\" y=\"380\" width=\"400\" height=\"140\" rx=\"20\" fill=\"#cfe8f7\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"540\" y=\"380\" width=\"400\" height=\"140\" rx=\"20\" fill=\"#cfe8f7\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect data-in=\"1.5\" x=\"70\" y=\"430\" width=\"380\" height=\"80\" rx=\"12\" fill=\"#4aa3e0\"/><rect data-in=\"1.5\" x=\"550\" y=\"460\" width=\"380\" height=\"50\" rx=\"12\" fill=\"#4aa3e0\"/><icon data-in=\"1.5\" name=\"pebbles\" x=\"640\" y=\"340\" size=\"200\"/><circle data-in=\"3\" class=\"float\" cx=\"330\" cy=\"425\" r=\"32\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path data-in=\"3.3\" class=\"flow\" d=\"M250 380 L170 380\" stroke=\"#e53935\" stroke-width=\"6\" stroke-dasharray=\"14 10\" fill=\"none\"/><text data-in=\"3.6\" x=\"260\" y=\"565\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#e53935\">Ướt, trôi đi!</text><circle data-in=\"4.3\" cx=\"740\" cy=\"310\" r=\"32\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text data-in=\"5\" x=\"740\" y=\"565\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"36\" fill=\"#43a047\">Vẫn khô!</text></svg>",
+    "style": "sketch",
+    "icons": {
+      "glass of water": {
+        "body": "<g fill=\"none\"><path fill=\"#ca0b4a\" d=\"M15.25 2.75A.75.75 0 0 1 16 2h4v1.5h-3.25V8a.75.75 0 0 1-1.5 0z\"/><path fill=\"#990838\" d=\"M20.5 2.75c0 .414-.224.75-.5.75s-.5-.336-.5-.75s.224-.75.5-.75s.5.336.5.75\"/><path fill=\"#cdc4d6\" d=\"m11 9l.5-1l.007-.013C11.75 7.507 12.009 7 13 7h6c1 0 1.263.509 1.5 1l.5 1v1H11zM9.5 29l-.916-11l.198-.141l7.2-3.466l7.202 3.466l.233.141l-.917 11c-.04.556-.5 1-1 1h-11c-.5 0-.935-.45-1-1\"/><path fill=\"#e5336d\" d=\"M23.417 18H8.583L8 11l8-.5l8 .5z\"/><path fill=\"#f3eef8\" d=\"M7 10a1 1 0 0 1 1-1h16a1 1 0 1 1 0 2H8a1 1 0 0 1-1-1\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "pebbles": {
+        "body": "<g fill=\"none\"><path fill=\"#9b9b9b\" d=\"m10.38 29.104l12.9.99a3.4 3.4 0 0 0 2.74-1.38l3.18-4.3c.56-.77.78-1.74.59-2.67l-.505-2.563l-1.165-.837l-.335-2.7l.696-.543l-.031-.157c-.16-.82-.61-1.55-1.28-2.05l-3.79-3.37l-2.38-4.4l-2.9-.16l-5.06-1.84l-6.66 7.04l-1.61 3.61l-.26.58l-1.66 3.07c-.17.3.02 3.08-.04 3.42c0 0 6.95 8.26 7.57 8.26\"/><path fill=\"#e6e6e6\" d=\"m20 10.104l-4.05 11.14l9.71 2.7l3.63-4.77l-.81-4.07z\"/><path fill=\"#636363\" d=\"M2.51 18.394L2 22.104h3l.79-3.13c.13-.56.48-1.03.97-1.33l4.24-2.54l-3.05-6.66l-1.38 1.51c-.13.14-.23.3-.31.48l-1.75 3.93l-1.66 3.07c-.17.3-.28.62-.34.96\"/><path fill=\"#d3d3d3\" d=\"m11.51 20.614l4.49 4.49l9.66-1.16l-7.48-3.4c-.66-.3-1-1.05-.79-1.75l2.61-8.69l1-4.98c-.84-1.34-1.23-1.72-2.67-2.19c-.96-.34-1.79-.63-1.79-.63s-.54-.23-1.12-.29c-.73-.06-1.2.07-1.82.54L11 15.104v4.28c0 .46.18.9.51 1.23\"/><path fill=\"#636363\" d=\"M2 22.104h3l11 3v4.99l-4.25.01c-1.15 0-2.28-.26-3.31-.78l-1.37-.68a7.2 7.2 0 0 1-1.91-1.38l-.93-.93a7.3 7.3 0 0 1-1.78-2.88z\"/><path fill=\"#9b9b9b\" d=\"M29.98 22.914c.12.66-.06 1.34-.51 1.85l-3.97 4.52c-.41.47-1.17.81-1.79.82H16v-5l9.66-1.16l3.62-4.77zM17.51 4.434l-1.11-1.57a1.883 1.883 0 0 0-2.89-.22l-6.76 7.04c-.65.68-.53 1.79.25 2.31l4 3.11l4.63-4.21c.55-.5.95-1.14 1.16-1.86l.95-3.25c.13-.46.05-.96-.23-1.35\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 4.94
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

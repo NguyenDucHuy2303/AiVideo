@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 16.27,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 11.39,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Mang cá phóng to</text><icon name=\"magnifying glass\" x=\"60\" y=\"150\" size=\"200\" class=\"float\" data-in=\"0.8\"/><g data-in=\"2\"><rect x=\"330\" y=\"380\" width=\"600\" height=\"60\" rx=\"20\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"360\" y=\"170\" width=\"60\" height=\"220\" rx=\"30\" fill=\"#ff8a80\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"470\" y=\"170\" width=\"60\" height=\"220\" rx=\"30\" fill=\"#ff8a80\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"580\" y=\"170\" width=\"60\" height=\"220\" rx=\"30\" fill=\"#ff8a80\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"690\" y=\"170\" width=\"60\" height=\"220\" rx=\"30\" fill=\"#ff8a80\" stroke=\"#3a2a20\" stroke-width=\"5\"/><rect x=\"800\" y=\"170\" width=\"60\" height=\"220\" rx=\"30\" fill=\"#ff8a80\" stroke=\"#3a2a20\" stroke-width=\"5\"/></g><g data-in=\"4\"><line x1=\"390\" y1=\"200\" x2=\"390\" y2=\"360\" stroke=\"#e53935\" stroke-width=\"8\"/><line x1=\"500\" y1=\"200\" x2=\"500\" y2=\"360\" stroke=\"#e53935\" stroke-width=\"8\"/><line x1=\"610\" y1=\"200\" x2=\"610\" y2=\"360\" stroke=\"#e53935\" stroke-width=\"8\"/><line x1=\"720\" y1=\"200\" x2=\"720\" y2=\"360\" stroke=\"#e53935\" stroke-width=\"8\"/><line x1=\"830\" y1=\"200\" x2=\"830\" y2=\"360\" stroke=\"#e53935\" stroke-width=\"8\"/></g><g class=\"float\" data-in=\"8\"><circle cx=\"440\" cy=\"500\" r=\"14\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"560\" cy=\"510\" r=\"14\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"680\" cy=\"500\" r=\"14\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"800\" cy=\"510\" r=\"14\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><g data-in=\"9\"><path d=\"M440 480 L440 420 M560 490 L560 420 M680 480 L680 420 M800 490 L800 420\" stroke=\"#4aa3e0\" stroke-width=\"6\" fill=\"none\" class=\"flow\" stroke-dasharray=\"12 10\"/><text x=\"620\" y=\"565\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\">Oxy vào máu</text></g></svg>",
+    "style": "chalk",
+    "icons": {
+      "magnifying glass": {
+        "body": "<g fill=\"none\"><path fill=\"#00a6ed\" d=\"M3 13c0 5.523 4.477 10 10 10s10-4.477 10-10S18.523 3 13 3S3 7.477 3 13\"/><path fill=\"#fff\" d=\"M18.348 7.732c.552.957.419 2.068-.299 2.482c-.717.414-1.747-.025-2.299-.982s-.418-2.068.299-2.482c.718-.414 1.747.025 2.3.982\"/><path fill=\"#533566\" d=\"M2 13c0 6.075 4.925 11 11 11c2.295 0 4.426-.703 6.19-1.905a3.75 3.75 0 0 0 1.005 3.483l3.182 3.182a3.75 3.75 0 0 0 5.303-5.303l-3.182-3.182a3.75 3.75 0 0 0-3.454-1.012A10.95 10.95 0 0 0 24 13c0-6.075-4.925-11-11-11S2 6.925 2 13m20 0a9 9 0 1 1-18 0a9 9 0 0 1 18 0\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 9.76
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

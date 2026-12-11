@@ -1,0 +1,116 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.37,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "wave",
+      "face": "joy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#2a2a40\">Next: The Hottest Planet</text><icon class=\"pulse\" name=\"Venus\" x=\"100\" y=\"110\" size=\"300\" data-in=\"1\"/><icon name=\"thermometer\" x=\"500\" y=\"110\" size=\"150\" data-in=\"3\"/><icon class=\"float\" name=\"fan\" x=\"720\" y=\"150\" size=\"150\" data-in=\"6\"/><rect class=\"pulse\" data-in=\"4.5\" x=\"230\" y=\"430\" width=\"540\" height=\"110\" rx=\"55\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text data-in=\"4.5\" x=\"500\" y=\"500\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#fffaf0\">Subscribe to Ask Huy</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "Venus": {
+        "body": "<circle cx=\"16\" cy=\"16\" r=\"13\" fill=\"#efc27a\"/><path d=\"M3.6 12.5q12.4-4 24.8 0\" stroke=\"#d6964b\" stroke-width=\"2.4\" fill=\"none\" opacity=\".7\"/><path d=\"M3.2 18.5q12.8 4 25.6 0\" stroke=\"#d6964b\" stroke-width=\"2\" fill=\"none\" opacity=\".6\"/><path d=\"M6.5 24.6q9.5 2.6 19 0\" stroke=\"#e4ae63\" stroke-width=\"1.8\" fill=\"none\"/><path d=\"M6.8 7.6q9.2-2.4 18.4 0\" stroke=\"#f7d79c\" stroke-width=\"1.8\" fill=\"none\"/><circle cx=\"11\" cy=\"10.5\" r=\"3.2\" fill=\"#fff\" opacity=\".22\"/>",
+        "width": 32,
+        "height": 32
+      },
+      "thermometer": {
+        "body": "<g fill=\"none\"><path fill=\"#f4f4f4\" d=\"M21.74 16.08L8.83 3.17a4.01 4.01 0 0 0-5.66 0a4.01 4.01 0 0 0 0 5.66l12.91 12.91c-.39 2.18.26 4.5 1.94 6.18a7.007 7.007 0 0 0 9.9 0a7.007 7.007 0 0 0 0-9.9c-1.68-1.68-4-2.32-6.18-1.94\"/><path fill=\"#f8312f\" d=\"M4.59 7.42c-.78-.78-.78-2.05 0-2.83s2.04-.78 2.83 0l13.724 13.724a5 5 0 1 1-2.83 2.83z\"/><path fill=\"#000\" d=\"M10.23 4.6L8.11 6.72a.996.996 0 1 0 1.41 1.41l2.12-2.12zm2.12 6.37l2.12-2.12l1.41 1.41l-2.12 2.12a.996.996 0 1 1-1.41-1.41m4.24 4.24l2.12-2.12l1.41 1.41L18 16.62a.996.996 0 1 1-1.41-1.41\"/><path fill=\"#ff8687\" d=\"M24.97 23.97a2 2 0 1 0 0-4a2 2 0 0 0 0 4\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "fan": {
+        "body": "<g fill=\"none\"><path stroke=\"#9b9b9b\" d=\"M17.313 17.014v1.072a1.75 1.75 0 0 0 2.303 1.66l.643-.214a1.75 1.75 0 0 1 2.303 1.66v1.947\"/><path fill=\"#636363\" d=\"M18.273 17.012a2.625 2.625 0 0 0-.96-3.586l-2.625 4.547a2.625 2.625 0 0 0 3.585-.961\"/><path fill=\"#ae2c52\" fill-rule=\"evenodd\" d=\"M22.639 4.376A13.06 13.06 0 0 0 16 2.576c-7.249 0-13.125 5.876-13.125 13.125a13.12 13.12 0 0 0 6.486 11.325z\" clip-rule=\"evenodd\"/><path fill=\"#f8312f\" fill-rule=\"evenodd\" d=\"M22.196 5.131A12.2 12.2 0 0 0 16 3.451c-6.765 0-12.25 5.485-12.25 12.25c0 4.505 2.432 8.442 6.054 10.57z\" clip-rule=\"evenodd\"/><path fill=\"#ae2c52\" fill-rule=\"evenodd\" d=\"M19.542 9.661a7 7 0 1 0-7.081 12.08z\" clip-rule=\"evenodd\"/><path fill=\"#402a32\" fill-rule=\"evenodd\" d=\"M19.098 10.416a6.125 6.125 0 0 0-6.196 10.57z\" clip-rule=\"evenodd\"/><path fill=\"#bebebe\" fill-rule=\"evenodd\" d=\"M18.656 11.171a5.25 5.25 0 1 0-5.311 9.06z\" clip-rule=\"evenodd\"/><path fill=\"#402a32\" fill-rule=\"evenodd\" d=\"M18.213 11.926a4.375 4.375 0 1 0-4.426 7.55z\" clip-rule=\"evenodd\"/><path fill=\"#f37366\" d=\"M17.75 6.076a1.75 1.75 0 1 1-3.5 0a1.75 1.75 0 0 1 3.5 0M8.539 9.373a1.75 1.75 0 1 1-1.75 3.031a1.75 1.75 0 0 1 1.75-3.03M8.54 22.03a1.75 1.75 0 1 1-1.75-3.032a1.75 1.75 0 0 1 1.75 3.031\"/><path stroke=\"#ae2c52\" stroke-linecap=\"round\" stroke-width=\".875\" d=\"M13.72 2.775L16 15.701M9.438 4.334L16 15.701M5.945 7.264L16 15.7M3.666 11.21L16 15.7m-13.125.001H16M3.666 20.19l12.333-4.49M5.945 24.137L16 15.7M9.438 27.068L22.563 4.335M16 15.701l2.28-12.925\"/><path fill=\"#f8312f\" d=\"M21.467 24.401a.437.437 0 0 1 .436-.401h1.194c.228 0 .418.174.436.401l.427 5.125a.437.437 0 0 1-.436.474h-2.049a.437.437 0 0 1-.436-.474z\"/><circle cx=\"16\" cy=\"15.701\" r=\"1.313\" fill=\"#402a32\"/><path fill=\"#ae2c52\" d=\"M22 24h1v6h-1z\"/><circle cx=\"22.5\" cy=\"23.5\" r=\"1.5\" fill=\"#f8312f\"/><circle cx=\"22.5\" cy=\"23.5\" r=\".5\" fill=\"#ae2c52\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 6.22
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

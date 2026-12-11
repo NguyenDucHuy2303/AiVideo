@@ -1,0 +1,284 @@
+{
+  "narration": "Thuyền giặc vội quay đầu tháo chạy. Nhưng nước rút gấp quá, những mũi cọc nhọn nhô lên. Thuyền to của giặc đâm vào cọc, mắc kẹt, nghiêng ngả rồi lật úp. Lính giặc (sợ hãi): \"Cọc! Dưới sông có cọc! Thuyền thủng rồi!\" Hoằng Tháo (hoảng hốt): \"Không ra được nữa! Cứu ta với!\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "hoang_thao",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "linh_giac",
+      "count": 4,
+      "act": "fall",
+      "then": "run"
+    },
+    "fx": [
+      "shake",
+      "smoke"
+    ],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "wide"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 14,
+  "time": "dusk",
+  "mood": "battle",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "hoang_thao",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#c9c9c0",
+          "trim": "#b22222"
+        },
+        "headwear": "enemy_helmet",
+        "cape": true,
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "thin",
+          "eyeScale": 1
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "linh_giac_4",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e0b890",
+        "outfit": {
+          "type": "enemy",
+          "color": "#33363a",
+          "trim": "#7a6a4a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#3a2a1a",
+        "prop": {
+          "type": "spear"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy"
+        }
+      },
+      "x": 1860,
+      "scale": 1.02,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "hoang_thao",
+      "at": 0,
+      "do": "call",
+      "face": "surprised",
+      "talk": 1,
+      "move": {
+        "by": -600,
+        "ease": "linear"
+      },
+      "dur": 14
+    },
+    {
+      "actor": "hoang_thao",
+      "at": 7,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_1",
+      "at": 7,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_2",
+      "at": 7.35,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_3",
+      "at": 7.7,
+      "do": "run"
+    },
+    {
+      "actor": "linh_giac_4",
+      "at": 0,
+      "do": "fall"
+    },
+    {
+      "actor": "linh_giac_4",
+      "at": 8.05,
+      "do": "run"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "shake",
+      "at": 7,
+      "power": 0.5
+    },
+    {
+      "fx": "smoke",
+      "x": 1800,
+      "at": -2,
+      "dur": 16
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "hoang_thao"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 7,
+      "type": "full",
+      "on": [
+        "hoang_thao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

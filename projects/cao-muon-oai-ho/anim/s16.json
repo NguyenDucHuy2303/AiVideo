@@ -1,0 +1,215 @@
+{
+  "narration": "Đến bìa rừng gần lũy tre làng, một bầy gà rừng đang bới đất tìm sâu. Bác Gà Trống ngẩng lên trông thấy. Gà Trống (hét): \"Cục tác! Cục tác! Các con ơi, chạy mau!\" Cả bầy gà kêu ầm ĩ, chạy tán loạn, lông bay tứ tung.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ga_trong",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "fly",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "ga_mai",
+      "count": 5,
+      "act": "run",
+      "then": "run"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.933333333333334,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ga_trong",
+      "type": "animal",
+      "look": {
+        "species": "chicken",
+        "color": "#d9541e"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "ga_mai_1",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 900,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "ga_mai_2",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 1220,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "ga_mai_3",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 1540,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "ga_mai_4",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 1860,
+      "scale": 0.8160000000000001,
+      "facing": -1
+    },
+    {
+      "id": "ga_mai_5",
+      "type": "human",
+      "look": {
+        "species": "chicken",
+        "color": "#8b5a2b"
+      },
+      "x": 2180,
+      "scale": 0.76,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ga_trong",
+      "at": 0,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": 540,
+        "ease": "linear"
+      },
+      "dur": 12.933333333333334
+    },
+    {
+      "actor": "ga_trong",
+      "at": 6.47,
+      "do": "fly",
+      "face": "proud",
+      "move": {
+        "toY": -2400,
+        "ease": "in"
+      },
+      "dur": 6.463333333333334
+    },
+    {
+      "actor": "ga_mai_1",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.933333333333334
+    },
+    {
+      "actor": "ga_mai_1",
+      "at": 6.47,
+      "do": "run"
+    },
+    {
+      "actor": "ga_mai_2",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.933333333333334
+    },
+    {
+      "actor": "ga_mai_2",
+      "at": 6.82,
+      "do": "run"
+    },
+    {
+      "actor": "ga_mai_3",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.933333333333334
+    },
+    {
+      "actor": "ga_mai_3",
+      "at": 7.17,
+      "do": "run"
+    },
+    {
+      "actor": "ga_mai_4",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.933333333333334
+    },
+    {
+      "actor": "ga_mai_4",
+      "at": 7.52,
+      "do": "run"
+    },
+    {
+      "actor": "ga_mai_5",
+      "at": 0,
+      "do": "run",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 12.933333333333334
+    },
+    {
+      "actor": "ga_mai_5",
+      "at": 7.87,
+      "do": "run"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "ga_trong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

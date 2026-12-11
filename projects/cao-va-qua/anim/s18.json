@@ -1,0 +1,104 @@
+{
+  "narration": "Mỏ vừa mở ra, con cá liền tuột xuống. Nó rơi bịch một cái xuống đám lá dưới gốc cây. Thỏ (sửng sốt): \"Ôi! Con cá rơi rồi!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ca",
+        "place": "center",
+        "enter": "none",
+        "act": "fall",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      },
+      {
+        "id": "tho",
+        "place": "left",
+        "enter": "none",
+        "act": "idle",
+        "face": "surprised",
+        "then": "point",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [],
+    "shot": "full"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 8.4,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ca",
+      "type": "animal",
+      "look": {
+        "species": "fish",
+        "color": "#c0c8d0"
+      },
+      "x": 0,
+      "scale": 0.4,
+      "facing": 1
+    },
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#fafafa"
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ca",
+      "at": 0,
+      "do": "fall",
+      "face": "neutral"
+    },
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "tho",
+      "at": 4.2,
+      "do": "point",
+      "face": "surprised"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "pop",
+      "on": "ca",
+      "at": 4.2,
+      "dur": 5.04
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ca",
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

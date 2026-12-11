@@ -1,0 +1,125 @@
+{
+  "narration": "Sáng hôm sau, sương còn đọng trên ngọn cỏ, hổ đã đến từ sớm. Mèo (dõng dạc): \"Bài thứ nhất là bài vồ. Con phải thu mình, nhìn thẳng, rồi phóng tới thật nhanh.\" Hổ (vui vẻ): \"Dạ, con xin nghe ạ.\" Mèo thu mình lại, rồi phốc một cái, đè gọn chiếc lá khô dưới chân.",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "meo",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "charge",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ho",
+        "place": "left",
+        "enter": "from_left",
+        "act": "walk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "stone"
+    ],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 14.1,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stone",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "meo",
+      "type": "animal",
+      "look": {
+        "species": "cat",
+        "color": "#8d7b68"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    },
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8801e"
+      },
+      "x": -3142.8,
+      "scale": 1.8,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "meo",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "meo",
+      "at": 7.05,
+      "do": "charge",
+      "face": "determined",
+      "move": {
+        "by": -489.99999999999994,
+        "ease": "in"
+      },
+      "dur": 7.05
+    },
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -748.8000000000001,
+        "ease": "out"
+      },
+      "dur": 6.35,
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 6.35,
+      "do": "still",
+      "face": "happy"
+    },
+    {
+      "actor": "ho",
+      "at": 7.05,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "meo",
+        "ho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

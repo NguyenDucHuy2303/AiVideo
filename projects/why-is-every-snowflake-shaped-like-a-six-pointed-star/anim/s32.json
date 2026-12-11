@@ -1,0 +1,118 @@
+{
+  "castFile": "cast.json",
+  "duration": 16.5,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "proud"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 11.55,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "worry",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"90\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">Six Arms, Six Sides</text><polygon points=\"180,210 258,255 258,345 180,390 102,345 102,255\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1.5\"/><g data-in=\"2.5\"><circle cx=\"180\" cy=\"210\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"258\" cy=\"255\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"258\" cy=\"345\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"390\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"102\" cy=\"345\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"102\" cy=\"255\" r=\"16\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/></g><text x=\"180\" y=\"460\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"1.5\">Water ring</text><line x1=\"290\" y1=\"300\" x2=\"390\" y2=\"300\" stroke=\"#fb8c00\" stroke-width=\"8\" stroke-dasharray=\"16 10\" class=\"flow\" data-in=\"5\"/><polygon points=\"385,278 425,300 385,322\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"5\"/><polygon points=\"500,240 552,270 552,330 500,360 448,330 448,270\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"6\"/><text x=\"500\" y=\"460\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"6\">Tiny crystal</text><line x1=\"590\" y1=\"300\" x2=\"670\" y2=\"300\" stroke=\"#fb8c00\" stroke-width=\"8\" stroke-dasharray=\"16 10\" class=\"flow\" data-in=\"8\"/><polygon points=\"665,278 705,300 665,322\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"8\"/><icon name=\"snowflake\" x=\"720\" y=\"190\" size=\"180\" class=\"pulse\" data-in=\"9\"/><text x=\"810\" y=\"460\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"9\">Snowflake</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "snowflake": {
+        "body": "<path fill=\"#00a6ed\" d=\"m23.564 18.9l5.112-1.36c.553-.15 1.137.15 1.288.71c.15.56-.182 1.12-.735 1.27l-3.11.83l2.224 1.27c.483.28.655.89.373 1.37s-.896.65-1.379.37l-2.224-1.27l.836 3.09c.15.56-.171 1.12-.735 1.27a1.04 1.04 0 0 1-1.278-.73l-1.368-5.08l-2.315-1.33a5.07 5.07 0 0 1-2.747 1.59v2.63l3.744 3.72c.402.4.402 1.06 0 1.46c-.403.4-1.067.4-1.47 0l-2.274-2.26V29a1.006 1.006 0 0 1-2.012 0v-2.54l-2.274 2.26c-.403.4-1.067.4-1.47 0a1.034 1.034 0 0 1 0-1.46l3.744-3.72v-2.63c-1.097-.22-2.033-.8-2.747-1.59l-2.305 1.32l-1.368 5.08c-.151.55-.725.88-1.278.73a1.04 1.04 0 0 1-.735-1.27l.836-3.09l-2.224 1.28A1.02 1.02 0 0 1 4.294 23a.976.976 0 0 1 .363-1.35l2.223-1.28l-3.109-.83a1.04 1.04 0 0 1-.735-1.27c.151-.55.725-.88 1.278-.73l5.112 1.36l2.315-1.33a4.8 4.8 0 0 1-.282-1.57c0-.55.11-1.08.282-1.55l-2.315-1.33l-5.112 1.36a1.04 1.04 0 0 1-1.278-.73c-.15-.56.182-1.12.735-1.27l3.11-.83l-2.224-1.28A1.004 1.004 0 0 1 4.294 9c.272-.48.896-.64 1.369-.37l2.234 1.28l-.836-3.09c-.15-.55.182-1.11.735-1.26s1.117.18 1.268.73l1.368 5.08l2.305 1.32a5.07 5.07 0 0 1 2.747-1.59V8.47L11.74 4.75a1.034 1.034 0 0 1 0-1.46a1.05 1.05 0 0 1 1.469 0l2.274 2.26V3a1.006 1.006 0 0 1 2.012 0v2.55l2.274-2.26a1.05 1.05 0 0 1 1.47 0c.402.4.402 1.06 0 1.46l-3.744 3.72v2.63a5.05 5.05 0 0 1 2.737 1.58l2.314-1.33l1.369-5.08c.151-.55.724-.88 1.278-.73c.553.15.886.72.735 1.27l-.836 3.09l2.224-1.27a1.02 1.02 0 0 1 1.379.37a1 1 0 0 1-.363 1.36l-2.223 1.27l3.109.83c.553.15.885.72.734 1.27c-.15.55-.724.88-1.277.73l-5.112-1.36l-2.314 1.33c.17.49.281 1.02.281 1.57s-.11 1.07-.281 1.57zM19.509 16c0-1.657-1.352-3-3.019-3a3.01 3.01 0 0 0-3.019 3c0 1.657 1.352 3 3.019 3a3.01 3.01 0 0 0 3.019-3\"/>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 9.9
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

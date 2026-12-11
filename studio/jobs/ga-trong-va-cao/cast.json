@@ -1,0 +1,271 @@
+[
+  {
+    "id": "choai",
+    "name": "Choai",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#f2a81d"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Choai"
+    ],
+    "role": "Gà trống nhỏ nhà bác Tư: mào đỏ tươi, lông vàng óng ánh cam, đuôi dài cong vồng xanh đen bóng, mắt tròn lanh lợi.",
+    "designed": true
+  },
+  {
+    "id": "cao",
+    "name": "Cáo",
+    "kind": "animal",
+    "look": {
+      "species": "fox",
+      "color": "#d9622b"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Cáo"
+    ],
+    "role": "Cáo lông đỏ cam, đuôi to xù, mõm nhọn, mắt hay đảo, dáng gầy vì đói; tinh ranh nhưng buồn cười, ngã xuống ao chỉ lấm bùn.",
+    "designed": true
+  },
+  {
+    "id": "chi_mai",
+    "name": "Chị Mái",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#8b5a2b"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Chị Mái"
+    ],
+    "role": "Gà mái mẹ lông nâu đốm, dáng tròn, xòe cánh che đàn con.",
+    "designed": true
+  },
+  {
+    "id": "ga_con",
+    "name": "Gà Con",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#f7dc4a"
+    },
+    "scale": 0.6,
+    "group": true,
+    "speaks": [
+      "Gà Con"
+    ],
+    "role": "Đàn gà con lông tơ vàng của chị Mái, chiếp chiếp theo mẹ, núp sau đống rơm khi Cáo tới.",
+    "designed": true
+  },
+  {
+    "id": "cho_vang",
+    "name": "Chó Vàng",
+    "kind": "animal",
+    "look": {
+      "species": "dog",
+      "color": "#e0b040"
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [],
+    "role": "Chó nhà bác Tư lông vàng, tai cụp, hiền và trung thành, vẫy đuôi chạy theo chủ.",
+    "designed": true
+  },
+  {
+    "id": "bac_tu",
+    "name": "Bác Tư",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#c99563",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#6b4a2b",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "props": [],
+      "face": {
+        "shape": "square",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Bác Tư"
+    ],
+    "role": "Nông dân trung niên, áo cánh ngắn nâu, quần ống rộng xắn gối, chít khăn, đi chân đất, hiền hậu hay dặn dò.",
+    "designed": true
+  },
+  {
+    "id": "cu_ti",
+    "name": "Cu Tí",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "slim",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8d6e63",
+          "trim": "#5d4037",
+          "length": "waist",
+          "sleeves": "short",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5d4037",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "traidao",
+        "color": "#1a1a1a"
+      },
+      "prop": {
+        "type": "bamboo"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.15
+      }
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [
+      "Cu Tí"
+    ],
+    "role": "Cậu bé hàng xóm tóc để chỏm, áo cánh ngắn nâu, quần lửng, chân đất, khoanh tay cúi đầu chào người lớn.",
+    "designed": true
+  },
+  {
+    "id": "dan_lang_nam",
+    "name": "Bà con (đàn ông)",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#8b5a2b",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5a3a20",
+          "length": "shin"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "nonla",
+      "props": [
+        {
+          "type": "basket"
+        }
+      ],
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Đàn ông trong xóm đi làm về: áo cánh nâu, quần xắn, đội nón lá, mang giỏ, chân đất.",
+    "designed": true
+  },
+  {
+    "id": "dan_lang_nu",
+    "name": "Bà con (phụ nữ)",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "average",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#8b5a2b",
+          "trim": "#5a3a20",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#c8a46e"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#6b8e23",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_mo_qua",
+      "prop": {
+        "type": "basket"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "almond",
+        "nose": "button",
+        "brows": "thin"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Phụ nữ trong xóm: áo tứ thân nâu ngoài yếm, váy đen dài, thắt lưng bao, khăn mỏ quạ, xách giỏ.",
+    "designed": true
+  }
+]

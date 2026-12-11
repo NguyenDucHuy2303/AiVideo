@@ -1,0 +1,767 @@
+{
+  "title": "Vân lưỡi có độc nhất như vân tay? Vì sao lưỡi không có xương? | Hỏi Huy",
+  "question": "Vì sao vân lưỡi của mỗi người đều độc nhất, giống như dấu vân tay, và lưỡi là một khối cơ không có xương?",
+  "answer": "Vân tay gần như độc nhất vì mỗi người có những chi tiết nhỏ riêng, và chúng giữ gần như nguyên vẹn suốt đời. Mặt lưỡi thì không có đường vân như đầu ngón tay. Lưỡi có các gai lưỡi, và chồi vị giác cứ khoảng mười ngày lại thay mới một lần. Vì thế, các nguồn khoa học mà chúng mình đọc chưa khẳng định được chuyện vân lưỡi độc nhất y như vân tay. Lưỡi thì đúng là không có xương bên trong. Lưỡi được làm từ tám cơ. Bốn cơ bên trong đổi hình dạng lưỡi, bốn cơ bên ngoài gắn vào xương và đổi chỗ cho lưỡi. Cơ chứa rất nhiều nước, mà nước thì không ép nhỏ lại được. Nên khi lưỡi bị bóp gầy ở chỗ này, nó dài ra hoặc phình ra ở chỗ khác, nhờ vậy lưỡi vừa mềm vừa khỏe mà không cần xương.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Phòng khách nhà Bối, Bối và Beo đứng trước gương thè lưỡi ra soi, Huy đứng phía sau mỉm cười."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Anh Huy ơi, bạn em bảo vân lưỡi của mỗi người đều độc nhất, giống y như dấu vân tay. Thật không anh?"
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Lưỡi Beo có vân đâu, toàn hột hột thôi!"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Hỏi hay lắm! Mà còn một điều bất ngờ nữa nhé. Lưỡi cong được, cuộn được, thè ra thụt vào được, mà bên trong chẳng có cái xương nào cả."
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy vẫy tay chào trước camera, bên cạnh là hình một ngón tay có vân và một cái lưỡi hồng có dấu chấm hỏi."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Chào các bạn! Hôm nay mình cùng tìm hiểu hai điều. Một là vân lưỡi có thật sự độc nhất như vân tay không. Hai là vì sao lưỡi không có xương mà vẫn khỏe và khéo đến thế."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối vẽ lên bảng con một cái lưỡi có vân xoắn như vân tay, Beo vẽ một cái xương mềm oặt như sợi bún nằm trong lưỡi."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "quyết tâm",
+          "text": "Em đoán lưỡi cũng có đường vân xoắn xoắn như đầu ngón tay, nên mỗi người một kiểu ạ."
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Beo đoán trong lưỡi có cái xương mềm như sợi bún!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Đoán vui lắm! Nhà khoa học nào cũng bắt đầu bằng việc đoán. Nhưng xương thì không mềm như bún được đâu Beo. Còn chuyện vân lưỡi thì hơi khác điều mọi người hay nói. Mình đi từng bước nhé."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "Phóng to đầu ngón tay, thấy rõ những đường gờ nhỏ chạy cong cong song song với nhau."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Trước hết, nhìn đầu ngón tay nào. Có những đường gờ nhỏ chạy cong cong, gọi là vân ma sát. Ma sát là cái níu, cái bám giữa hai bề mặt khi chúng chạm vào nhau."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "Bên trái là bàn tay ướt cầm chắc một cái cốc, bên phải là ngón tay lướt trên mặt bàn gỗ nhám, có sóng rung nhỏ đi lên ngón tay."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Các nhà khoa học nghĩ những đường vân này có thể giúp tay bám tốt hơn, kể cả lúc tay ướt. Chúng còn giúp ngón tay cảm nhận mặt nào nhám, mặt nào trơn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng ấn ngón tay vào hộp mực dấu rồi ấn lên tấm thẻ trắng, hiện ra dấu vân tay; trên chóp mũi Hùng cũng dính một vết vân tay đen."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Em mang hộp mực dấu đây anh! Ấn ngón tay xuống, rồi ấn lên giấy trắng. Ơ, sao mũi em cũng có vân tay thế này?"
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Anh Hùng có cái mũi in hình!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Hùng lỡ gãi mũi rồi. Nhìn kìa các bạn, dấu vân tay hiện rõ trên giấy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Ba dấu vân tay to cạnh nhau, kiểu vòng lặp như móc câu, kiểu xoáy tròn như vỏ ốc, kiểu vòm như cây cầu, dưới mỗi cái có thanh cao thấp theo số lượng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Vân tay có ba kiểu chính. Kiểu vòng lặp như cái móc câu là nhiều nhất, hơn một nửa số người. Kiểu xoáy tròn như vỏ ốc chiếm khoảng một phần ba. Kiểu vòm như cây cầu thì ít lắm, chỉ khoảng năm trên một trăm."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Hai dấu vân tay cùng kiểu xoáy đặt cạnh nhau, vài chỗ khác nhau nhỏ xíu được khoanh tròn màu đỏ."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Hai người cùng kiểu xoáy thì giống nhau hả anh?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Không đâu. Nhìn kỹ từng chi tiết nhỏ thì không có hai ngón tay nào giống hệt nhau. Vân tay lại gần như không đổi suốt đời, nên cảnh sát dùng nó để nhận ra một người."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy giơ tấm thẻ có dấu vân tay, bên cạnh hiện dòng chữ ghi nhớ bước một."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "tự hào",
+          "text": "Ghi nhớ bước một. Vân tay có những chi tiết riêng và giữ gần như nguyên suốt đời, nên dùng được để nhận ra từng người."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "Phóng to mặt trên lưỡi màu hồng, thấy rất nhiều hạt sần nhỏ li ti, không có đường vân dài nào."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giờ nhìn sang lưỡi. Mặt trên lưỡi không có đường vân chạy dài như đầu ngón tay. Thay vào đó là rất nhiều hạt sần nhỏ, gọi là gai lưỡi."
+        },
+        {
+          "who": "Beo",
+          "how": "mừng rỡ",
+          "text": "Hột hột của Beo đấy!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "Hình cắt lớp mặt lưỡi có hai loại gai, gai mảnh như sợi có nhãn không dùng để nếm, gai tròn như cây nấm có nhãn chứa chồi vị giác."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đúng rồi Beo. Có loại gai lưỡi mảnh như sợi, loại này không dùng để nếm. Có loại khác chứa chồi vị giác, là những cái nút nhỏ giúp mình nếm ra vị mặn, ngọt, chua, đắng."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "count",
+        "what": "Con số khoảng 5.000 chồi vị giác hiện to, bên dưới là cái lịch có vòng tròn đỏ quanh mỗi 10 ngày và mũi tên quay vòng thay mới."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lưỡi người lớn có khoảng năm nghìn chồi vị giác. Mà chúng không ở mãi đâu. Cứ khoảng mười ngày, chồi vị giác lại được thay mới, giống như da mình lúc nào cũng thay lớp mới vậy."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Bên trái là dấu vân tay có ổ khóa và chữ giữ suốt đời, bên phải là cái lưỡi ướt có mũi tên vòng tròn và chữ luôn thay mới."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Vậy chồi vị giác trên lưỡi cứ thay mới hoài, còn vân tay thì giữ nguyên ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Đúng thế. Vân tay in được lên giấy và giữ gần như nguyên suốt đời. Còn lưỡi thì ướt, mềm, cử động liên tục, và chồi vị giác trên lưỡi cứ khoảng mười ngày lại được thay mới."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng cầm hộp mực dấu đưa lên gần miệng, Huy giơ tay ngăn lại, Beo bịt miệng cười."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "quyết tâm",
+          "text": "Thế em thử in lưỡi vào hộp mực nhé anh?"
+        },
+        {
+          "who": "Huy",
+          "how": "lo lắng",
+          "text": "Ấy đừng Hùng! Mực không phải để cho vào miệng. Các bạn cũng đừng thử nhé."
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Lưỡi tím thì xấu lắm!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng cạnh hình nhiều khuôn mặt khác nhau, mỗi khuôn mặt thè một cái lưỡi hơi khác hình dạng, có dấu chấm hỏi lớn ở giữa."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Vậy vân lưỡi có độc nhất không? Hình dạng lưỡi mỗi người có thể khác nhau một chút, như mỗi khuôn mặt một vẻ. Nhưng nói vân lưỡi độc nhất y như vân tay thì các nguồn khoa học anh đọc chưa khẳng định chắc chắn."
+        },
+        {
+          "who": "Huy",
+          "how": "tự hào",
+          "text": "Ghi nhớ bước hai. Lưỡi không có vân như đầu ngón tay mà có gai lưỡi, và chồi vị giác được thay mới khoảng mười ngày một lần. Các nguồn anh đọc chưa cho biết vân lưỡi có độc nhất như vân tay không, nên chuyện này vẫn chưa chắc chắn."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Hình cắt ngang đầu nhìn từ bên cạnh, cái lưỡi hồng không có xương bên trong, gốc lưỡi nối với xương hàm dưới và một xương nhỏ hình chữ U ở cổ có nhãn xương móng."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "tự hào",
+          "text": "Em mang mô hình cái đầu đến rồi đây!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cảm ơn em. Các bạn nhìn nhé, lưỡi là một khối cơ, bên trong không có xương. Lưỡi người lớn dài khoảng mười xăng ti mét, nặng khoảng một lạng. Gốc lưỡi gắn vào xương hàm dưới và một xương nhỏ ở cổ tên là xương móng."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối nhìn móng tay mình, Beo bắt chước con mèo giơ móng vuốt, Huy chỉ vào cổ mình."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Xương móng là xương móng tay ạ?"
+        },
+        {
+          "who": "Beo",
+          "how": "vui vẻ",
+          "text": "Hay là móng con mèo? Meo!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Không phải đâu. Xương móng là một xương nhỏ hình chữ U nằm ở cổ. Lưỡi bám vào đó, giống như sợi dây diều buộc vào cái cọc."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "count",
+        "what": "Tám dải cơ màu sắc khác nhau, bốn dải nằm gọn trong lưỡi có nhãn cơ bên trong, bốn dải nối từ xương vào lưỡi có nhãn cơ bên ngoài."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lưỡi có tám cơ. Bốn cơ nằm hẳn bên trong lưỡi và không gắn vào xương nào. Bốn cơ còn lại đi từ xương vào lưỡi."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Bốn hình lưỡi nhỏ, hình thứ nhất cong lên, hình thứ hai cong xuống, hình thứ ba dài ra và hẹp lại, hình thứ tư dẹt ra, mỗi hình có mũi tên chỉ hướng sợi cơ dọc, ngang, đứng."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Bốn cơ bên trong lo đổi hình dạng lưỡi. Cơ chạy dọc làm lưỡi ngắn lại, cong lên hoặc cong xuống. Cơ chạy ngang làm lưỡi dài ra và hẹp lại. Cơ chạy đứng làm lưỡi dẹt ra."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Hùng thè lưỡi, các mũi tên chỉ ra, vào, sang trái, sang phải; Beo đứng bên cạnh bắt chước theo."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Bốn cơ bên ngoài lo đổi chỗ cho lưỡi, kéo lưỡi thè ra, thụt vào, sang trái, sang phải."
+        },
+        {
+          "who": "Hùng",
+          "how": "mệt",
+          "text": "Em làm mẫu nhé! Thè ra, thụt vào, sang trái, sang phải. Ui, mỏi lưỡi quá!"
+        },
+        {
+          "who": "Beo",
+          "how": "tự hào",
+          "text": "Beo cũng làm được!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng cạnh hình cái lưỡi có các sợi cơ đan dọc, ngang, đứng như tấm đan tre."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "tự hào",
+          "text": "Ghi nhớ bước ba. Lưỡi không có xương bên trong mà được làm từ tám cơ, các sợi cơ đan vào nhau theo nhiều hướng."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối ăn một bát cơm, tay chống cằm suy nghĩ, trên đầu có bong bóng hình cái lưỡi và dấu chấm hỏi."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Nhưng không có xương thì làm sao lưỡi đủ khỏe để đẩy cơm và nói chuyện ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Câu hỏi đúng kiểu nhà khoa học đấy Bối! Bí mật nằm ở nước."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "diagram",
+        "what": "Một khối cơ được vẽ như cái túi đầy giọt nước, hai bàn tay ép vào nhưng khối nước không nhỏ đi, có nhãn thể tích không đổi."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cơ được làm phần lớn từ nước, mà nước thì gần như không ép nhỏ lại được. Vì thế các nhà khoa học gọi lưỡi là khối cơ thủy tĩnh, tiếng Anh là muscular hydrostat. Nghĩa là khối cơ tự đỡ lấy mình, vì lượng thể tích bên trong luôn giữ nguyên."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Một ống trụ màu hồng béo ngắn, mũi tên bóp từ hai bên vào, biến thành ống trụ gầy nhưng dài gần gấp đôi."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Thể tích giữ nguyên thì sao nhỉ? Nếu khối cơ bị bóp gầy đi ở chỗ này, nó phải dài ra hoặc phình ra ở chỗ khác. Bóp gầy đi chừng một phần tư, nó có thể dài ra gần gấp đôi."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Hình cắt ngang miệng, lưỡi uốn lượn đẩy thức ăn đến răng, nặn thành viên tròn rồi đẩy xuống họng theo mũi tên."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Khi ăn, lưỡi dùng cách đó để đưa thức ăn đến răng nhai. Rồi lưỡi nặn thức ăn mềm thành viên tròn và đẩy xuống họng."
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Lưỡi nặn cơm như Beo nặn đất ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Đúng thế Beo!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Ba hình cạnh nhau, vòi con voi, cánh tay con bạch tuộc và cái lưỡi người, đều không có xương; Hùng giơ ba tấm tranh lên."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Em mang tranh con voi với con bạch tuộc đến đây!"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Vòi voi và tay bạch tuộc cũng là khối cơ không xương như lưỡi. Vậy là lưỡi các bạn hoạt động giống vòi voi đấy, vì cả hai đều là khối cơ không xương!"
+        },
+        {
+          "who": "Bối",
+          "how": "cười",
+          "text": "Lưỡi em là cái vòi voi tí hon!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy đứng cạnh hình giọt nước có mũi tên bóp vào và dài ra."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "tự hào",
+          "text": "Ghi nhớ bước bốn. Cơ chứa nhiều nước, không ép nhỏ được, nên bóp chỗ này thì dài ra chỗ khác. Nhờ vậy lưỡi vừa mềm vừa khỏe mà không cần xương."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng lăn một cục đất nặn tròn thành sợi dài trên bàn, bên cạnh có hình so sánh cục tròn và sợi dài."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "vui vẻ",
+          "text": "Em có đất nặn đây. Lăn cho gầy đi thì, xem này, nó dài ra! Mà cục đất chẳng mất đi tí nào."
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Lưỡi cũng vậy đó các bạn. Gầy đi thì dài ra, lượng bên trong vẫn giữ nguyên."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng cầm quả bóng bay dài đựng nước phía trên cái chậu, bóp nhẹ ở giữa làm hai đầu phình ra; nước bắn lên ướt áo Hùng."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "ngạc nhiên",
+          "text": "Bóp giữa quả bóng nước thì hai đầu phình ra. Ối, bóp mạnh quá, ướt hết áo em rồi!"
+        },
+        {
+          "who": "Beo",
+          "how": "cười",
+          "text": "Anh Hùng tắm rồi!"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Các bạn muốn thử thì nhờ người lớn giúp, làm trên cái chậu và bóp thật nhẹ thôi nhé."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "Tranh tưởng tượng, Bối có cái lưỡi thẳng đơ như chiếc đũa, đang cố hát mà chữ bay ra méo mó, Beo ôm bụng cười."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Thử tưởng tượng lưỡi có một cái xương thẳng như chiếc đũa ở giữa. Lưỡi sẽ không cong được, không nặn cơm được, và nói chuyện chắc nghe ngọng nghịu lắm."
+        },
+        {
+          "who": "Bối",
+          "how": "lo lắng",
+          "text": "Thế thì em không hát được nữa!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "Hình tóm tắt hai nửa, bên trái dấu vân tay có ổ khóa, bên phải cái lưỡi không xương có giọt nước và mũi tên dài ra."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Tóm lại, vân tay gần như độc nhất vì có chi tiết riêng và giữ suốt đời. Lưỡi có gai lưỡi chứ không có đường vân như đầu ngón tay, và các nguồn chưa cho biết vân lưỡi có độc nhất như vân tay không, nên chuyện này vẫn chưa chắc chắn. Còn lưỡi không cần xương, vì nó là khối cơ đầy nước, bóp chỗ này thì dài ra chỗ kia."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "diagram",
+        "what": "Bản đồ lưỡi kiểu cũ chia vùng ngọt ở đầu, đắng ở cuối bị gạch chéo màu đỏ; bên cạnh là cái lưỡi mới có cả bốn vị rải khắp mặt lưỡi."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Thêm một điều thú vị nhé. Ngày xưa nhiều sách vẽ bản đồ lưỡi, ngọt ở đầu lưỡi, đắng ở cuối lưỡi. Nhưng điều đó đã được chứng minh là sai. Mọi phần của lưỡi đều nếm được các vị!"
+        },
+        {
+          "who": "Beo",
+          "how": "ngạc nhiên",
+          "text": "Cả đầu lưỡi cũng nếm được đắng ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "cười",
+          "text": "Đúng rồi Beo!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng cầm quả ớt đỏ nhìn chằm chằm, Bối và Beo tò mò, Huy chỉ vào nút đăng ký có logo trống đồng và chữ Huy Kể Chuyện."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "ngạc nhiên",
+          "text": "Anh Huy ơi, sao ăn ớt lại cay xè, cay lên tận mũi luôn ạ?"
+        },
+        {
+          "who": "Huy",
+          "how": "vui vẻ",
+          "text": "Bất ngờ là cay không phải một vị đâu! Câu đó để lần sau nhé. Các bạn nhớ đăng ký kênh Huy Kể Chuyện để không bỏ lỡ. Tạm biệt các bạn!"
+        },
+        {
+          "who": "Hùng",
+          "how": "lo lắng",
+          "text": "Vậy em cất quả ớt đi nhé, chưa ăn đâu!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "Đầu ngón tay có các đường vân ma sát",
+      "source": "Vân tay"
+    },
+    {
+      "claim": "Vân ma sát giúp bám bề mặt, kể cả khi ẩm ướt, và giúp cảm nhận mặt nhám mịn",
+      "source": "Vân tay"
+    },
+    {
+      "claim": "Có thể in dấu vân tay bằng mực lên thẻ trắng",
+      "source": "Vân tay"
+    },
+    {
+      "claim": "Ba kiểu vân tay cơ bản: vòng lặp khoảng 60–65%, xoáy khoảng 30–35%, vòm khoảng 5%",
+      "source": "Vân tay"
+    },
+    {
+      "claim": "Không có hai ngón tay giống hệt nhau trong từng chi tiết; vân tay gần như độc đáo, bền bỉ suốt đời, được cảnh sát dùng để nhận dạng",
+      "source": "Vân tay"
+    },
+    {
+      "claim": "Mặt trên lưỡi có nhiều hạt sần gọi là gai lưỡi (nhú lưỡi)",
+      "source": "Lưỡi"
+    },
+    {
+      "claim": "Gai hình sợi (filiform) không có chồi vị giác; các loại gai khác chứa chồi vị giác",
+      "source": "Tongue"
+    },
+    {
+      "claim": "Lưỡi người lớn có khoảng 5000 chồi vị giác, được thay mới khoảng mỗi 10 ngày",
+      "source": "Lưỡi"
+    },
+    {
+      "claim": "Lưỡi là khối cơ; gốc lưỡi gắn với hàm dưới và xương móng",
+      "source": "Lưỡi"
+    },
+    {
+      "claim": "Lưỡi dài trung bình khoảng 10 cm, nặng khoảng 79–99 g",
+      "source": "Tongue"
+    },
+    {
+      "claim": "Lưỡi có tám cơ: bốn cơ bên trong đổi hình dạng, không gắn vào xương; bốn cơ bên ngoài đổi vị trí, gắn vào xương",
+      "source": "Tongue"
+    },
+    {
+      "claim": "Cơ dọc làm lưỡi ngắn lại và cong lên/xuống, cơ ngang làm lưỡi dài và hẹp, cơ đứng làm lưỡi dẹt",
+      "source": "Tongue"
+    },
+    {
+      "claim": "Cơ bên ngoài giúp lưỡi thè ra, thụt vào, sang hai bên",
+      "source": "Tongue"
+    },
+    {
+      "claim": "Lưỡi là khối cơ thủy tĩnh (muscular hydrostat); cơ chủ yếu là nước, gần như không nén được, thể tích không đổi",
+      "source": "Muscular hydrostat"
+    },
+    {
+      "claim": "Khi đường kính giảm khoảng 25%, chiều dài tăng khoảng 80%",
+      "source": "Muscular hydrostat"
+    },
+    {
+      "claim": "Vòi voi và tay bạch tuộc cũng là khối cơ thủy tĩnh",
+      "source": "Muscular hydrostat"
+    },
+    {
+      "claim": "Lưỡi đưa thức ăn đến răng, nặn thành viên tròn và đẩy vào họng",
+      "source": "Lưỡi"
+    },
+    {
+      "claim": "Lưỡi giúp con người nói",
+      "source": "Tongue"
+    },
+    {
+      "claim": "Quan niệm các vị được cảm nhận ở các vùng khác nhau của lưỡi đã được chứng minh là sai; các vị được cảm nhận ở mọi phần lưỡi",
+      "source": "Lưỡi"
+    },
+    {
+      "claim": "Cay không phải là một vị, do chất capsaicin gây nên",
+      "source": "Lưỡi"
+    },
+    {
+      "claim": "Các nguồn được dùng không khẳng định vân lưỡi độc nhất như vân tay",
+      "source": "Lưỡi; Tongue"
+    }
+  ],
+  "shorts": [
+    1,
+    31,
+    32
+  ],
+  "thumbnail": "LƯỠI KHÔNG CÓ XƯƠNG?!",
+  "description": "Vân lưỡi có thật sự độc nhất như dấu vân tay không, và vì sao lưỡi không có xương mà vẫn cong, cuộn, thè ra được? Cùng anh Huy, anh Hùng, Bối và Beo tìm hiểu vân tay, gai lưỡi, tám cơ của lưỡi và bí mật khối cơ thủy tĩnh, có thí nghiệm an toàn với đất nặn. Video dành cho các bé từ 6 đến 12 tuổi, nội dung dựa trên nguồn khoa học, ba mẹ có thể xem cùng con.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

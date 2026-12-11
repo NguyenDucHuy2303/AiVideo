@@ -1,0 +1,123 @@
+{
+  "castFile": "cast.json",
+  "duration": 18.43,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 12.9,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"70\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Hiccups keep a beat</text><line x1=\"60\" y1=\"430\" x2=\"940\" y2=\"430\" stroke=\"#3a2a20\" stroke-width=\"6\" class=\"draw\" data-in=\"1\"/><circle cx=\"150\" cy=\"430\" r=\"40\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"3\"/><circle cx=\"380\" cy=\"430\" r=\"40\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"5\"/><circle cx=\"610\" cy=\"430\" r=\"40\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"7\"/><circle cx=\"840\" cy=\"430\" r=\"40\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"9\"/><text x=\"150\" y=\"520\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"3\">HIC</text><text x=\"380\" y=\"520\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5\">HIC</text><text x=\"610\" y=\"520\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"7\">HIC</text><text x=\"840\" y=\"520\" font-family=\"sans-serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"9\">HIC</text><icon name=\"clock\" x=\"150\" y=\"130\" size=\"200\" data-in=\"10\"/><text x=\"620\" y=\"250\" font-family=\"sans-serif\" font-size=\"38\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"11\">a few each minute</text><icon name=\"toy drum\" x=\"760\" y=\"290\" size=\"110\" data-in=\"12\"/></svg>",
+    "style": "chalk",
+    "icons": {
+      "clock": {
+        "body": "<g fill=\"none\"><path fill=\"#d3d3d3\" d=\"M23.207 24.58C21 25.5 19.05 26 16.5 26c-2.788 0-4.5-.5-7.203-1.86l-2.586 2.237C5.317 27.588 6.11 30 7.905 30H24.09c1.796 0 2.599-2.412 1.194-3.623z\"/><path fill=\"#f8312f\" d=\"M16.5 27C22.299 27 27 22.299 27 16.5S22.299 6 16.5 6S6 10.701 6 16.5S10.701 27 16.5 27\"/><path fill=\"#fff\" d=\"M16.5 24a7.5 7.5 0 1 0 0-15a7.5 7.5 0 0 0 0 15\"/><path fill=\"#f9c23c\" d=\"M4.273 9.228c-.735-2.284.039-4.883 2.033-6.294s4.588-1.178 6.32.396c.542.497.484 1.4-.106 1.817l-6.601 4.66c-.6.416-1.414.132-1.646-.579m24.454 0c.735-2.284-.039-4.883-2.033-6.294s-4.588-1.178-6.32.396c-.542.497-.484 1.4.106 1.817l6.601 4.66c.6.416 1.414.132 1.646-.579\"/><path fill=\"#f8312f\" d=\"M15.168 16.445a1 1 0 0 1 1.387-.277l3 2a1 1 0 1 1-1.11 1.664l-3-2a1 1 0 0 1-.277-1.387\"/><path fill=\"#212121\" d=\"M16 11a1 1 0 0 1 1 1v5a1 1 0 1 1-2 0v-5a1 1 0 0 1 1-1\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "toy drum": {
+        "body": "<g fill=\"none\"><path fill=\"#ca0b4a\" d=\"M25.659 18.239v.03c0 5.37-4.35 10.73-9.73 10.73s-9.73-5.36-9.73-10.73q0-.225.01-.445v-4.715h1.498c1.724-2.671 4.76-4.41 8.222-4.41s6.497 1.739 8.222 4.41h1.508z\"/><path fill=\"#d3d3d3\" d=\"M8.353 18.156v7.753a.876.876 0 0 0 1.752 0v-6.048a9.8 9.8 0 0 1-1.752-1.705m6.71 3.614v7.049a.876.876 0 0 0 1.752 0V21.77a10 10 0 0 1-1.752 0m6.71-1.909v6.048a.876.876 0 0 0 1.752 0v-7.753a9.7 9.7 0 0 1-1.752 1.705\"/><path fill=\"#ffb02e\" d=\"M8.353 18.156v2.323a.876.876 0 0 0 1.752 0v-.618a9.8 9.8 0 0 1-1.752-1.705m6.71 3.614v1.649a.876.876 0 0 0 1.752 0v-1.65a10 10 0 0 1-1.753 0m6.71-1.909v.618a.876.876 0 0 0 1.752 0v-2.323a9.7 9.7 0 0 1-1.752 1.705m-5.834 6.752c.484 0 .876.392.876.876v1.73a.876.876 0 1 1-1.753 0v-1.73c0-.484.393-.876.877-.876m7.586-2.154a.876.876 0 0 0-1.752 0v1.27a.876.876 0 0 0 1.752 0zM9.23 23.573c.484 0 .876.392.876.876v1.28a.876.876 0 1 1-1.752 0v-1.28c0-.484.392-.876.876-.876\"/><path fill=\"#ffe5d9\" d=\"M15.939 22.809c5.357 0 9.7-4.343 9.7-9.7s-4.343-9.7-9.7-9.7s-9.7 4.343-9.7 9.7s4.343 9.7 9.7 9.7\"/><path fill=\"#d3d3d3\" d=\"M23.879 13.099c0-4.38-3.56-7.94-7.94-7.94s-7.95 3.57-7.94 7.94c0 4.38 3.56 7.94 7.94 7.94s7.94-3.56 7.94-7.94m-17.64.01c0-5.36 4.34-9.7 9.7-9.7c5.35 0 9.7 4.34 9.7 9.7s-4.34 9.7-9.7 9.7s-9.7-4.34-9.7-9.7m.03 6.2a9.724 9.724 0 0 0 9.67 8.68c5.01 0 9.14-3.8 9.67-8.68q.06.525.06 1.05c0 5.38-4.36 9.73-9.73 9.73c-5.38 0-9.73-4.36-9.73-9.73q0-.54.06-1.05\"/><path fill=\"#f3c07b\" d=\"m12.489 13.399l.91-.91l-9.59-10.16c-.4-.43-1.08-.44-1.5-.02s-.41 1.1.02 1.5zm7.02 0l-.91-.91l9.59-10.16c.4-.43 1.08-.44 1.5-.02s.41 1.1-.02 1.5z\"/><path fill=\"#f3ad61\" d=\"M12.619 14.439c.5.5 1.32.5 1.82 0s.5-1.32 0-1.82l-1.07-1.07c-.5-.5-1.32-.5-1.82 0s-.5 1.32 0 1.82zm6.76 0c-.5.5-1.32.5-1.82 0s-.5-1.32 0-1.82l1.07-1.07c.5-.5 1.32-.5 1.82 0s.5 1.32 0 1.82z\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 11.06
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

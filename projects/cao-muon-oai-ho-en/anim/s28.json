@@ -1,0 +1,120 @@
+{
+  "narration": "Hổ đứng sau bụi cây nhìn thấy hết. Nó tức lắm, râu vểnh cả lên. Hổ (tức giận): \"Hừ! Thì ra bấy lâu nay ta bị con cáo xảo trá này lừa!\" Hổ (quát): \"Cáo kia! Ngươi dám lừa ta à?\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "ho",
+        "place": "center",
+        "enter": "none",
+        "act": "call",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "shout"
+      },
+      {
+        "id": "cao",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "worry",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.466666666666667,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ho",
+      "type": "animal",
+      "look": {
+        "species": "tiger",
+        "color": "#e8923a"
+      },
+      "x": 0,
+      "scale": 2,
+      "facing": -1
+    },
+    {
+      "id": "cao",
+      "type": "animal",
+      "look": {
+        "species": "fox",
+        "color": "#e2692a"
+      },
+      "x": 520,
+      "scale": 0.7,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ho",
+      "at": 0,
+      "do": "call",
+      "face": "angry",
+      "talk": 1,
+      "move": {
+        "by": -1200,
+        "ease": "linear"
+      },
+      "dur": 10.466666666666667
+    },
+    {
+      "actor": "ho",
+      "at": 5.23,
+      "do": "charge",
+      "face": "shout",
+      "move": {
+        "by": -1400,
+        "ease": "in"
+      },
+      "dur": 5.236666666666666
+    },
+    {
+      "actor": "cao",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "cao",
+      "at": 5.23,
+      "do": "worry",
+      "face": "surprised"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "shake",
+      "at": 5.23,
+      "power": 0.5
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ho",
+        "cao"
+      ],
+      "push": 0.06
+    }
+  ]
+}

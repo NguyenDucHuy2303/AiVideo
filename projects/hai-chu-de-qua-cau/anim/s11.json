@@ -1,0 +1,126 @@
+{
+  "narration": "Dê Trắng (quát): \"Có lùi không thì bảo!\" Dê Đen (quát): \"Không lùi! Nhất định không lùi!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "call",
+        "thenFace": "angry"
+      },
+      {
+        "id": "de_den",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "call",
+        "thenFace": "angry"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 3.8666666666666667,
+  "time": "dawn",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    },
+    {
+      "id": "de_den",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#1f1f24"
+      },
+      "x": 520,
+      "scale": 0.85,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": 510,
+        "ease": "linear"
+      },
+      "dur": 3.8666666666666667
+    },
+    {
+      "actor": "de_trang",
+      "at": 1.93,
+      "do": "call",
+      "face": "angry",
+      "talk": 1,
+      "move": {
+        "by": 595,
+        "ease": "in"
+      },
+      "dur": 1.9366666666666668
+    },
+    {
+      "actor": "de_den",
+      "at": 0,
+      "do": "call",
+      "face": "shout",
+      "talk": 1,
+      "move": {
+        "by": -510,
+        "ease": "linear"
+      },
+      "dur": 3.8666666666666667
+    },
+    {
+      "actor": "de_den",
+      "at": 1.93,
+      "do": "call",
+      "face": "angry",
+      "talk": 1,
+      "move": {
+        "by": -595,
+        "ease": "in"
+      },
+      "dur": 1.9366666666666668
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "de_trang",
+        "de_den"
+      ],
+      "push": 0.06
+    }
+  ]
+}

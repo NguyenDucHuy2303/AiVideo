@@ -1,0 +1,291 @@
+{
+  "narration": "Bấy giờ ở phương Bắc có Triệu Đà, vua nước Nam Việt, cũng muốn chiếm đất Âu Lạc. Triệu Đà (tức giận): \"Đất Âu Lạc màu mỡ thế kia, ta phải lấy cho bằng được!\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "trieu_da",
+        "place": "center",
+        "enter": "none",
+        "act": "point",
+        "face": "angry",
+        "then": "talk",
+        "thenFace": "angry"
+      }
+    ],
+    "crowd": {
+      "id": "quan_nam_viet",
+      "count": 3,
+      "act": "march",
+      "then": "march"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  "era": "au_lac",
+  "duration": 8.433333333333334,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "banner",
+        "x": 1500,
+        "color": "#3a1a1a"
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "trieu_da",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#6b1a1f",
+            "trim": "#2a2a2a",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a1416",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#2a2a2a",
+            "ends": false
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#2a2a2a"
+        },
+        "beard": "#2a2a2a",
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "quan_nam_viet_1",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2a2a30",
+          "trim": "#6b1a1f"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 900,
+      "scale": 0.95,
+      "facing": -1
+    },
+    {
+      "id": "quan_nam_viet_2",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2a2a30",
+          "trim": "#6b1a1f"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1220,
+      "scale": 1.02,
+      "facing": -1
+    },
+    {
+      "id": "quan_nam_viet_3",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#e3b585",
+        "outfit": {
+          "type": "enemy",
+          "color": "#2a2a30",
+          "trim": "#6b1a1f"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "enemy_helmet",
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "spear"
+          },
+          {
+            "type": "shield"
+          }
+        ],
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "long",
+          "brows": "bushy",
+          "mustache": "droopy",
+          "iris": "#2a1a10",
+          "eyeScale": 0.95
+        }
+      },
+      "x": 1540,
+      "scale": 0.95,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "trieu_da",
+      "at": 0,
+      "do": "point",
+      "face": "angry"
+    },
+    {
+      "actor": "trieu_da",
+      "at": 4.22,
+      "do": "talk",
+      "face": "angry",
+      "talk": 1
+    },
+    {
+      "actor": "quan_nam_viet_1",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 8.433333333333334
+    },
+    {
+      "actor": "quan_nam_viet_1",
+      "at": 4.22,
+      "do": "march"
+    },
+    {
+      "actor": "quan_nam_viet_2",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 8.433333333333334
+    },
+    {
+      "actor": "quan_nam_viet_2",
+      "at": 4.57,
+      "do": "march"
+    },
+    {
+      "actor": "quan_nam_viet_3",
+      "at": 0,
+      "do": "march",
+      "move": {
+        "by": -500,
+        "ease": "linear"
+      },
+      "dur": 8.433333333333334
+    },
+    {
+      "actor": "quan_nam_viet_3",
+      "at": 4.92,
+      "do": "march"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "trieu_da"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 4.22,
+      "type": "full",
+      "on": [
+        "trieu_da"
+      ],
+      "push": 0.06
+    }
+  ]
+}

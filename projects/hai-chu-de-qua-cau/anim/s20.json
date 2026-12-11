@@ -1,0 +1,70 @@
+{
+  "narration": "Hai chú ngồi run run bên bờ suối, phơi bộ lông ướt dưới nắng. Lúc này, chẳng chú nào còn muốn cãi nhau nữa. Dê Trắng (buồn rầu): \"Cãi nhau chẳng được gì, chỉ ướt nhem lại còn đau cả sừng.\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.733333333333333,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "sit",
+      "face": "sad"
+    },
+    {
+      "actor": "de_trang",
+      "at": 5.37,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "de_trang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 9.1,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 6.37,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "worried"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "scared"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"90\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.3\">Bị chặn thì đẩy mạnh</text><rect x=\"60\" y=\"140\" width=\"150\" height=\"350\" fill=\"#bdbdbd\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><rect x=\"790\" y=\"140\" width=\"150\" height=\"350\" fill=\"#bdbdbd\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><rect x=\"210\" y=\"280\" width=\"580\" height=\"70\" rx=\"12\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2\"/><text x=\"500\" y=\"328\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"2\">thanh sắt</text><path class=\"flow pulse\" d=\"M330 250 L230 250 M670 250 L770 250\" stroke=\"#e53935\" stroke-width=\"12\" stroke-dasharray=\"20 12\" fill=\"none\" data-in=\"4\"/><polygon points=\"215,250 250,225 250,275\" fill=\"#e53935\" data-in=\"4\"/><polygon points=\"785,250 750,225 750,275\" fill=\"#e53935\" data-in=\"4\"/><path d=\"M190 190 L165 240 L195 280 L170 330\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" data-in=\"5.5\"/><path d=\"M810 400 L835 440 L810 470\" stroke=\"#3a2a20\" stroke-width=\"5\" fill=\"none\" data-in=\"5.5\"/><text x=\"500\" y=\"480\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#e53935\" data-in=\"6\">đẩy rất mạnh!</text></svg>",
+    "style": "sketch",
+    "icons": {},
+    "reveal": 5.46
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "engine": "vieneu",
+  "voice": "Minh Đức",
+  "speed": 1.1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "ngo_dinh_le",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Đinh Bộ Lĩnh": "Thiện Minh",
+    "Mẹ": "Ngọc Huyền",
+    "Chú Dự": {
+      "voice": "Hải Đăng",
+      "pitch": -1
+    },
+    "Đinh Điền": {
+      "voice": "Mai Anh",
+      "pitch": 4
+    },
+    "Nguyễn Bặc": {
+      "voice": "Ngọc Linh",
+      "pitch": 4
+    },
+    "Lưu Cơ": {
+      "voice": "Mai Anh",
+      "pitch": 2
+    },
+    "Trịnh Tú": {
+      "voice": "Ngọc Linh",
+      "pitch": 2
+    },
+    "Trần Minh Công": {
+      "voice": "Quốc Tuấn",
+      "pitch": -1
+    },
+    "Cụ già": {
+      "voice": "Thanh Bình",
+      "pitch": -1
+    },
+    "Nhà sư": {
+      "voice": "Quốc Tuấn",
+      "pitch": -3
+    },
+    "Bác nông dân": {
+      "voice": "Thanh Bình",
+      "pitch": -2
+    },
+    "Trẻ thôn bên": {
+      "voice": "Mai Anh",
+      "pitch": 6
+    },
+    "Lính": {
+      "voice": "Thiện Minh",
+      "pitch": -2
+    },
+    "Quan": {
+      "voice": "Hải Đăng",
+      "pitch": -2
+    },
+    "Lính sứ quân": {
+      "voice": "Hải Đăng",
+      "pitch": 1
+    }
+  },
+  "speakers": {
+    "Đinh Bộ Lĩnh": [
+      "bo_linh_nho",
+      "bo_linh_lon",
+      "dinh_tien_hoang"
+    ],
+    "Mẹ": [
+      "me"
+    ],
+    "Chú Dự": [
+      "chu_du"
+    ],
+    "Đinh Điền": [
+      "dinh_dien"
+    ],
+    "Nguyễn Bặc": [
+      "nguyen_bac"
+    ],
+    "Lưu Cơ": [
+      "luu_co"
+    ],
+    "Trịnh Tú": [
+      "trinh_tu"
+    ],
+    "Trẻ thôn bên": [
+      "tre_thon_ben"
+    ],
+    "Trần Minh Công": [
+      "tran_minh_cong"
+    ],
+    "Cụ già": [
+      "cu_gia"
+    ],
+    "Nhà sư": [
+      "nha_su"
+    ],
+    "Bác nông dân": [
+      "bac_nong_dan"
+    ],
+    "Lính": [
+      "linh"
+    ],
+    "Lính sứ quân": [
+      "linh_su_quan"
+    ],
+    "Quan": [
+      "quan"
+    ]
+  },
+  "thumbnail": {
+    "title": "Đinh Bộ Lĩnh cờ lau tập trận",
+    "subtitle": "Truyền thuyết Việt Nam"
+  },
+  "style": "dong_ho",
+  "brand": {
+    "intro": "trong_dong",
+    "outro": "trong_dong"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "castFile": "cast.json",
+  "duration": 13.07,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 9.15,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "raise",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect data-in=\"0.5\" x=\"180\" y=\"40\" width=\"640\" height=\"100\" rx=\"20\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text data-in=\"0.5\" x=\"500\" y=\"105\" font-family=\"sans-serif\" font-size=\"48\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2a2a40\">Secret True Berries</text><g data-in=\"4\" class=\"float\"><icon name=\"tomato\" x=\"60\" y=\"230\" size=\"150\"/><rect x=\"85\" y=\"275\" width=\"100\" height=\"28\" rx=\"12\" fill=\"#3a2a20\"/></g><g data-in=\"5.5\" class=\"float\"><icon name=\"eggplant\" x=\"250\" y=\"230\" size=\"150\"/><rect x=\"275\" y=\"275\" width=\"100\" height=\"28\" rx=\"12\" fill=\"#3a2a20\"/></g><g data-in=\"6.5\" class=\"float\"><icon name=\"chilli\" x=\"440\" y=\"230\" size=\"150\"/><rect x=\"465\" y=\"275\" width=\"100\" height=\"28\" rx=\"12\" fill=\"#3a2a20\"/></g><g data-in=\"7.5\" class=\"float\"><icon name=\"guava\" x=\"630\" y=\"230\" size=\"150\"/><rect x=\"655\" y=\"275\" width=\"100\" height=\"28\" rx=\"12\" fill=\"#3a2a20\"/></g><g data-in=\"8.5\" class=\"float\"><icon name=\"pomegranate\" x=\"820\" y=\"230\" size=\"150\"/><rect x=\"845\" y=\"275\" width=\"100\" height=\"28\" rx=\"12\" fill=\"#3a2a20\"/></g><text data-in=\"9\" x=\"500\" y=\"500\" font-family=\"sans-serif\" font-size=\"40\" text-anchor=\"middle\" fill=\"#43a047\">All true berries!</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "tomato": {
+        "body": "<g fill=\"none\"><path fill=\"#008463\" d=\"M15.99 5a1 1 0 0 1 1 1v4.42a1 1 0 1 1-2 0V6a1 1 0 0 1 1-1\"/><path fill=\"#f8312f\" d=\"M19.97 9.99H12c-5.53 0-10 4.48-10 10c0 5.53 4.48 10 10 10h7.96c5.53 0 10-4.48 10-10c.01-5.52-4.47-10-9.99-10\"/><path fill=\"#00d26a\" d=\"M15.4 12.66H9.64c-3.13 0-5.66-2.53-5.66-5.66h5.76c3.13 0 5.66 2.53 5.66 5.66M27.97 7h-5.76c-3.13 0-5.66 2.53-5.66 5.66h5.76c3.13 0 5.66-2.53 5.66-5.66\"/><path fill=\"#00f397\" d=\"M5.75 15.07h5.77a5.65 5.65 0 0 0 4.468-2.187a5.65 5.65 0 0 0 4.472 2.187h5.76c0-3.12-2.54-5.66-5.66-5.66h-9.15c-3.13 0-5.66 2.53-5.66 5.66\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "eggplant": {
+        "body": "<g fill=\"none\"><path fill=\"#8c42b3\" d=\"M19.5 30c-15.019 0-17-11.5-17-21h10c1 3 2.262 7.623 9 6.5c6-1 8.5 3.727 8.5 6.5c0 2-.5 8-10.5 8\"/><path fill=\"#00d26a\" d=\"M7.5 2A1.5 1.5 0 0 0 6 3.5v.771c-2.32.74-4 2.914-4 5.479V10c0 .552.495 1.018.919.664c.221-.184.401-.424.581-.664c.375-.5.75-1 1.5-1s1.125.5 1.5 1s.75 1 1.5 1s1.125-.5 1.5-1s.75-1 1.5-1c.738 0 1.089.484 1.445.976l.16.218c.349.46.895.133.895-.444A5.75 5.75 0 0 0 9 4.136V3.5A1.5 1.5 0 0 0 7.5 2\"/><path fill=\"#bca4eb\" d=\"M27 19a2 2 0 1 1-4 0a2 2 0 0 1 4 0\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 7.84
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

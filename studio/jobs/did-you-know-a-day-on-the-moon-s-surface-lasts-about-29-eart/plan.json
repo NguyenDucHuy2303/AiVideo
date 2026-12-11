@@ -1,0 +1,186 @@
+{
+  "title": "A Day on the Moon Lasts 29 Earth Days!",
+  "question": "Did you know a day on the Moon lasts about 29 Earth days, and one sunrise there takes more than an hour?",
+  "answer": "The Moon turns so slowly that one day-and-night cycle on its surface lasts about 29 Earth days, and the Sun creeps up so slowly that a single sunrise takes about an hour or more.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "Big glowing Moon on a starry vertical screen. A little clock beside it spins fast, then a calendar page flips again and again. Bối and Beo look up with wide eyes."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Did you know one day on the Moon lasts about 29 Earth days?"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Whoa! I would miss my bedtime!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "Cartoon Earth spinning once, with a small clock showing 24 hours and a Sun on one side."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "On Earth, one day is 24 hours. That is how long Earth takes to spin around once."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "compare",
+        "what": "Two spinning balls side by side. Earth spins fast with a 1 day label. The Moon spins very slowly, with a snail sitting on it and a 29 days label."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "The Moon turns very, very slowly. From one sunrise to the next takes about 29 Earth days."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "Moon split into a bright half with a Sun and a dark half with stars. Labels say about 2 weeks of day and about 2 weeks of night."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "So daylight there lasts about two weeks. Then the night lasts about two weeks too."
+        },
+        {
+          "who": "Hùng",
+          "how": "worried",
+          "text": "Oops. I only packed snacks for one afternoon."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "Left, Earth horizon with a Sun popping up fast and a stopwatch showing a few minutes. Right, Moon horizon with a Sun inching up very slowly and a stopwatch showing about an hour or more."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "Now the sunrise. On Earth, it is over in a few minutes. On the Moon, the Sun creeps up very slowly. Scientists work out that it takes about an hour for the Sun to rise fully, in places near the Moon's middle."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 5,
+      "visual": {
+        "kind": "scene",
+        "what": "Gray Moon ground with a tiny astronaut cartoon watching a huge Sun rise like a very slow elevator. Bối waves from beside a small rover."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "It is like a super slow elevator!"
+        },
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "Yes! Scientists can work it out from how slowly the Moon turns."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy, Hùng, Bối and Beo waving in front of the Moon, with a Follow Ask Huy button."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "One Moon day is about 29 Earth days, and a sunrise there takes about an hour, scientists think! Follow Ask Huy for more wow facts."
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Bye bye, Moon!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A lunar day, measured from one sunrise to the next at a spot on the Moon, is about 29.53 Earth days (the synodic period).",
+      "source": "Lunar day"
+    },
+    {
+      "claim": "Daylight at a given point on the Moon lasts about two weeks, followed by about two weeks of night.",
+      "source": "Lunar day"
+    },
+    {
+      "claim": "The Moon takes about 29 days, 12 hours and 44 minutes to go through its phases.",
+      "source": "Moon"
+    },
+    {
+      "claim": "Sunrise is the process of the Sun's disk crossing the horizon, and it is slower where the Sun crosses the horizon at a shallow angle.",
+      "source": "Sunrise"
+    },
+    {
+      "claim": "Basic school knowledge and simple maths, not stated directly in the sources. Earth turns once in about 24 hours. The Moon turns about 0.5 degrees an hour relative to the Sun, and the Sun looks about 0.5 degrees wide. So a sunrise near the Moon's equator takes about an hour. On Earth it takes only a few minutes.",
+      "source": "Lunar day (and basic school science)"
+    }
+  ],
+  "description": "One day on the Moon lasts about 29 Earth days, with two weeks of sunshine and two weeks of night. Even one sunrise is so slow that it takes about an hour or more.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "did-you-know-a-group-of-flamingos-is-called-a-flamboyance-an",
+  "topic": "Did you know a group of flamingos is called a flamboyance, and flamingos are pink because of the food they eat?",
+  "status": "review",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-20T19:07:33.378Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-20T19:08:02.631Z",
+      "status": "review"
+    }
+  ],
+  "kind": "fact",
+  "summary": "Flamingos are born grey and turn pink from carotenoid pigments in shrimp and algae. It's a fun word plus a surprising cause. Easy to show with two pictures: a grey chick and a pink adult. It's checkable on Wikipedia's Flamingo page and is safe and friendly.",
+  "by": "claude-sonnet",
+  "score": {
+    "value": 7.4,
+    "why": "Mở đầu hấp dẫn, có twist (chim non màu xám) và chủ đề \"vì sao flamingo màu hồng\" được nhiều người tìm, rất dễ dựng thành hình; nhưng \"flamboyance\" chỉ gần đúng với \"lửa\" (flamingo từ tiếng Tây Ban Nha/Latin \"flamma\", flamboyant cũng liên quan lửa, cần nói chính xác hơn), thiếu giải thích \"pigment\" (carotenoid) đơn giản cho trẻ, và đoạn kết hơi vội, thoại có chỗ gộp hai nhân vật trên một dòng nên cần tách ra.",
+    "hash": "6a042da75805d7ab"
+  }
+}

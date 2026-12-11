@@ -1,0 +1,170 @@
+{
+  "title": "Flamingos are pink because of lunch!",
+  "question": "Did you know a group of flamingos is called a flamboyance, and flamingos are pink because of the food they eat?",
+  "answer": "A group of flamingos is called a flamboyance, and flamingos are pink because of the food they eat.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A big crowd of pink flamingos standing in shallow water at sunrise, with a bright sparkly title word FLAMBOYANCE floating above them"
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "surprised",
+          "text": "Did you know a group of flamingos is called a flamboyance? And they are pink because of their lunch!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "labels",
+        "what": "A flamingo with little flames drawn around the words FLAMINGO and FLAMBOYANCE, each label with a small fire symbol"
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Both words, flamingo and flamboyance, come from words about fire."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "Fire birds!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "scene",
+        "what": "A fluffy gray baby flamingo standing next to a tall pink parent"
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Here is the twist. Baby flamingos are gray, not pink."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Gray? Really?"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "zoom",
+        "what": "Zoom into the water where a flamingo bends its curved bill to eat tiny green algae and little orange shrimp"
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "firmly",
+          "text": "Flamingos eat tiny algae and little shrimp. Their food has a red and orange colour called a pigment."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Arrows from algae and shrimp to a flamingo, with its feathers turning from gray to pink along the way"
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "proudly",
+          "text": "That colour from the food shows in their feathers. So the flamingo turns pink!"
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "So pink is a snack colour!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "scene",
+        "what": "A happy pink flamboyance dancing in the water, with a big Ask Huy follow button and a heart"
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "joyfully",
+          "text": "A flamboyance is a pink crowd, coloured by lunch! Follow Ask Huy for more wow facts."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A group of flamingos is called a flamboyance.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Flamingo and flamboyance both come from words referring to fire.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Baby flamingos are gray.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Flamingos are pink or red because of the pigment carotenoids in the small things they eat, such as algae and small crayfish.",
+      "source": "Flamingo"
+    },
+    {
+      "claim": "Animals that feed on algae, including flamingos and shrimp, show the red-orange colour of the pigment astaxanthin.",
+      "source": "Astaxanthin"
+    },
+    {
+      "claim": "Carotenoids are pigments found in plants, algae and some bacteria and fungi.",
+      "source": "Carotenoid"
+    }
+  ],
+  "description": "A group of flamingos is called a flamboyance, and flamingos get their pink colour from the algae and tiny shrimp they eat. Baby flamingos are gray!",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": "",
+  "shorts": [],
+  "thumbnail": ""
+}

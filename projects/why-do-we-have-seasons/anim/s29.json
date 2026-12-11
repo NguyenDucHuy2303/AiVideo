@@ -1,6 +1,6 @@
 {
   "castFile": "cast.json",
-  "duration": 14.3,
+  "duration": 18,
   "time": "day",
   "style": "hien_dai",
   "styleLook": {},
@@ -16,10 +16,24 @@
       "x": 0
     },
     {
-      "id": "mai",
+      "id": "hung",
       "type": "human",
-      "look": "mai",
-      "x": -140,
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
       "facing": 1
     }
   ],
@@ -31,10 +45,22 @@
       "face": "happy"
     },
     {
-      "actor": "mai",
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "determined"
+    },
+    {
+      "actor": "boi",
       "at": 0,
       "do": "cheer",
       "face": "joy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
     }
   ],
   "shots": [
@@ -43,17 +69,22 @@
       "type": "full",
       "on": [
         "huy",
-        "mai"
+        "hung",
+        "boi",
+        "beo"
       ],
-      "dx": 0.33,
-      "share": 0.56,
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
       "gy": 0.9,
       "push": 0.05
     }
   ],
   "mood": "playful",
   "board": {
-    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect x=\"60\" y=\"380\" width=\"880\" height=\"170\" rx=\"20\" fill=\"#c68a4e\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"0.5\"/><rect x=\"380\" y=\"300\" width=\"540\" height=\"180\" rx=\"8\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"1\"/><icon name=\"flashlight\" x=\"60\" y=\"60\" size=\"170\" data-in=\"2\"/><path d=\"M230 150 L470 340 L350 360 Z\" fill=\"#fff3b0\" stroke=\"#ffd23f\" stroke-width=\"4\" class=\"flow\" data-in=\"3\"/><circle cx=\"470\" cy=\"400\" r=\"50\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"4\"/><text x=\"470\" y=\"290\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5\">Straight: small</text><ellipse cx=\"770\" cy=\"410\" rx=\"130\" ry=\"50\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"5\" stroke-dasharray=\"12 8\" data-in=\"8\"/><text x=\"790\" y=\"290\" font-family=\"sans-serif\" font-size=\"34\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"9\">Tilted: big, dim</text></svg>",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" font-family=\"sans-serif\" font-size=\"44\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0.5\">Torch Test at Home</text><rect x=\"40\" y=\"400\" width=\"920\" height=\"40\" rx=\"10\" fill=\"#fb8c00\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><rect x=\"60\" y=\"370\" width=\"380\" height=\"30\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"1\"/><rect x=\"540\" y=\"370\" width=\"400\" height=\"30\" fill=\"#ffffff\" stroke=\"#3a2a20\" stroke-width=\"4\" data-in=\"1\"/><icon name=\"flashlight\" x=\"170\" y=\"130\" size=\"110\" data-in=\"3\"/><path d=\"M225 250 L170 370 L290 370 Z\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"4\"/><ellipse cx=\"230\" cy=\"385\" rx=\"60\" ry=\"14\" fill=\"#ffd23f\" stroke=\"#e53935\" stroke-width=\"5\" data-in=\"5\"/><text x=\"250\" y=\"500\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5.5\">Small and bright</text><icon name=\"flashlight\" x=\"620\" y=\"130\" size=\"110\" data-in=\"9\"/><path d=\"M690 240 L580 370 L850 370 Z\" fill=\"#fff3b0\" stroke=\"#3a2a20\" stroke-width=\"4\" class=\"pulse\" data-in=\"10\"/><ellipse cx=\"715\" cy=\"385\" rx=\"140\" ry=\"14\" fill=\"#fff3b0\" stroke=\"#e53935\" stroke-width=\"5\" data-in=\"11\"/><text x=\"750\" y=\"500\" font-family=\"sans-serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"11.5\">Big and dim</text></svg>",
     "style": "grid",
     "icons": {
       "flashlight": {
@@ -61,7 +92,8 @@
         "width": 32,
         "height": 32
       }
-    }
+    },
+    "reveal": 10.8
   },
   "speakerShots": false,
   "backdrop": {

@@ -1,0 +1,125 @@
+{
+  "narration": "Thần (dõng dạc): \"Trong trời đất, không có gì quý bằng hạt gạo. Gạo nuôi sống con người, ăn mãi không chán.\"",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "than",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "raise",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [
+      "rays",
+      "glow"
+    ],
+    "objects": [
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  "era": "van_lang",
+  "duration": 5.033333333333333,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "field",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "than",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "dongson",
+          "color": "#f6f2e8",
+          "skirt": "#ebe5d6",
+          "trim": "#d8d0b8"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#fafafa"
+        },
+        "beard": "#fafafa",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "droopy",
+          "nose": "long",
+          "brows": "bushy",
+          "wrinkles": true
+        },
+        "build": "slim",
+        "cape": true,
+        "bracelets": false
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "than",
+      "at": 0,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "than",
+      "at": 2.52,
+      "do": "raise",
+      "face": "determined"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 5.033333333333333,
+      "scale": 2.4
+    },
+    {
+      "fx": "glow",
+      "on": "than",
+      "at": 1.51,
+      "dur": 3.02
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "than"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 2.52,
+      "type": "close",
+      "on": [
+        "than"
+      ],
+      "push": 0.06
+    }
+  ]
+}

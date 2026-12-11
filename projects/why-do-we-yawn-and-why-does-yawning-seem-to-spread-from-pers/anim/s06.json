@@ -1,0 +1,112 @@
+{
+  "castFile": "cast.json",
+  "duration": 10.8,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "neutral"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "determined"
+    },
+    {
+      "actor": "hung",
+      "at": 7.56,
+      "do": "talk",
+      "face": "determined"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "cheer",
+      "face": "happy"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"75\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#2a2a40\">3 Parts of a Yawn</text><ellipse cx=\"400\" cy=\"320\" rx=\"170\" ry=\"190\" fill=\"#ffe0b2\" stroke=\"#3a2a20\" stroke-width=\"5\"/><polygon points=\"566,300 620,350 566,375\" fill=\"#ffe0b2\" stroke=\"#3a2a20\" stroke-width=\"5\"/><circle cx=\"500\" cy=\"260\" r=\"12\" fill=\"#3a2a20\"/><polygon points=\"568,400 490,415 560,480\" fill=\"#8a2a2a\" stroke=\"#3a2a20\" stroke-width=\"5\"/><g data-in=\"1.5\"><path class=\"flow\" d=\"M900 335L690 345\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-dasharray=\"20 12\"/><polygon points=\"640,345 695,315 695,375\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"790\" cy=\"270\" r=\"32\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"790\" y=\"284\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\">1</text></g><g data-in=\"4\"><path class=\"pulse\" d=\"M520 500L570 500\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"8\"/><circle cx=\"470\" cy=\"540\" r=\"32\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"470\" y=\"554\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\">2</text></g><g data-in=\"6.5\"><path class=\"flow\" d=\"M600 450L850 510\" fill=\"none\" stroke=\"#4aa3e0\" stroke-width=\"10\" stroke-dasharray=\"20 12\"/><polygon points=\"900,520 850,485 840,545\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"4\"/><circle cx=\"820\" cy=\"420\" r=\"32\" fill=\"#ffd23f\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text x=\"820\" y=\"434\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"40\" fill=\"#2a2a40\">3</text></g></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 6.48
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

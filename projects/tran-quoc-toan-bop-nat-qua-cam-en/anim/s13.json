@@ -1,0 +1,239 @@
+{
+  "narration": "Lát sau, các quan đi ra. Một vị quan bỗng chỉ vào tay Quốc Toản. Vị quan (ngạc nhiên): \"Ơ kìa, quả cam trong tay cậu nát hết cả rồi!\" Quốc Toản xòe tay ra. Quả cam đã bị cậu bóp nát, nước cam chảy ròng ròng, mà cậu không hề hay biết. Trần Quốc Toản (sửng sốt): \"Ta bóp nát nó từ lúc nào vậy?\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "vi_quan",
+        "place": "left",
+        "enter": "from_left",
+        "act": "point",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "quoc_toan",
+        "place": "right",
+        "enter": "none",
+        "act": "raise",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "ngua_toan",
+        "place": "left",
+        "enter": "none",
+        "act": "still",
+        "face": "neutral",
+        "then": "none",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [
+      "pop"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "ly_tran",
+  "duration": 16.233333333333334,
+  "time": "day",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "vi_quan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "heavy",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4a5a3a",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2b2b2b",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#2b2b2b",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "turban",
+          "color": "#1a1a1a"
+        },
+        "beard": "#3b3b3b",
+        "prop": {
+          "type": "scroll"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "narrow",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "droopy"
+        }
+      },
+      "x": -2420,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "quoc_toan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#2e6fa8",
+            "trim": "#e8e0c8",
+            "length": "shin",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3b2f22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#e8e0c8",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "sword"
+        },
+        "face": {
+          "shape": "oval",
+          "eyes": "almond",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.1
+        },
+        "headwear": "khan_chit"
+      },
+      "x": 520,
+      "scale": 0.92,
+      "facing": -1
+    },
+    {
+      "id": "ngua_toan",
+      "type": "horse",
+      "look": {
+        "kind": "plain",
+        "color": "#8b5a2b",
+        "mane": "#2b1a0a",
+        "saddle": "#8b1a1a"
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "vi_quan",
+      "at": 0,
+      "do": "walk",
+      "move": {
+        "to": -520,
+        "ease": "out"
+      },
+      "dur": 7.31,
+      "face": "surprised"
+    },
+    {
+      "actor": "vi_quan",
+      "at": 7.31,
+      "do": "point",
+      "face": "surprised"
+    },
+    {
+      "actor": "vi_quan",
+      "at": 8.12,
+      "do": "talk",
+      "face": "surprised",
+      "talk": 1
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 0,
+      "do": "raise",
+      "face": "surprised"
+    },
+    {
+      "actor": "quoc_toan",
+      "at": 8.12,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "ngua_toan",
+      "at": 0,
+      "do": "stand",
+      "face": "neutral"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "pop",
+      "on": "vi_quan",
+      "at": 8.12,
+      "dur": 9.74
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "vi_quan",
+        "quoc_toan",
+        "ngua_toan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.84,
+      "type": "close",
+      "on": [
+        "vi_quan"
+      ],
+      "push": 0.05
+    },
+    {
+      "at": 11.04,
+      "type": "close",
+      "on": [
+        "quoc_toan"
+      ],
+      "push": 0.05
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "narration": "Gió hiu hiu thổi, lá cây rì rào như hát ru. Thỏ lim dim, lim dim, rồi ngủ say lúc nào không biết. Trong mơ, Thỏ nô đùa cùng lũ bướm ven đường. Thỏ (cười): \"Hi hi, bướm ơi, đợi tớ với!\"",
+  "plan": {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tho",
+        "place": "center",
+        "enter": "none",
+        "act": "idle",
+        "face": "happy",
+        "then": "none",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 12.133333333333333,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "stumps",
+        "x": 300
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "tho",
+      "type": "animal",
+      "look": {
+        "species": "rabbit",
+        "color": "#f8f8f4"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "tho",
+      "at": 0,
+      "do": "idle",
+      "face": "happy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "tho",
+      "at": 3.6399999999999997,
+      "dur": 7.279999999999999
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "tho"
+      ],
+      "push": 0.06
+    }
+  ]
+}

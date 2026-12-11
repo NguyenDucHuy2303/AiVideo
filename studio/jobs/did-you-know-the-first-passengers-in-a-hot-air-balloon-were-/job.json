@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-the-first-passengers-in-a-hot-air-balloon-were-",
   "topic": "Did you know the first passengers in a hot-air balloon were a sheep, a duck and a rooster?",
-  "status": "review",
+  "status": "video",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.304Z",
@@ -31,15 +31,61 @@
     {
       "at": "2026-11-13T01:46:29.107Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-18T10:00:37.871Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-11-18T19:55:06.100Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-18T20:09:03.832Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-18T20:09:03.909Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-18T20:18:10.979Z",
+      "status": "video"
     }
   ],
   "kind": "fact",
   "summary": "In 1783 the Montgolfier brothers sent these three animals up in a balloon in front of King Louis XVI, before any person flew. All three landed safely. Kids can see how it worked with one picture of the balloon with the animals in the basket and one of hot air rising. It's on Wikipedia's Montgolfier brothers and Balloon flight pages.",
   "by": "claude-sonnet",
   "score": {
-    "value": 7.2,
-    "why": "Câu mở đầu rất hấp dẫn (cừu, vịt, gà trống lên khinh khí cầu), ngắn gọn, vui, hợp trẻ 6–12 tuổi và hợp làm Shorts, nhưng \"bay khoảng 480 mét\" là sai/gây hiểu nhầm (480 m là độ cao, quãng bay khoảng 3 km, kéo dài ~8 phút), lại thiếu ý quan trọng là vì sao thử với động vật trước (kiểm tra an toàn), và \"vài tuần sau\" thực ra là hai tháng (21/11/1783).",
-    "hash": "8a91c02dcdcea36b"
+    "value": 8.3,
+    "why": "Mở đầu cực hấp dẫn (cừu, vịt, gà trống lên khinh khí cầu), đúng sự thật (Pháp 19/9/1783, anh em Montgolfier, bay khoảng 3 km, chuyến bay tự do của người 21/11/1783), dễ dựng và có hài hước; nhưng điểm yếu là con số \"480 mét\" gây hiểu nhầm (thực tế bay cao khoảng 480 m và bay xa khoảng 3 km), giải thích khí nóng nhẹ hơn còn sơ lược, và kết thúc hơi vội, thiếu chi tiết như cả ba con vật đều sống sót.",
+    "hash": "a8bc82dd4bdd4bc6"
   },
-  "retryAt": "2026-11-12T11:28:03.293Z"
+  "retryAt": "2026-11-12T11:28:03.293Z",
+  "autoPicked": true,
+  "longJob": "why-is-it-that-the-first-passengers-in-a-hot-air-balloon-wer",
+  "inspect": {
+    "at": "2026-11-18T20:18:10.978Z",
+    "perMinute": 3.3,
+    "byKind": {
+      "head-cut": {
+        "count": 4,
+        "seconds": 2.8
+      }
+    }
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-11-18T21:31:13.613Z",
+    "mtimeMs": 1795033088904.292,
+    "ok": false,
+    "problems": [
+      "dài 76 giây, bất thường"
+    ],
+    "seconds": 76
+  }
 }

@@ -1,0 +1,572 @@
+{
+  "title": "Đoán bóng tìm cặp sách! Học tiếng Anh: pencil, ruler, book, clock | Huy Kể Chuyện",
+  "answer": "clock = đồng hồ, pencil = bút chì, ruler = thước kẻ, scissors = cái kéo, book = cuốn sách, backpack = ba lô, cặp sách",
+  "description": "Beo làm mất cặp sách trước giờ học, cả nhà cùng chơi trò đoán bóng để đi tìm, rồi phát hiện cặp ở ngay sau lưng bé. Các bé học 6 từ tiếng Anh: clock, pencil, ruler, scissors, book, backpack. Cha mẹ có thể cùng bé nhắc lại các từ trong bài hát ngắn ở cuối tập.",
+  "thumbnail": "Đoán bóng! Cặp sách đâu?",
+  "words": [
+    {
+      "en": "clock",
+      "vi": "đồng hồ"
+    },
+    {
+      "en": "pencil",
+      "vi": "bút chì"
+    },
+    {
+      "en": "ruler",
+      "vi": "thước kẻ"
+    },
+    {
+      "en": "scissors",
+      "vi": "cái kéo"
+    },
+    {
+      "en": "book",
+      "vi": "cuốn sách"
+    },
+    {
+      "en": "backpack",
+      "vi": "ba lô, cặp sách"
+    }
+  ],
+  "story": true,
+  "scenes": [
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ôi không! Cặp sách của em biến mất rồi!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Sắp trễ học rồi! Tìm nhanh lên!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Bình tĩnh nào. Cả nhà cùng tìm nhé."
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Anh thấy một cái bóng lạ trên tường kìa!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Đoán nhé! Bóng tròn, có kim, kêu tích tắc!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Là mặt trời bé xíu hả anh?"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Là đồng hồ! Clock!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Clock!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Clock!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn giỏi quá!"
+        }
+      ]
+    },
+    {
+      "beat": "kitchen",
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Bóng này dài và nhọn. Là gì nhỉ?"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Bút chì",
+          "how": "",
+          "text": "Hi! I am a pencil!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Pencil! Bút chì biết nói kìa!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn nói cùng Bối nào: Pencil!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giỏi lắm!"
+        }
+      ]
+    },
+    {
+      "beat": "kitchen",
+      "parts": [
+        {
+          "who": "Bút chì",
+          "how": "",
+          "text": "Come with me!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Bút chì dẫn đường hả?"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Đi thôi! Chắc vui lắm!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Ra vườn kìa, có cái bóng nữa!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Cái bóng dài thẳng tắp, có nhiều vạch số!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Là cầu thang cho kiến!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Không phải đâu. Là thước kẻ!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Ruler!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ruler!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Các bạn nói cùng Hùng nào: Ruler!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn giỏi quá!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Tách tách! Cái gì cắn vậy?"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Ha ha, có hai lưỡi đó!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Là cái kéo. Scissors! Kéo sắc, bé đừng tự cầm nhé."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Scissors!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn nói cùng Bối nào: Scissors!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Giỏi quá!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Ghế đá có cái bóng hình chữ nhật!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Mở ra là có chữ và hình đó!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Là cuốn sách! Book!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Book!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn giỏi lắm!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Anh bày trò đoán bóng cho Beo chơi đó!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Hay quá! Còn một cái bóng nữa!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Nhưng cặp của em vẫn mất mà!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Beo thử xoay một vòng xem."
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em xoay đây... Cặp ơi, cặp đâu?"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Cặp sách",
+          "how": "",
+          "text": "Hi! I am a backpack!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Backpack! Cặp ở sau lưng em từ nãy!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Backpack!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn giỏi quá!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Cặp sách",
+          "how": "",
+          "text": "You are funny!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Cặp khen em ngộ nghĩnh kìa!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cho đồ vào cặp thôi nào."
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Anh bỏ đồng hồ vào, kẻo Beo trễ giờ!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em có sách, thước, đồng hồ rồi!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Còn bút chì nữa. Đừng quên nhé!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giờ cả nhà đưa Beo đến trường thôi."
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Cảm ơn cả nhà đã tìm cặp giúp em!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Trò đoán bóng vui nhỉ?"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Mai mình chơi tiếp nhé!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Cả nhà đọc to theo nhịp nào!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Clock!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Clock!"
+        },
+        {
+          "who": "Bút chì",
+          "how": "",
+          "text": "Pencil!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Pencil!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ruler!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Ruler!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Scissors!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Scissors!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Book!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Book!"
+        },
+        {
+          "who": "Cặp sách",
+          "how": "",
+          "text": "Backpack!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Backpack!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nhớ bấm đăng ký kênh Huy Kể Chuyện để xem tập sau nhé!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Tập sau có bóng con khủng long đó!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Khủng long hả? Em sợ lắm!"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Huy",
+      "role": "anh cả"
+    },
+    {
+      "name": "Hùng",
+      "role": "em trai"
+    },
+    {
+      "name": "Bối",
+      "role": "bé gái 8 tuổi"
+    },
+    {
+      "name": "Beo",
+      "role": "bé trai 5 tuổi"
+    },
+    {
+      "name": "Bút chì",
+      "role": "yellow pencil"
+    },
+    {
+      "name": "Cặp sách",
+      "role": "school backpack"
+    }
+  ],
+  "facts": []
+}

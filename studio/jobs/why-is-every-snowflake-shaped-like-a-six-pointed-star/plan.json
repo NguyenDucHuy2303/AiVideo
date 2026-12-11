@@ -1,0 +1,774 @@
+{
+  "title": "Why Is Every Snowflake Shaped Like a Six-Pointed Star?",
+  "question": "Why is every snowflake shaped like a six-pointed star?",
+  "answer": "Snowflakes are ice crystals. When water freezes, its tiny molecules join in rings with six corners, called hexagons. So a baby snowflake starts as a tiny six-sided plate, and its arms grow out from the six corners. All six arms feel the same cold and the same wet air as the flake falls, so they grow in almost the same way. But here's the surprise. Fewer than 1 snowflake in 1,000 is a perfect star. Most are lumpy, broken or stuck together in clumps.",
+  "scenes": [
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "scene",
+        "what": "A cosy room with paper snowflakes hanging at the window. Bối holds up a paper snowflake star, Beo stands on tiptoe to look, Huy smiles, and Hùng is half hidden behind a big cardboard box."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Huy, why does every snowflake look like a star with six points? Not five, not eight. Always six!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Like a starfish! Wait, starfish have five."
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Great question, Bối. And here is a surprise. Most real snowflakes are not perfect stars at all!"
+        }
+      ]
+    },
+    {
+      "beat": "hook",
+      "visual": {
+        "kind": "host",
+        "what": "Huy talks to the camera. Next to him float three bubbles, a number 6, two matching snowflake arms, and a messy lumpy snowflake."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Today we will find out where the number six comes from. We will see why the six arms grow so alike. And we will learn why real snowflakes are often messy. Let's go!"
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối's idea bubble shows a windy sky with giant scissors cutting snowflakes. Huy listens and nods."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "I think the cold wind cuts them into stars, like scissors cutting paper."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That's a smart guess. Wind does blow snowflakes around, and bumps can even break them. But wind can't cut six neat arms. The six is hiding somewhere much, much smaller."
+        }
+      ]
+    },
+    {
+      "beat": "guess",
+      "visual": {
+        "kind": "scene",
+        "what": "Beo's idea bubble shows tiny fairies drawing stars on snowflakes. Hùng walks in carrying a box labelled Snowflake Lab and trips a little, and paper snowflakes flutter out."
+      },
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Maybe snow fairies draw them!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Those would be very busy fairies! No fairies, Beo. The shape comes from water itself."
+        },
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Oops! Snow is falling indoors. The lab is open!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "diagram",
+        "what": "A big grey cloud high above the ground, labelled freezing cloud. Next to it is a bathroom floor of neat square tiles, labelled crystal, neat repeating pattern."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "First, what is a snowflake? A snowflake is one single ice crystal. A crystal is a solid where tiny pieces line up in a neat, repeating pattern, like tiles on a bathroom floor. Snowflakes grow high up in freezing clouds."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "zoom",
+        "what": "A magnifying circle inside the cloud shows a tiny speck of dust with a thin coat of ice around it. The speck is labelled nucleus."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Each snowflake starts around a tiny speck, like a bit of dust or clay. It is much too small to see. Scientists call this speck the nucleus. Water freezes onto it."
+        },
+        {
+          "who": "Beo",
+          "how": "worried",
+          "text": "Dusty snow? Yuck!"
+        },
+        {
+          "who": "Huy",
+          "how": "laughing",
+          "text": "Only a teeny tiny bit, Beo. Almost all of a snowflake is ice."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "arrows",
+        "what": "Wavy see-through arrows labelled water vapor drift through the cloud and stick onto the little ice crystal, making it bigger."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Then the crystal grows. Cloud air is full of water vapor. Water vapor is water as an invisible gas. Bits of vapor stick straight onto the ice and freeze there. Going from gas straight to ice has a name. It's called deposition."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "compare",
+        "what": "Hùng holds a big picture card. On the left, a small ice crystal is surrounded by many round water droplets. On the right, the crystal is big and the droplets have shrunk and almost gone."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Look at this card. The ice crystal gets bigger and bigger, and the little water droplets around it shrink and dry up."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "So the snowflake grows by taking water from the droplets!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Exactly. When it's heavy enough, it falls."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 1,
+      "visual": {
+        "kind": "host",
+        "what": "Huy next to a simple drawing of a tiny ice crystal with vapor arrows sticking to it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So a snowflake is one ice crystal that grows as water vapor sticks onto it, bit by bit."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "labels",
+        "what": "One water molecule drawn big, with a large red ball labelled oxygen and two small white balls labelled hydrogen, like a round head with two ears."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now let's zoom in much, much smaller. Water is made of tiny pieces called molecules. Each water molecule has one big oxygen atom and two small hydrogen atoms. It looks a bit like a round head with two ears."
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "A mouse made of water!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Several water molecules with dotted lines between them, labelled hydrogen bond, a gentle pull. A small picture of two hands holding gently sits in the corner."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Water molecules pull on each other gently. This weak pull is called a hydrogen bond. It works a bit like tiny sticky spots. One side of a molecule has a little positive charge, and another side has a little negative charge. A charge is a tiny bit of electricity. Opposites pull on each other."
+        },
+        {
+          "who": "Bối",
+          "how": "happily",
+          "text": "Like holding hands?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Yes! A gentle hand-hold that can let go again."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "diagram",
+        "what": "Six water molecules joined in a ring. Each corner is an oxygen, the sides are hydrogen bonds, and the shape is labelled hexagon. A honeycomb cell sits beside it for comparison."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "When water freezes, the molecules hold hands in a fixed way. They make rings with six corners. A shape with six sides is called a hexagon, like one cell in a bee's honeycomb."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "zoom",
+        "what": "Many six-sided rings fit side by side like a honeycomb, stacked in flat layers. The label reads hexagonal ice, most ice on Earth."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ring sits next to ring, and layer sits on layer. Almost all the ice on Earth is built like this, from ice cubes to icicles to snow. Scientists call it hexagonal ice."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng builds a ring of six soft toy balls joined by sticks on a table. The sixth ball rolls away and Bối catches it."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Watch me build an ice ring. One, two, three, four, five, six. Oops, number six ran away!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Got it! Now it's a hexagon."
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "And rings like that fit together in a neat, repeating pattern. They even leave little empty spaces inside."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 2,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds up the finished six-ball ring next to a snowflake drawing, with an arrow from the ring to the snowflake."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So the six in a snowflake comes from water molecules joining together in six-sided rings."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "A tiny flat six-sided ice plate floating in a cloud, labelled baby snowflake, a tiny hexagon."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Billions of those rings build up into something bigger. While it's still very small, a young snowflake is often a tiny, flat hexagon. It has six sides and six corners, just like the rings inside it."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "arrows",
+        "what": "Six arrows point outward from the six corners of the hexagon as little arms sprout and grow branches, labelled dendrite, tree-like arm."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Next, six arms grow out, one from each corner. Scientists call these arms dendrites. The word means shaped like a tree, because the arms often grow little branches."
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "It's growing a tree on every corner!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Bối scratches her head while looking at a big snowflake picture. Little speech bubbles above two arms say Hello? but get no answer."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "worried",
+          "text": "But how do six arms know they should grow the same? They can't talk to each other!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Great thinking, Bối. They don't talk. They're just neighbors sharing the same air."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "diagram",
+        "what": "A falling snowflake is wrapped in one bubble of air labelled same cold, same wetness. All six arms grow a matching new branch at the same moment."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A snowflake is so tiny that all six arms feel the same cold and the same wetness at the same moment. When the air changes, every arm changes together. Same weather, so they grow in almost the same way. It's like six seeds in one pot, getting the same sun and water."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "compare",
+        "what": "A thermometer from 0 down to minus 22 degrees Celsius. Beside about minus 3 is a flat plate, beside about minus 8 are needles and columns, and beside about minus 22 is a branchy star. Small labels read wet air lacy, drier air solid."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "A scientist named Ukichiro Nakaya found that the shape depends on how cold and how wet the air is. Just below freezing, down to about minus 3 degrees, crystals grow as thin, flat plates. A bit colder, to about minus 8, they grow as needles and columns. Colder again, to about minus 22, they turn flat again, often with branchy arms. Very wet air makes lacy flakes. Drier air makes plainer, solid ones."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "scene",
+        "what": "Hùng holds up three picture cards, a needle, a column shaped like a pencil, and a flat plate. The needle card slips and sticks to his nose."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "laughing",
+          "text": "Needle, column, plate. Hey, the needle is stuck on my nose!"
+        },
+        {
+          "who": "Beo",
+          "how": "laughing",
+          "text": "Hùng is a snowflake now!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 3,
+      "visual": {
+        "kind": "host",
+        "what": "Huy stands beside a snowflake with six matching arms. A small cloud and thermometer are drawn around it."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So all six arms grow alike because they share the same weather on their trip down."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "compare",
+        "what": "One perfect six-pointed star snowflake on the left. On the right is a big pile of lumpy, broken and clumped snowflakes. A label reads fewer than 1 in 1,000 is perfect."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Now for the surprise. Scientists have looked at huge numbers of snowflakes. Fewer than 1 snowflake in 1,000 has the perfect six-pointed shape. Most are lumpy, broken, or uneven."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Only one in a thousand? That's so rare!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "arrows",
+        "what": "Falling snowflakes bump into each other, shown with arrows, and stick together into a fluffy clump labelled aggregate."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Why so messy? While snowflakes fall, they bump into each other and stick together in clumps. Those clumps are usually what lands on the ground. And even on one flake, each arm can grow a little bit differently."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "Two rare snowflakes side by side, a triangle-shaped snowflake labelled about minus 2 degrees and a twelve-armed snowflake labelled 12 arms, still built on six."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "There are even rare, strange ones. At about minus 2 degrees, snowflakes can very rarely grow as triangles. And now and then, people find snowflakes with twelve arms. They are still built on the same six-sided pattern."
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Triangle snow! Like pizza!"
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "scene",
+        "what": "An old-time photographer from the 1880s with a camera joined to a microscope, taking pictures of snowflakes on a dark board, with photos pinned up behind him."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Starting in 1885, a man named Wilson Bentley used a microscope and a camera to photograph thousands of snowflakes. His beautiful photos showed how many different shapes there are. Later studies found that his perfect stars were the rare ones."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "count",
+        "what": "A huge number, a 1 followed by 19 zeros, labelled about 10 quintillion water molecules in one snowflake. Beside it, two snowflakes have different arrows showing different paths down through a cloud."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "One snowflake is made of about 10 quintillion water molecules. That's a 1 with 19 zeros! And each flake takes its own bumpy path through the cloud. Scientists have grown near-twins in a lab, but finding two snowflakes exactly alike in nature is very, very unlikely."
+        }
+      ]
+    },
+    {
+      "beat": "step",
+      "step": 4,
+      "visual": {
+        "kind": "host",
+        "what": "Huy holds a perfect snowflake picture in one hand and a lumpy one in the other, smiling."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So the six comes from ice, but the journey down makes every snowflake different, and usually a bit messy."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Hùng proudly unfolds a paper snowflake that was folded into four. It has eight points. Bối and Beo giggle."
+      },
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "proudly",
+          "text": "Ta-da! My paper snowflake!"
+        },
+        {
+          "who": "Bối",
+          "how": "laughing",
+          "text": "Hùng, it has eight points! Real snowflakes never grow eight."
+        },
+        {
+          "who": "Hùng",
+          "how": "sadly",
+          "text": "Oh no. I folded it into four. My snowflake is an octopus!"
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "experiment",
+        "what": "Step pictures. A paper circle is folded in half, then folded into three equal parts like a fan, cut with child-safe scissors, and opened to show six matching arms. A grown-up hand helps."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "You can try this at home with a grown-up and child-safe scissors. Fold a paper circle in half. Then fold it into three equal parts, like a fan. Cut little shapes along the edges and open it."
+        },
+        {
+          "who": "Hùng",
+          "how": "joyfully",
+          "text": "Six arms, and they all match!"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "Every cut gets copied onto all six arms. A real snowflake does something like that too, because every arm gets the same weather."
+        }
+      ]
+    },
+    {
+      "beat": "imagine",
+      "visual": {
+        "kind": "scene",
+        "what": "A snowy park. Hùng, Bối and Beo in warm coats, hats and mittens catch snowflakes on dark mittens and dark paper. Bối looks through a magnifying glass."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "If you live where it snows, here's a check. Wrap up warm. Catch some snowflakes on a dark mitten or dark paper, and look closely with a magnifying glass."
+        },
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "This one has six arms, but one is broken!"
+        },
+        {
+          "who": "Beo",
+          "how": "happily",
+          "text": "Mine is a clump. A snow sandwich!"
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "host",
+        "what": "Huy beside a simple chain of pictures, a six-sided water ring, then a tiny hexagon, then a six-armed snowflake."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "So, snowflakes have six arms because water molecules freeze into six-sided rings. The arms grow alike because they share the same weather as they fall. But perfect stars are rare. Most snowflakes are wonderfully messy."
+        }
+      ]
+    },
+    {
+      "beat": "recap",
+      "visual": {
+        "kind": "compare",
+        "what": "A giant fluffy snow clump labelled claimed 38 cm, Montana, 1887, next to a 30 cm school ruler and a normal clump about 10 cm wide."
+      },
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Fun fact! Most snowflake clumps are only about 10 centimeters wide or smaller. But in Montana, in the USA, in 1887, people said they saw clumps about 38 centimeters wide. That's longer than a school ruler!"
+        },
+        {
+          "who": "Beo",
+          "how": "surprised",
+          "text": "A snowflake as big as a pizza!"
+        }
+      ]
+    },
+    {
+      "beat": "next",
+      "visual": {
+        "kind": "scene",
+        "what": "Bối holds a clear ice cube in one hand and a white snowball in the other, looking puzzled. Huy, Hùng and Beo wave, and a big subscribe button reads Ask Huy."
+      },
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "surprised",
+          "text": "Wait, ice is clear. So why is snow white?"
+        },
+        {
+          "who": "Huy",
+          "how": "happily",
+          "text": "That's our next question! Subscribe to Ask Huy so you don't miss it. See you next time!"
+        },
+        {
+          "who": "Beo",
+          "how": "joyfully",
+          "text": "Bye bye, snowflakes!"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "claim": "A snowflake is a single ice crystal large enough to fall as snow.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Snow is a form of ice. It forms from frozen water in the atmosphere and grows in clouds.",
+      "source": "Snow"
+    },
+    {
+      "claim": "A crystal is a solid whose tiny pieces are arranged in a repeating pattern.",
+      "source": "Basic school knowledge; Phases of ice"
+    },
+    {
+      "claim": "Each flake forms around a tiny particle called its nucleus, such as dust, clay or other mineral or living particles.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Water vapor turning straight into snow or ice is called deposition.",
+      "source": "Snow"
+    },
+    {
+      "claim": "Ice crystals grow as vapor is deposited on them, while nearby water droplets evaporate. The crystals grow at the droplets' expense and fall because of their weight.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "A water molecule has one oxygen atom and two hydrogen atoms.",
+      "source": "Basic school knowledge"
+    },
+    {
+      "claim": "A hydrogen bond is a weak attraction between molecules, and water molecules stick together through hydrogen bonds.",
+      "source": "Hydrogen bond"
+    },
+    {
+      "claim": "In ordinary ice, water molecules form hexagonal rings with an oxygen atom at each corner and hydrogen bonds along the edges, stacked in layers.",
+      "source": "Phases of ice"
+    },
+    {
+      "claim": "Most ice on Earth is hexagonal ice (ice Ih).",
+      "source": "Phases of ice"
+    },
+    {
+      "claim": "A young snowflake has the shape of a tiny hexagon, and six arms called dendrites grow from its corners.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "The six-fold symmetry comes from the hexagonal crystal structure of ice.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "The arms grow in nearly the same way because the temperature and humidity around the small snowflake are nearly identical, though this does not guarantee they grow the same.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Ukichiro Nakaya linked crystal shape to temperature and moisture. Flat crystals form down to about minus 3 degrees Celsius, columns and needles down to about minus 8, and plate-like, often branched crystals down to about minus 22. Supersaturated air gives lacy shapes and drier air gives more solid ones.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Fewer than 0.1 percent of snowflakes show the ideal six-fold symmetric shape. Most are irregular.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Snowflakes can collide and stick together in clusters (aggregates), which are usually what falls to the ground.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Triangular snowflakes rarely form at around minus 2 degrees Celsius. Twelve-branched snowflakes are occasionally seen and keep six-fold symmetry.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "From 1885, Wilson Bentley photographed thousands of snowflakes with a microscope. Later studies showed the simple symmetry in his photos is rare.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "A typical snowflake has about 10 quintillion (10 to the power 19) water molecules. Two identical snowflakes are very unlikely in nature, though near-identical ones have been grown in labs.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Clumped snowflakes are normally up to about 7.5 to 10 cm wide. Guinness lists flakes in January 1887 at Fort Keogh, Montana, claimed to be 38 cm wide.",
+      "source": "Snowflake"
+    },
+    {
+      "claim": "Snow looks white even though ice is clear.",
+      "source": "Snowflake"
+    }
+  ],
+  "shorts": [
+    1,
+    12,
+    16,
+    19,
+    23,
+    32
+  ],
+  "thumbnail": "Why Do Snowflakes Have SIX?",
+  "description": "Why do snowflakes have six arms and not five or eight? Huy, Hùng, Bối and little Beo zoom into water molecules to see the six-sided rings inside ice. Then they find out why all six arms grow alike, and why fewer than 1 in 1,000 snowflakes is a perfect star. It's a gentle science explainer for kids aged 6 to 12, and it ends with a safe paper snowflake activity to try with a grown-up.",
+  "cast": [
+    {
+      "name": "Huy",
+      "gender": "male",
+      "age": "young",
+      "role": "the host (25): curious, warm, a little funny; explains",
+      "villain": false
+    },
+    {
+      "name": "Hùng",
+      "gender": "male",
+      "age": "young",
+      "role": "Huy's younger brother (21), his hands-on assistant: sets up and runs the experiments and demos, brings things, now and then a funny little mishap",
+      "villain": false
+    },
+    {
+      "name": "Bối",
+      "gender": "female",
+      "age": "child",
+      "role": "an 8-year-old girl who asks, guesses and tries things",
+      "villain": false
+    },
+    {
+      "name": "Beo",
+      "gender": "male",
+      "age": "child",
+      "role": "Bối's 5-year-old little brother: curious, makes funny innocent guesses",
+      "villain": false
+    }
+  ],
+  "look": ""
+}

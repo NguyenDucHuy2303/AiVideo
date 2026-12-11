@@ -154,6 +154,28 @@
       }
     }
 
+    // Cel shading on the characters (10/12/2026: flat paper dolls on a painted landscape): the
+    // edge away from the light darker, the edge towards it lit in the light's colour. One filter
+    // on the actors' layer, in world units (it scales with the camera). Off unless a look asks
+    // (look.cel 0–1): any filter on that layer makes Chrome paint it apart, and a frame takes
+    // about 1.7 times as long (10/12/2026).
+    const cel = look.cel ?? 0;
+    if (cel > 0 && S.layers.actors) {
+      const L = (S.light && S.light.side) || 1, k = 18, id = S.id("cel");
+      const shadow = WA.core.mixColor("#1c1030", (S.light && S.light.tint) || "#ffffff", 0.15), rim = (S.palette && S.palette.rim) || "#fff2d0";
+      // Inside the ink only (lit, the outline read as a sticker's cut edge): the mask is the
+      // drawing where it is not dark. Only offsets, composites and a colour matrix: an erode and
+      // blurs made each frame five times slower (10/12/2026).
+      S.addDefs(`<filter id="${id}" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">`
+        + `<feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 1.77 0.33 1 -1.6" result="in"/>`
+        + `<feOffset in="SourceAlpha" dx="${L * k}" dy="${f2(-k * 0.4)}" result="o1"/><feComposite in="in" in2="o1" operator="out" result="m1"/>`
+        + `<feFlood flood-color="${shadow}" flood-opacity="${f2(0.38 * cel)}"/><feComposite in2="m1" operator="in" result="sh"/>`
+        + `<feOffset in="SourceAlpha" dx="${f2(-L * k * 0.4)}" dy="${f2(k * 0.2)}" result="o2"/><feComposite in="in" in2="o2" operator="out" result="m2"/>`
+        + `<feFlood flood-color="${rim}" flood-opacity="${f2(0.4 * cel)}"/><feComposite in2="m2" operator="in" result="ri"/>`
+        + `<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="ri"/></feMerge></filter>`);
+      S.layers.actors.node.setAttribute("filter", `url(#${id})`);
+    }
+
     // Everything but the fade to black goes into one group, so the grade covers the picture.
     const world = el("g", {}, svg);
     for (const n of [...svg.childNodes]) if (n !== world && n !== S.black && n.tagName !== "defs") world.appendChild(n);

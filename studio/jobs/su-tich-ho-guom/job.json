@@ -1,7 +1,7 @@
 {
   "slug": "su-tich-ho-guom",
   "topic": "Sự tích Hồ Gươm",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,6 +11,40 @@
     {
       "at": "2026-11-09T05:23:37.067Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-18T10:00:38.032Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.4/10)"
+    },
+    {
+      "at": "2026-11-18T10:24:53.116Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-18T11:11:32.256Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-18T11:43:03.629Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-18T13:46:46.624Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-18T14:41:33.076Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-18T17:51:59.797Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (375 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "truyền thuyết",
@@ -33,5 +67,104 @@
     "value": 8.4,
     "why": "Điểm mạnh: chủ đề kinh điển, nhiều người tìm, mở đầu bằng hai câu hỏi hấp dẫn, cốt truyện rõ (ba lần kéo lưới, lưỡi và chuôi khớp nhau, Rùa Vàng đòi gươm), nhiều cảnh dễ dựng và bài học nhẹ nhàng, đúng truyền thuyết (Thuận Thiên, hồ Tả Vọng, 1428); điểm yếu: hơi dài, phần giữa (nghĩa quân hành quân, giặc xin hòa) và đoạn kết giới thiệu địa danh hiện nay nặng thông tin, nhịp chậm với trẻ 4–10 tuổi, mở đầu chưa có hành động ngay, vài chi tiết lược bỏ (Lê Lợi là người nhận chuôi trên cây đa, Long Quân/Rùa Vàng chưa nối rõ).",
     "hash": "ccf861f34f0e11ef"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-11-18T13:46:46.612Z",
+    "perMinute": 1.8,
+    "byKind": {
+      "still": {
+        "count": 8,
+        "seconds": 44.3
+      },
+      "head-cut": {
+        "count": 3,
+        "seconds": 8.3
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-18T17:51:59.795Z",
+    "mtimeMs": 1795009588986.681,
+    "ok": true,
+    "problems": [],
+    "seconds": 375
+  },
+  "autoApproved": "2026-11-18T17:51:59.795Z",
+  "exported": {},
+  "drive": {
+    "folder": "Sự tích Hồ Gươm",
+    "mtime": 1795073846452.9478,
+    "at": "2026-11-19T07:42:32.943Z"
+  },
+  "english": "failed: tiếng Anh đọc sai sau 3 lượt đổi giọng: \"On the north side of the lake there is Ngoc Son Temple and the red Thê Húc Bridge.\" (người dẫn) nghe ra \"On the north side of the lake, there is Ngok Sun Templ",
+  "published": {
+    "long": {
+      "videoId": "IIEvJMMm0gg",
+      "url": "https://youtu.be/IIEvJMMm0gg",
+      "publishAt": "2026-11-22T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-11-19T07:37:26.260Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "-xdeRnAdMx8",
+        "url": "https://youtube.com/shorts/-xdeRnAdMx8",
+        "publishAt": "2026-12-11T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:28:30.751Z",
+        "manual": true
+      },
+      {
+        "videoId": "mSFdanrZYNM",
+        "url": "https://youtube.com/shorts/mSFdanrZYNM",
+        "publishAt": "2026-12-13T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:30:56.329Z",
+        "manual": true
+      },
+      {
+        "videoId": "771MTWy5ybA",
+        "url": "https://youtube.com/shorts/771MTWy5ybA",
+        "publishAt": "2026-12-13T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:32:57.327Z",
+        "manual": true
+      }
+    ]
+  },
+  "social": {
+    "facebook:short:0": "2026-11-24T00:30:10.888Z",
+    "facebook:short:1": "2026-11-24T05:00:35.410Z",
+    "facebook:short:2": "2026-11-24T10:00:48.400Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1495355292474456",
+      "postId": "122109338391549373",
+      "url": "https://www.facebook.com/reel/1495355292474456/",
+      "at": "2026-11-24T00:30:10.889Z"
+    },
+    "facebook:short:1": {
+      "videoId": "2561194361032540",
+      "postId": "122109495789549373",
+      "url": "https://www.facebook.com/reel/2561194361032540/",
+      "at": "2026-11-24T05:00:35.410Z"
+    },
+    "facebook:short:2": {
+      "videoId": "29852617081011744",
+      "postId": "122109716067549373",
+      "url": "https://www.facebook.com/reel/29852617081011744/",
+      "at": "2026-11-24T10:00:48.400Z"
+    }
+  },
+  "pruned": {
+    "video.mp4": "2026-12-11T04:36:37.013Z"
   }
 }

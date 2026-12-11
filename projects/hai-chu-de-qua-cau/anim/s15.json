@@ -1,0 +1,122 @@
+{
+  "narration": "Tấm ván cầu vốn đã ướt nước suối, nay lại bị bốn cái móng giẫm qua giẫm lại nên trơn tuột. Dê Trắng (hoảng hốt): \"Ối! Ối! Chân tớ trượt rồi!\" Dê Đen (hoảng hốt): \"Ối ối! Tớ cũng trượt luôn!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "de_trang",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "surprised",
+        "then": "fall",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "de_den",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "surprised",
+        "then": "fall",
+        "thenFace": "surprised"
+      }
+    ],
+    "fx": [
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 10.366666666666667,
+  "time": "dawn",
+  "mood": "tense",
+  "set": {
+    "name": "village",
+    "objects": [],
+    "view": 1
+  },
+  "cast": [
+    {
+      "id": "de_trang",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#ffffff"
+      },
+      "x": -520,
+      "scale": 0.85,
+      "facing": 1
+    },
+    {
+      "id": "de_den",
+      "type": "animal",
+      "look": {
+        "species": "goat",
+        "color": "#1f1f24"
+      },
+      "x": 520,
+      "scale": 0.85,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "de_trang",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "de_trang",
+      "at": 5.18,
+      "do": "fall",
+      "face": "surprised"
+    },
+    {
+      "actor": "de_den",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "de_den",
+      "at": 5.18,
+      "do": "fall",
+      "face": "surprised"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "impact",
+      "on": "de_trang",
+      "at": 5.779999999999999,
+      "power": 0.3
+    },
+    {
+      "fx": "impact",
+      "on": "de_den",
+      "at": 5.779999999999999,
+      "power": 0.3
+    },
+    {
+      "fx": "shake",
+      "at": 5.18,
+      "power": 0.5
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "de_trang",
+        "de_den"
+      ],
+      "push": 0.06
+    }
+  ]
+}

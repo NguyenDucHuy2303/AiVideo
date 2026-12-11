@@ -1,0 +1,95 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_fable",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "ly_tran",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "Tran Quoc Toan": "am_michael",
+    "The King": "bm_lewis",
+    "Hung Dao Vuong": "am_adam",
+    "Tran Quang Khai": "am_puck",
+    "Nguyen Khoai": {
+      "voice": "am_michael",
+      "pitch": -2
+    },
+    "Tran Khanh Du": {
+      "voice": "bm_lewis",
+      "pitch": -2
+    },
+    "Old Man": "bm_george",
+    "Servants": {
+      "voice": "am_michael",
+      "pitch": -2
+    },
+    "Messenger": {
+      "voice": "am_puck",
+      "pitch": -2
+    },
+    "Guard": {
+      "voice": "am_michael",
+      "pitch": 2
+    },
+    "Official": {
+      "voice": "bm_lewis",
+      "pitch": 2
+    },
+    "Thoat Hoan": "am_fenrir",
+    "Enemy Soldier": "am_onyx"
+  },
+  "speakers": {
+    "Tran Quoc Toan": [
+      "quoc_toan",
+      "quoc_toan_tran"
+    ],
+    "The King": [
+      "vua_nhan_tong"
+    ],
+    "Hung Dao Vuong": [
+      "hung_dao"
+    ],
+    "Tran Quang Khai": [
+      "quang_khai"
+    ],
+    "Nguyen Khoai": [
+      "nguyen_khoai"
+    ],
+    "Tran Khanh Du": [
+      "khanh_du"
+    ],
+    "Old Man": [
+      "ong_lao"
+    ],
+    "Servants": [
+      "gia_no"
+    ],
+    "Messenger": [
+      "linh_tin"
+    ],
+    "Guard": [
+      "linh_gac"
+    ],
+    "Official": [
+      "vi_quan"
+    ],
+    "Thoat Hoan": [
+      "thoat_hoan"
+    ],
+    "Enemy Soldier": [
+      "linh_giac"
+    ]
+  },
+  "thumbnail": {
+    "title": "Tran Quoc Toan Crushes the Orange",
+    "subtitle": "Vietnamese History for Kids"
+  },
+  "style": "son_mai",
+  "brand": {
+    "intro": "cuon_thu",
+    "outro": "cuon_thu"
+  }
+}

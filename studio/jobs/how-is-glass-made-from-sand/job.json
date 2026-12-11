@@ -1,0 +1,120 @@
+{
+  "slug": "how-is-glass-made-from-sand",
+  "topic": "How is glass made from sand?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-24T19:53:47.510Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-24T19:55:58.512Z",
+      "status": "review",
+      "info": "1 vấn đề còn lại: The Short (scenes 1, 7, 13, 16, 23, 33, 34) has 299 words: it needs about 120–160."
+    },
+    {
+      "at": "2026-12-02T10:00:27.759Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.3/10)"
+    },
+    {
+      "at": "2026-12-02T10:12:26.127Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-02T10:51:05.772Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-02T10:51:05.820Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-02T11:51:53.814Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-02T12:12:27.340Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-02T13:13:01.130Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (565 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Kids see glass everywhere but can't imagine it starts as beach sand, and watching sand melt into a glowing glob and become a window or bottle is satisfying.",
+  "by": "claude-opus",
+  "score": {
+    "value": 8.3,
+    "why": "Điểm mạnh: mở đầu trực quan (cát → lọ thủy tinh), cấu trúc 4 bước rõ ràng, thông tin chính xác (silica, soda, vôi, float glass của Pilkington, huyền thoại thủy tinh là chất lỏng được giải thích đúng), có thí nghiệm an toàn và hài hước hợp lứa tuổi; điểm yếu: hơi dài và dày số liệu (1.700/1.500/900 độ, 45 m, 1.200 tấn), đoạn \"không có cấu trúc tinh thể\" hơi khó với trẻ 6 tuổi, vài con số cần kiểm chứng (nhiệt độ làm mềm ~700 độ, 3/4 silica) và đoạn mật ong khá xa chủ đề.",
+    "hash": "6911d89c461e4352"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-02T11:51:53.811Z",
+    "perMinute": 0.6,
+    "byKind": {
+      "head-cut": {
+        "count": 4,
+        "seconds": 3
+      },
+      "still": {
+        "count": 2,
+        "seconds": 11.5
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-02T13:13:01.129Z",
+    "mtimeMs": 1796212303381.2256,
+    "ok": true,
+    "problems": [],
+    "seconds": 565
+  },
+  "autoApproved": "2026-12-02T13:13:01.129Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/How Is Glass Made From Sand 🏖️➡️🪟",
+      "publishAt": "2026-12-21T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.576Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/How Is Glass Made From Sand 🏖️➡️🪟",
+        "publishAt": "2026-12-30T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.577Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/How Is Glass Made From Sand 🏖️➡️🪟",
+        "publishAt": "2026-12-31T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.578Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/How Is Glass Made From Sand 🏖️➡️🪟",
+        "publishAt": "2026-12-31T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.579Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "How Is Glass Made From Sand 🏖️➡️🪟",
+    "mtime": 1796217181178.9224,
+    "at": "2026-12-02T13:17:46.353Z"
+  }
+}

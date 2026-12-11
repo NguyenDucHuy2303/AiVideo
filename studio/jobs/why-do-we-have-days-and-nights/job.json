@@ -1,0 +1,201 @@
+{
+  "slug": "why-do-we-have-days-and-nights",
+  "topic": "Why do we have days and nights?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-11-19T16:29:16.267Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-11-19T16:32:12.903Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-11-24T10:00:48.548Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 8.2/10)"
+    },
+    {
+      "at": "2026-11-24T10:00:48.621Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T10:14:38.160Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-24T10:44:44.336Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T10:45:48.818Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-24T11:16:13.655Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T11:17:17.905Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-24T11:47:21.339Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T11:48:25.958Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-24T12:18:49.485Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T12:19:53.716Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-24T12:49:55.792Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T12:51:00.240Z",
+      "status": "approved",
+      "info": "chờ thử lại: Claude Code failed on qa-direct: You've hit your weekly limit · resets 8pm (Asia/Ho_Chi_Minh) · 429 · success; gemma3:12b is not installed, so the work waits an"
+    },
+    {
+      "at": "2026-11-24T13:21:26.364Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-24T13:42:52.389Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-24T13:42:52.409Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-24T14:33:33.064Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-24T14:45:59.622Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-11-24T16:27:39.645Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (439 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa",
+  "summary": "Kids see the Sun disappear every evening and a simple spinning-Earth demo with a flashlight finally shows them why it happens, with a fun surprise about places where the Sun never sets.",
+  "by": "claude-opus",
+  "score": {
+    "value": 8.2,
+    "why": "Điểm mạnh: mở đầu bằng câu hỏi và \"bất ngờ\" (đang quay rất nhanh mà không cảm thấy), có thí nghiệm đèn–quả bóng, con quay, cam–đèn pin dễ dựng, cấu trúc \"4 ý lớn\" rõ ràng, chủ đề ngày–đêm được tìm nhiều; điểm yếu: hơi dài và dày kiến thức (trục, xích đạo, Aryabhata, Copernicus, tốc độ 1.670 km/h, Venus, Mặt Trăng làm chậm vòng quay) nên dễ loãng nhịp với trẻ 6–8 tuổi, vài chỗ cần chỉnh cho chuẩn (Mặt Trời không \"đứng yên\" tuyệt đối; Venus một đêm ~58 ngày Trái Đất là xấp xỉ, ngày–đêm Venus thực tế dài hơn; \"cây không biết chạy\" hơi gượng; Aryabhata nói về sao còn ví dụ chưa nối tới Mặt Trời), và phần cuối thiếu câu móc gây tò mò mạnh hơn.",
+    "hash": "3178b2792de84595"
+  },
+  "autoPicked": true,
+  "retryAt": "2026-11-24T13:21:00.239Z",
+  "inspect": {
+    "at": "2026-11-24T14:33:33.063Z",
+    "perMinute": 0.6,
+    "byKind": {
+      "still": {
+        "count": 4,
+        "seconds": 38
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-11-24T16:27:39.641Z",
+    "mtimeMs": 1795530803368.2861,
+    "ok": true,
+    "problems": [],
+    "seconds": 439
+  },
+  "autoApproved": "2026-11-24T16:27:39.641Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Why Do We Have Days and Nights",
+      "publishAt": "2026-12-15T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-12-11T03:22:44.296Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Have Days and Nights",
+        "publishAt": "2026-12-20T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.297Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Have Days and Nights",
+        "publishAt": "2026-12-20T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.298Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Why Do We Have Days and Nights",
+        "publishAt": "2026-12-21T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-12-11T03:22:44.299Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Why Do We Have Days and Nights",
+    "mtime": 1795537659681.8987,
+    "at": "2026-11-24T16:31:46.300Z"
+  },
+  "social": {
+    "facebook:short:0": "2026-12-11T00:00:20.867Z",
+    "facebook:short:1": "2026-12-11T01:30:36.021Z",
+    "facebook:short:2": "2026-12-11T03:01:01.943Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1732616555325451",
+      "postId": "122114622153556851",
+      "url": "https://www.facebook.com/reel/1732616555325451/",
+      "at": "2026-12-11T00:00:20.867Z"
+    },
+    "facebook:short:1": {
+      "videoId": "2308764749856199",
+      "postId": "122114637243556851",
+      "url": "https://www.facebook.com/reel/2308764749856199/",
+      "at": "2026-12-11T01:30:36.021Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1907365760626900",
+      "postId": "122114655339556851",
+      "url": "https://www.facebook.com/reel/1907365760626900/",
+      "at": "2026-12-11T03:01:01.943Z"
+    }
+  }
+}

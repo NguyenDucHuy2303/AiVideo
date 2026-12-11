@@ -161,11 +161,13 @@ export async function flux2Klein(): Promise<ImageGen | undefined> {
   };
 }
 
-/** The best painter installed: FLUX.2 klein, else SD-Turbo (WATA_IMAGE_MODEL=sd-turbo forces it). */
+/**
+ * The painter: FLUX.2 klein 4B (Apache-2.0); undefined when it is not installed (scenes then go
+ * without a painting). SD-Turbo is never picked on its own since 11/12/2026: its Stability AI
+ * Community License wants a registration before any commercial use, and these channels earn.
+ * WATA_IMAGE_MODEL=sd-turbo still forces it, for a test by hand.
+ */
 export async function bestImageGen(): Promise<ImageGen | undefined> {
-  if (process.env.WATA_IMAGE_MODEL !== "sd-turbo") {
-    const k = await flux2Klein();
-    if (k) return k;
-  }
-  return sdTurbo();
+  if (process.env.WATA_IMAGE_MODEL === "sd-turbo") return sdTurbo();
+  return flux2Klein();
 }

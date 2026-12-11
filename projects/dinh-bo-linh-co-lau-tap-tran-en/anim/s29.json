@@ -1,0 +1,380 @@
+{
+  "narration": "Ông là vị hoàng đế đầu tiên của nước ta sau thời Bắc thuộc. Đời sau kính cẩn gọi ông là Đinh Tiên Hoàng. Bốn người bạn chăn trâu năm xưa là Đinh Điền, Nguyễn Bặc, Trịnh Tú và Lưu Cơ trở thành những vị đại thần giúp vua.",
+  "plan": {
+    "set": "palace",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "dinh_dien",
+        "place": "left",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      },
+      {
+        "id": "nguyen_bac",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      },
+      {
+        "id": "trinh_tu",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "rays",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "ngo_dinh_le",
+  "duration": 14.333333333333334,
+  "time": "day",
+  "mood": "majestic",
+  "set": {
+    "name": "palace",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "dinh_dien",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#4f6b3e",
+            "trim": "#34482a",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a3328",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#4a3e2a",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "button",
+          "brows": "thick",
+          "eyeScale": 1.2
+        }
+      },
+      "x": -520,
+      "scale": 0.8,
+      "facing": 1
+    },
+    {
+      "id": "nguyen_bac",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "heavy",
+        "skin": "#c99663",
+        "outfit": {
+          "type": "loincloth",
+          "color": "#8a3a2a"
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#1a1a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "bushy",
+          "eyeScale": 1.1
+        }
+      },
+      "x": 520,
+      "scale": 0.84,
+      "facing": -1
+    },
+    {
+      "id": "trinh_tu",
+      "type": "human",
+      "look": {
+        "body": "child",
+        "build": "slim",
+        "skin": "#e8b27c",
+        "outfit": {
+          "type": "parts",
+          "color": "#6b4a2b",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#a8843a",
+            "trim": "#6b5522",
+            "length": "hip",
+            "sleeves": "short",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a4a30",
+            "length": "knee"
+          },
+          "belt": {
+            "color": "#6b5522",
+            "ends": true
+          }
+        },
+        "bareChest": true,
+        "hair": {
+          "style": "traidao",
+          "color": "#3a2a1a"
+        },
+        "prop": {
+          "type": "flag"
+        },
+        "face": {
+          "shape": "jowl",
+          "eyes": "droopy",
+          "nose": "button",
+          "brows": "thin",
+          "eyeScale": 1.2
+        }
+      },
+      "x": 520,
+      "scale": 0.76,
+      "facing": -1
+    },
+    {
+      "id": "bo_linh_lon",
+      "type": "human",
+      "look": {
+        "body": "strong",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "armor",
+          "color": "#4a4a52",
+          "trim": "#b8862b"
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "helmet",
+        "cape": true,
+        "beard": "#1a1a1a",
+        "props": [
+          {
+            "type": "sword"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": 0,
+      "scale": 1
+    },
+    {
+      "id": "dinh_tien_hoang",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#7a1f1f",
+            "trim": "#c9a227",
+            "length": "ankle",
+            "sleeves": "wide",
+            "pattern": "dragon"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#4a1010",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#c9a227",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "crown",
+        "beard": "#1a1a1a",
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thick"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "opacity": 0
+    }
+  ],
+  "actions": [
+    {
+      "actor": "dinh_dien",
+      "at": 0,
+      "do": "bow",
+      "face": "proud"
+    },
+    {
+      "actor": "dinh_dien",
+      "at": 7.17,
+      "do": "idle",
+      "face": "proud"
+    },
+    {
+      "actor": "nguyen_bac",
+      "at": 0,
+      "do": "bow",
+      "face": "proud"
+    },
+    {
+      "actor": "nguyen_bac",
+      "at": 7.17,
+      "do": "idle",
+      "face": "proud"
+    },
+    {
+      "actor": "trinh_tu",
+      "at": 0,
+      "do": "bow",
+      "face": "proud"
+    },
+    {
+      "actor": "trinh_tu",
+      "at": 7.17,
+      "do": "idle",
+      "face": "proud"
+    },
+    {
+      "actor": "bo_linh_lon",
+      "at": 3.3,
+      "do": "stretch"
+    },
+    {
+      "actor": "bo_linh_lon",
+      "at": 4.3,
+      "dur": 1.3,
+      "set": {
+        "scale": 1.2
+      },
+      "ease": "backOut"
+    },
+    {
+      "actor": "bo_linh_lon",
+      "at": 4.3999999999999995,
+      "do": "still",
+      "face": "surprised",
+      "blend": 0.3
+    },
+    {
+      "actor": "bo_linh_lon",
+      "at": 4.85,
+      "dur": 0.4,
+      "set": {
+        "opacity": 0
+      }
+    },
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 4.85,
+      "dur": 0.4,
+      "set": {
+        "opacity": 1
+      }
+    },
+    {
+      "actor": "dinh_tien_hoang",
+      "at": 4.85,
+      "do": "heroic"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "transform",
+      "on": "bo_linh_lon",
+      "at": 4.3,
+      "dur": 1.3
+    },
+    {
+      "fx": "rays",
+      "x": 0,
+      "at": 0,
+      "dur": 14.333333333333334,
+      "scale": 2.4
+    },
+    {
+      "fx": "sparkle",
+      "on": "bo_linh_lon",
+      "at": 4.3,
+      "dur": 8.6
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "bo_linh_lon"
+      ],
+      "share": 0.45,
+      "sizeLag": 0.5
+    },
+    {
+      "at": 5.8,
+      "type": "wide",
+      "on": [
+        "dinh_tien_hoang"
+      ],
+      "push": 0.06
+    }
+  ]
+}

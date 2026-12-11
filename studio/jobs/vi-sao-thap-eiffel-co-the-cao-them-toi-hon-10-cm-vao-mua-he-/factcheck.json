@@ -1,0 +1,10 @@
+{
+  "issues": [
+    {
+      "scene": 18,
+      "quote": "Mà mùa đông ở Pa-ri rất lạnh, mùa hè lại nóng, có khi chênh nhau khoảng 30 độ.",
+      "problem": "The sources don't give this temperature gap. Paris winters are cool, not \"very cold\", so this misleads children. The 30-degree gap is the key number behind the 10 cm result, and it needs to be framed as a rough estimate for the iron of the tower, not a plain fact about the weather.",
+      "fix": "Mà mùa đông ở Pa-ri khá lạnh, mùa hè lại nóng, nên sắt của tháp có thể chênh nhau khoảng 30 độ giữa ngày lạnh nhất và ngày nóng nhất."
+    }
+  ]
+}

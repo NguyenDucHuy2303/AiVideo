@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-ca-heo-ngu-chi-bang-mot-nua-bo-nao-con-nua-kia-v",
   "topic": "Bạn có biết cá heo ngủ chỉ bằng một nửa bộ não, còn nửa kia vẫn thức để nổi lên thở?",
-  "status": "review",
+  "status": "done",
   "notes": [],
   "history": [
     {
@@ -11,9 +11,79 @@
     {
       "at": "2026-11-15T10:09:46.259Z",
       "status": "review"
+    },
+    {
+      "at": "2026-11-21T10:00:17.759Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 7.3/10)"
+    },
+    {
+      "at": "2026-11-21T10:00:17.839Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-11-21T10:11:26.331Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-11-21T10:11:26.759Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-11-21T10:16:08.471Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-21T11:18:43.819Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (42 giây, không đen màn, đứng hình hay im lặng)"
     }
   ],
   "kind": "fact-vi",
   "summary": "Sự thật có thể kiểm chứng trên Wikipedia (ngủ bán cầu não). Trẻ em sẽ rất bất ngờ và thích kể lại. Có thể minh họa bằng một hình cá heo với hai nửa bộ não, nửa sáng, nửa tối. Chủ đề chưa trùng với 3 câu đã dùng.",
-  "by": "claude-sonnet"
+  "by": "claude-sonnet",
+  "score": {
+    "value": 7.3,
+    "why": "Chủ đề cá heo ngủ nửa bộ não hấp dẫn, đúng khoa học (có dùng \"các nhà khoa học cho rằng\" thận trọng), có hình ảnh dễ dựng và nhân vật hài hước; nhưng mở đầu bằng câu hỏi \"Các bạn có biết không?\" hơi yếu, phần giải thích lặp ý ở hai câu giữa, thiếu chi tiết cuốn hút (cá heo mở một mắt, bơi chậm theo đàn), và kết thúc vội, nhắc kênh \"Huy Kể Chuyện\" thay vì \"Hỏi Huy\" gây lệch kênh.",
+    "hash": "8a8f0fd586047c7e"
+  },
+  "autoPicked": true,
+  "longJob": "vi-sao-ca-heo-ngu-chi-bang-mot-nua-bo-nao-con-nua-kia-van-th",
+  "inspect": {
+    "at": "2026-11-21T10:16:08.470Z",
+    "perMinute": 4,
+    "byKind": {
+      "head-cut": {
+        "count": 4,
+        "seconds": 4.2
+      }
+    }
+  },
+  "shorts": [],
+  "autoCheck": {
+    "at": "2026-11-21T11:18:43.804Z",
+    "mtimeMs": 1795256166860.2996,
+    "ok": true,
+    "problems": [],
+    "seconds": 42
+  },
+  "autoApproved": "2026-11-21T11:18:43.804Z",
+  "exported": {
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Cá heo ngủ bằng nửa bộ não!",
+        "publishAt": "2026-12-19T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.440Z"
+      }
+    ]
+  },
+  "drive": {
+    "folder": "Cá heo ngủ bằng nửa bộ não!",
+    "mtime": 1795259923850.9473,
+    "at": "2026-11-21T11:19:35.761Z"
+  }
 }

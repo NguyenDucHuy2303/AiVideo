@@ -1,0 +1,111 @@
+{
+  "castFile": "cast.json",
+  "duration": 12.43,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -135,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -265,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "worried"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "worry",
+      "face": "sad"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "idle",
+      "face": "laugh"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.9,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><icon name=\"dolphin\" x=\"60\" y=\"240\" size=\"340\" data-in=\"1\"/><text data-in=\"2\" class=\"float\" x=\"330\" y=\"200\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#8e24aa\">Z</text><text data-in=\"3\" class=\"float\" x=\"380\" y=\"150\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#8e24aa\">Z</text><text data-in=\"4\" class=\"float\" x=\"440\" y=\"100\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#8e24aa\">Z</text><icon name=\"alarm clock\" x=\"530\" y=\"220\" size=\"170\" data-in=\"6\" class=\"pulse\"/><text data-in=\"8\" class=\"pulse\" x=\"840\" y=\"440\" font-family=\"sans-serif\" font-size=\"48\" text-anchor=\"middle\" fill=\"#e53935\">?</text></svg>",
+    "style": "chalk",
+    "icons": {
+      "dolphin": {
+        "body": "<g fill=\"none\"><path fill=\"#00a6ed\" d=\"M15.697 2.031c1.325.064 2.61.37 3.81.874a11.04 11.04 0 0 1 6.49-.7l.37.075c.74.15 1.03 1.101.52 1.678a12.7 12.7 0 0 0-2.063 3.248c1.325 1.886 2.121 4.141 2.13 6.515c-.095 7.217-5.559 11.565-11.829 11.545c-1.07 0-2.088-.002-3.068-.282v1.517c0 1.95-1.605 3.274-3.52 3.473c-.277.029-.503-.201-.5-.48l.041-3.44c.192-1.312.959-2.025 1.483-2.512c.287-.267.501-.466.51-.66c.007-.182-.191-.365-.467-.619c-.548-.503-1.401-1.289-1.557-2.92V15.89c0-.594.531-.555.797-.461c1.847.31 3.213 2.118 3.213 4.031v1.99c1.821.046 2.814-.83 3.852-1.745l.21-.185c3.317-2.654 3.179-5.377 2.381-7.02c-.42-.865-.98-1.372-1.759-1.66c-.53 1.944-.231 3.685.118 4.659c.37 1.028-.548.986-.922.672c-1.622-1.363-2.028-3.046-1.905-5.672H6l-.942-.515c-.328-1.092.214-2.446 1.646-2.591l.218-.017c.443-.031.826-.058.802-.605c0-2.343 2.405-4.75 4.953-4.75z\"/><path fill=\"#1c1c1c\" d=\"M12.707 7.413a.707.707 0 1 0 0-1.413a.707.707 0 0 0 0 1.413\"/><path fill=\"#aeddff\" d=\"m16.486 12.262l.03.02c2.48 2.153 1.455 5.242-.398 7.24c3.332-2.651 4.215-5.168 3.195-7.272c-.522-1.075-1.376-1.65-2.401-1.957a8.2 8.2 0 0 0-.426 1.969m-2.422-2.306l-.47-.003H5.049c.221.782.885 1.438 1.982 1.438q.626 0 1.242-.003c2.145-.007 4.165-.014 5.74.175q-.011-.743.05-1.607\"/></g>",
+        "width": 32,
+        "height": 32
+      },
+      "alarm clock": {
+        "body": "<g fill=\"none\"><path fill=\"#d3d3d3\" d=\"M23.207 24.58C21 25.5 19.05 26 16.5 26c-2.788 0-4.5-.5-7.203-1.86l-2.586 2.237C5.317 27.588 6.11 30 7.905 30H24.09c1.796 0 2.599-2.412 1.194-3.623z\"/><path fill=\"#f8312f\" d=\"M16.5 27C22.299 27 27 22.299 27 16.5S22.299 6 16.5 6S6 10.701 6 16.5S10.701 27 16.5 27\"/><path fill=\"#fff\" d=\"M16.5 24a7.5 7.5 0 1 0 0-15a7.5 7.5 0 0 0 0 15\"/><path fill=\"#f9c23c\" d=\"M4.273 9.228c-.735-2.284.039-4.883 2.033-6.294s4.588-1.178 6.32.396c.542.497.484 1.4-.106 1.817l-6.601 4.66c-.6.416-1.414.132-1.646-.579m24.454 0c.735-2.284-.039-4.883-2.033-6.294s-4.588-1.178-6.32.396c-.542.497-.484 1.4.106 1.817l6.601 4.66c.6.416 1.414.132 1.646-.579\"/><path fill=\"#f8312f\" d=\"M15.168 16.445a1 1 0 0 1 1.387-.277l3 2a1 1 0 1 1-1.11 1.664l-3-2a1 1 0 0 1-.277-1.387\"/><path fill=\"#212121\" d=\"M16 11a1 1 0 0 1 1 1v5a1 1 0 1 1-2 0v-5a1 1 0 0 1 1-1\"/></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 7.46
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

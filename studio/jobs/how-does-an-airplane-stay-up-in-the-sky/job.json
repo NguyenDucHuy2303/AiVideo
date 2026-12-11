@@ -1,7 +1,7 @@
 {
   "slug": "how-does-an-airplane-stay-up-in-the-sky",
   "topic": "How does an airplane stay up in the sky?",
-  "status": "producing",
+  "status": "done",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.288Z",
@@ -134,6 +134,20 @@
       "at": "2026-11-18T07:26:11.996Z",
       "status": "producing",
       "info": "đang render"
+    },
+    {
+      "at": "2026-11-18T07:35:55.551Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-11-18T08:36:47.736Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (459 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-11-18T14:57:23.107Z",
+      "status": "done",
+      "info": "3 shorts"
     }
   ],
   "kind": "qa",
@@ -146,64 +160,103 @@
   },
   "retryAt": "2026-11-12T11:15:12.781Z",
   "inspect": {
-    "at": "2026-11-16T10:58:55.651Z",
-    "perMinute": 1.5,
+    "at": "2026-11-18T07:35:55.550Z",
+    "perMinute": 0.8,
     "byKind": {
       "head-cut": {
-        "count": 9,
-        "seconds": 18
+        "count": 3,
+        "seconds": 6.3
       },
       "still": {
-        "count": 1,
-        "seconds": 5.3
+        "count": 3,
+        "seconds": 16.3
       }
     }
   },
   "autoCheck": {
-    "at": "2026-11-16T13:13:39.620Z",
-    "mtimeMs": 1794826719835.9653,
+    "at": "2026-11-18T08:36:47.735Z",
+    "mtimeMs": 1794987344741.0137,
     "ok": true,
     "problems": [],
-    "seconds": 406
+    "seconds": 459
   },
-  "autoApproved": "2026-11-16T13:13:39.620Z",
-  "exported": {
-    "long": {
-      "dir": "/home/huynguyen/youtube/How Does an Airplane Stay Up in the Sky",
-      "publishAt": "2026-11-18T12:00:00.000Z",
-      "channel": "ask-huy",
-      "at": "2026-11-16T13:13:45.378Z"
-    },
-    "shorts": [
-      {
-        "dir": "/home/huynguyen/youtube/How Does an Airplane Stay Up in the Sky",
-        "publishAt": "2026-11-20T02:00:00.000Z",
-        "channel": "ask-huy",
-        "at": "2026-11-16T13:13:45.379Z"
-      },
-      {
-        "dir": "/home/huynguyen/youtube/How Does an Airplane Stay Up in the Sky",
-        "publishAt": "2026-11-20T08:00:00.000Z",
-        "channel": "ask-huy",
-        "at": "2026-11-16T13:13:45.380Z"
-      },
-      {
-        "dir": "/home/huynguyen/youtube/How Does an Airplane Stay Up in the Sky",
-        "publishAt": "2026-11-21T02:00:00.000Z",
-        "channel": "ask-huy",
-        "at": "2026-11-16T13:13:45.384Z"
-      }
-    ]
-  },
+  "autoApproved": "2026-11-18T08:36:47.735Z",
+  "exported": {},
   "drive": {
     "folder": "How Does an Airplane Stay Up in the Sky",
-    "mtime": 1794834825388.1606,
-    "at": "2026-11-17T01:43:48.164Z"
+    "mtime": 1795072521690.8396,
+    "at": "2026-11-19T07:22:51.988Z"
   },
   "shorts": [
     "shorts/1.mp4",
     "shorts/2.mp4",
     "shorts/3.mp4"
   ],
-  "stage": "rendering"
+  "published": {
+    "long": {
+      "videoId": "0uSVKsFlC-Q",
+      "url": "https://youtu.be/0uSVKsFlC-Q",
+      "publishAt": "2026-11-18T12:00:00.000Z",
+      "channel": "ask-huy",
+      "at": "2026-11-19T07:12:19.214Z",
+      "manual": true
+    },
+    "shorts": [
+      {
+        "videoId": "wVf4v9w6pBg",
+        "url": "https://youtube.com/shorts/wVf4v9w6pBg",
+        "publishAt": "2026-11-20T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-11-19T07:13:25.690Z",
+        "manual": true
+      },
+      {
+        "videoId": "8jvLiTYBUeI",
+        "url": "https://youtube.com/shorts/8jvLiTYBUeI",
+        "publishAt": "2026-11-20T08:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-11-19T07:14:22.297Z",
+        "manual": true
+      },
+      {
+        "videoId": "HXgRwJrLOZQ",
+        "url": "https://youtube.com/shorts/HXgRwJrLOZQ",
+        "publishAt": "2026-11-21T02:00:00.000Z",
+        "channel": "ask-huy",
+        "at": "2026-11-19T07:15:21.617Z",
+        "manual": true
+      }
+    ]
+  },
+  "social": {
+    "facebook:short:0": "2026-11-20T02:00:29.765Z",
+    "facebook:short:1": "2026-11-20T08:00:22.385Z",
+    "facebook:short:2": "2026-11-21T02:00:30.238Z"
+  },
+  "facebook": {
+    "facebook:short:0": {
+      "videoId": "1813823979921130",
+      "postId": "122098642893556851",
+      "url": "https://www.facebook.com/reel/1813823979921130/",
+      "at": "2026-11-20T02:00:29.765Z"
+    },
+    "facebook:short:1": {
+      "videoId": "3011476122529683",
+      "postId": "122098876347556851",
+      "url": "https://www.facebook.com/reel/3011476122529683/",
+      "at": "2026-11-20T08:00:22.386Z"
+    },
+    "facebook:short:2": {
+      "videoId": "1468817688542914",
+      "postId": "122099542617556851",
+      "url": "https://www.facebook.com/reel/1468817688542914/",
+      "at": "2026-11-21T02:00:30.238Z"
+    }
+  },
+  "pruned": {
+    "video.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/1.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/2.mp4": "2026-12-11T04:36:37.013Z",
+    "shorts/3.mp4": "2026-12-11T04:36:37.013Z"
+  }
 }

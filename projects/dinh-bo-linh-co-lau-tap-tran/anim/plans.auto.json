@@ -1,0 +1,1082 @@
+[
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "swing",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "mountain",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "me",
+        "place": "center",
+        "enter": "none",
+        "act": "lie",
+        "face": "surprised",
+        "then": "sit_up",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow",
+      "rays"
+    ],
+    "objects": [
+      "mat"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "village",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "me",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "dawn",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chu_du",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "angry",
+        "then": "point",
+        "thenFace": "angry"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "happy",
+        "then": "walk",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "dinh_dien",
+        "place": "left",
+        "enter": "from_left",
+        "act": "talk",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "talk",
+        "face": "laugh",
+        "then": "point",
+        "thenFace": "happy"
+      },
+      {
+        "id": "nguyen_bac",
+        "place": "right",
+        "enter": "from_right",
+        "act": "walk",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "raise",
+        "face": "proud",
+        "then": "call",
+        "thenFace": "determined"
+      },
+      {
+        "id": "nguyen_bac",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "luu_co",
+        "place": "right",
+        "enter": "none",
+        "act": "call",
+        "face": "shout",
+        "then": "charge",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 4,
+      "act": "march",
+      "then": "charge"
+    },
+    "fx": [],
+    "objects": [
+      "stumps"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "trinh_tu",
+        "place": "left",
+        "enter": "none",
+        "act": "cheer",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "dinh_dien",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "shout",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 4,
+      "act": "charge",
+      "then": "cheer"
+    },
+    "fx": [
+      "pop"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "ride",
+        "face": "laugh",
+        "then": "point",
+        "thenFace": "proud"
+      },
+      {
+        "id": "nguyen_bac",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "happy",
+        "then": "march",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 4,
+      "act": "march",
+      "then": "march"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "track"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "left",
+        "enter": "none",
+        "act": "walk",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 5,
+      "act": "talk",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "me",
+        "place": "left",
+        "enter": "none",
+        "act": "give",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      },
+      {
+        "id": "dinh_dien",
+        "place": "right",
+        "enter": "none",
+        "act": "eat",
+        "face": "joy",
+        "then": "bow",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 4,
+      "act": "eat",
+      "then": "eat"
+    },
+    "fx": [],
+    "objects": [
+      "bowls",
+      "rice"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "cu_gia",
+        "place": "left",
+        "enter": "none",
+        "act": "sit",
+        "face": "surprised",
+        "then": "talk",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "cu_gia",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "determined",
+        "then": "raise",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [
+      "mat"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "cu_gia",
+        "place": "left",
+        "enter": "from_left",
+        "act": "bow",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "happy"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "bow",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 4,
+      "act": "walk",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "chu_du",
+        "place": "left",
+        "enter": "from_left",
+        "act": "charge",
+        "face": "angry",
+        "then": "call",
+        "thenFace": "angry"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 4,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "fall",
+        "face": "surprised",
+        "then": "worry",
+        "thenFace": "worried"
+      },
+      {
+        "id": "chu_du",
+        "place": "left",
+        "enter": "from_left",
+        "act": "run",
+        "face": "angry",
+        "then": "idle",
+        "thenFace": "angry"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 3,
+      "act": "run",
+      "then": "idle"
+    },
+    "fx": [
+      "shake"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "sky",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "kneel",
+        "face": "surprised",
+        "then": "idle",
+        "thenFace": "surprised"
+      },
+      {
+        "id": "chu_du",
+        "place": "left",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "worried"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 3,
+      "act": "run",
+      "then": "run"
+    },
+    "fx": [
+      "rays",
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chu_du",
+        "place": "left",
+        "enter": "none",
+        "act": "bow",
+        "face": "sad",
+        "then": "bow",
+        "thenFace": "sad"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "give",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 3,
+      "act": "charge",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "village",
+    "time": "night",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "nha_su",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "surprised",
+        "then": "bow",
+        "thenFace": "happy"
+      },
+      {
+        "id": "bo_linh_nho",
+        "place": "right",
+        "enter": "none",
+        "act": "sit",
+        "face": "surprised",
+        "then": "sit",
+        "thenFace": "happy"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dusk",
+    "mood": "tense",
+    "actors": [
+      {
+        "id": "bac_nong_dan",
+        "place": "center",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "talk",
+        "thenFace": "sad"
+      }
+    ],
+    "crowd": {
+      "id": "linh_su_quan",
+      "count": 4,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [
+      "smoke"
+    ],
+    "objects": [
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "tran_minh_cong",
+        "place": "left",
+        "enter": "none",
+        "act": "talk",
+        "face": "happy",
+        "then": "give",
+        "thenFace": "happy"
+      },
+      {
+        "id": "bo_linh_lon",
+        "place": "right",
+        "enter": "from_right",
+        "act": "bow",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "tran_minh_cong",
+        "place": "left",
+        "enter": "none",
+        "act": "cheer",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "bo_linh_lon",
+        "place": "right",
+        "enter": "none",
+        "act": "charge",
+        "face": "determined",
+        "then": "heroic",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 5,
+      "act": "charge",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "mountain",
+    "time": "dawn",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "bo_linh_lon",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "determined",
+        "then": "call",
+        "thenFace": "shout"
+      },
+      {
+        "id": "dinh_dien",
+        "place": "left",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      },
+      {
+        "id": "nguyen_bac",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 5,
+      "act": "march",
+      "then": "cheer"
+    },
+    "fx": [],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "mountain",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "bo_linh_lon",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "point",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 6,
+      "act": "march",
+      "then": "swing"
+    },
+    "fx": [],
+    "objects": [
+      "banner",
+      "armor"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "bo_linh_lon",
+        "place": "left",
+        "enter": "none",
+        "act": "point",
+        "face": "determined",
+        "then": "charge",
+        "thenFace": "shout"
+      }
+    ],
+    "crowd": {
+      "id": "linh_su_quan",
+      "count": 5,
+      "act": "idle",
+      "then": "run"
+    },
+    "fx": [
+      "fire",
+      "embers"
+    ],
+    "objects": [
+      "fire_pit"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "night",
+    "mood": "battle",
+    "actors": [
+      {
+        "id": "linh_su_quan",
+        "place": "right",
+        "enter": "none",
+        "act": "worry",
+        "face": "worried",
+        "then": "run",
+        "thenFace": "shout"
+      },
+      {
+        "id": "bo_linh_lon",
+        "place": "left",
+        "enter": "none",
+        "act": "charge",
+        "face": "angry",
+        "then": "charge",
+        "thenFace": "determined"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 5,
+      "act": "charge",
+      "then": "charge"
+    },
+    "fx": [
+      "fire",
+      "smoke"
+    ],
+    "objects": [],
+    "shot": "track"
+  },
+  {
+    "set": "field",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "bo_linh_lon",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "heroic",
+        "thenFace": "proud"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "right",
+        "enter": "none",
+        "act": "cheer",
+        "face": "shout",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "linh",
+      "count": 4,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [
+      "rays"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bac_nong_dan",
+        "place": "center",
+        "enter": "none",
+        "act": "cheer",
+        "face": "joy",
+        "then": "wave",
+        "thenFace": "laugh"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 5,
+      "act": "cheer",
+      "then": "cheer"
+    },
+    "fx": [
+      "sparkle",
+      "rays"
+    ],
+    "objects": [
+      "rice",
+      "nong"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "dinh_tien_hoang",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "talk",
+        "thenFace": "proud"
+      },
+      {
+        "id": "quan",
+        "place": "left",
+        "enter": "none",
+        "act": "bow",
+        "face": "happy",
+        "then": "talk",
+        "thenFace": "happy"
+      }
+    ],
+    "crowd": {
+      "id": "quan",
+      "count": 4,
+      "act": "bow",
+      "then": "bow"
+    },
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "palace",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "dinh_tien_hoang",
+        "place": "center",
+        "enter": "none",
+        "act": "heroic",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      },
+      {
+        "id": "dinh_dien",
+        "place": "left",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      },
+      {
+        "id": "nguyen_bac",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      },
+      {
+        "id": "trinh_tu",
+        "place": "right",
+        "enter": "none",
+        "act": "bow",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "rays",
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium"
+  },
+  {
+    "set": "field",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "swing",
+        "face": "happy",
+        "then": "idle",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "glow"
+    ],
+    "objects": [
+      "footprint",
+      "stone"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "mountain",
+    "time": "day",
+    "mood": "majestic",
+    "actors": [
+      {
+        "id": "dinh_tien_hoang",
+        "place": "center",
+        "enter": "none",
+        "act": "still",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      }
+    ],
+    "crowd": {
+      "id": "cu_gia",
+      "count": 5,
+      "act": "march",
+      "then": "cheer"
+    },
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  },
+  {
+    "set": "field",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "bo_linh_nho",
+        "place": "center",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "bow",
+        "thenFace": "joy"
+      },
+      {
+        "id": "dinh_dien",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      },
+      {
+        "id": "nguyen_bac",
+        "place": "right",
+        "enter": "none",
+        "act": "wave",
+        "face": "happy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "crowd": {
+      "id": "tre_thon_ben",
+      "count": 3,
+      "act": "cheer",
+      "then": "wave"
+    },
+    "fx": [
+      "sparkle",
+      "rays"
+    ],
+    "objects": [
+      "banner"
+    ],
+    "shot": "wide"
+  }
+]

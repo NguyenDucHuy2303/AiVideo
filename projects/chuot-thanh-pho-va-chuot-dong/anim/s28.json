@@ -1,0 +1,186 @@
+{
+  "narration": "Sáng sớm, Chuột Đồng nhảy lên gánh rau của một bác nông dân về làng. Chuột Phố đứng ở cổng tiễn bạn. Chuột Phố (buồn rầu): \"Đi đường cẩn thận nhé! Tớ sẽ nhớ cậu lắm.\" Chuột Đồng (vui vẻ): \"Khi nào cậu mệt thì về quê chơi với tớ!\"",
+  "plan": {
+    "set": "village",
+    "time": "dawn",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_dong",
+        "place": "right",
+        "enter": "none",
+        "act": "ride",
+        "face": "happy",
+        "then": "wave",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "wave",
+        "face": "sad",
+        "then": "talk",
+        "thenFace": "sad"
+      },
+      {
+        "id": "bac_nong_dan",
+        "place": "center",
+        "enter": "none",
+        "act": "carry",
+        "face": "neutral",
+        "then": "walk",
+        "thenFace": "neutral"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "wide"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11.666666666666666,
+  "time": "dawn",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    },
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "bac_nong_dan",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "canh",
+            "color": "#7a5230",
+            "trim": "#5a3a20",
+            "length": "hip",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#5a3a20",
+            "length": "shin"
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "headwear": "nonla",
+        "props": [
+          {
+            "type": "basket"
+          }
+        ],
+        "face": {
+          "shape": "square",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick"
+        }
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "ride",
+      "face": "happy"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 5.83,
+      "do": "wave",
+      "face": "happy"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "wave",
+      "face": "sad"
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 5.83,
+      "do": "talk",
+      "face": "sad",
+      "talk": 1
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 0,
+      "do": "carry",
+      "face": "neutral",
+      "move": {
+        "by": 600,
+        "ease": "linear"
+      },
+      "dur": 11.666666666666666
+    },
+    {
+      "actor": "bac_nong_dan",
+      "at": 5.83,
+      "do": "walk",
+      "face": "neutral",
+      "move": {
+        "by": 700,
+        "ease": "in"
+      },
+      "dur": 5.836666666666666
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "wide",
+      "on": [
+        "chuot_dong",
+        "chuot_pho",
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    },
+    {
+      "at": 5.83,
+      "type": "close",
+      "on": [
+        "bac_nong_dan"
+      ],
+      "push": 0.06
+    }
+  ]
+}

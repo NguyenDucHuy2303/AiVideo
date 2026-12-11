@@ -1,0 +1,872 @@
+[
+  {
+    "id": "sodua_nho",
+    "name": "Sọ Dừa (lúc nhỏ)",
+    "kind": "human",
+    "look": {
+      "body": "child",
+      "build": "heavy",
+      "skin": "#8b5a2b",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "chui",
+          "color": "#8d6e63",
+          "trim": "#5d4037",
+          "length": "waist",
+          "sleeves": "none",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "none",
+          "color": "#8d6e63",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "bald",
+        "color": "#4e342e"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.2
+      }
+    },
+    "scale": 0.75,
+    "group": false,
+    "speaks": [
+      "Sọ Dừa"
+    ],
+    "role": "Cậu bé tròn như quả dừa nâu, mặt hiền, mắt to, không tay chân, lăn sau đàn bò.",
+    "designed": true
+  },
+  {
+    "id": "sodua_chanbo",
+    "name": "Sọ Dừa (chàng trai chăn bò)",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "slim",
+      "skin": "#e0aa74",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#d8c9a8",
+          "length": "shin"
+        },
+        "belt": {
+          "color": "#8d6e63",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "props": [],
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "long",
+        "brows": "thick"
+      },
+      "prop": {
+        "type": "bamboo"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "formOf": "sodua_nho",
+    "speaks": [
+      "Sọ Dừa"
+    ],
+    "role": "Chàng trai khôi ngô thổi sáo trúc, áo cánh nâu, quần ống rộng, khăn chít đầu.",
+    "designed": true
+  },
+  {
+    "id": "sodua_cuoi",
+    "name": "Sọ Dừa (chú rể)",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "ngu_than",
+          "color": "#14284b",
+          "trim": "#14284b",
+          "length": "shin",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#f5f5f0",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#c9a227",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_xep",
+      "prop": {
+        "type": "scroll"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "long",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "formOf": "sodua_chanbo",
+    "speaks": [
+      "Sọ Dừa"
+    ],
+    "role": "Chú rể áo dài ngũ thân the xanh thẫm, quần trắng, khăn xếp; chăm đèn sách.",
+    "designed": true
+  },
+  {
+    "id": "sodua_trang",
+    "name": "Sọ Dừa (quan trạng)",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#e0aa74",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "vien_linh",
+          "color": "#b22222",
+          "trim": "#e8b923",
+          "length": "ankle",
+          "sleeves": "wide",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#f3e9d2",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#e8b923",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "mu_canh_chuon",
+      "beard": "",
+      "prop": {
+        "type": "scroll"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "long",
+        "brows": "thick",
+        "mustache": "droopy"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "formOf": "sodua_cuoi",
+    "speaks": [
+      "Sọ Dừa"
+    ],
+    "role": "Quan trạng áo cổ tròn đỏ tay thụng, mũ cánh chuồn, không thêu rồng.",
+    "designed": true
+  },
+  {
+    "id": "co_ut",
+    "name": "Cô Út",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#c8a27a",
+          "trim": "#8a6a4a",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#e57373"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#f0a090",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "long",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_mo_qua",
+      "earrings": true,
+      "face": {
+        "shape": "oval",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.1
+      },
+      "prop": {
+        "type": "basket"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Cô Út"
+    ],
+    "role": "Cô út hiền, áo tứ thân nâu nhạt ngoài yếm, váy đen, thắt lưng hồng đào, khăn mỏ quạ, xách giỏ cơm.",
+    "designed": true
+  },
+  {
+    "id": "co_ut_cuoi",
+    "name": "Cô Út (ngày cưới)",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#c8a27a",
+          "trim": "#8a6a4a",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#e57373"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#f0a090",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "non_quai_thao",
+      "earrings": true,
+      "face": {
+        "shape": "oval",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thin",
+        "eyeScale": 1.1
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "formOf": "co_ut",
+    "speaks": [
+      "Cô Út"
+    ],
+    "role": "Cô út ngày cưới, thêm nón quai thao, vẫn áo tứ thân và thắt lưng hồng đào.",
+    "designed": true
+  },
+  {
+    "id": "chi_ca",
+    "name": "Chị cả",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "average",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#1f3a6b",
+          "trim": "#14284b",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#b0b0c8"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#c9a227",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_van",
+      "earrings": true,
+      "face": {
+        "shape": "square",
+        "eyes": "narrow",
+        "nose": "long",
+        "brows": "thick",
+        "eyeScale": 1.1
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Chị cả"
+    ],
+    "role": "Chị cả kiêu kỳ, áo tứ thân lam thẫm, váy đen dài, khăn vấn, nét mặt khinh khỉnh.",
+    "designed": true
+  },
+  {
+    "id": "chi_hai",
+    "name": "Chị hai",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "slim",
+      "skin": "#e8b27c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#4b2e6b",
+          "trim": "#2e1b4a",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#d1b3c8"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#8d6e63",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_van",
+      "earrings": true,
+      "face": {
+        "shape": "round",
+        "eyes": "droopy",
+        "nose": "round",
+        "brows": "thin",
+        "eyeScale": 1.1
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Chị hai"
+    ],
+    "role": "Chị hai ganh tị, áo tứ thân tím than, váy đen dài, khăn vấn, mặt tròn hay bĩu môi.",
+    "designed": true
+  },
+  {
+    "id": "me",
+    "name": "Mẹ Sọ Dừa",
+    "kind": "human",
+    "look": {
+      "body": "elder",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#8a7560",
+          "trim": "#5d4037",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#b8a58a"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#6b5a4a",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#cfcfcf"
+      },
+      "headwear": "khan_mo_qua",
+      "prop": {
+        "type": "basket"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "droopy",
+        "nose": "round",
+        "brows": "thin",
+        "wrinkles": true
+      }
+    },
+    "scale": 0.95,
+    "group": false,
+    "speaks": [
+      "Mẹ"
+    ],
+    "role": "Bà cụ nghèo hiền, áo tứ thân nâu bạc màu ngoài yếm, váy đen, khăn mỏ quạ.",
+    "designed": true
+  },
+  {
+    "id": "bo",
+    "name": "Bố Sọ Dừa",
+    "kind": "human",
+    "look": {
+      "body": "elder",
+      "build": "slim",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#6d4c41",
+          "trim": "#4e342e",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5a3a20",
+          "length": "knee"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#d9d9d9"
+      },
+      "headwear": "khan_chit",
+      "beard": "#e6e6e6",
+      "prop": {
+        "type": "stick"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "droopy",
+        "nose": "long",
+        "brows": "bushy",
+        "wrinkles": true,
+        "mustache": "droopy"
+      }
+    },
+    "scale": 0.95,
+    "group": false,
+    "speaks": [
+      "Bố"
+    ],
+    "role": "Lão nông nghèo, áo cánh nâu, quần xắn gối, khăn chít đầu, chân đất.",
+    "designed": true
+  },
+  {
+    "id": "phu_ong",
+    "name": "Phú ông",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "heavy",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "ngu_than",
+          "color": "#1c1c28",
+          "trim": "#2b2b3a",
+          "length": "shin",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#f5f5f0",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#c9a227",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#bdbdbd"
+      },
+      "headwear": "khan_xep",
+      "beard": "#cfcfcf",
+      "prop": {
+        "type": "stick"
+      },
+      "face": {
+        "shape": "jowl",
+        "eyes": "narrow",
+        "nose": "round",
+        "brows": "bushy",
+        "mustache": "droopy"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Phú ông"
+    ],
+    "role": "Ông lão béo giàu có, áo dài ngũ thân the thâm, quần trắng, khăn xếp.",
+    "designed": true
+  },
+  {
+    "id": "vua",
+    "name": "Vua",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#e0aa74",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "vien_linh",
+          "color": "#e8b923",
+          "trim": "#b22222",
+          "length": "ankle",
+          "sleeves": "wide",
+          "pattern": "dragon"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#f3e9d2",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#b22222",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "binh_thien",
+      "beard": "#1a1a1a",
+      "face": {
+        "shape": "oval",
+        "eyes": "almond",
+        "nose": "long",
+        "brows": "thick",
+        "mustache": "thin"
+      }
+    },
+    "scale": 1,
+    "group": false,
+    "speaks": [
+      "Vua"
+    ],
+    "role": "Nhà vua áo cổ tròn vàng thêu rồng, mũ bình thiên, ngồi ngai trong điện.",
+    "designed": true
+  },
+  {
+    "id": "quan_van",
+    "name": "Quan văn",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "heavy",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "vien_linh",
+          "color": "#1f4e79",
+          "trim": "#c9a227",
+          "length": "ankle",
+          "sleeves": "wide",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#f3e9d2",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#c9a227",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "mu_canh_chuon",
+      "beard": "#1a1a1a",
+      "prop": {
+        "type": "scroll"
+      },
+      "face": {
+        "shape": "jowl",
+        "eyes": "narrow",
+        "nose": "round",
+        "brows": "thick",
+        "mustache": "droopy"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Các quan văn áo xanh/đỏ, mũ cánh chuồn, đứng chầu trong điện.",
+    "designed": true
+  },
+  {
+    "id": "linh",
+    "name": "Lính",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#3a5f8a",
+          "trim": "#b22222",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#2b2b2b",
+          "length": "shin"
+        },
+        "belt": {
+          "color": "#b22222",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "non_chop",
+      "prop": {
+        "type": "spear"
+      },
+      "face": {
+        "shape": "oval",
+        "eyes": "round",
+        "nose": "button",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Lính nón chóp, áo cánh xanh, cầm giáo đứng gác.",
+    "designed": true
+  },
+  {
+    "id": "gia_nhan",
+    "name": "Gia nhân khiêng lễ",
+    "kind": "human",
+    "look": {
+      "body": "man",
+      "build": "average",
+      "skin": "#d0a070",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "canh",
+          "color": "#7a5230",
+          "trim": "#5a3a20",
+          "length": "hip",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "lower": {
+          "type": "pants",
+          "color": "#5a3a20",
+          "length": "shin"
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "khan_chit",
+      "props": [
+        {
+          "type": "basket"
+        }
+      ],
+      "face": {
+        "shape": "square",
+        "eyes": "round",
+        "nose": "round",
+        "brows": "thick"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Gia nhân áo cánh nâu, khăn chít đầu, khiêng sính lễ nối nhau.",
+    "designed": true
+  },
+  {
+    "id": "dan_lang",
+    "name": "Dân làng",
+    "kind": "human",
+    "look": {
+      "body": "woman",
+      "build": "average",
+      "skin": "#d9a06c",
+      "outfit": {
+        "type": "parts",
+        "top": {
+          "cut": "tu_than",
+          "color": "#8b5a2b",
+          "trim": "#5a3a20",
+          "length": "knee",
+          "sleeves": "long",
+          "pattern": "none"
+        },
+        "inner": {
+          "color": "#c8a46e"
+        },
+        "lower": {
+          "type": "skirt",
+          "color": "#1a1a1a",
+          "length": "ankle"
+        },
+        "belt": {
+          "color": "#6b8e23",
+          "ends": true
+        }
+      },
+      "hair": {
+        "style": "bun",
+        "color": "#1a1a1a"
+      },
+      "headwear": "nonla",
+      "prop": {
+        "type": "basket"
+      },
+      "face": {
+        "shape": "round",
+        "eyes": "almond",
+        "nose": "button",
+        "brows": "thin"
+      }
+    },
+    "scale": 1,
+    "group": true,
+    "speaks": [],
+    "role": "Bà con làng quê áo nâu, nón lá, khăn chít, đến dự cưới và dự tiệc.",
+    "designed": true
+  },
+  {
+    "id": "ga_trong",
+    "name": "Gà trống",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#c0392b"
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [
+      "Gà trống"
+    ],
+    "role": "Chú gà trống đỏ nở từ quả trứng, vỗ cánh gáy gọi thuyền quan trạng.",
+    "designed": true
+  },
+  {
+    "id": "ga_mai",
+    "name": "Gà mái",
+    "kind": "animal",
+    "look": {
+      "species": "chicken",
+      "color": "#d9a066"
+    },
+    "scale": 0.8,
+    "group": false,
+    "speaks": [],
+    "role": "Gà mái nâu vàng, bạn của cô út trên đảo.",
+    "designed": true
+  },
+  {
+    "id": "ca_kinh",
+    "name": "Cá kình",
+    "kind": "animal",
+    "look": {
+      "species": "fish",
+      "color": "#5b7c99"
+    },
+    "scale": 2.4,
+    "group": false,
+    "speaks": [],
+    "role": "Cá lớn hiền dáng hoạt hình, xanh xám, không máu.",
+    "designed": true
+  }
+]

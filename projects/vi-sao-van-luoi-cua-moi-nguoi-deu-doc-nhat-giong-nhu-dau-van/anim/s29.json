@@ -1,0 +1,136 @@
+{
+  "castFile": "cast.json",
+  "duration": 11.7,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "walk",
+      "set": {
+        "facing": 1
+      },
+      "move": {
+        "to": 0
+      },
+      "dur": 1.15
+    },
+    {
+      "actor": "huy",
+      "at": 1.15,
+      "do": "talk",
+      "face": "worried",
+      "set": {
+        "facing": 1
+      }
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "walk",
+      "set": {
+        "facing": -1
+      },
+      "move": {
+        "to": -300
+      },
+      "dur": 1.15
+    },
+    {
+      "actor": "hung",
+      "at": 1.15,
+      "do": "worry",
+      "face": "surprised",
+      "set": {
+        "facing": 1
+      }
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "cheer",
+      "face": "laugh"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05,
+      "hold": 1.15
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"85\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"0\">Bóp giữa, phình hai đầu</text><ellipse cx=\"500\" cy=\"290\" rx=\"380\" ry=\"90\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"1\"/><ellipse cx=\"170\" cy=\"290\" rx=\"110\" ry=\"130\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"4\"/><ellipse cx=\"830\" cy=\"290\" rx=\"110\" ry=\"130\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\" class=\"pulse\" data-in=\"4\"/><path d=\"M500 120 L500 200\" stroke=\"#e53935\" stroke-width=\"12\" fill=\"none\" class=\"flow\" stroke-dasharray=\"20 12\" data-in=\"2\"/><polygon points=\"460 190 540 190 500 240\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2\"/><path d=\"M500 460 L500 390\" stroke=\"#e53935\" stroke-width=\"12\" fill=\"none\" class=\"flow\" stroke-dasharray=\"20 12\" data-in=\"2.5\"/><polygon points=\"460 390 540 390 500 340\" fill=\"#e53935\" stroke=\"#3a2a20\" stroke-width=\"5\" data-in=\"2.5\"/><text x=\"500\" y=\"545\" font-family=\"sans-serif\" font-size=\"48\" text-anchor=\"middle\" fill=\"#2a2a40\" data-in=\"5\">Bóp nhẹ thôi!</text></svg>",
+    "style": "card",
+    "icons": {},
+    "reveal": 7.02
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

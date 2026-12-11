@@ -1,0 +1,70 @@
+{
+  "engine": "kokoro",
+  "voice": "bm_lewis",
+  "speed": 1,
+  "imageGen": "off",
+  "onlineImages": false,
+  "era": "au_lac",
+  "profiles": [
+    "16x9"
+  ],
+  "voices": {
+    "King An Duong": "am_michael",
+    "Golden Turtle": "bm_lewis",
+    "Cao Lo": "am_adam",
+    "My Chau": "af_heart",
+    "Trong Thuy": "am_fenrir",
+    "Trieu Da": "am_onyx",
+    "White Rooster Spirit": {
+      "voice": "am_fenrir",
+      "pitch": -2
+    },
+    "The Old Man": "bm_george",
+    "The Villagers": "am_puck",
+    "The Qin Soldiers": {
+      "voice": "am_onyx",
+      "pitch": -2
+    }
+  },
+  "speakers": {
+    "King An Duong": [
+      "an_duong_vuong"
+    ],
+    "Cao Lo": [
+      "cao_lo"
+    ],
+    "My Chau": [
+      "my_chau"
+    ],
+    "Trong Thuy": [
+      "trong_thuy"
+    ],
+    "Trieu Da": [
+      "trieu_da"
+    ],
+    "Golden Turtle": [
+      "rua_vang"
+    ],
+    "The Old Man": [
+      "cu_gia"
+    ],
+    "White Rooster Spirit": [
+      "bach_ke_tinh"
+    ],
+    "The Villagers": [
+      "dan_lang"
+    ],
+    "The Qin Soldiers": [
+      "giac_tan"
+    ]
+  },
+  "thumbnail": {
+    "title": "King An Duong Builds Co Loa Citadel",
+    "subtitle": "Vietnamese Folk Tales"
+  },
+  "style": "dong_ho",
+  "brand": {
+    "intro": "trong_dong",
+    "outro": "trong_dong"
+  }
+}

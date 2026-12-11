@@ -1,0 +1,135 @@
+{
+  "narration": "Tối hôm ấy, nhà phú ông vừa làm cỗ xong. Trên chiếc mâm gỗ ở gian bếp còn bánh dày, xôi gấc, đĩa cá kho và bát chè. Ánh đèn dầu lung linh. Chuột Phố (hớn hở): \"Cỗ đây rồi! Mời cậu ăn thỏa thích!\" Chuột Đồng (mừng rỡ): \"Thơm quá! Tớ chưa thấy mâm cỗ nào đẹp thế này!\"",
+  "plan": {
+    "set": "village",
+    "time": "night",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "chuot_pho",
+        "place": "left",
+        "enter": "none",
+        "act": "call",
+        "face": "happy",
+        "then": "point",
+        "thenFace": "happy"
+      },
+      {
+        "id": "chuot_dong",
+        "place": "right",
+        "enter": "none",
+        "act": "raise",
+        "face": "joy",
+        "then": "cheer",
+        "thenFace": "joy"
+      }
+    ],
+    "fx": [
+      "glow",
+      "sparkle"
+    ],
+    "objects": [
+      "rice",
+      "bowls"
+    ],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 14.833333333333334,
+  "time": "night",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": [
+      {
+        "type": "rice",
+        "x": 300
+      },
+      {
+        "type": "bowls",
+        "x": 520
+      }
+    ]
+  },
+  "cast": [
+    {
+      "id": "chuot_pho",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#b8bcc4"
+      },
+      "x": -520,
+      "scale": 0.9,
+      "facing": 1
+    },
+    {
+      "id": "chuot_dong",
+      "type": "animal",
+      "look": {
+        "species": "mouse",
+        "color": "#8a6a4a"
+      },
+      "x": 520,
+      "scale": 0.9,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "chuot_pho",
+      "at": 0,
+      "do": "call",
+      "face": "happy",
+      "talk": 1,
+      "move": {
+        "by": 540,
+        "ease": "linear"
+      },
+      "dur": 14.833333333333334
+    },
+    {
+      "actor": "chuot_pho",
+      "at": 7.42,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 0,
+      "do": "raise",
+      "face": "joy"
+    },
+    {
+      "actor": "chuot_dong",
+      "at": 7.42,
+      "do": "cheer",
+      "face": "joy"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "glow",
+      "on": "chuot_pho",
+      "at": 4.45,
+      "dur": 8.9
+    },
+    {
+      "fx": "sparkle",
+      "on": "chuot_pho",
+      "at": 4.45,
+      "dur": 8.9
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "chuot_pho",
+        "chuot_dong"
+      ],
+      "push": 0.06
+    }
+  ]
+}

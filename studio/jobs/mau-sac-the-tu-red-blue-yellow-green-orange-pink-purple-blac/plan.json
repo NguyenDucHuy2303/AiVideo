@@ -1,0 +1,612 @@
+{
+  "title": "Nhà mất màu? Frog, Apple, Banana, Ball, Fish, Teddy Bear | Học màu sắc",
+  "answer": "frog = con ếch, apple = quả táo, banana = quả chuối, ball = quả bóng, fish = con cá, teddy bear = gấu bông",
+  "description": "Beo bỗng thấy cả nhà mất hết màu, và cả nhà cùng đi tìm màu sắc, cho đến khi bí mật của chiếc kính được bật mí. Bé học các từ tiếng Anh frog, apple, banana, ball, fish, teddy bear cùng các màu green, red, yellow, blue, orange, brown, pink, purple, black, white.",
+  "thumbnail": "Beo thấy nhà đen trắng",
+  "words": [
+    {
+      "en": "frog",
+      "vi": "con ếch"
+    },
+    {
+      "en": "apple",
+      "vi": "quả táo"
+    },
+    {
+      "en": "banana",
+      "vi": "quả chuối"
+    },
+    {
+      "en": "ball",
+      "vi": "quả bóng"
+    },
+    {
+      "en": "fish",
+      "vi": "con cá"
+    },
+    {
+      "en": "teddy bear",
+      "vi": "gấu bông"
+    }
+  ],
+  "story": true,
+  "scenes": [
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ôi không! Nhà mình mất hết màu rồi! Toàn đen với trắng!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Hả? Nhà mình vẫn nhiều màu mà Beo?"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Không mà! Cái gì cũng xám xịt!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Được rồi. Anh em mình đi tìm từng màu cho Beo xem."
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ơ! Có gì nhảy kìa!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Ếch",
+          "how": "",
+          "text": "Ribbit! I am a frog!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Frog! Là con ếch!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nói cùng Bối nào: Frog!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Giỏi quá! Ếch màu green, xanh lá!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em thấy nó màu xám à."
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Ếch",
+          "how": "",
+          "text": "Ribbit! The colors are in the garden! Follow me!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Ếch bảo màu sắc ở ngoài vườn đó!"
+        },
+        {
+          "who": "Táo",
+          "how": "",
+          "text": "Hi! I am an apple!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Apple! Là quả táo!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nói cùng Bối nào: Apple!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Giỏi lắm! Táo màu red, màu đỏ!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em thấy... hơi xám."
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Nhìn nè! Anh tìm được cái này!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Đây là banana, quả chuối!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Banana! Chuối!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Banana!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giỏi lắm! Chuối màu yellow, màu vàng."
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Úi! Trơn quá!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Anh Hùng ngã kìa!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Nhìn kìa! Có quả bóng lăn tới!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đây là ball, quả bóng."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ball! Bóng!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Ball!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Giỏi lắm! Bóng màu blue, xanh dương."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em đá bóng xám nè!"
+        }
+      ]
+    },
+    {
+      "beat": "garden",
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Cái nơ của chị màu pink, hồng nè!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Áo anh màu purple, tím nha!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Hồng, tím... em thấy xám hết!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ơ, sao Hùng cứ cười hoài vậy?"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Hì hì, đâu có! Vào bếp thôi!"
+        }
+      ]
+    },
+    {
+      "beat": "kitchen",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Trong bếp có gì lấp lánh kìa!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Đây là fish, con cá!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Fish! Cá!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Fish!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Giỏi lắm! Cá màu orange, màu cam."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Cá xám bơi kìa!"
+        }
+      ]
+    },
+    {
+      "beat": "kitchen",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Có hộp quà cho Beo nè!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Quà! Mở đi anh!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Đây là teddy bear, gấu bông!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Teddy bear! Gấu bông!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Các bạn nói cùng Beo nào: Teddy bear!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[3s]"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Giỏi lắm! Gấu màu brown, màu nâu."
+        }
+      ]
+    },
+    {
+      "beat": "kitchen",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Sao gấu cũng màu xám vậy?"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Beo ơi, trên mặt em có gì kìa!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ơ! Kính đen trắng của anh Hùng!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Hì hì! Anh đeo cho em lúc em ngủ đó!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Hùng ơi, nghịch quá đấy!"
+        }
+      ]
+    },
+    {
+      "beat": "kitchen",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Wow! Nhà mình nhiều màu quá!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Kính đó chỉ có black và white, đen với trắng."
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Xin lỗi Beo nha. Anh chỉ đùa thôi."
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Không sao! Giờ em biết đủ màu rồi!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Em thích nhà mình đầy màu sắc nhất!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Anh em mình cũng vậy."
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Giờ chơi trò nhớ lại các bạn nào!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Ai đây nào? Đoán đi!"
+        },
+        {
+          "who": "Ếch",
+          "how": "",
+          "text": "Frog!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Frog! Xanh lá!"
+        },
+        {
+          "who": "Táo",
+          "how": "",
+          "text": "Apple!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Apple! Màu đỏ!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Banana!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Banana! Màu vàng!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Tiếp nào! Ai đây?"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Ball!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Ball! Xanh dương!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Fish!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Fish! Màu cam!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Teddy bear!"
+        },
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Teddy bear! Màu nâu!"
+        }
+      ]
+    },
+    {
+      "beat": "living",
+      "parts": [
+        {
+          "who": "Huy",
+          "how": "",
+          "text": "Các bạn nhớ bấm đăng ký kênh Huy Kể Chuyện để xem tập sau nhé!"
+        },
+        {
+          "who": "Hùng",
+          "how": "",
+          "text": "Tập sau anh có trò còn vui hơn nữa!"
+        },
+        {
+          "who": "Beo",
+          "how": "",
+          "text": "Lại trò gì nữa? Em sợ lắm!"
+        },
+        {
+          "who": "Bối",
+          "how": "",
+          "text": "Hẹn gặp lại các bạn nha!"
+        },
+        {
+          "who": "",
+          "how": "",
+          "text": "[2s]"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "name": "Huy",
+      "role": "anh cả"
+    },
+    {
+      "name": "Hùng",
+      "role": "em trai"
+    },
+    {
+      "name": "Bối",
+      "role": "bé gái 8 tuổi"
+    },
+    {
+      "name": "Beo",
+      "role": "bé trai 5 tuổi"
+    },
+    {
+      "name": "Ếch",
+      "role": "frog"
+    },
+    {
+      "name": "Táo",
+      "role": "red apple"
+    }
+  ],
+  "facts": []
+}

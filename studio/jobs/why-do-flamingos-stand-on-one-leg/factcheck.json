@@ -1,0 +1,28 @@
+{
+  "issues": [
+    {
+      "scene": 3,
+      "quote": "Resting is part of the story.",
+      "problem": "The sources do not say that resting is part of the answer. They say only that one leg takes less energy than two. This could leave children thinking the 'tired legs' guess is confirmed.",
+      "fix": "That is a really good guess, Bối. Scientists found that one leg takes less energy for a flamingo. But why would one leg be less tiring than two?"
+    },
+    {
+      "scene": 27,
+      "quote": "Standing on one leg takes less energy, so the flamingo can keep more of its energy and warmth.",
+      "problem": "This is a non-sequitur. The sources say that one leg uses less energy. They do not say that this keeps the body warmer. Heat saving comes from tucking the leg into the feathers and from the leg's heat exchange, which are separate ideas.",
+      "fix": "Step four. Standing on one leg takes less energy, so the flamingo saves more of its energy."
+    },
+    {
+      "scene": 32,
+      "quote": "And tucking one leg into warm feathers helps them lose less heat while they stand in water.",
+      "problem": "Scene 15 says that only many scientists think this, and that they are still studying how big a part it plays. This line says it as settled fact, and it also sounds like the main reason.",
+      "fix": "Many scientists also think that tucking one leg into warm feathers helps them lose less heat while they stand in water."
+    },
+    {
+      "scene": 31,
+      "quote": "Your sleeve worked like flamingo feathers, keeping the heat in.",
+      "problem": "The test is misleading. The tucked hand was never in the water, so it stayed warm simply because it did not get wet and cold. The test does not show that a sleeve keeps heat in like feathers. It shows only that water cools a hand.",
+      "fix": "The hand in the water got cold, and the hand in your sleeve stayed warm because it stayed out of the water. A flamingo's tucked-up leg is out of the water too."
+    }
+  ]
+}

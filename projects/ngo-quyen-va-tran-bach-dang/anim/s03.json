@@ -1,0 +1,209 @@
+{
+  "narration": "Ở đất Đường Lâm có một chàng trai tên là Ngô Quyền. Cha chàng là ông Ngô Mân, người trông coi cả vùng Đường Lâm. Ngô Quyền lớn lên khỏe mạnh, thông minh, ai cũng khen chàng có trí có dũng. Ngô Quyền (quyết tâm): \"Thưa cha, con sẽ chăm luyện võ, học binh thư, để mai sau giữ gìn quê hương.\" Ngô Mân (tự hào): \"Tốt lắm, con trai của cha!\"",
+  "plan": {
+    "set": "village",
+    "time": "dusk",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "ngo_quyen",
+        "place": "left",
+        "enter": "none",
+        "act": "heroic",
+        "face": "determined",
+        "then": "talk",
+        "thenFace": "determined"
+      },
+      {
+        "id": "ngo_man",
+        "place": "right",
+        "enter": "none",
+        "act": "talk",
+        "face": "proud",
+        "then": "idle",
+        "thenFace": "proud"
+      }
+    ],
+    "fx": [
+      "sparkle"
+    ],
+    "objects": [],
+    "shot": "medium",
+    "grow": true
+  },
+  "era": "ngo_dinh_le",
+  "duration": 18.466666666666665,
+  "time": "dusk",
+  "mood": "calm",
+  "set": {
+    "name": "village",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "ngo_quyen",
+      "type": "human",
+      "look": {
+        "body": "man",
+        "build": "average",
+        "skin": "#d9a06c",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#8a4a32",
+            "trim": "#4a2e20",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#3a2a22",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a3a28",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#1a1a1a"
+        },
+        "face": {
+          "shape": "square",
+          "eyes": "almond",
+          "nose": "round",
+          "brows": "thick",
+          "mustache": "thin"
+        }
+      },
+      "x": -520,
+      "scale": 1,
+      "facing": 1
+    },
+    {
+      "id": "ngo_man",
+      "type": "human",
+      "look": {
+        "body": "elder",
+        "build": "slim",
+        "skin": "#d0a070",
+        "outfit": {
+          "type": "parts",
+          "top": {
+            "cut": "giao_linh",
+            "color": "#3b4f6b",
+            "trim": "#24344a",
+            "length": "knee",
+            "sleeves": "long",
+            "pattern": "none"
+          },
+          "lower": {
+            "type": "pants",
+            "color": "#2a3444",
+            "length": "ankle"
+          },
+          "belt": {
+            "color": "#5a5040",
+            "ends": true
+          }
+        },
+        "hair": {
+          "style": "bun",
+          "color": "#9a9a9a"
+        },
+        "beard": "#b8b8b8",
+        "prop": {
+          "type": "stick"
+        },
+        "face": {
+          "shape": "round",
+          "eyes": "round",
+          "nose": "round",
+          "brows": "thick",
+          "wrinkles": true,
+          "mustache": "thick"
+        }
+      },
+      "x": 520,
+      "scale": 1,
+      "facing": -1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "ngo_quyen",
+      "at": 0,
+      "do": "heroic",
+      "face": "determined"
+    },
+    {
+      "actor": "ngo_quyen",
+      "at": 9.23,
+      "do": "talk",
+      "face": "determined",
+      "talk": 1
+    },
+    {
+      "actor": "ngo_man",
+      "at": 0,
+      "do": "talk",
+      "face": "proud",
+      "talk": 1
+    },
+    {
+      "actor": "ngo_man",
+      "at": 9.23,
+      "do": "idle",
+      "face": "proud"
+    },
+    {
+      "actor": "ngo_quyen",
+      "at": 3.69,
+      "dur": 0.7,
+      "set": {
+        "scale": 1.2
+      },
+      "ease": "backOut"
+    },
+    {
+      "actor": "ngo_quyen",
+      "at": 8.31,
+      "dur": 0.7,
+      "set": {
+        "scale": 1.4
+      },
+      "ease": "backOut"
+    },
+    {
+      "actor": "ngo_quyen",
+      "at": 12.93,
+      "dur": 0.7,
+      "set": {
+        "scale": 1.6
+      },
+      "ease": "backOut"
+    }
+  ],
+  "fx": [
+    {
+      "fx": "sparkle",
+      "on": "ngo_quyen",
+      "at": 5.539999999999999,
+      "dur": 11.079999999999998
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "ngo_quyen"
+      ],
+      "share": 0.5,
+      "sizeLag": 0.6
+    }
+  ]
+}

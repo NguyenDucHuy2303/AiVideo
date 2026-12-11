@@ -1,0 +1,122 @@
+{
+  "slug": "vi-sao-van-luoi-cua-moi-nguoi-deu-doc-nhat-giong-nhu-dau-van",
+  "topic": "Vì sao vân lưỡi của mỗi người đều độc nhất, giống như dấu vân tay, và lưỡi là một khối cơ không có xương?",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-06T10:00:39.728Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-06T12:06:01.407Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-08T10:00:27.068Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (bản dài của Short đã làm)"
+    },
+    {
+      "at": "2026-12-08T10:15:21.501Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-08T10:15:32.704Z",
+      "status": "failed",
+      "info": "/home/huynguyen/.nvm/versions/node/v22.23.3/bin/node exited with 1"
+    },
+    {
+      "at": "2026-12-09T01:38:31.539Z",
+      "status": "approved",
+      "info": "làm lại: bộ đọc VieNeu đã sửa (ghim bản mô hình đã thử)"
+    },
+    {
+      "at": "2026-12-10T05:01:48.717Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-10T05:32:10.067Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-10T11:00:21.077Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-10T11:44:11.006Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-10T16:50:07.505Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-10T19:50:27.496Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (389 giây, không đen màn, đứng hình hay im lặng)"
+    }
+  ],
+  "kind": "qa-vi",
+  "summary": "Bản dài của Short \"Bạn có biết vân lưỡi của mỗi người đều độc nhất, giống như dấu vân tay, và lưỡi là một khối cơ không có xương?\"",
+  "wanted": true,
+  "fromShort": "ban-co-biet-van-luoi-cua-moi-nguoi-deu-doc-nhat-giong-nhu-da",
+  "by": "claude-opus",
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-10T11:44:11.003Z",
+    "perMinute": 0.3,
+    "byKind": {
+      "still": {
+        "count": 2,
+        "seconds": 11.5
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-10T19:50:27.495Z",
+    "mtimeMs": 1796903041398.2153,
+    "ok": true,
+    "problems": [],
+    "seconds": 389
+  },
+  "autoApproved": "2026-12-10T19:50:27.495Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Vân lưỡi có độc nhất như vân tay Vì sao lưỡi không có xương",
+      "publishAt": "2026-12-28T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.831Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Vân lưỡi có độc nhất như vân tay Vì sao lưỡi không có xương",
+        "publishAt": "2026-12-31T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.832Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Vân lưỡi có độc nhất như vân tay Vì sao lưỡi không có xương",
+        "publishAt": "2027-01-01T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.833Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Vân lưỡi có độc nhất như vân tay Vì sao lưỡi không có xương",
+        "publishAt": "2027-01-01T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.834Z"
+      }
+    ]
+  }
+}

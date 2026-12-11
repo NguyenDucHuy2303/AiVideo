@@ -1,0 +1,68 @@
+{
+  "narration": "Nhưng rồi bác Quạ ngẩng đầu lên, hít một hơi thật sâu. Quạ (quyết tâm): \"Không! Nản lòng thì chẳng làm được gì cả. Mình phải bình tĩnh, nghĩ cách!\" Bác đậu yên, nghiêng đầu bên này, nghiêng đầu bên kia mà suy nghĩ.",
+  "plan": {
+    "set": "field",
+    "time": "day",
+    "mood": "calm",
+    "actors": [
+      {
+        "id": "qua",
+        "place": "center",
+        "enter": "none",
+        "act": "sit",
+        "face": "determined",
+        "then": "worry",
+        "thenFace": "determined"
+      }
+    ],
+    "fx": [],
+    "objects": [],
+    "shot": "medium"
+  },
+  "era": "co_tich_lang_que",
+  "duration": 11.466666666666667,
+  "time": "day",
+  "mood": "calm",
+  "set": {
+    "name": "field",
+    "objects": []
+  },
+  "cast": [
+    {
+      "id": "qua",
+      "type": "animal",
+      "look": {
+        "species": "crow",
+        "color": "#1b2230"
+      },
+      "x": 0,
+      "scale": 1,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "qua",
+      "at": 0,
+      "do": "sit",
+      "face": "determined"
+    },
+    {
+      "actor": "qua",
+      "at": 5.73,
+      "do": "worry",
+      "face": "determined"
+    }
+  ],
+  "fx": [],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "qua"
+      ],
+      "push": 0.06
+    }
+  ]
+}

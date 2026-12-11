@@ -1,0 +1,148 @@
+{
+  "slug": "hai-chu-de-qua-cau",
+  "topic": "Hai chú dê qua cầu",
+  "status": "done",
+  "notes": [],
+  "history": [
+    {
+      "at": "2026-12-10T09:22:30.288Z",
+      "status": "writing"
+    },
+    {
+      "at": "2026-12-10T09:27:14.735Z",
+      "status": "review"
+    },
+    {
+      "at": "2026-12-10T10:00:22.754Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (điểm 6.8/10)"
+    },
+    {
+      "at": "2026-12-10T10:07:56.021Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-10T10:38:14.851Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
+    },
+    {
+      "at": "2026-12-10T13:55:45.935Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-10T16:02:02.219Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-10T18:09:31.148Z",
+      "status": "video",
+      "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-10T19:51:33.810Z",
+      "status": "done",
+      "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (368 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-10T21:10:32.467Z",
+      "status": "done",
+      "info": "bản tiếng Anh: giọng xong"
+    },
+    {
+      "at": "2026-12-10T23:49:59.659Z",
+      "status": "done",
+      "info": "bản tiếng Anh: xong"
+    }
+  ],
+  "kind": "ngụ ngôn",
+  "era": "co_tich_lang_que",
+  "summary": "Hai chú dê gặp nhau giữa chiếc cầu gỗ hẹp bắc qua suối, mỗi bên đều đòi bạn phải lùi lại nhường mình đi trước. Cả hai đều không chịu nhường, cứ húc nhau giữa cầu. Cuối cùng cả hai trượt chân rơi tòm xuống nước, ướt như chuột lột. Một chú dê khác đến sau nhường đường cho bạn, nên cả hai qua cầu an toàn. Bài học: biết nhường nhịn nhau thì việc gì cũng êm xuôi.",
+  "by": "claude-opus",
+  "art": {
+    "style": "mau_nuoc",
+    "intro": "sach_truyen",
+    "outro": "sach_truyen",
+    "suggest": {
+      "style": "mau_nuoc",
+      "intro": "sach_truyen",
+      "outro": "sach_truyen",
+      "why": "Truyện ngụ ngôn nhẹ nhàng về các chú dê, thiên nhiên làng quê êm dịu nên hợp nét màu nước mềm, còn cuốn sách mở ra hợp với mở đầu và kết thúc truyện.",
+      "by": "brain"
+    }
+  },
+  "score": {
+    "value": 6.8,
+    "why": "Điểm mạnh: mở đầu bằng câu hỏi gần gũi, cốt truyện rõ, lặp lại vui tai, bài học nhường nhịn dễ hiểu, dễ dựng với nhân vật dê và cây cầu; điểm yếu: đây là ngụ ngôn quốc tế quen thuộc (Hai con dê qua cầu) chứ không phải truyện Việt, đoạn cãi nhau lặp hơi dài, phần \"lục súc/trò bịt mắt bắt dê\" chêm vào làm loãng mạch và tư liệu dân gian khá lỏng, nên sức khác biệt cho kênh truyện Việt chưa cao.",
+    "hash": "b7fe09d9c5335af8"
+  },
+  "autoPicked": true,
+  "inspect": {
+    "at": "2026-12-10T16:02:02.218Z",
+    "perMinute": 7.2,
+    "byKind": {
+      "speaker-off": {
+        "count": 41,
+        "seconds": 102.4
+      },
+      "prop-face": {
+        "count": 1,
+        "seconds": 0.5
+      },
+      "head-cut": {
+        "count": 1,
+        "seconds": 0.5
+      }
+    }
+  },
+  "shorts": [
+    "shorts/1.mp4",
+    "shorts/2.mp4",
+    "shorts/3.mp4"
+  ],
+  "autoCheck": {
+    "at": "2026-12-10T19:51:33.809Z",
+    "mtimeMs": 1796918506705.6912,
+    "ok": true,
+    "problems": [],
+    "seconds": 368
+  },
+  "autoApproved": "2026-12-10T19:51:33.809Z",
+  "exported": {
+    "long": {
+      "dir": "/home/huynguyen/youtube/Hai Chú Dê Qua Cầu",
+      "publishAt": "2026-12-30T12:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.891Z"
+    },
+    "shorts": [
+      {
+        "dir": "/home/huynguyen/youtube/Hai Chú Dê Qua Cầu",
+        "publishAt": "2027-01-02T10:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.893Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Hai Chú Dê Qua Cầu",
+        "publishAt": "2027-01-03T00:30:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.896Z"
+      },
+      {
+        "dir": "/home/huynguyen/youtube/Hai Chú Dê Qua Cầu",
+        "publishAt": "2027-01-03T05:00:00.000Z",
+        "channel": "huy-ke-chuyen",
+        "at": "2026-12-11T03:22:44.900Z"
+      }
+    ],
+    "en": {
+      "dir": "/home/huynguyen/youtube/Hai Chú Dê Qua Cầu",
+      "publishAt": "2026-12-31T01:30:00.000Z",
+      "channel": "huy-ke-chuyen",
+      "at": "2026-12-11T03:22:44.905Z"
+    }
+  },
+  "english": "done"
+}
