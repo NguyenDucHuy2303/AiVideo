@@ -1,0 +1,76 @@
+{
+  "title": "Ruộng ngô chống quạ: 6 mẹo siêu khôn",
+  "treasure": "corn",
+  "villain": "crow",
+  "ending": "stall",
+  "lines": [
+    {
+      "say": "Ruộng ngô này… / quạ nhìn cũng sợ! / Xây thế nào?",
+      "beat": "hook"
+    },
+    {
+      "say": "Mai là phiên chợ Tết! / Đàn quạ / đã đánh hơi thấy / *ruộng ngô* của bạn!",
+      "beat": "threat",
+      "threat": "arrive",
+      "beo": "startle"
+    },
+    {
+      "say": "Chúng sà xuống mổ ngô? / Bạn dựng / *bù nhìn rơm*!",
+      "beat": "build",
+      "threat": "arrive",
+      "build": "scarecrow",
+      "beo": "copy"
+    },
+    {
+      "say": "Quạ biết bù nhìn đứng im? / Bạn thả / *diều diều hâu*!",
+      "beat": "build",
+      "threat": "fly",
+      "build": "kite",
+      "beo": "fall"
+    },
+    {
+      "say": "Chúng đáp xuống, / đi bộ vào? / Bạn đặt / *cú mèo giả*!",
+      "beat": "build",
+      "threat": "walk",
+      "build": "decoy",
+      "beo": "hide",
+      "time": "dusk"
+    },
+    {
+      "say": "Đêm xuống, / chúng rón rén? / Bạn treo / *chuông vỏ ốc*!",
+      "beat": "build",
+      "threat": "sneak",
+      "build": "chime",
+      "beo": "sleep",
+      "time": "night"
+    },
+    {
+      "say": "Bão sắp vào! / Gió giật tung ngô? / Bạn dựng / *phên chắn gió*!",
+      "beat": "build",
+      "threat": "wind",
+      "build": "windbreak",
+      "beo": "dizzy",
+      "time": "storm"
+    },
+    {
+      "say": "Bão tan, / cả đàn lao xuống? / Bạn phủ / *lưới phủ ruộng*!",
+      "beat": "build",
+      "threat": "fly",
+      "build": "canopy",
+      "beo": "startle"
+    },
+    {
+      "say": "Chúng rình trên cao? / Bạn dựng / *tháp canh* có mèo!",
+      "beat": "build",
+      "threat": "fly",
+      "build": "tower",
+      "beo": "cheer"
+    },
+    {
+      "say": "Còn đàn quạ? / Chúng đành… / *xếp hàng mua ngô*!",
+      "beat": "end",
+      "build": "stall",
+      "beo": "cheer"
+    }
+  ]
+}

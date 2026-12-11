@@ -15,8 +15,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { FFMPEG, FFPROBE } from "../config.ts";
 import { run } from "../utils/process.ts";
-import { isFact } from "./qa.ts";
-import { jobDir, loadJob, saveJob, setStatus, type Job } from "./jobs.ts";
+import { isSolo, jobDir, loadJob, saveJob, setStatus, type Job } from "./jobs.ts";
 
 export interface VideoCheck { at: string; mtimeMs: number; ok: boolean; problems: string[]; seconds?: number }
 
@@ -75,7 +74,7 @@ export async function checkVideo(job: Job): Promise<VideoCheck> {
   await run("nice", ["-n", "15", FFMPEG, "-hide_banner", "-nostdin", "-threads", "2", "-i", file,
     "-vf", "scale=320:-2,fps=5,blackdetect=d=1.5:pix_th=0.10,freezedetect=n=0.003:d=8",
     "-af", "silencedetect=n=-45dB:d=4,volumedetect", "-f", "null", "-"], { timeoutMs: 15 * 60_000, onStderr: (c) => { log += c; } });
-  const problems = problemsOf({ fact: isFact(job.kind), width: v?.width ?? 0, height: v?.height ?? 0, hasAudio: streams.some((s) => s.codec_type === "audio"), seconds, log });
+  const problems = problemsOf({ fact: isSolo(job.kind), width: v?.width ?? 0, height: v?.height ?? 0, hasAudio: streams.some((s) => s.codec_type === "audio"), seconds, log });
   return { at: new Date().toISOString(), mtimeMs: st.mtimeMs, ok: !problems.length, problems, seconds: Math.round(seconds) };
 }
 

@@ -1,0 +1,72 @@
+{
+  "title": "Bánh chưng chống đàn dê đêm Giao thừa",
+  "treasure": "cake",
+  "villain": "goat",
+  "ending": "stall",
+  "lines": [
+    {
+      "say": "Mâm bánh chưng này… / sống sót đêm Giao thừa / thế nào?",
+      "beat": "hook",
+      "time": "night"
+    },
+    {
+      "say": "Đàn dê / đánh hơi thấy / mâm bánh chưng! / Mai bán chợ Tết!",
+      "beat": "threat",
+      "threat": "arrive",
+      "beo": "startle",
+      "time": "night"
+    },
+    {
+      "say": "Chúng húc tới? / Bạn cắm / *rào tre* dày cộp!",
+      "beat": "build",
+      "threat": "charge",
+      "build": "fence",
+      "time": "night"
+    },
+    {
+      "say": "Chúng nhảy qua rào? / Bạn đào / *hào chông*!",
+      "beat": "build",
+      "threat": "jump",
+      "build": "moat",
+      "beo": "dirt",
+      "time": "night"
+    },
+    {
+      "say": "Chúng leo rào? / Bạn bọc / *ống tre trơn*!",
+      "beat": "build",
+      "threat": "climb",
+      "build": "slick",
+      "time": "night"
+    },
+    {
+      "say": "Chúng lấy đà / nhảy vọt? / Bạn đặt / *ván lò xo*!",
+      "beat": "build",
+      "threat": "jump",
+      "build": "springboard",
+      "beo": "fall",
+      "time": "night"
+    },
+    {
+      "say": "Gió bão ập tới? / Bạn chắn / *phên tre*!",
+      "beat": "build",
+      "threat": "wind",
+      "build": "windbreak",
+      "beo": "startle",
+      "time": "storm"
+    },
+    {
+      "say": "Mưa xối xuống? / Bạn lợp / *mái che mưa*!",
+      "beat": "build",
+      "threat": "rain",
+      "build": "rain_roof",
+      "beo": "soaked",
+      "time": "storm"
+    },
+    {
+      "say": "Còn đàn dê? / Chúng đành… / *xếp hàng mua bánh*!",
+      "beat": "end",
+      "build": "stall",
+      "beo": "cheer"
+    }
+  ]
+}

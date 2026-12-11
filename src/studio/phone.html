@@ -82,7 +82,7 @@ const STAGE = { preparing: ["⏳ đang chuẩn bị Shorts", "#eee3cc"], ready: 
 const occOf = (j) => { const o = j.occasion; if (!o) return ""; const d = o.date.split("-").reverse().slice(0, 2).join("/");
   return `<br><span class="tag" style="background:#ffd6cc">${o.icon} ${esc(o.short)} ${d} · ${o.left ? `còn ${o.left} ngày` : "hôm nay"}${j.status === "review" ? ", duyệt sớm" : j.status === "done" ? ", đăng trước ngày này" : ""}</span>`; };
 const stageOf = (p) => p ? `<br><span class="tag" style="background:${STAGE[p.stage][1]}">${STAGE[p.stage][0]}</span>${p.stage !== "preparing" ? ` <small>YT ${p.by.youtube[0]}/${p.by.youtube[1]} · TikTok ${p.by.tiktok[0]}/${p.by.tiktok[1]} · FB ${p.by.facebook[0]}/${p.by.facebook[1]}</small>` : ""}` : "";
-const KIND = { qa: "Ask Huy · hỏi–đáp", "qa-vi": "Hỏi Huy · hỏi–đáp", lesson: "Học tiếng Anh cùng Huy", fact: "Short Did you know?", "fact-vi": "Short Bạn có biết?" };
+const KIND = { qa: "Ask Huy · hỏi–đáp", "qa-vi": "Hỏi Huy · hỏi–đáp", lesson: "Học tiếng Anh cùng Huy", fact: "Short Did you know?", "fact-vi": "Short Bạn có biết?", build: "Short Nâng cấp liên tục" };
 const QA = ["qa", "qa-vi", "fact", "fact-vi", "lesson"];
 let tab = localStorage.tab || "script", jobs = [], current = null, REVIEW_HOURS = 12;
 const $ = (s) => document.querySelector(s);

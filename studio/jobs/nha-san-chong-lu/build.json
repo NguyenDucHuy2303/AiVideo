@@ -1,0 +1,67 @@
+{
+  "title": "Nhà sàn chống lũ: Beo trôi một vòng!",
+  "treasure": "lamp_house",
+  "ending": "sleep",
+  "lines": [
+    {
+      "say": "Nhà sàn chống lũ này… / được dựng thế nào?",
+      "beat": "hook"
+    },
+    {
+      "say": "Nước lũ dâng, / sắp nuốt nhà tranh / và đồ chợ Tết!",
+      "beat": "threat",
+      "threat": "flood",
+      "beo": "startle"
+    },
+    {
+      "say": "Nước tràn thành vũng? / Bạn xếp / *bao cát*!",
+      "beat": "build",
+      "threat": "flood",
+      "build": "sandbags",
+      "beo": "soaked"
+    },
+    {
+      "say": "Nước ngập mắt cá? / Bạn đắp / *đê đất*!",
+      "beat": "build",
+      "threat": "flood",
+      "build": "dike",
+      "beo": "dirt",
+      "time": "dusk"
+    },
+    {
+      "say": "Bão sắp vào, / lũ ngập tới gối, / đê rỉ nước!",
+      "beat": "threat",
+      "threat": "flood",
+      "beo": "soaked",
+      "time": "storm"
+    },
+    {
+      "say": "Lũ ngập gối? / Bạn dựng / *nhà sàn cao*!",
+      "beat": "build",
+      "threat": "flood",
+      "build": "stilt_house",
+      "time": "storm"
+    },
+    {
+      "say": "Đồ chợ Tết kẹt sân? / Bạn thả / *bè chuối*!",
+      "beat": "build",
+      "threat": "flood",
+      "build": "raft",
+      "beo": "fall",
+      "time": "storm"
+    },
+    {
+      "say": "Beo nhảy lên bè, / trôi một vòng quanh sân!",
+      "beat": "threat",
+      "threat": "flood",
+      "beo": "dizzy",
+      "time": "storm"
+    },
+    {
+      "say": "Lũ cứ dâng đi! / Cả nhà ngủ ngon / dưới trời sao.",
+      "beat": "end",
+      "beo": "sleep",
+      "time": "night"
+    }
+  ]
+}

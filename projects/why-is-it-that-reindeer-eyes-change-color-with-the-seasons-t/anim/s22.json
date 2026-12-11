@@ -112,5 +112,12 @@
     },
     "reveal": 6.6
   },
-  "speakerShots": false
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/697ea92d53ff.png",
+    "size": [
+      768,
+      448
+    ]
+  }
 }

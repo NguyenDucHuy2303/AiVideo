@@ -40,6 +40,7 @@ export function hashtagsOf(lang: string, kind: string | undefined, platform: Pla
       : ["#AskHuy", "#HuyTellsTales", "#FolkTales", "#KidsStories", "#Vietnam"];
   } else if (kind === "lesson") tags = ["#HuyKeChuyen", "#HocTiengAnh", "#TiengAnhChoBe", "#hoathinh"];
   else if (kind === "qa-vi" || kind === "fact-vi") tags = ["#HuyKeChuyen", "#HoiHuy", "#BanCoBiet", "#KhoaHocChoBe", "#hoathinh"];
+  else if (kind === "build") tags = ["#HuyKeChuyen", "#NangCapLienTuc", "#hoathinh", "#thieunhi", "#BoiVaBeo"];
   else {
     const own = { "lịch sử": "#LichSuVietNam", "truyền thuyết": "#TruyenThuyet", "ngụ ngôn": "#NguNgon" }[kind ?? ""] ?? "#TruyenCoTich";
     tags = ["#HuyKeChuyen", own, "#TruyenThieuNhi", "#hoathinh", "#VietNam"];

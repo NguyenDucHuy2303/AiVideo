@@ -1,0 +1,70 @@
+{
+  "title": "Gà con chống cáo: Beo gõ nhầm kẻng!",
+  "treasure": "coop_hens",
+  "villain": "fox",
+  "ending": "friends",
+  "lines": [
+    {
+      "say": "Chuồng gà con này… / được xây thế nào?",
+      "beat": "hook"
+    },
+    {
+      "say": "Con cáo / đã đánh hơi thấy / *đàn gà con*! / Mai là phiên chợ Tết!",
+      "beat": "threat",
+      "threat": "arrive",
+      "beo": "startle",
+      "time": "dusk"
+    },
+    {
+      "say": "Cáo đi thẳng vào? / Bạn cắm / *rào tre* dày cộp!",
+      "beat": "build",
+      "threat": "walk",
+      "build": "fence",
+      "time": "dusk"
+    },
+    {
+      "say": "Cáo đào hang? / Bạn chôn / *lưới sắt*!",
+      "beat": "build",
+      "threat": "dig",
+      "build": "net",
+      "beo": "dirt",
+      "time": "dusk"
+    },
+    {
+      "say": "Cáo nhảy qua rào? / Bạn đặt / *ván lò xo*!",
+      "beat": "build",
+      "threat": "jump",
+      "build": "springboard",
+      "beo": "fall",
+      "time": "dusk"
+    },
+    {
+      "say": "Đêm xuống, / cáo lẻn vào? / Bạn dựng / *chuồng sàn cao*!",
+      "beat": "build",
+      "threat": "sneak",
+      "build": "coop",
+      "beo": "sleep",
+      "time": "night"
+    },
+    {
+      "say": "Cáo vẫn rón rén? / Bạn gắn / *kẻng báo động*!",
+      "beat": "build",
+      "threat": "sneak",
+      "build": "gong",
+      "beo": "copy",
+      "time": "night"
+    },
+    {
+      "say": "Beo gõ nhầm kẻng! / Cả nhà / giật mình tỉnh dậy!",
+      "beat": "threat",
+      "beo": "startle",
+      "time": "night"
+    },
+    {
+      "say": "Còn con cáo? / Nó ngồi canh / cho gà con ngủ!",
+      "beat": "end",
+      "beo": "cheer",
+      "time": "night"
+    }
+  ]
+}

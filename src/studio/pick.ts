@@ -13,7 +13,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { think } from "../brain/claude.ts";
-import { jobDir, loadJob, saveJob, setStatus, type Job } from "./jobs.ts";
+import { isSolo, jobDir, loadJob, saveJob, setStatus, type Job } from "./jobs.ts";
 import { jobOccasion } from "./occasions.ts";
 
 export interface Line {
@@ -29,14 +29,14 @@ export interface Line {
   /** Scripts kept written ahead, waiting for review (default: settings scriptsAhead). */
   ahead?: number;
   /** How new topics are found when the line runs low: stories, animal fables, or questions (qa.ts). */
-  propose?: "stories" | "fables" | "questions" | "facts" | "lessons";
+  propose?: "stories" | "fables" | "questions" | "facts" | "lessons" | "builds";
   /** English lessons: the formats it takes in turn (formats.ts; default: all of them). */
   formats?: string[];
   /** The YouTube channel it is published on (publish.ts), when not one of its own (default: the id). */
   channel?: string;
 }
 /** A line's way of finding topics (older settings without "propose": by its kinds). */
-export const proposerOf = (l: Line) => l.propose ?? (l.kinds?.includes("lesson") ? "lessons" : l.kinds?.some((k) => k === "fact" || k === "fact-vi") ? "facts" : l.kinds?.some((k) => k === "qa" || k === "qa-vi") ? "questions" : "stories");
+export const proposerOf = (l: Line) => l.propose ?? (l.kinds?.includes("build") ? "builds" : l.kinds?.includes("lesson") ? "lessons" : l.kinds?.some((k) => k === "fact" || k === "fact-vi") ? "facts" : l.kinds?.some((k) => k === "qa" || k === "qa-vi") ? "questions" : "stories");
 export interface PickSettings {
   at: string; lines: Line[]; /** (the user's days off: publish offDays) */ offDays?: number[];
   /** Days of videos each line keeps ready ahead of its posting (the user, 17/11/2026: "ready 2–3 days before"). */
@@ -51,6 +51,7 @@ export const PICK_DEFAULTS: PickSettings = {
     { id: "ask-huy-shorts", name: "Shorts \"Did you know?\" (Ask Huy)", kinds: ["fact"], perDay: 1, ahead: 3, propose: "facts", channel: "ask-huy" },
     { id: "hoc-tieng-anh", name: "Học tiếng Anh cùng Huy", kinds: ["lesson"], perDay: 1, ahead: 2, propose: "lessons", channel: "huy-ke-chuyen" },
     { id: "hoi-huy-shorts", name: "Shorts \"Bạn có biết?\" (Hỏi Huy)", kinds: ["fact-vi"], perDay: 1, ahead: 2, propose: "facts", channel: "huy-ke-chuyen" },
+    { id: "nang-cap", name: "Shorts \"Nâng cấp liên tục\" (Huy Kể Chuyện)", kinds: ["build"], perDay: 1, ahead: 4, propose: "builds", channel: "huy-ke-chuyen" },
     { id: "huy-ke-chuyen", name: "Huy Kể Chuyện (truyện, lịch sử)", perDay: 1, ahead: 6, propose: "stories" },
   ],
 };
@@ -76,7 +77,7 @@ export async function scoreJob(slug: string, log: (s: string) => void = () => {}
     job: slug, step: "score", model: "sonnet", schema: SCHEMA,
     system: "Bạn là biên tập viên của các kênh YouTube hoạt hình cho trẻ em. Bạn chấm kịch bản thẳng thắn và công bằng.",
     prompt: [
-      `Chấm kịch bản dưới đây từ 1 đến 10 (số thập phân được) để chọn kịch bản nào làm thành video trước. ${job.kind === "lesson" ? "Loạt \"Học tiếng Anh cùng Huy\" dạy tiếng Anh cho trẻ Việt 5–9 tuổi." : qa ? "Kênh hỏi–đáp \"Ask Huy\" / \"Hỏi Huy\" cho trẻ 6–12 tuổi." : "Kênh \"Huy Kể Chuyện\", truyện cổ tích, truyền thuyết và lịch sử Việt Nam cho trẻ 4–10 tuổi."}`,
+      `Chấm kịch bản dưới đây từ 1 đến 10 (số thập phân được) để chọn kịch bản nào làm thành video trước. ${job.kind === "build" ? "Loạt Shorts hoạt hình \"Nâng cấp liên tục\" (kênh Huy Kể Chuyện, trẻ 4–10 tuổi): bé Bối tự tay dựng từng nâng cấp chống một mối nguy leo thang; chấm theo: có cái để mất thật, mỗi câu một nguy mới khôn hơn, nâng cấp trả lời đúng nguy đó, kết bất ngờ." : job.kind === "lesson" ? "Loạt \"Học tiếng Anh cùng Huy\" dạy tiếng Anh cho trẻ Việt 5–9 tuổi." : qa ? "Kênh hỏi–đáp \"Ask Huy\" / \"Hỏi Huy\" cho trẻ 6–12 tuổi." : "Kênh \"Huy Kể Chuyện\", truyện cổ tích, truyền thuyết và lịch sử Việt Nam cho trẻ 4–10 tuổi."}`,
       "Tiêu chí: hấp dẫn trẻ em từ câu đầu (giữ chân người xem), đúng sự thật và tư liệu, hợp lứa tuổi, mạch lạc và đủ ý, dễ dựng thành hình, có sức lan tỏa (chủ đề nhiều người tìm).",
       "why: một câu tiếng Việt nêu điểm mạnh và điểm yếu chính.", "", script,
     ].join("\n"),
@@ -124,7 +125,7 @@ export function pending(j: Job, now = new Date()): boolean {
   // (a film held back from posting, publishHold, is not coming out: it must not stop its line,
   // 18/11/2026, the held sample episode kept "Học tiếng Anh" from making any other)
   if (j.status !== "done" || j.publishHold) return false;
-  const out = j.kind === "fact" || j.kind === "fact-vi" ? j.published?.shorts?.[0] : j.published?.long;
+  const out = isSolo(j.kind) ? j.published?.shorts?.[0] : j.published?.long;
   return !out || new Date(out.publishAt) > now;
 }
 

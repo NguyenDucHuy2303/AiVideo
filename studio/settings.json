@@ -87,6 +87,18 @@
         "perWeek": 2
       },
       {
+        "id": "nang-cap",
+        "name": "Shorts \"Nâng cấp liên tục\" (Huy Kể Chuyện)",
+        "kinds": [
+          "build"
+        ],
+        "perDay": 1,
+        "ahead": 4,
+        "propose": "builds",
+        "channel": "huy-ke-chuyen",
+        "perWeek": 7
+      },
+      {
         "id": "huy-ke-chuyen",
         "name": "Huy Kể Chuyện (truyện, lịch sử)",
         "perDay": 1,

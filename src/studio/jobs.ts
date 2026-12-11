@@ -15,6 +15,8 @@ import { STUDIO_DIR } from "../brain/claude.ts";
 import type { Art } from "./art.ts";
 
 export const JOBS_DIR = path.join(STUDIO_DIR, "jobs");
+/** A video that is a Short by itself, nothing cut from it: "Did you know?" / "Bạn có biết?", "Nâng cấp liên tục" (build). */
+export const isSolo = (kind?: string) => kind === "fact" || kind === "fact-vi" || kind === "build";
 
 export type JobStatus = "writing" | "review" | "rewrite" | "approved" | "producing" | "video" | "fix" | "done" | "rejected" | "failed";
 
@@ -109,7 +111,7 @@ export async function saveJob(job: Job): Promise<void> {
  * (the user's rule, 18/11/2026). A "Did you know?" Short is its own video.
  */
 export const onYouTube = (job: Job): boolean =>
-  !!(job.kind === "fact" || job.kind === "fact-vi" ? job.published?.shorts?.[0]?.url : job.published?.long?.url);
+  !!(isSolo(job.kind) ? job.published?.shorts?.[0]?.url : job.published?.long?.url);
 
 export async function setStatus(job: Job, status: JobStatus, info?: string): Promise<Job> {
   job.status = status;

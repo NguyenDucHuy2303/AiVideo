@@ -1,0 +1,69 @@
+{
+  "title": "Tổ ong chống kiến lửa",
+  "treasure": "hive",
+  "villain": "ant",
+  "ending": "stall",
+  "lines": [
+    {
+      "say": "Tổ ong chống / kiến lửa này… / được xây thế nào?",
+      "beat": "hook"
+    },
+    {
+      "say": "Kiến lửa / đánh hơi thấy / hũ mật cả mùa! / Mai là chợ Tết!",
+      "beat": "threat",
+      "threat": "arrive",
+      "beo": "startle"
+    },
+    {
+      "say": "Chúng bò tới? / Bạn cắm / *rào tre* dày cộp!",
+      "beat": "build",
+      "threat": "walk",
+      "build": "fence",
+      "beo": "dirt"
+    },
+    {
+      "say": "Chúng leo rào? / Bạn bọc / *ống tre* trơn tuột!",
+      "beat": "build",
+      "threat": "climb",
+      "build": "slick",
+      "beo": "fall"
+    },
+    {
+      "say": "Chúng tràn / thành đàn đen kịt? / Bạn đào / *hào chông*!",
+      "beat": "build",
+      "threat": "swarm",
+      "build": "moat",
+      "beo": "dirt"
+    },
+    {
+      "say": "Bão sắp vào, / mưa như trút? / Bạn lợp / *mái che mưa*!",
+      "beat": "build",
+      "threat": "rain",
+      "build": "rain_roof",
+      "beo": "soaked",
+      "time": "storm"
+    },
+    {
+      "say": "Gió giật tung tổ ong? / Bạn dựng / *phên chắn gió*!",
+      "beat": "build",
+      "threat": "wind",
+      "build": "windbreak",
+      "beo": "dizzy",
+      "time": "storm"
+    },
+    {
+      "say": "Đêm xuống, / kiến bò vòng chân bàn? / Bạn đặt / *bát nước*!",
+      "beat": "build",
+      "threat": "swarm",
+      "build": "bowls",
+      "beo": "soaked",
+      "time": "night"
+    },
+    {
+      "say": "Còn đàn kiến? / Chúng đành… / *xếp hàng mua mật*!",
+      "beat": "end",
+      "build": "stall",
+      "beo": "cheer"
+    }
+  ]
+}

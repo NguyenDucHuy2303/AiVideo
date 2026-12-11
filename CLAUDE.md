@@ -40,11 +40,17 @@ Kênh thứ hai **Ask Huy** (tiếng Anh, trẻ 6–12, mỗi video trả lời 
 - Bài mới lấy khuôn lâu chưa dùng nhất trong `pick.lines[].formats` của dòng, rồi bộ não tìm chủ đề hợp khuôn. Đổi khuôn trên trang duyệt thì viết lại kịch bản.
 - `[3s]` trong kịch bản là khoảng lặng cho trẻ trả lời: màn hình hiện đồng hồ, `class="answer"`/`"shadow"` trên bảng hiện sau khoảng lặng (`runtime/board.js`). Câu nhân vật nói toàn tiếng Anh đọc bằng giọng Kokoro của nhân vật đó (`"Bối@en"` trong `voices`, như trên Ask Huy).
 
+**Shorts "Nâng cấp liên tục"** (job `kind: "build"`, dòng `nang-cap`, Huy Kể Chuyện, 7 bài/tuần từ 11/12/2026; mỗi video dài chỉ còn cắt 2 Short để nhường chỗ): hoạt hình dọc 9:16 dài 40–50 giây, mặt đất bổ đôi, bé Bối tự tay dựng từng nâng cấp (vồ, xẻng, xô) chống một mối nguy khôn dần; Beo phụ và bị vạ lây. Khuôn theo clip mẫu 8,1 triệu lượt xem: có cái để mất thật, mỗi câu một nguy mới và một nâng cấp trả lời nó, kết bất ngờ.
+- `src/studio/buildlib.ts`: danh mục cho bộ não: 42 công trình (cách dựng, chặn được gì), 9 thứ cần bảo vệ, 9 loài phá, 6 kiểu thời tiết. Thêm công trình: vẽ trong `runtime/cutbuild.js` (từng phần bằng `part`) rồi khai ở đây.
+- `src/studio/buildshort.ts`: bộ não đề xuất (~3k token mỗi lượt) và viết kịch bản (~10–11k token mỗi bài); giọng VieNeu "Adam bựa" tốc độ 1,12; Whisper chia giờ từng chữ (`src/tts/words_worker.py`); render 3 cảnh cùng lúc; nhạc nền nhỏ lại khi có giọng; tiếng thu thật trong `assets/sfx/` (CC0/PD, nguồn ở `NGUON.txt`); phụ đề to theo từng chữ; -14 LUFS.
+- `src/studio/buildstage.ts`: dàn cảnh không tốn token. Nhát vồ cuối rơi đúng lúc đọc tên công trình (`*từ khóa*`). **Bối và Beo luôn có trong khung** (luật người dùng). Câu đầu khoe pháo đài đã xong. `checkScript` chặn công trình không chặn được nguy, loài làm việc không làm được, câu quá dài.
+- Hình: `runtime/cutaway.js` (đất bổ đôi, chuột, rào, lưới…), `runtime/cutbuild.js` (thư viện công trình, lũ dâng, vật nổi), `fx.js` (rain, hail, wind, storm), bầu trời `storm` trong `stage.js`. Bản thử làm tay: `scripts/cutaway-thu/`.
+
 Mỗi **dòng nội dung** khai báo trong `studio/settings.json` → `pick.lines`, gồm `kinds`, `perWeek` (số video mỗi tuần, sửa trên tab Đăng YouTube), `ahead`, `propose`.
 - Dịp lễ (`src/studio/occasions.ts`): bài hợp dịp sắp tới được làm trước, và được tự chọn từ 14 đến 2 ngày trước dịp.
 - Studio tự tìm chủ đề khi sắp hết kịch bản.
 - 17:00 tự chọn kịch bản điểm cao nhất nếu người dùng chưa chọn đủ (`src/studio/pick.ts`). Từ 17/11/2026 mỗi dòng **giữ sẵn video cho `pick.leadDays` (3) ngày tới** (`needAhead`): thiếu thì duyệt bù, tối đa 3 bài mỗi dòng mỗi ngày. Người dùng không muốn "ngày nào chuẩn bị ngày đó".
-- **Mọi Short "Did you know?"/"Bạn có biết?" đều có bản dài** (`src/studio/longs.ts`, không tốn token): Short vừa được duyệt là studio tạo bài hỏi–đáp `qa`/`qa-vi` cùng chủ đề ("Bạn có biết X?" → "Vì sao X?"), `job.wanted` nên 17:00 chọn trước trong phần của dòng. Video dài là chính, mỗi video dài tự cắt 3 Short; Short riêng: Ask Huy 3, Hỏi Huy 2 bài/tuần (kênh Huy Kể Chuyện đã đủ 7 video dài/tuần).
+- **Mọi Short "Did you know?"/"Bạn có biết?" đều có bản dài** (`src/studio/longs.ts`, không tốn token): Short vừa được duyệt là studio tạo bài hỏi–đáp `qa`/`qa-vi` cùng chủ đề ("Bạn có biết X?" → "Vì sao X?"), `job.wanted` nên 17:00 chọn trước trong phần của dòng. Video dài là chính, mỗi video dài tự cắt 2 Short (`SHORTS_PER_LONG`, từ 11/12/2026; trước đó 3); Short riêng: Ask Huy 3, Hỏi Huy 2 bài/tuần (kênh Huy Kể Chuyện đã đủ 7 video dài/tuần).
 - Video chờ duyệt quá `review.videoHours` (12) giờ: kiểm tra máy móc rồi tự duyệt (`src/studio/autoreview.ts`, không tốn token).
 
 Tài liệu chi tiết:

@@ -212,7 +212,7 @@ function drawList() {
   $("#list").innerHTML = list.length ? list.map((j) => `
     <div class="job ${current === j.slug ? "on" : ""}" onclick="show('${j.slug}')">
       <b>${esc(j.topic)}</b>
-      <small>${j.kind === "qa" ? "hỏi–đáp (tiếng Anh)" : j.kind === "qa-vi" ? "hỏi–đáp (tiếng Việt)" : j.kind === "lesson" ? `Học tiếng Anh cùng Huy${j.lessonFormat ? ` · ${j.lessonFormat.icon} ${esc(j.lessonFormat.name)}` : ""}` : j.kind === "fact" ? "Short Did you know? (Ask Huy)" : j.kind === "fact-vi" ? "Short Bạn có biết? (Hỏi Huy)" : `${esc(j.kind || "")} · ${esc(j.era || "")}`} · ${fmt(j.tokens)} token${j.score ? ` · ${j.score.value}/10` : ""}${j.autoPicked ? " · tự chọn" : ""}${j.fromShort ? " · 📺 bản dài của Short" : ""}${j.autoApproved ? " · studio tự duyệt video" : ""}${j.status === "video" && j.autoCheck && !j.autoCheck.ok ? " · ⚠ kiểm tra máy chưa đạt" : ""}</small><br>
+      <small>${j.kind === "qa" ? "hỏi–đáp (tiếng Anh)" : j.kind === "qa-vi" ? "hỏi–đáp (tiếng Việt)" : j.kind === "lesson" ? `Học tiếng Anh cùng Huy${j.lessonFormat ? ` · ${j.lessonFormat.icon} ${esc(j.lessonFormat.name)}` : ""}` : j.kind === "fact" ? "Short Did you know? (Ask Huy)" : j.kind === "fact-vi" ? "Short Bạn có biết? (Hỏi Huy)" : j.kind === "build" ? "Short Nâng cấp liên tục" : `${esc(j.kind || "")} · ${esc(j.era || "")}`} · ${fmt(j.tokens)} token${j.score ? ` · ${j.score.value}/10` : ""}${j.autoPicked ? " · tự chọn" : ""}${j.fromShort ? " · 📺 bản dài của Short" : ""}${j.autoApproved ? " · studio tự duyệt video" : ""}${j.status === "video" && j.autoCheck && !j.autoCheck.ok ? " · ⚠ kiểm tra máy chưa đạt" : ""}</small><br>
       ${occBadge(j)}${j.post ? `${postBadge(j.post)}<br>${postCounts(j.post)}` : `<span class="st ${j.status}">${STATUS[j.status] || j.status}</span>
       <small> ${ago(j.history.at(-1).at)}</small>`}
     </div>`).join("") : `<div class="empty">Trống.</div>`;
@@ -567,7 +567,7 @@ async function linesSection() {
   const { lines } = await fetch("/api/lines").then((r) => r.json());
   const sum = (ch) => lines.filter((l) => (l.channel === "ask-huy") === (ch === "ask-huy")).reduce((n, l) => n + l.perWeek, 0);
   return `<section><h3>Số video mỗi tuần</h3>
-    <p>Lúc 17:00 mỗi ngày, nếu bạn chưa duyệt đủ, studio tự chọn kịch bản điểm cao nhất, nhưng không quá số này trong 7 ngày và rải đều (3/tuần: hai, ba ngày một bài). Bài bạn tự duyệt cũng được tính. Chủ đề cho dịp lễ sắp tới (Noel, Tết…) được ưu tiên và không chờ lượt. Mỗi video dài còn được cắt thêm 3 Shorts.</p>
+    <p>Lúc 17:00 mỗi ngày, nếu bạn chưa duyệt đủ, studio tự chọn kịch bản điểm cao nhất, nhưng không quá số này trong 7 ngày và rải đều (3/tuần: hai, ba ngày một bài). Bài bạn tự duyệt cũng được tính. Chủ đề cho dịp lễ sắp tới (Noel, Tết…) được ưu tiên và không chờ lượt. Mỗi video dài còn được cắt thêm 2 Shorts.</p>
     <table><tr><th>Dòng nội dung</th><th>Kênh</th><th>Video/tuần</th><th>Kịch bản đang chờ duyệt</th></tr>
     ${lines.map((l) => `<tr><td>${esc(l.name)}</td><td>${l.channel === "ask-huy" ? "Ask Huy" : "Huy Kể Chuyện"}</td><td><input id="week-${l.id}" type="number" min="0" max="21" step="0.5" value="${l.perWeek}" style="width:70px" onchange="saveWeek('${l.id}')"></td><td>${l.waiting}</td></tr>`).join("")}
     <tr><td colspan="4" class="meta">Tổng mỗi tuần: Huy Kể Chuyện ${sum("huy-ke-chuyen")} video · Ask Huy ${sum("ask-huy")} video (chưa kể Shorts cắt ra; bản tiếng Anh của truyện đăng trên Huy Kể Chuyện ở giờ riêng).</td></tr></table></section>`;

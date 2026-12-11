@@ -5,7 +5,7 @@
  * the user away from home. No brain, no tokens.
  */
 import path from "node:path";
-import type { Job } from "./jobs.ts";
+import { isSolo, type Job } from "./jobs.ts";
 import { fileNameOf, longLabel, socialKey, uploadBy, type Exported, type PublishSettings, type Published, type What } from "./publish.ts";
 import { PLATFORM_NAME, platformsOf, type Platform } from "./social.ts";
 
@@ -27,7 +27,7 @@ export interface CalEntry {
   uploadBy?: string;
 }
 
-const isFact = (job: Job) => job.kind === "fact" || job.kind === "fact-vi";
+const isFact = (job: Job) => isSolo(job.kind);
 const labelOf = (job: Job, what: What, lang: "vi" | "en", index?: number) => what === "long" ? longLabel(lang) : what === "en" ? "Bản tiếng Anh" : isFact(job) ? "Short" : `Short ${index! + 1}`;
 
 /** Every video of one job with a time: posted (its record) or laid out (the export's). */

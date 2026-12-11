@@ -1,0 +1,65 @@
+{
+  "title": "Ruộng lúa sống sót qua mùa hạn",
+  "treasure": "rice",
+  "ending": "party",
+  "lines": [
+    {
+      "say": "Ruộng lúa này… / chống hạn thế nào?",
+      "beat": "hook"
+    },
+    {
+      "say": "Nắng gắt / nứt đất! / Mai chợ Tết, / cả nhà trông *lúa vàng*!",
+      "beat": "threat",
+      "threat": "drought",
+      "beo": "startle"
+    },
+    {
+      "say": "Đất nứt toác? / Bạn đào / *giếng nước* sâu hoắm!",
+      "beat": "build",
+      "threat": "drought",
+      "build": "well",
+      "beo": "dirt"
+    },
+    {
+      "say": "Ao cạn / trơ đáy? Bạn đào / *mương dẫn nước*!",
+      "beat": "build",
+      "threat": "drought",
+      "build": "canal",
+      "beo": "dirt"
+    },
+    {
+      "say": "Nước mương / chảy yếu? Bạn dựng / *cối xay gió*!",
+      "beat": "build",
+      "threat": "drought",
+      "build": "windmill",
+      "beo": "dizzy"
+    },
+    {
+      "say": "Lúa héo / từng hàng? Bạn đào / *hồ chứa nước*!",
+      "beat": "build",
+      "threat": "drought",
+      "build": "pond",
+      "beo": "fall",
+      "time": "dusk"
+    },
+    {
+      "say": "Hết gió / quay cối? Bạn đóng / *guồng nước*!",
+      "beat": "build",
+      "threat": "drought",
+      "build": "waterwheel",
+      "beo": "soaked"
+    },
+    {
+      "say": "Nắng hút / nước nhanh? Bạn nối / *ống nhỏ giọt*!",
+      "beat": "build",
+      "threat": "drought",
+      "build": "drip",
+      "beo": "soaked"
+    },
+    {
+      "say": "Lúa trổ bông! / Cả nhà / ăn mừng, / Beo ướt như chuột lột!",
+      "beat": "end",
+      "beo": "cheer"
+    }
+  ]
+}

@@ -11,6 +11,8 @@
     dawn: { sky: ["#36406e", "#a77796", "#f2a99a", "#fcd7b8", "#fde9cf"], sun: { y: 0.42, core: "#fff4dc", glow: "#ffc9a0", r: 60 }, haze: "#f5c2ae", far: ["#a58aa8", "#86708f"], far2: ["#8a7896", "#6c5d7c"], mid: ["#6f8064", "#56664c"], rim: "#ffd9c0", grade: "#ff9f8a", field: ["#9fb565", "#5d7836"], water: ["#f4c2b0", "#c99a9a"], stars: 0.2 },
     day: { sky: ["#3f86c8", "#6fb0e0", "#a9d6f0", "#d8eef8", "#eef8fb"], sun: { y: 0.18, core: "#fffbe8", glow: "#fff2c0", r: 54 }, haze: "#dcecf3", far: ["#93aac4", "#7d93ad"], far2: ["#7f9a9e", "#677f83"], mid: ["#6f9a5a", "#557c45"], rim: "#fff6dc", grade: "#ffe9b0", field: ["#a9c95f", "#5f8a34"], water: ["#bfe0f0", "#8fbcd4"], stars: 0 },
     dusk: { sky: ["#28305e", "#9b5a86", "#ef8a62", "#fbc78a", "#fde2ae"], sun: { y: 0.3, core: "#fff3cc", glow: "#ffe09a", r: 64 }, haze: "#f6b28a", far: ["#b27b9a", "#8d6a8e"], far2: ["#8d6f8f", "#6d5878"], mid: ["#6c7a5e", "#4f5f47"], rim: "#ffd08a", grade: "#ff9a5a", field: ["#a7b85c", "#58702f"], water: ["#f6b98e", "#c98a7a"], stars: 0.15 },
+    // A storm (cutaway Shorts, 12/2026): a low grey sky, the sun hidden behind the clouds.
+    storm: { sky: ["#3a4452", "#56626f", "#727d88", "#8d969e", "#a3aab0"], sun: { y: 0.18, core: "#c8ccd0", glow: "#9aa2aa", r: 54, hidden: true }, haze: "#8d969e", far: ["#6f7a86", "#5c6672"], far2: ["#606a74", "#4f5862"], mid: ["#4f6a4a", "#3e563a"], rim: "#c8d0d8", grade: "#8a96a8", field: ["#7f9a52", "#4a6a2e"], water: ["#7f8e9c", "#5f6e7c"], stars: 0 },
     night: { sky: ["#070b24", "#121a42", "#24305e", "#3a4677", "#4f5b8a"], sun: { y: 0.22, core: "#f4f1e0", glow: "#c8d4ff", r: 46, moon: true }, haze: "#4a5888", far: ["#3c4670", "#2e3658"], far2: ["#323c62", "#262d4c"], mid: ["#2e4236", "#22332a"], rim: "#b8c8ff", grade: "#5a6cff", field: ["#3f5a38", "#22341f"], water: ["#4a5888", "#2a3460"], stars: 1 },
   };
 
@@ -28,6 +30,7 @@
     day: { tint: "#fff2d8", amt: 0.05, bright: 1, cast: 0.18 },
     dusk: { tint: "#ffa860", amt: 0.3, bright: 0.88, cast: 0.8 },
     night: { tint: "#8da2ff", amt: 0.42, bright: 0.64, cast: 0.08 },
+    storm: { tint: "#a8b4c8", amt: 0.22, bright: 0.82, cast: 0.05 },
   };
 
   function createStage(parent, W, H, time = "day") {
@@ -90,6 +93,7 @@
     el("circle", { r: P.sun.r * 6, fill: "url(#sunGlow)" }, S.sun);
     el("circle", { r: P.sun.r, fill: P.sun.core }, S.sun);
     if (P.sun.moon) for (const [x, y, r] of [[-12, -8, 9], [10, 6, 6], [-4, 16, 5]]) el("circle", { cx: x, cy: y, r, fill: "#d8d4c4", opacity: 0.7 }, S.sun); // a full moon with its seas
+    if (P.sun.hidden) S.sun.setAttribute("display", "none");
     S.sunRays = g(S.sun, { style: "mix-blend-mode: screen" });
     if (!P.sun.moon) for (let i = 0; i < 9; i++) el("path", { d: "M -14 0 L 14 0 L 120 1100 L -120 1100 Z", fill: "url(#ray)", transform: `rotate(${-60 + i * 15})` }, S.sunRays);
 

@@ -14,6 +14,7 @@ import { run, wasInterrupted } from "../utils/process.ts";
 import { channelOf, checkOne, dueCheck, exportJob, needsExport, staleExport, normalise, publishOne, PUBLISH_DEFAULTS, toPublish, token, type PublishSettings, type Published, type What } from "./publish.ts";
 import { dailyPick, lineOf, PICK_DEFAULTS, proposerOf, type PickSettings } from "./pick.ts";
 import { isFact, isQA, proposeFacts, proposeQuestions } from "./qa.ts";
+import { proposeBuilds } from "./buildshort.ts";
 import { proposeLessons } from "./lesson.ts";
 import { FORMATS, nextFormats } from "./formats.ts";
 import { makeLong, needsLong } from "./longs.ts";
@@ -248,7 +249,14 @@ async function next(jobs: Job[], office: boolean, s: ScheduleSettings): Promise<
           // The season, what is watched, how ours do (trends.ts): hints for the proposer.
           const lang = line.kinds?.some((k) => k === "qa" || k === "fact") ? "en" : "vi";
           const hints = await hintsFor(line, lang, jobs, s.pick.lines);
-          if (proposerOf(line) === "lessons") {
+          if (proposerOf(line) === "builds") {
+            // "Nâng cấp liên tục" Shorts (buildshort.ts): premises from the build library.
+            for (const t of await proposeBuilds(count, mine.map((j) => ({ topic: j.topic })), (l) => void log(l.trim()), hints)) {
+              const job = await newJob(t.question, { kind: "build", summary: t.why });
+              await fs.writeFile(path.join(jobDir(job.slug), "topic.json"), JSON.stringify(t, null, 2));
+              await log(`+ ${job.slug} [nâng cấp liên tục]`);
+            }
+          } else if (proposerOf(line) === "lessons") {
             // Each new lesson in the format least lately used on the line (formats.ts).
             const formats = nextFormats(count, mine.map((j) => j.format), line.formats);
             for (const t of await proposeLessons(count, mine.map((j) => ({ topic: j.topic })), (l) => void log(l.trim()), hints, formats)) {

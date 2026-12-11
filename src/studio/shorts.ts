@@ -15,8 +15,11 @@ const WONDER = /"fx":\s*"(transform|fire|flash|rays|glow|sparkle|impact)"/g;
 
 export interface ShortPick { from: number; to: number; seconds: number; score: number }
 
+/** Shorts cut from each long video (2 from 11/12/2026: the freed slots go to the "nâng cấp liên tục" Shorts). */
+export const SHORTS_PER_LONG = 2;
+
 /** The best non-overlapping runs of scenes (storyboard indexes, inclusive). */
-export async function pickShorts(projectDir: string, count = 3): Promise<ShortPick[]> {
+export async function pickShorts(projectDir: string, count = SHORTS_PER_LONG): Promise<ShortPick[]> {
   const timeline = JSON.parse(await fs.readFile(path.join(projectDir, "timeline.json"), "utf8"));
   const durations: number[] = timeline.scenes.map((s: { durationFrames: number }) => s.durationFrames / timeline.fps);
   const n = durations.length;
@@ -52,7 +55,7 @@ export async function pickShorts(projectDir: string, count = 3): Promise<ShortPi
 }
 
 /** Render the shorts of a project; returns the files. */
-export async function makeShorts(projectDir: string, count = 3, log: (s: string) => void = console.log, planned?: number[]): Promise<string[]> {
+export async function makeShorts(projectDir: string, count = SHORTS_PER_LONG, log: (s: string) => void = console.log, planned?: number[]): Promise<string[]> {
   const out: string[] = [];
   // A question film (Ask Huy) has its Short planned in the script: the question, the answer,
   // the fun fact (scene numbers, 1-based); then come the best runs as for a story.

@@ -21,6 +21,8 @@
  *     cellar { w, h }           a secret melon cellar under the patch, lamp-lit, with a ladder
  *     stall { w, text }         a melon stand with an awning and a sign ("BÁN DƯA")
  *
+ *   …and the build library in cutbuild.js (scarecrow, coop, bunker, waterwheel, flood…).
+ *
  *   steps: [at…]  built piece by piece (12/2026): piece k pops in at steps[k] (a stake per hammer
  *                 blow, a wrap of bamboo, a shell…); pieces past the list are there from the start.
  *                 fence: stakes then rails · net: unrolls · slick: 4 wraps then the shine ·
@@ -250,7 +252,7 @@
         return true;
       }
     }
-    return false;
+    return WA.cutbuild ? WA.cutbuild.object(S, o, c) : false;
   }
 
   /** Per frame: popping in with a bounce, burrows digging themselves, shells jingling. */
@@ -282,6 +284,7 @@
         const k = smooth(seg(t, o.grow[0], o.grow[0] + o.grow[1]));
         for (const p of node.querySelectorAll("[data-grow]")) { p.setAttribute("stroke-dasharray", "1 1"); p.setAttribute("stroke-dashoffset", f2(1 - Math.max(0.0001, k))); }
       }
+      if (WA.cutbuild) WA.cutbuild.tick(o, node, t);
       if (o._shells) {
         // A jingle: a quick swing that dies away after each `ring`; a breeze otherwise.
         let amp = 3;
@@ -291,5 +294,5 @@
     }
   }
 
-  WA.cutaway = { set, object, tick };
+  WA.cutaway = { set, object, tick, part, stake, melon, leaf };
 })();

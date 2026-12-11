@@ -1,0 +1,385 @@
+{
+ "durs": [
+  3.19,
+  4.14,
+  3.81,
+  3.6,
+  3.66,
+  3.59,
+  3.81,
+  3.67,
+  5.21
+ ],
+ "lead": 0.15,
+ "sfx": [
+  {
+   "type": "drums",
+   "at": 0,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "at": 3.19,
+   "dur": 4.14,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 9.09,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 9.64,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 9.62,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "at": 7.33,
+   "dur": 3.81,
+   "gain": 0.5
+  },
+  {
+   "type": "thud",
+   "at": 10.07,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 12.738,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 13.004,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 13.27,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 13.25,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 16.089,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 16.369,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 16.65,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 16.93,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 16.91,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 19.834,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 20.066,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 20.298,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 20.53,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 20.51,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 23.409,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 23.652,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 23.895,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 24.137,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 24.38,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 24.36,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 27.098,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 27.336,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 27.574,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 27.812,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 28.05,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 28.03,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "at": 25.8,
+   "dur": 3.67,
+   "gain": 0.5
+  },
+  {
+   "type": "clap",
+   "at": 32.453,
+   "gain": 0.3
+  },
+  {
+   "type": "drums",
+   "at": 32.053,
+   "gain": 0.5
+  },
+  {
+   "type": "drums",
+   "at": 33.48,
+   "gain": 0.35
+  }
+ ],
+ "samples": [
+  {
+   "name": "hammer_a",
+   "at": 9.07,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 9.62,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 12.718,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 12.984,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 13.25,
+   "gain": 0.85
+  },
+  {
+   "name": "rain",
+   "at": 11.14,
+   "gain": 0.5
+  },
+  {
+   "name": "hammer_a",
+   "at": 16.069,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 16.349,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 16.63,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 16.91,
+   "gain": 0.85
+  },
+  {
+   "name": "rain",
+   "at": 14.74,
+   "gain": 0.6
+  },
+  {
+   "name": "thunder",
+   "at": 15.472,
+   "gain": 0.8
+  },
+  {
+   "name": "thunder",
+   "at": 16.79,
+   "gain": 0.8
+  },
+  {
+   "name": "thunder",
+   "at": 17.26,
+   "gain": 0.9
+  },
+  {
+   "name": "shovel",
+   "at": 19.644,
+   "gain": 0.75
+  },
+  {
+   "name": "shovel",
+   "at": 19.876,
+   "gain": 0.75
+  },
+  {
+   "name": "shovel",
+   "at": 20.108,
+   "gain": 0.75
+  },
+  {
+   "name": "shovel",
+   "at": 20.34,
+   "gain": 0.75
+  },
+  {
+   "name": "rain",
+   "at": 18.4,
+   "gain": 0.6
+  },
+  {
+   "name": "hammer_a",
+   "at": 23.389,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 23.632,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 23.875,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 24.117,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 24.36,
+   "gain": 0.85
+  },
+  {
+   "name": "rain",
+   "at": 21.99,
+   "gain": 0.6
+  },
+  {
+   "name": "splash_b",
+   "at": 24.86,
+   "gain": 0.5
+  },
+  {
+   "name": "shovel",
+   "at": 26.908,
+   "gain": 0.75
+  },
+  {
+   "name": "shovel",
+   "at": 27.146,
+   "gain": 0.75
+  },
+  {
+   "name": "shovel",
+   "at": 27.384,
+   "gain": 0.75
+  },
+  {
+   "name": "shovel",
+   "at": 27.622,
+   "gain": 0.75
+  },
+  {
+   "name": "shovel",
+   "at": 27.86,
+   "gain": 0.75
+  }
+ ],
+ "says": [
+  "Vườn rau này… / sống sót qua bão / được xây thế nào?",
+  "Bão sắp vào! / Mai là phiên chợ Tết, / cả nhà trông vào / *vườn rau*!",
+  "Gió quật rạp luống rau? / Bạn dựng / *phên chắn gió*!",
+  "Mưa đá rơi lộp độp? / Bạn đóng / *nhà lưới*!",
+  "Sét đánh ầm ầm? / Bạn dựng / *cột thu lôi*!",
+  "Nước lũ dâng tới ruộng? / Bạn đắp / *bờ đê*!",
+  "Lũ vượt bờ đê? / Bạn nâng / *nhà sàn cao*!",
+  "Đêm bão gào thét? / Bạn đào / *hầm tránh bão*!",
+  "Sáng ra, / vườn rau còn nguyên! / Cả nhà ăn mừng / đi chợ Tết!"
+ ],
+ "voice": [
+  2.789438,
+  3.294104,
+  2.509521,
+  2.3,
+  2.358458,
+  2.292583,
+  2.511708,
+  2.366479,
+  2.862854
+ ],
+ "matched": 93,
+ "total": 93
+}

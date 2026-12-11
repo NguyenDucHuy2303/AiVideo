@@ -1,0 +1,548 @@
+{
+ "durs": [
+  3.05,
+  4,
+  3.74,
+  3.95,
+  4.17,
+  3.81,
+  4.52,
+  4.02,
+  3.67,
+  4.79
+ ],
+ "lead": 0.15,
+ "sfx": [
+  {
+   "type": "drums",
+   "at": 0,
+   "gain": 0.5
+  },
+  {
+   "type": "sting",
+   "at": 5.4,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": 8.623,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 8.832,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 9.042,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 9.251,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 9.46,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 9.44,
+   "gain": 0.5
+  },
+  {
+   "type": "sting",
+   "at": 8.84,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "at": 12.73,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 13.28,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 13.26,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "at": 13.46,
+   "gain": 0.5
+  },
+  {
+   "type": "thud",
+   "at": 13.71,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 16.753,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 17.142,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 17.53,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 17.51,
+   "gain": 0.5
+  },
+  {
+   "type": "zip",
+   "at": 17.96
+  },
+  {
+   "type": "pop",
+   "at": 20.49,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 20.66,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 20.83,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 21,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 21.17,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 21.34,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 21.32,
+   "gain": 0.5
+  },
+  {
+   "type": "chime",
+   "at": 21.37
+  },
+  {
+   "type": "chime",
+   "at": 21.62,
+   "gain": 0.8
+  },
+  {
+   "type": "zip",
+   "at": 21.77
+  },
+  {
+   "type": "pop",
+   "at": 25.3,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 25.85,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 25.83,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "at": 22.72,
+   "dur": 4.52,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 29.38,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 29.93,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 29.91,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "at": 30.11,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "at": 32.487,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 32.663,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 32.839,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 33.014,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 33.19,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 33.17,
+   "gain": 0.5
+  },
+  {
+   "type": "zip",
+   "at": 33.27,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "at": 33.37,
+   "gain": 0.5
+  },
+  {
+   "type": "clap",
+   "at": 33.57,
+   "gain": 0.3
+  },
+  {
+   "type": "pop",
+   "at": 36.098,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 36.404,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 36.709,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 37.015,
+   "gain": 0.35
+  },
+  {
+   "type": "pop",
+   "at": 37.32,
+   "gain": 0.35
+  },
+  {
+   "type": "ding",
+   "at": 37.3,
+   "gain": 0.5
+  },
+  {
+   "type": "clap",
+   "at": 37.7,
+   "gain": 0.3
+  },
+  {
+   "type": "clap",
+   "at": 37.9,
+   "gain": 0.4
+  },
+  {
+   "type": "drums",
+   "at": 38.52,
+   "gain": 0.35
+  }
+ ],
+ "samples": [
+  {
+   "name": "caw",
+   "at": 0.5,
+   "gain": 0.6
+  },
+  {
+   "name": "caw",
+   "at": 5.4,
+   "gain": 0.8
+  },
+  {
+   "name": "caw",
+   "at": 5.7,
+   "gain": 0.6
+  },
+  {
+   "name": "hammer_a",
+   "at": 8.603,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 8.812,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 9.022,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 9.231,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 9.44,
+   "gain": 0.85
+  },
+  {
+   "name": "caw",
+   "at": 8.84,
+   "gain": 0.8
+  },
+  {
+   "name": "caw",
+   "at": 9.14,
+   "gain": 0.6
+  },
+  {
+   "name": "thunk",
+   "at": 12.71,
+   "gain": 0.35
+  },
+  {
+   "name": "thunk",
+   "at": 13.26,
+   "gain": 0.35
+  },
+  {
+   "name": "caw",
+   "at": 11.39,
+   "gain": 0.7
+  },
+  {
+   "name": "caw",
+   "at": 13.41,
+   "gain": 0.9
+  },
+  {
+   "name": "hammer_a",
+   "at": 16.733,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 17.122,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 17.51,
+   "gain": 0.85
+  },
+  {
+   "name": "caw",
+   "at": 15.93,
+   "gain": 0.6
+  },
+  {
+   "name": "caw",
+   "at": 17.71,
+   "gain": 0.8
+  },
+  {
+   "name": "thunk",
+   "at": 20.47,
+   "gain": 0.35
+  },
+  {
+   "name": "thunk",
+   "at": 20.64,
+   "gain": 0.35
+  },
+  {
+   "name": "thunk",
+   "at": 20.81,
+   "gain": 0.35
+  },
+  {
+   "name": "thunk",
+   "at": 20.98,
+   "gain": 0.35
+  },
+  {
+   "name": "thunk",
+   "at": 21.15,
+   "gain": 0.35
+  },
+  {
+   "name": "thunk",
+   "at": 21.32,
+   "gain": 0.35
+  },
+  {
+   "name": "caw",
+   "at": 21.52,
+   "gain": 0.8
+  },
+  {
+   "name": "hammer_a",
+   "at": 25.28,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 25.83,
+   "gain": 0.85
+  },
+  {
+   "name": "thunk",
+   "at": 29.36,
+   "gain": 0.35
+  },
+  {
+   "name": "thunk",
+   "at": 29.91,
+   "gain": 0.35
+  },
+  {
+   "name": "caw",
+   "at": 27.84,
+   "gain": 0.7
+  },
+  {
+   "name": "caw",
+   "at": 30.06,
+   "gain": 0.9
+  },
+  {
+   "name": "hammer_a",
+   "at": 32.467,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 32.643,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 32.819,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 32.994,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 33.17,
+   "gain": 0.85
+  },
+  {
+   "name": "meow_b",
+   "at": 33.47,
+   "gain": 0.8
+  },
+  {
+   "name": "caw",
+   "at": 31.86,
+   "gain": 0.7
+  },
+  {
+   "name": "caw",
+   "at": 33.32,
+   "gain": 0.9
+  },
+  {
+   "name": "hammer_a",
+   "at": 36.078,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 36.384,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 36.689,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_b",
+   "at": 36.995,
+   "gain": 0.85
+  },
+  {
+   "name": "hammer_a",
+   "at": 37.3,
+   "gain": 0.85
+  },
+  {
+   "name": "coins",
+   "at": 37.6,
+   "gain": 0.9
+  }
+ ],
+ "says": [
+  "Ruộng ngô này… / quạ nhìn cũng sợ! / Xây thế nào?",
+  "Mai là phiên chợ Tết! / Đàn quạ / đã đánh hơi thấy / *ruộng ngô* của bạn!",
+  "Chúng sà xuống mổ ngô? / Bạn dựng / *bù nhìn rơm*!",
+  "Quạ biết bù nhìn đứng im? / Bạn thả / *diều diều hâu*!",
+  "Chúng đáp xuống, / đi bộ vào? / Bạn đặt / *cú mèo giả*!",
+  "Đêm xuống, / chúng rón rén? / Bạn treo / *chuông vỏ ốc*!",
+  "Bão sắp vào! / Gió giật tung ngô? / Bạn dựng / *phên chắn gió*!",
+  "Bão tan, / cả đàn lao xuống? / Bạn phủ / *lưới phủ ruộng*!",
+  "Chúng rình trên cao? / Bạn dựng / *tháp canh* có mèo!",
+  "Còn đàn quạ? / Chúng đành… / *xếp hàng mua ngô*!"
+ ],
+ "voice": [
+  2.651646,
+  3.155,
+  2.437396,
+  2.647104,
+  2.869563,
+  2.510646,
+  3.223417,
+  2.722958,
+  2.372208,
+  2.436354
+ ],
+ "matched": 108,
+ "total": 109
+}

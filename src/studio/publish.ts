@@ -32,7 +32,7 @@ import path from "node:path";
 import { Readable } from "node:stream";
 import { STUDIO_DIR } from "../brain/claude.ts";
 import { exists } from "../utils/fs.ts";
-import { jobDir, listJobs, loadJob, saveJob, type Job } from "./jobs.ts";
+import { isSolo, jobDir, listJobs, loadJob, saveJob, type Job } from "./jobs.ts";
 import { relevantSources, storyCopy } from "./copy.ts";
 import { lineOf, type Line } from "./pick.ts";
 import { jobOccasion } from "./occasions.ts";
@@ -105,6 +105,7 @@ export function seriesOf(job: Job, what: What): string | undefined {
     case "qa-vi": return what === "short" ? undefined : "Hỏi Huy";
     case "fact": return "Did You Know? (Shorts)";
     case "fact-vi": return "Bạn có biết? (Shorts)";
+    case "build": return "Nâng cấp liên tục (Shorts)";
     case "lesson": return what === "short" ? undefined : "Học tiếng Anh cùng Huy";
   }
   if (what === "short") return undefined;
@@ -247,6 +248,14 @@ async function metaText(job: Job, what: What, cfg: ChannelCfg, longUrl?: string,
       tags: tagsOf(["Ask Huy", "kids science", "science for kids", "learning for kids", "educational cartoon", question, ...String(job.topic).toLowerCase().replace(/[?!.]/g, "").split(/\s+/).filter((w) => w.length > 3)]),
     };
   }
+  // "Nâng cấp liên tục" (buildshort.ts): its title, its line for parents, the series.
+  if (job.kind === "build") {
+    return {
+      title: cut(shortTitle(title0), 100), lang: "vi",
+      description: cut(`${plan?.description ?? ""}\n\nNâng cấp liên tục: bé Bối tự tay xây từng món, mỗi lần một mối nguy mới khôn hơn. Phim hoạt hình ngắn của kênh Huy Kể Chuyện.\n\n#HuyKeChuyen #NangCapLienTuc #HoatHinhThieuNhi`, 5000),
+      tags: tagsOf(["Huy Kể Chuyện", "nâng cấp liên tục", "phim hoạt hình", "hoạt hình thiếu nhi", "Bối và Beo", title0]),
+    };
+  }
   // Stories: the description written for viewers (copy.ts) and only the sources about this story.
   const copy = await storyCopy(job.slug);
   const storySources = relevantSources(String((await read("plan.json"))?.title ?? job.topic), sources, copy?.sources);
@@ -369,7 +378,7 @@ export function toPublish(job: Job, files: string[]): { what: What; file: string
   if (job.status !== "done" || job.publishHold) return [];
   const p = job.published ?? {}, out: { what: What; file: string; index?: number }[] = [];
   // A "Did you know?" Short is itself the video: published as a Short.
-  if (job.kind === "fact" || job.kind === "fact-vi") return files.includes("video.mp4") && !p.shorts?.[0] ? [{ what: "short", file: "video.mp4", index: 0 }] : [];
+  if (isSolo(job.kind)) return files.includes("video.mp4") && !p.shorts?.[0] ? [{ what: "short", file: "video.mp4", index: 0 }] : [];
   if (files.includes("video.mp4") && !p.long) out.push({ what: "long", file: "video.mp4" });
   if (files.includes("video.en.mp4") && !p.en) out.push({ what: "en", file: "video.en.mp4" });
   (job.shorts ?? []).forEach((f, i) => { if (p.long && !p.shorts?.[i]) out.push({ what: "short", file: f, index: i }); });
@@ -458,7 +467,7 @@ const when = (at: Date) => `${two(at.getHours())}:${two(at.getMinutes())} ${DAYS
 export const LINK_HERE = "[dán link video dài vào đây]";
 
 export interface Item { what: What; file: string; index?: number }
-const isFactJob = (job: Job) => job.kind === "fact" || job.kind === "fact-vi";
+const isFactJob = (job: Job) => isSolo(job.kind);
 
 /**
  * The YouTube video a Short's TikTok and Facebook posts point to, once its link is pasted: a
@@ -788,7 +797,7 @@ export async function socialPosts(job: Job, files: string[], settings: PublishSe
     // (the YouTube link every post carries; none yet: a "Did you know?" Short points to itself)
     const link = item.what === "short" ? linkOfShort(job, item.index!, long) : undefined;
     for (const p of platformsOf(item.what)) {
-      text[p] = socialText(p, youtube, { what: item.what, kind: job.kind, channel: cfg.name, youtube: cfg.youtube, link: link?.url, own: link ? link.own : fact, isFact: fact, hook: item.what === "short" ? hooks[item.index!] : undefined });
+      text[p] = socialText(p, youtube, { what: item.what, kind: job.kind, channel: cfg.name, youtube: cfg.youtube, link: link?.url, own: link ? link.own : fact, isFact: fact && job.kind !== "build", hook: item.what === "short" ? hooks[item.index!] : undefined });
       const d = job.social?.[socialKey(p, item.what, item.index)];
       if (d) done[p] = d;
     }

@@ -1,0 +1,71 @@
+{
+  "title": "Bão về! Giữ vườn rau trước phiên chợ Tết",
+  "treasure": "veggies",
+  "ending": "party",
+  "lines": [
+    {
+      "say": "Vườn rau này… / sống sót qua bão / được xây thế nào?",
+      "beat": "hook"
+    },
+    {
+      "say": "Bão sắp vào! / Mai là phiên chợ Tết, / cả nhà trông vào / *vườn rau*!",
+      "beat": "threat",
+      "threat": "wind",
+      "beo": "startle",
+      "time": "dusk"
+    },
+    {
+      "say": "Gió quật rạp luống rau? / Bạn dựng / *phên chắn gió*!",
+      "beat": "build",
+      "threat": "wind",
+      "build": "windbreak",
+      "beo": "fall",
+      "time": "storm"
+    },
+    {
+      "say": "Mưa đá rơi lộp độp? / Bạn đóng / *nhà lưới*!",
+      "beat": "build",
+      "threat": "hail",
+      "build": "shade_house",
+      "beo": "startle",
+      "time": "storm"
+    },
+    {
+      "say": "Sét đánh ầm ầm? / Bạn dựng / *cột thu lôi*!",
+      "beat": "build",
+      "threat": "lightning",
+      "build": "rod",
+      "beo": "dizzy",
+      "time": "storm"
+    },
+    {
+      "say": "Nước lũ dâng tới ruộng? / Bạn đắp / *bờ đê*!",
+      "beat": "build",
+      "threat": "flood",
+      "build": "dike",
+      "beo": "dirt",
+      "time": "storm"
+    },
+    {
+      "say": "Lũ vượt bờ đê? / Bạn nâng / *nhà sàn cao*!",
+      "beat": "build",
+      "threat": "flood",
+      "build": "stilt_house",
+      "beo": "soaked",
+      "time": "storm"
+    },
+    {
+      "say": "Đêm bão gào thét? / Bạn đào / *hầm tránh bão*!",
+      "beat": "build",
+      "threat": "wind",
+      "build": "bunker",
+      "beo": "hide",
+      "time": "night"
+    },
+    {
+      "say": "Sáng ra, / vườn rau còn nguyên! / Cả nhà ăn mừng / đi chợ Tết!",
+      "beat": "end",
+      "beo": "cheer"
+    }
+  ]
+}

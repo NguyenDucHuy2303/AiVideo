@@ -1,0 +1,67 @@
+{
+  "title": "Chuối chống giông sét",
+  "treasure": "banana",
+  "ending": "party",
+  "lines": [
+    {
+      "say": "Buồng chuối này… / sống sót qua bão / thế nào?",
+      "beat": "hook"
+    },
+    {
+      "say": "Bão vào! / Gió giật / đe dọa buồng chuối / chợ Tết mai!",
+      "beat": "threat",
+      "threat": "wind",
+      "beo": "startle",
+      "time": "dusk"
+    },
+    {
+      "say": "Gió quật tả tơi? / Bạn dựng / *phên chắn gió*!",
+      "beat": "build",
+      "threat": "wind",
+      "build": "windbreak",
+      "beo": "fall",
+      "time": "dusk"
+    },
+    {
+      "say": "Mưa đá / rơi lộp bộp? / Bạn lợp / *mái che mưa*!",
+      "beat": "build",
+      "threat": "hail",
+      "build": "rain_roof",
+      "beo": "startle",
+      "time": "storm"
+    },
+    {
+      "say": "Sét đánh gần dần? / Bạn chôn / *cột thu lôi*!",
+      "beat": "build",
+      "threat": "lightning",
+      "build": "rod",
+      "beo": "dizzy",
+      "time": "storm"
+    },
+    {
+      "say": "Đoàng! / Tóc Beo / dựng đứng như chổi!",
+      "beat": "threat",
+      "threat": "lightning",
+      "beo": "startle",
+      "time": "storm"
+    },
+    {
+      "say": "Sét nổ sát tai? / Bạn đào / *hầm tránh bão*!",
+      "beat": "build",
+      "threat": "lightning",
+      "build": "bunker",
+      "beo": "dirt",
+      "time": "storm"
+    },
+    {
+      "say": "Sáng ra, / bão tan, / chuối vẫn chín vàng!",
+      "beat": "end",
+      "beo": "cheer"
+    },
+    {
+      "say": "Cả nhà / ôm nhau / ăn mừng chợ Tết!",
+      "beat": "end",
+      "beo": "cheer"
+    }
+  ]
+}

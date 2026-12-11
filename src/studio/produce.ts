@@ -28,9 +28,10 @@ import { inspectFilm } from "../animation/inspect.ts";
 import { costumeSheet, designCast, type Designed } from "./design.ts";
 import { jobDir, loadJob, saveJob, setStatus, type Job, type JobStatus } from "./jobs.ts";
 import { writeScript, type Plan } from "./write.ts";
-import { linkShorts, makeShorts } from "./shorts.ts";
+import { linkShorts, makeShorts, SHORTS_PER_LONG } from "./shorts.ts";
 import { buildEra, loadEras } from "./era.ts";
 import { artOf, syncArt } from "./art.ts";
+import { isBuild, prepareBuild, renderBuild, writeBuild } from "./buildshort.ts";
 
 export const projectOf = (slug: string) => path.join(ROOT, "projects", slug);
 
@@ -61,6 +62,11 @@ export async function writeJob(slug: string, log: (s: string) => void = console.
     // (an English lesson whose format was changed is written again in the new one)
     const resume = job.status === "writing" && (await exists(path.join(dir, "plan.json")))
       && (job.kind !== "lesson" || formatOf(JSON.parse(await fs.readFile(path.join(dir, "plan.json"), "utf8")).format).id === formatOf(job.format).id);
+    // A "nâng cấp liên tục" Short (buildshort.ts): its own writer, no era or costumes.
+    if (isBuild(job.kind)) {
+      const problems = job.status === "writing" && (await exists(path.join(dir, "build.json"))) ? [] : await writeBuild(slug, log);
+      return setStatus(await loadJob(slug), "review", problems.length ? `${problems.length} vấn đề còn lại: ${problems.slice(0, 3).join(" ")}` : undefined);
+    }
     // An English lesson (16/11/2026): an episode, a story of its own (episode.ts), not a board lesson.
     if (job.kind === "lesson") {
       const written = job.status === "writing" && (await exists(path.join(dir, "episode.json"))) && (await exists(path.join(dir, "plan.json")));
@@ -138,7 +144,8 @@ export async function prepare(slug: string, log: (s: string) => void = console.l
     job = await setStatus(job, "producing", fixing ? "sửa theo góp ý" : "chuẩn bị");
     // A question (Ask Huy): its own voices, direction and paintings (qaproduce.ts).
     // An English lesson's episode: voices (its English heard back), staging, paintings (episode.ts).
-    if (job.kind === "lesson") await buildEpisode(projectOf(slug), JSON.parse(await fs.readFile(path.join(jobDir(slug), "episode.json"), "utf8")), log);
+    if (isBuild(job.kind)) await prepareBuild(slug, log);
+    else if (job.kind === "lesson") await buildEpisode(projectOf(slug), JSON.parse(await fs.readFile(path.join(jobDir(slug), "episode.json"), "utf8")), log);
     else if (isQA(job.kind)) await prepareQA(slug, log);
     else {
       await buildProject(job, projectOf(slug), { notes: job.notes.filter((n) => n.on === "video").map((n) => n.text), redirect: fixing, revoice: !fixing }, log);
@@ -170,7 +177,7 @@ export async function shorts(slug: string, log: (s: string) => void = console.lo
   try {
     const job0 = await loadJob(slug);
     const planned = isQA(job0.kind) ? (JSON.parse(await fs.readFile(path.join(jobDir(slug), "plan.json"), "utf8")).shorts as number[] | undefined) : undefined;
-    const files = await makeShorts(projectOf(slug), 3, log, planned);
+    const files = await makeShorts(projectOf(slug), SHORTS_PER_LONG, log, planned);
     const job = await loadJob(slug);
     job.shorts = await linkShorts(files, jobDir(slug));
     await saveJob(job);
@@ -194,6 +201,14 @@ export async function render(slug: string, log: (s: string) => void = console.lo
     // (Huy, Hùng, Bối and Beo as they look today, also in a film prepared before a change)
     if (await freshCast(projectOf(slug))) log("  nhân vật: bộ mới nhất");
     let out: string;
+    if (isBuild(job.kind)) {
+      // a Short of its own (buildshort.ts): its video linked in the job, no thumbnail, nothing to cut
+      await renderBuild(slug, log);
+      job = await loadJob(slug);
+      delete job.stage; job.shorts = [];
+      await saveJob(job);
+      return setStatus(job, "video");
+    }
     if (job.kind === "lesson") out = await renderStory(projectOf(slug), { onLog: log });
     else if (isQA(job.kind)) out = await renderQA(slug, log);
     else {

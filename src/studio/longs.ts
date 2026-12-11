@@ -1,6 +1,6 @@
 /**
  * Every "Did you know?" / "Bạn có biết?" Short has its long version: a question video (5–8 min,
- * with its own three Shorts) on the same channel, about the same thing. Made as soon as the
+ * with its own two Shorts) on the same channel, about the same thing. Made as soon as the
  * Short is approved (the user's rule, 16/11/2026: a Short alone is never enough). No brain here:
  * the question is the fact turned round ("Bạn có biết X?" → "Vì sao X?"); the writer gives the
  * film its own title when it writes the script.

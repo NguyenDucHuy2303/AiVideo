@@ -685,6 +685,11 @@
       "at": "2026-12-11T07:14:49.110Z",
       "status": "producing",
       "info": "bạn: render lại với phong cách / intro / outro mới"
+    },
+    {
+      "at": "2026-12-11T12:00:57.751Z",
+      "status": "producing",
+      "info": "đang render"
     }
   ],
   "kind": "qa",
@@ -751,5 +756,5 @@
       }
     ]
   },
-  "stage": "ready"
+  "stage": "rendering"
 }

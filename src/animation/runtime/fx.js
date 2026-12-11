@@ -18,6 +18,9 @@
  *   { fx: "glow", on, at, dur }              a soft halo that swells and fades
  *   { fx: "rays", x, at, dur }               light falling from the sky in shafts
  *   { fx: "pop", on, at }                    bits bursting off (threads of a shirt too small)
+ *   weather over the whole screen (cutaway Shorts, 12/2026), power 0–1, wind -1…1 slants it:
+ *   { fx: "rain", at, dur, power, wind } · { fx: "hail", at, dur, power } · { fx: "wind", at, dur, power, dir }
+ *   (leaves and gusts) · { fx: "storm", at, dur, power } (the sky darkens)
  *   { fx: "flash", at, power } · { fx: "shake", at, power, dur } · { fx: "speedlines", at, dur }
  */
 (function () {
@@ -244,6 +247,40 @@
         case "shake":
           shakeAmp = Math.max(shakeAmp, (e.power ?? 0.5) * (t > e.at && t < end ? Math.exp(-(t - e.at) * (3 / (e.dur ?? 1))) : 0));
           break;
+        case "rain": case "hail": case "wind": case "storm": {
+          // fades in over 0.4 s and out over 0.4 s; drawn in screen space so it fills any frame
+          const k = smooth(seg(t, e.at, e.at + 0.4)) * (1 - smooth(seg(t, end - 0.4, end))), pw = e.power ?? 0.7;
+          if (k <= 0) break;
+          if (e.fx === "storm") { screen += `<rect x="0" y="0" width="${W}" height="${H}" fill="#1c2836" opacity="${f2(0.55 * k * pw)}"/>`; break; }
+          // In the world (x -2500…2500, sky down to the ground line), so nothing falls into the cut-open earth.
+          const X0 = (e.x ?? 0) - 2500, SPAN = 5000, TOP = 2600;
+          if (e.fx === "rain") {
+            const n = Math.round(520 * pw), sl = (e.wind ?? 0.25) * 0.5;
+            for (let i = 0; i < n; i++) {
+              const r = rand(seed + i), sp = 2600 + r() * 900, len = 70 + r() * 70;
+              const y = ((t + r() * 10) * sp) % TOP - TOP, x = X0 + r() * SPAN - (y + TOP) * sl;
+              html += `<line x1="${f2(x)}" y1="${f2(y)}" x2="${f2(x + len * sl)}" y2="${f2(Math.max(-TOP, y - len))}" stroke="#d6eaff" stroke-width="${f2(3 + r() * 2)}" opacity="${f2(k * (0.35 + r() * 0.35))}"/>`;
+            }
+          } else if (e.fx === "hail") {
+            const n = Math.round(240 * pw);
+            for (let i = 0; i < n; i++) {
+              const r = rand(seed + i), sp = 1700 + r() * 700, y = ((t + r() * 10) * sp) % TOP - TOP, x = X0 + r() * SPAN + Math.sin(t * 3 + i) * 10;
+              html += `<circle cx="${f2(x)}" cy="${f2(Math.min(-8, y))}" r="${f2(8 + r() * 9)}" fill="#f4fbff" stroke="#7f9fb8" stroke-width="2.5" opacity="${f2(k * 0.95)}"/>`;
+            }
+          } else {
+            const dir = e.dir ?? 1, n = Math.round(40 * pw) + 8;
+            for (let i = 0; i < n; i++) { // gust lines
+              const r = rand(seed + i), sp = 2200 + r() * 1400, y = -60 - r() * 2000, len = 300 + r() * 500, u = ((t + r() * 7) * sp) % (SPAN + len * 2) - len;
+              const x = dir > 0 ? X0 + u : X0 + SPAN - u;
+              html += `<path d="M ${f2(x)} ${f2(y)} q ${f2(dir * len * 0.5)} ${f2(-40 - r() * 40)} ${f2(dir * len)} 0" stroke="#ffffff" stroke-width="${f2(5 + r() * 4)}" fill="none" stroke-linecap="round" opacity="${f2(k * (0.3 + r() * 0.3))}"/>`;
+            }
+            for (let i = 0; i < Math.round(50 * pw); i++) { // leaves tumbling across
+              const r = rand(seed + 100 + i), sp = 1400 + r() * 1000, u = ((t + r() * 9) * sp) % (SPAN + 200) - 100, x = dir > 0 ? X0 + u : X0 + SPAN - u, y = Math.min(-30, -40 - r() * 1600 + Math.sin(t * 4 + i) * 80);
+              html += `<path d="M 0 0 C 8 -14 24 -16 30 -6 C 26 0 30 6 22 10 C 12 14 4 8 0 0 Z" fill="${i % 2 ? "#6fae3e" : "#c9a03a"}" stroke="#24150c" stroke-width="2" transform="translate(${f2(x)},${f2(y)}) rotate(${f2(t * 400 * (r() + 0.3) + i * 40)}) scale(2)" opacity="${f2(k)}"/>`;
+            }
+          }
+          break;
+        }
         case "speedlines": {
           const k = smooth(seg(t, e.at, e.at + 0.5)) * (1 - smooth(seg(t, end - 0.3, end)));
           if (k <= 0) break;
