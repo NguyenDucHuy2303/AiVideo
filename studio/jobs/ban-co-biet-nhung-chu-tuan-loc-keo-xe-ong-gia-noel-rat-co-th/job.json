@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-nhung-chu-tuan-loc-keo-xe-ong-gia-noel-rat-co-th",
   "topic": "Bạn có biết những chú tuần lộc kéo xe ông già Noel rất có thể là tuần lộc cái, vì tuần lộc đực rụng sừng vào cuối thu còn tuần lộc cái giữ sừng suốt mùa đông?",
-  "status": "review",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -12,9 +12,27 @@
       "at": "2026-12-06T12:08:36.534Z",
       "status": "review",
       "info": "1 vấn đề còn lại: The Short is too long (182 words): it needs about 100–140."
+    },
+    {
+      "at": "2026-12-11T10:00:06.237Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (cho dịp Giáng sinh, còn 14 ngày)"
+    },
+    {
+      "at": "2026-12-11T10:00:06.352Z",
+      "status": "producing",
+      "info": "chuẩn bị"
+    },
+    {
+      "at": "2026-12-11T10:16:20.492Z",
+      "status": "producing",
+      "info": "sẵn sàng render"
     }
   ],
   "kind": "fact-vi",
   "summary": "Gắn với Giáng sinh (còn 19 ngày) nên đúng dịp. Bất ngờ và dễ kể lại cho bạn bè. Kiểm chứng được trên Wikipedia (Reindeer): tuần lộc là loài hươu duy nhất mà con cái cũng mọc sừng. Dễ minh họa bằng hai hình: tuần lộc đực rụng sừng và tuần lộc cái có sừng kéo xe ông già Noel.",
-  "by": "claude-sonnet"
+  "by": "claude-sonnet",
+  "autoPicked": true,
+  "longJob": "vi-sao-nhung-chu-tuan-loc-keo-xe-ong-gia-noel-rat-co-the-la-",
+  "stage": "ready"
 }

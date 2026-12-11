@@ -19,6 +19,7 @@ Những gì Wata Video Studio dùng để làm video, kèm giấy phép đã đ�
 | Rough.js | bảng kiểu vẽ tay | MIT | `vendor/js/rough.LICENSE` |
 | Noto Sans | chữ, phụ đề | SIL OFL 1.1 | `assets/fonts/OFL.txt` |
 | Quaternius Universal Animation Library | thử nhân vật 3D | CC0 | https://quaternius.com/packs/universalanimationlibrary.html |
+| Tiếng động thu thật `assets/sfx/` (chuột, mèo, búa gỗ, xẻng, nước, đồng xu) | Shorts nâng cấp liên tục | CC0 / Public domain | OpenGameArt và Wikimedia Commons, từng tệp ghi ở `assets/sfx/NGUON.txt` |
 | FFmpeg, Chrome không giao diện | dựng và xuất video | công cụ của hệ thống, không nằm trong video | |
 
 ## Bị chặn, không dùng cho kênh

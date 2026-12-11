@@ -35,6 +35,9 @@
     const shapeOf = look.build || (look.body === "man" ? ["average", "average", "slim", "heavy"][seed % 4] : "average");
     const build = { slim: [0.86, 0.9, 0], broad: [1.16, 1.1, 0.05], heavy: [1.28, 1.15, 0.22] }[shapeOf] || [1, 1, 0];
     B.torsoW *= build[0]; B.legW *= build[1]; B.armW *= build[1]; B.belly = build[2];
+    // appeal (presenters): the proportions of today's kids' cartoons: grown-ups get a bigger head,
+    // shorter legs and a slightly shorter body, so the four read as one friendly family.
+    if (look.appeal && !B.round) { B.headR *= 1.16; B.thigh *= 0.9; B.shin *= 0.9; B.torsoH *= 0.94; }
     const skin = look.skin || (look.body === "child" || look.body === "small" ? "#f3c590" : "#e8b27c");
     const outfit = look.outfit || { type: "tunic", color: "#8a5a2a" };
     // look.view "front": the presenters talk to the viewer (everyone else stays three-quarter).
@@ -314,6 +317,17 @@
     spiky: { lines: true, top: 1.14, locks: [[0.82, -0.46], [0.66, -0.64], [0.52, -0.46], [0.36, -0.66], [0.2, -0.48], [0.04, -0.68], [-0.12, -0.5], [-0.28, -0.67], [-0.44, -0.48], [-0.6, -0.64], [-0.82, -0.46]] },
   };
 
+  /** The band of light on glossy hair (appeal): a crescent along the crown, broken in two. */
+  function shine(S, h, hairHex, x0, y0, xm, ym, x1, y1, R) {
+    const c = WA.core.mixColor(hairHex, "#ffffff", 0.42), t = R * 0.11;
+    const mid = (a, b, k) => a + (b - a) * k;
+    for (const [k0, k1] of [[0.05, 0.47], [0.55, 0.88]]) {
+      const P = (k) => { const u = 1 - k; return [u * u * x0 + 2 * u * k * xm + k * k * x1, u * u * y0 + 2 * u * k * ym + k * k * y1]; };
+      const a = P(k0), b = P(k1), m = P((k0 + k1) / 2);
+      el("path", { d: `M ${f2(a[0])} ${f2(a[1])} Q ${f2(m[0])} ${f2(m[1] - t * 1.6)} ${f2(b[0])} ${f2(b[1])} Q ${f2(mid(m[0], b[0], 0.1))} ${f2(m[1] + t * 0.4)} ${f2(a[0])} ${f2(a[1])} Z`, fill: c, opacity: 0.75 }, h);
+    }
+  }
+
   /** Three-quarter hair cap for the fringes above and the bob (null: the usual locks). */
   function sideHair(hair, cx, cy, R) {
     const X = (x) => f2(cx + R * x), Y = (y) => f2(cy + R * y);
@@ -352,8 +366,10 @@
     const cx = front ? 0 : round ? 4 : 8, cy = round ? -R : -R * 1.3, xc = front ? cx : cx + R * 0.28;
     // A short, sturdy neck (a thin one made adults look like lollipops).
     if (!round) {
-      const nd = front ? `M ${f2(cx - R * 0.44)} 6 L ${f2(cx - R * 0.36)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.36)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.44)} 6 Z`
-        : `M ${f2(cx - R * 0.42)} 6 L ${f2(cx - R * 0.36)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.4)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.5)} 6 Z`;
+      // (appeal: a slimmer neck, a little wider where it meets the shoulders)
+      const nk = look.appeal ? 0.78 : 1;
+      const nd = front ? `M ${f2(cx - R * 0.44 * nk)} 6 L ${f2(cx - R * 0.36 * nk)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.36 * nk)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.44 * nk)} 6 Z`
+        : `M ${f2(cx - R * 0.42 * nk)} 6 L ${f2(cx - R * 0.36 * nk)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.4 * nk)} ${f2(-R * 0.62)} L ${f2(cx + R * 0.5 * nk)} 6 Z`;
       el("path", { d: nd, fill: S.mat(shade(skin, -0.1)), ...OUT }, front ? P.hairBack : h);
       // The jaw's shadow on the neck: a hard-edged band following the chin (not in flat prints).
       if (!S.flat) {
@@ -368,7 +384,7 @@
     const hatOverBun = ["mu_canh_chuon", "binh_thien", "crown", "helmet", "enemy_helmet", "khan_xep", "khan_mo_qua", "khan_van", "non_chop"].includes(look.headwear);
     if (hair.style === "bun" && !hatOverBun) el("circle", { cx: f2(cx - R * 0.95), cy: f2(cy - R * 0.55), r: f2(R * 0.36), fill: hairHex, ...OUT }, P.swayG(h, cx - R * 0.7, cy - R * 0.5, 0.25));
     // The face (three-quarter view): head, ear, eyes, brows, nose, mouth, marks.
-    P.face = WA.face.build(S, h, { cx, cy, R, skin, face: faceFor(look, seed), child: round, female: look.body === "woman", hairColor: hair.style === "turban" ? look.beard || "#2a1a12" : hairHex, browColor: hair.style === "bald" ? shade(skin, -0.5) : undefined, browTop: hair.style === "traidao" || hair.style === "bald" ? undefined : cy - R * 0.44 }, seed);
+    P.face = WA.face.build(S, h, { cx, cy, R, skin, face: faceFor(look, seed), child: round, female: look.body === "woman", hairColor: hair.style === "turban" ? look.beard || "#2a1a12" : hairHex, browColor: hair.style === "bald" ? shade(skin, -0.5) : undefined, browTop: hair.style === "traidao" || hair.style === "bald" ? undefined : cy - R * 0.44, appeal: !!look.appeal, noEars: hair.style === "bob" }, seed);
     // Hair over the scalp.
     if (hair.style === "traidao") {
       el("path", { d: `M ${f2(cx - R * 0.8)} ${f2(cy - R * 0.4)} Q ${f2(cx - R * 0.45)} ${f2(cy - R * 1.08)} ${f2(cx + R * 0.33)} ${f2(cy - R * 1.04)} Q ${f2(cx - R * 0.15)} ${f2(cy - R * 0.85)} ${f2(cx - R * 0.37)} ${f2(cy - R * 0.52)} Z`, fill: shade(skin, -0.1), opacity: 0.6 }, h);
@@ -391,7 +407,8 @@
       for (const [x0, y0, x1, y1, qx, qy] of [[-0.75, -0.55, 0.1, -1.0, -0.5, -1.0], [-0.55, -0.35, 0.45, -0.9, -0.2, -0.95], [-0.2, -0.6, 0.7, -0.75, 0.25, -0.9]]) {
         el("path", { d: `M ${f2(cx + R * x0)} ${f2(cy + R * y0)} Q ${f2(cx + R * qx)} ${f2(cy + R * qy)} ${f2(cx + R * x1)} ${f2(cy + R * y1)}`, stroke: strand, "stroke-width": 2, fill: "none", opacity: 0.55, "stroke-linecap": "round" }, h);
       }
-      el("path", { d: `M ${f2(cx - R * 0.55)} ${f2(cy - R * 0.85)} Q ${f2(cx - R * 0.1)} ${f2(cy - R * 1.12)} ${f2(cx + R * 0.45)} ${f2(cy - R * 0.98)}`, stroke: "#ffffff", "stroke-width": 5, fill: "none", opacity: 0.18, "stroke-linecap": "round" }, h);
+      if (look.appeal) shine(S, h, hairHex, cx - R * 0.62, cy - R * 0.82, cx - R * 0.08, cy - R * 1.12, cx + R * 0.5, cy - R * 0.98, R);
+      else el("path", { d: `M ${f2(cx - R * 0.55)} ${f2(cy - R * 0.85)} Q ${f2(cx - R * 0.1)} ${f2(cy - R * 1.12)} ${f2(cx + R * 0.45)} ${f2(cy - R * 0.98)}`, stroke: "#ffffff", "stroke-width": 5, fill: "none", opacity: 0.18, "stroke-linecap": "round" }, h);
     }
     if (hair.style === "turban") el("path", { d: `M ${f2(cx - R * 1.0)} ${f2(cy - R * 0.25)} Q ${f2(cx)} ${f2(cy - R * 1.5)} ${f2(cx + R * 0.95)} ${f2(cy - R * 0.45)} L ${f2(cx + R * 0.9)} ${f2(cy - R * 0.2)} Q ${f2(cx)} ${f2(cy - R * 0.95)} ${f2(cx - R * 0.95)} ${f2(cy + R * 0.05)} Z`, fill: S.mat(hair.color || "#3a2a20", true), ...OUT }, h);
     // Brows stay over the hairline.
@@ -438,15 +455,17 @@
     }
     const hatOverBun = ["space_helmet"].includes(look.headwear) ? false : !!look.headwear;
     if (hair.style === "bun" && !hatOverBun) el("circle", { cx: f2(cx), cy: f2(cy - ry * 1.12), r: f2(R * 0.34), fill: S.mat(hairHex, true), ...OUT }, P.swayG(h, cx, cy - ry * 0.95, 0.2));
-    P.face = WA.face.build(S, h, { cx, cy, R, skin, face, child: round, female: look.body === "woman", front: true, hairColor: hairHex, browColor: hair.style === "bald" ? shade(skin, -0.5) : undefined, browTop: hair.style === "bald" ? undefined : cy - R * 0.44 }, seed);
+    P.face = WA.face.build(S, h, { cx, cy, R, skin, face, child: round, female: look.body === "woman", front: true, hairColor: hairHex, browColor: hair.style === "bald" ? shade(skin, -0.5) : undefined, browTop: hair.style === "bald" ? undefined : cy - R * 0.44, appeal: !!look.appeal, noEars: hair.style === "bob" }, seed);
     if (hair.style !== "bald") {
       // The cap of hair over the crown, down the temples to the ears; the fringe in five locks.
       const lo = hair.style === "long" ? 0.06 : 0;
       const F = FRINGE_FRONT[hair.fringe] || {};
       const bob = hair.style === "bob";
       // A bob hangs to the jaw on both sides, flaring a little at the ends, over the ears.
-      const ox = rx * (bob ? 1.14 : F.ox || 1.05), top = cy - ry * (F.top || 1.1), side = cy + R * (bob ? 0.86 : hair.style === "long" ? 0.42 : 0.05);
-      const inner = bob ? 0.74 : 0.84;
+      // (appeal, short hair: the sides hug the head and stop above the ears, no helmet edge)
+      const neat = look.appeal && !bob && hair.style !== "long";
+      const ox = rx * (bob ? 1.14 : neat ? 1.02 : F.ox || 1.05), top = cy - ry * (F.top || 1.1), side = cy + R * (bob ? 0.86 : hair.style === "long" ? 0.42 : neat ? -0.12 : 0.05);
+      const inner = bob ? 0.74 : neat ? 0.9 : 0.84;
       const locks = F.locks || [[0.8, -0.42], [0.56, -0.66], [0.3, -0.5 + lo], [0.06, -0.7], [-0.2, -0.5 + lo], [-0.44, -0.68], [-0.66, -0.46 + lo], [-0.8, -0.42]];
       let d = `M ${f2(cx - ox)} ${f2(side)} Q ${f2(cx - ox * 1.04)} ${f2(top - ry * 0.02)} ${f2(cx)} ${f2(top)} Q ${f2(cx + ox * 1.04)} ${f2(top - ry * 0.02)} ${f2(cx + ox)} ${f2(side)}`;
       d += ` Q ${f2(cx + rx * 0.96)} ${f2(side + R * 0.1)} ${f2(cx + rx * inner)} ${f2(side - R * 0.04)} Q ${f2(cx + rx * (bob ? 0.84 : 0.8))} ${f2(cy - R * 0.2)} ${f2(cx + rx * locks[0][0])} ${f2(cy + R * locks[0][1])}`;
@@ -464,7 +483,8 @@
       for (const sd of [-1, 1]) {
         el("path", { d: `M ${f2(cx + sd * rx * 0.1)} ${f2(top + ry * 0.08)} Q ${f2(cx + sd * rx * 0.6)} ${f2(top + ry * 0.12)} ${f2(cx + sd * rx * 0.78)} ${f2(cy - R * 0.5)}`, stroke: strand, "stroke-width": 2, fill: "none", opacity: 0.55, "stroke-linecap": "round" }, h);
       }
-      el("path", { d: `M ${f2(cx - rx * 0.5)} ${f2(top + ry * 0.16)} Q ${f2(cx)} ${f2(top - ry * 0.02)} ${f2(cx + rx * 0.5)} ${f2(top + ry * 0.16)}`, stroke: "#ffffff", "stroke-width": 5, fill: "none", opacity: 0.18, "stroke-linecap": "round" }, h);
+      if (look.appeal) shine(S, h, hairHex, cx - rx * 0.62, top + ry * 0.3, cx, top + ry * 0.06, cx + rx * 0.62, top + ry * 0.3, R);
+      else el("path", { d: `M ${f2(cx - rx * 0.5)} ${f2(top + ry * 0.16)} Q ${f2(cx)} ${f2(top - ry * 0.02)} ${f2(cx + rx * 0.5)} ${f2(top + ry * 0.16)}`, stroke: "#ffffff", "stroke-width": 5, fill: "none", opacity: 0.18, "stroke-linecap": "round" }, h);
     }
     for (const b of P.face.brows) h.appendChild(b);
     if (look.headwear === "space_helmet") drawHeadwear(S, h, "space_helmet_front", cx, cy, R, P);
@@ -563,6 +583,28 @@
         el("rect", { x: -10, y: -7, width: 34, height: 14, rx: 4, fill: "#5a3a22", ...OUT }, w);
         el("rect", { x: 22, y: -14, width: 10, height: 28, rx: 3, fill: "url(#gold)", ...OUT }, w);
         el("path", { d: "M 32 -8 L 150 -4 L 170 0 L 150 4 L 32 8 Z", fill: S.mat("#c9a04a", true), ...OUT }, w);
+        break;
+      }
+      case "mallet": { // vồ gỗ: a wooden mallet for driving stakes
+        const w = g(p, { transform: "rotate(90)" });
+        el("rect", { x: -14, y: -7, width: 128, height: 14, rx: 6, fill: S.mat("#9a6a3a", true), ...OUT }, w);
+        el("rect", { x: 100, y: -34, width: 50, height: 68, rx: 12, fill: S.mat("#b9864a", true), ...OUT }, w);
+        el("path", { d: "M 112 -30 L 112 30 M 138 -30 L 138 30", stroke: "#7a5230", "stroke-width": 3 }, w);
+        break;
+      }
+      case "shovel": { // xẻng: wooden handle, a T grip at the hand end, an iron blade at the far end
+        const w = g(p, { transform: "rotate(90)" });
+        el("rect", { x: -30, y: -6, width: 190, height: 12, rx: 5, fill: S.mat("#9a6a3a", true), ...OUT }, w);
+        el("rect", { x: -40, y: -18, width: 12, height: 36, rx: 5, fill: "#7a5230", ...OUT, "stroke-width": 3 }, w);
+        el("path", { d: "M 152 -26 L 210 -24 Q 236 0 210 24 L 152 26 Z", fill: S.mat("#8f98a3", true), ...OUT }, w);
+        el("path", { d: "M 160 -16 L 200 -14", stroke: "#ffffff", "stroke-width": 4, opacity: 0.6 }, w);
+        break;
+      }
+      case "bucket": { // xô: held by the bail, the opening toward the hand (tips when the arm comes up)
+        el("path", { d: "M -30 18 Q 0 -14 30 18", stroke: "#5a4026", "stroke-width": 4, fill: "none" }, p);
+        el("path", { d: "M -34 18 L 34 18 L 26 84 L -26 84 Z", fill: S.mat("#4f86c6", true), ...OUT }, p);
+        el("ellipse", { cx: 0, cy: 18, rx: 34, ry: 7, fill: "#7fc4f0", ...OUT, "stroke-width": 3 }, p);
+        el("path", { d: "M -30 40 L 30 40 M -28 64 L 28 64", stroke: "#2f5e94", "stroke-width": 4 }, p);
         break;
       }
       case "scroll":

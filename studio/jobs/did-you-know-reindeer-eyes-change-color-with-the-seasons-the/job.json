@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-reindeer-eyes-change-color-with-the-seasons-the",
   "topic": "Did you know reindeer eyes change color with the seasons? They look golden in summer and blue in winter, which helps them see in the dark!",
-  "status": "done",
+  "status": "video",
   "notes": [],
   "history": [
     {
@@ -40,6 +40,20 @@
       "at": "2026-12-09T18:13:29.354Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (56 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.071Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
+    },
+    {
+      "at": "2026-12-11T10:16:20.652Z",
+      "status": "producing",
+      "info": "đang render"
+    },
+    {
+      "at": "2026-12-11T10:19:23.619Z",
+      "status": "video"
     }
   ],
   "kind": "fact",
@@ -53,7 +67,7 @@
   "autoPicked": true,
   "longJob": "why-is-it-that-reindeer-eyes-change-color-with-the-seasons-t",
   "inspect": {
-    "at": "2026-12-09T11:36:32.775Z",
+    "at": "2026-12-11T10:19:23.618Z",
     "perMinute": 1,
     "byKind": {
       "head-cut": {
@@ -62,7 +76,6 @@
       }
     }
   },
-  "shorts": [],
   "autoCheck": {
     "at": "2026-12-09T18:13:29.325Z",
     "mtimeMs": 1796816188290.839,
@@ -77,8 +90,9 @@
         "dir": "/home/huynguyen/youtube/Reindeer Eyes Change Color!",
         "publishAt": "2026-12-15T02:00:00.000Z",
         "channel": "ask-huy",
-        "at": "2026-12-11T03:22:44.179Z"
+        "at": "2026-12-11T10:19:23.684Z"
       }
     ]
-  }
+  },
+  "shorts": []
 }

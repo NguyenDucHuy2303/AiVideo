@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-chu-chim-canh-cut-duc-thuong-tang-ban-doi-mot-vi",
   "topic": "Bạn có biết chú chim cánh cụt đực thường tặng bạn đời một viên đá nhỏ đẹp để \"tỏ tình\"?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -40,6 +40,11 @@
       "at": "2026-12-03T14:33:09.734Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (45 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.011Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact-vi",
@@ -80,5 +85,6 @@
     "folder": "Chim cánh cụt tặng đá để tỏ tình!",
     "mtime": 1796308389848.1045,
     "at": "2026-12-03T14:38:32.568Z"
-  }
+  },
+  "stage": "ready"
 }

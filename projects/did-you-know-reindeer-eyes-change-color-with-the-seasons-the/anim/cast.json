@@ -2,135 +2,156 @@
   "huy": {
     "body": "man",
     "build": "slim",
-    "skin": "#e0a878",
+    "skin": "#eebc93",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#2f7fd0",
-        "trim": "#1d5a9a",
+        "color": "#f6c623",
+        "trim": "#d9452b",
+        "yoke": "#ef7d2a",
+        "cuff": "#d9452b",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
         "type": "pants",
-        "color": "#3b4a63",
+        "color": "#2c3444",
         "length": "ankle"
       }
     },
     "hair": {
       "style": "short",
-      "color": "#1a1410"
+      "fringe": "messy",
+      "color": "#231915"
     },
-    "shoes": "#2f3440",
+    "shoes": "#30343c",
     "face": {
       "shape": "oval",
       "eyes": "round",
       "nose": "button",
       "brows": "thick",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.15
-    }
+      "iris": "#4a2c18",
+      "eyeScale": 1.1
+    },
+    "appeal": true
   },
   "hung": {
     "body": "man",
-    "build": "slim",
-    "skin": "#e4ad7c",
+    "build": "broad",
+    "skin": "#f0c29a",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#7b52c4",
-        "trim": "#583a94",
+        "color": "#f7f8fa",
+        "trim": "#c9d0da",
+        "collar": "polo",
+        "collarColor": "#23439a",
+        "yoke": "#23439a",
+        "cuff": "#23439a",
+        "print": "badge",
+        "printColor": "#ef8a2a",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
         "type": "pants",
-        "color": "#c8b48a",
-        "length": "ankle"
+        "color": "#1d1f24",
+        "length": "knee"
       }
     },
     "hair": {
       "style": "short",
-      "color": "#231a14"
+      "fringe": "swept",
+      "color": "#231915"
     },
     "shoes": "#f2f2f2",
     "face": {
       "shape": "square",
       "eyes": "almond",
       "nose": "round",
-      "brows": "thin",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.1
-    }
+      "brows": "thick",
+      "iris": "#4a2c18",
+      "eyeScale": 1.05
+    },
+    "appeal": true
   },
   "boi": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#f4a62a",
-        "length": "hip",
-        "sleeves": "short"
-      },
-      "lower": {
-        "type": "skirt",
-        "color": "#d9435a",
-        "length": "knee"
-      }
-    },
-    "hair": {
-      "style": "long",
-      "color": "#1a1410"
-    },
-    "shoes": "#e05a6e",
-    "face": {
-      "shape": "round",
-      "eyes": "round",
-      "nose": "button",
-      "brows": "thin",
-      "iris": "#2b1a0e"
-    }
-  },
-  "beo": {
-    "body": "small",
-    "skin": "#eebb88",
-    "outfit": {
-      "type": "parts",
-      "top": {
-        "cut": "chui",
-        "color": "#4caf62",
-        "trim": "#2f8040",
+        "color": "#2fb9b0",
+        "trim": "#1e8c86",
+        "print": "bear",
+        "printColor": "#e9eef2",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
         "type": "pants",
-        "color": "#e2a93b",
+        "color": "#2aa59d",
         "length": "knee"
       }
     },
     "hair": {
-      "style": "short",
-      "color": "#1a1410"
+      "style": "bob",
+      "fringe": "straight",
+      "color": "#231915"
     },
-    "shoes": "#3a6fc4",
+    "shoes": "#f07a8c",
     "face": {
       "shape": "round",
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e",
+      "iris": "#4a2c18"
+    },
+    "appeal": true
+  },
+  "beo": {
+    "body": "small",
+    "skin": "#f6cda4",
+    "outfit": {
+      "type": "parts",
+      "top": {
+        "cut": "chui",
+        "color": "#f4f5f7",
+        "trim": "#c7cdd6",
+        "print": "dino",
+        "printColor": "#3e9a7a",
+        "length": "hip",
+        "sleeves": "short"
+      },
+      "lower": {
+        "type": "pants",
+        "color": "#d8372f",
+        "length": "knee"
+      }
+    },
+    "hair": {
+      "style": "short",
+      "fringe": "spiky",
+      "color": "#231915"
+    },
+    "shoes": "#2f6fd0",
+    "face": {
+      "shape": "round",
+      "eyes": "round",
+      "nose": "button",
+      "brows": "thin",
+      "iris": "#4a2c18",
       "eyeScale": 1.1
-    }
+    },
+    "appeal": true
   },
   "huy_space": {
     "body": "man",
     "build": "slim",
-    "skin": "#e0a878",
+    "skin": "#eebc93",
     "outfit": {
       "type": "parts",
       "top": {
@@ -152,7 +173,8 @@
     },
     "hair": {
       "style": "short",
-      "color": "#1a1410"
+      "fringe": "messy",
+      "color": "#231915"
     },
     "shoes": "#aeb9c4",
     "face": {
@@ -160,16 +182,17 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thick",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.15
+      "iris": "#4a2c18",
+      "eyeScale": 1.1
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2"
   },
   "hung_space": {
     "body": "man",
-    "build": "slim",
-    "skin": "#e4ad7c",
+    "build": "broad",
+    "skin": "#f0c29a",
     "outfit": {
       "type": "parts",
       "top": {
@@ -191,23 +214,25 @@
     },
     "hair": {
       "style": "short",
-      "color": "#231a14"
+      "fringe": "swept",
+      "color": "#231915"
     },
     "shoes": "#aeb9c4",
     "face": {
       "shape": "square",
       "eyes": "almond",
       "nose": "round",
-      "brows": "thin",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.1
+      "brows": "thick",
+      "iris": "#4a2c18",
+      "eyeScale": 1.05
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2"
   },
   "boi_space": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
@@ -237,14 +262,15 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e"
+      "iris": "#4a2c18"
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2"
   },
   "beo_space": {
     "body": "small",
-    "skin": "#eebb88",
+    "skin": "#f6cda4",
     "outfit": {
       "type": "parts",
       "top": {
@@ -266,7 +292,8 @@
     },
     "hair": {
       "style": "short",
-      "color": "#1a1410"
+      "fringe": "spiky",
+      "color": "#231915"
     },
     "shoes": "#aeb9c4",
     "face": {
@@ -274,45 +301,51 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e",
+      "iris": "#4a2c18",
       "eyeScale": 1.1
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2"
   },
   "mai": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#f4a62a",
+        "color": "#2fb9b0",
+        "trim": "#1e8c86",
+        "print": "bear",
+        "printColor": "#e9eef2",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
-        "type": "skirt",
-        "color": "#d9435a",
+        "type": "pants",
+        "color": "#2aa59d",
         "length": "knee"
       }
     },
     "hair": {
-      "style": "long",
-      "color": "#1a1410"
+      "style": "bob",
+      "fringe": "straight",
+      "color": "#231915"
     },
-    "shoes": "#e05a6e",
+    "shoes": "#f07a8c",
     "face": {
       "shape": "round",
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e"
-    }
+      "iris": "#4a2c18"
+    },
+    "appeal": true
   },
   "mai_space": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
@@ -342,147 +375,169 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e"
+      "iris": "#4a2c18"
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2"
   },
   "huy_front": {
     "body": "man",
     "build": "slim",
-    "skin": "#e0a878",
+    "skin": "#eebc93",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#2f7fd0",
-        "trim": "#1d5a9a",
+        "color": "#f6c623",
+        "trim": "#d9452b",
+        "yoke": "#ef7d2a",
+        "cuff": "#d9452b",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
         "type": "pants",
-        "color": "#3b4a63",
+        "color": "#2c3444",
         "length": "ankle"
       }
     },
     "hair": {
       "style": "short",
-      "color": "#1a1410"
+      "fringe": "messy",
+      "color": "#231915"
     },
-    "shoes": "#2f3440",
+    "shoes": "#30343c",
     "face": {
       "shape": "oval",
       "eyes": "round",
       "nose": "button",
       "brows": "thick",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.15
+      "iris": "#4a2c18",
+      "eyeScale": 1.1
     },
+    "appeal": true,
     "view": "front"
   },
   "hung_front": {
     "body": "man",
-    "build": "slim",
-    "skin": "#e4ad7c",
+    "build": "broad",
+    "skin": "#f0c29a",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#7b52c4",
-        "trim": "#583a94",
+        "color": "#f7f8fa",
+        "trim": "#c9d0da",
+        "collar": "polo",
+        "collarColor": "#23439a",
+        "yoke": "#23439a",
+        "cuff": "#23439a",
+        "print": "badge",
+        "printColor": "#ef8a2a",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
         "type": "pants",
-        "color": "#c8b48a",
-        "length": "ankle"
+        "color": "#1d1f24",
+        "length": "knee"
       }
     },
     "hair": {
       "style": "short",
-      "color": "#231a14"
+      "fringe": "swept",
+      "color": "#231915"
     },
     "shoes": "#f2f2f2",
     "face": {
       "shape": "square",
       "eyes": "almond",
       "nose": "round",
-      "brows": "thin",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.1
+      "brows": "thick",
+      "iris": "#4a2c18",
+      "eyeScale": 1.05
     },
+    "appeal": true,
     "view": "front"
   },
   "boi_front": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#f4a62a",
-        "length": "hip",
-        "sleeves": "short"
-      },
-      "lower": {
-        "type": "skirt",
-        "color": "#d9435a",
-        "length": "knee"
-      }
-    },
-    "hair": {
-      "style": "long",
-      "color": "#1a1410"
-    },
-    "shoes": "#e05a6e",
-    "face": {
-      "shape": "round",
-      "eyes": "round",
-      "nose": "button",
-      "brows": "thin",
-      "iris": "#2b1a0e"
-    },
-    "view": "front"
-  },
-  "beo_front": {
-    "body": "small",
-    "skin": "#eebb88",
-    "outfit": {
-      "type": "parts",
-      "top": {
-        "cut": "chui",
-        "color": "#4caf62",
-        "trim": "#2f8040",
+        "color": "#2fb9b0",
+        "trim": "#1e8c86",
+        "print": "bear",
+        "printColor": "#e9eef2",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
         "type": "pants",
-        "color": "#e2a93b",
+        "color": "#2aa59d",
         "length": "knee"
       }
     },
     "hair": {
-      "style": "short",
-      "color": "#1a1410"
+      "style": "bob",
+      "fringe": "straight",
+      "color": "#231915"
     },
-    "shoes": "#3a6fc4",
+    "shoes": "#f07a8c",
     "face": {
       "shape": "round",
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e",
+      "iris": "#4a2c18"
+    },
+    "appeal": true,
+    "view": "front"
+  },
+  "beo_front": {
+    "body": "small",
+    "skin": "#f6cda4",
+    "outfit": {
+      "type": "parts",
+      "top": {
+        "cut": "chui",
+        "color": "#f4f5f7",
+        "trim": "#c7cdd6",
+        "print": "dino",
+        "printColor": "#3e9a7a",
+        "length": "hip",
+        "sleeves": "short"
+      },
+      "lower": {
+        "type": "pants",
+        "color": "#d8372f",
+        "length": "knee"
+      }
+    },
+    "hair": {
+      "style": "short",
+      "fringe": "spiky",
+      "color": "#231915"
+    },
+    "shoes": "#2f6fd0",
+    "face": {
+      "shape": "round",
+      "eyes": "round",
+      "nose": "button",
+      "brows": "thin",
+      "iris": "#4a2c18",
       "eyeScale": 1.1
     },
+    "appeal": true,
     "view": "front"
   },
   "huy_space_front": {
     "body": "man",
     "build": "slim",
-    "skin": "#e0a878",
+    "skin": "#eebc93",
     "outfit": {
       "type": "parts",
       "top": {
@@ -504,7 +559,8 @@
     },
     "hair": {
       "style": "short",
-      "color": "#1a1410"
+      "fringe": "messy",
+      "color": "#231915"
     },
     "shoes": "#aeb9c4",
     "face": {
@@ -512,17 +568,18 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thick",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.15
+      "iris": "#4a2c18",
+      "eyeScale": 1.1
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2",
     "view": "front"
   },
   "hung_space_front": {
     "body": "man",
-    "build": "slim",
-    "skin": "#e4ad7c",
+    "build": "broad",
+    "skin": "#f0c29a",
     "outfit": {
       "type": "parts",
       "top": {
@@ -544,24 +601,26 @@
     },
     "hair": {
       "style": "short",
-      "color": "#231a14"
+      "fringe": "swept",
+      "color": "#231915"
     },
     "shoes": "#aeb9c4",
     "face": {
       "shape": "square",
       "eyes": "almond",
       "nose": "round",
-      "brows": "thin",
-      "iris": "#2b1a0e",
-      "eyeScale": 1.1
+      "brows": "thick",
+      "iris": "#4a2c18",
+      "eyeScale": 1.05
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2",
     "view": "front"
   },
   "boi_space_front": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
@@ -591,15 +650,16 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e"
+      "iris": "#4a2c18"
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2",
     "view": "front"
   },
   "beo_space_front": {
     "body": "small",
-    "skin": "#eebb88",
+    "skin": "#f6cda4",
     "outfit": {
       "type": "parts",
       "top": {
@@ -621,7 +681,8 @@
     },
     "hair": {
       "style": "short",
-      "color": "#1a1410"
+      "fringe": "spiky",
+      "color": "#231915"
     },
     "shoes": "#aeb9c4",
     "face": {
@@ -629,47 +690,53 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e",
+      "iris": "#4a2c18",
       "eyeScale": 1.1
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2",
     "view": "front"
   },
   "mai_front": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
         "cut": "chui",
-        "color": "#f4a62a",
+        "color": "#2fb9b0",
+        "trim": "#1e8c86",
+        "print": "bear",
+        "printColor": "#e9eef2",
         "length": "hip",
         "sleeves": "short"
       },
       "lower": {
-        "type": "skirt",
-        "color": "#d9435a",
+        "type": "pants",
+        "color": "#2aa59d",
         "length": "knee"
       }
     },
     "hair": {
-      "style": "long",
-      "color": "#1a1410"
+      "style": "bob",
+      "fringe": "straight",
+      "color": "#231915"
     },
-    "shoes": "#e05a6e",
+    "shoes": "#f07a8c",
     "face": {
       "shape": "round",
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e"
+      "iris": "#4a2c18"
     },
+    "appeal": true,
     "view": "front"
   },
   "mai_space_front": {
     "body": "child",
-    "skin": "#f0c08e",
+    "skin": "#f7d0aa",
     "outfit": {
       "type": "parts",
       "top": {
@@ -699,8 +766,9 @@
       "eyes": "round",
       "nose": "button",
       "brows": "thin",
-      "iris": "#2b1a0e"
+      "iris": "#4a2c18"
     },
+    "appeal": true,
     "headwear": "space_helmet",
     "gloves": "#e9edf2",
     "view": "front"

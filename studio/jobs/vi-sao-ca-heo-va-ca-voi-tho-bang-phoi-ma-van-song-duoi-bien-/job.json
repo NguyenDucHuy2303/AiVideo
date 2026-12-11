@@ -1,7 +1,7 @@
 {
   "slug": "vi-sao-ca-heo-va-ca-voi-tho-bang-phoi-ma-van-song-duoi-bien-",
   "topic": "Vì sao cá heo và cá voi thở bằng phổi mà vẫn sống dưới biển, trong khi cá thì không?",
-  "status": "done",
+  "status": "producing",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.294Z",
@@ -665,6 +665,11 @@
       "at": "2026-12-01T15:30:44.603Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (402 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.101Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa-vi",
@@ -742,5 +747,6 @@
       "url": "https://www.facebook.com/reel/1595951009102885/",
       "at": "2026-12-11T03:00:53.502Z"
     }
-  }
+  },
+  "stage": "ready"
 }

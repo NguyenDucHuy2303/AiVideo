@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-a-bolt-of-lightning-is-hotter-than-the-surface-",
   "topic": "Did you know a bolt of lightning is hotter than the surface of the Sun?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -40,6 +40,11 @@
       "at": "2026-12-02T13:22:06.542Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (55 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.057Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact",
@@ -80,5 +85,6 @@
     "folder": "Lightning is hotter than the Sun's surface!",
     "mtime": 1796217726645.323,
     "at": "2026-12-02T13:22:33.106Z"
-  }
+  },
+  "stage": "ready"
 }

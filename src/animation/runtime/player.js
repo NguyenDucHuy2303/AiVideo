@@ -74,7 +74,8 @@
     const objects = WA.scenery.build(S, scene.set?.name || "village", { ...(scene.set || {}), painted: !!scene.backdrop }) || [];
     // A painted backdrop (backdrops.ts): the capture waits until it is loaded.
     const ready = scene.backdrop ? S.setBackdrop(scene.backdrop.src, scene.backdrop.size) : Promise.resolve();
-    spread(scene);
+    // (a scene that places everyone itself, to the unit: "spread": false; cutaway Shorts)
+    if (scene.spread !== false) spread(scene);
     const actors = {};
     const shadowLayer = S.layer("shadows"), actorLayer = S.layer("actors");
     for (const c of scene.cast || []) {
@@ -263,7 +264,7 @@
       if (prev && t - cur.at < (cur.blend ?? BLEND)) pose = blend(run(prev), pose, EASE.smooth((t - cur.at) / (cur.blend ?? BLEND)));
       if (cur.face) pose.face = cur.face;
       // A new face comes over in a moment, not from one frame to the next (18/11/2026).
-      if (prev && prev.face && cur.face && prev.face !== cur.face && t - cur.at < FACE_BLEND && WA.face) {
+      if (prev && prev.face && cur.face && prev.face !== cur.face && t - cur.at < FACE_BLEND && WA.face && A.kind === "human") {
         const E = WA.face.EXPRESSIONS, N = E.neutral;
         if (E[prev.face] && E[cur.face]) pose.face = blend({ ...N, ...E[prev.face] }, { ...N, ...E[cur.face] }, EASE.smooth((t - cur.at) / FACE_BLEND));
       }
@@ -388,22 +389,26 @@
         const hidden = !A.horse && p.seated;
         // A low sun throws the shadow long, away from the light.
         const cast = S.light.cast * (1 - air);
+        // Below the ground line (a mouse in its burrow, cutaway.js): the shadow on the burrow's floor.
+        const floor = Math.max(0, A.horse ? p.y || 0 : 0);
         A.shadow.setAttribute("cx", f2(pts.feet[0] + (A.horse ? 10 * p.scale * p.facing : 0) - S.light.side * w * cast * 0.55));
-        A.shadow.setAttribute("cy", "6");
+        A.shadow.setAttribute("cy", f2(6 + floor));
         A.shadow.setAttribute("rx", f2(w * (1 - 0.5 * air) * (1 + cast * 0.6)));
         A.shadow.setAttribute("ry", f2(w * (A.horse ? 0.12 : 0.16) * (1 - 0.3 * air)));
         A.shadow.setAttribute("opacity", f2(hidden ? 0 : p.opacity * (1 - 0.7 * air)));
         const touch = (1 - Math.min(1, air * 4)) ** 2; // gone as soon as the feet leave the ground
         A.contact.setAttribute("cx", f2(pts.feet[0] + (A.horse ? 10 * p.scale * p.facing : 0)));
-        A.contact.setAttribute("cy", "3");
+        A.contact.setAttribute("cy", f2(3 + floor));
         A.contact.setAttribute("rx", f2(w * (A.horse ? 0.8 : 0.62)));
         A.contact.setAttribute("ry", f2(w * (A.horse ? 0.07 : 0.085)));
         A.contact.setAttribute("opacity", f2(hidden ? 0 : p.opacity * touch));
       }
       for (const { o, node } of objects) {
+        if (o.pop) continue;
         const show = (o.from === undefined ? 1 : WA.core.smooth(seg(t, o.from, o.from + 0.3))) * (o.until === undefined ? 1 : 1 - WA.core.smooth(seg(t, o.until, o.until + 0.3)));
         node.setAttribute("opacity", f2(show));
       }
+      if (WA.cutaway) WA.cutaway.tick(objects, t);
       if (items) WA.items.render(items, t, ctx);
       if (board) WA.board.render(board, t);
       if (overlay) WA.board.renderOverlay(overlay, t);

@@ -1,7 +1,7 @@
 {
   "slug": "why-is-it-that-honey-never-goes-bad-jars-of-honey-found-in-a",
   "topic": "Why is it that honey never goes bad? Jars of honey found in ancient Egyptian tombs were still safe to eat after thousands of years?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -46,6 +46,11 @@
       "at": "2026-11-30T12:54:58.056Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (422 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.125Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -113,5 +118,6 @@
     "folder": "Why Does Honey Never Go Bad",
     "mtime": 1796043298245.4849,
     "at": "2026-11-30T12:57:57.224Z"
-  }
+  },
+  "stage": "ready"
 }

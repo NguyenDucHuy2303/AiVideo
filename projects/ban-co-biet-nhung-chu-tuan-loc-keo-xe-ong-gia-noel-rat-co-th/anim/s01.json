@@ -1,0 +1,133 @@
+{
+  "castFile": "cast.json",
+  "duration": 7.83,
+  "time": "night",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 5.48,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "worry",
+      "face": "surprised"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><rect x=\"30\" y=\"30\" width=\"940\" height=\"540\" rx=\"30\" fill=\"#2a2a5a\"/><text x=\"500\" y=\"90\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ffd23f\">Tuần lộc kéo xe?</text><icon name=\"crescent moon\" x=\"800\" y=\"130\" size=\"140\" class=\"float\" data-in=\"0.3\"/><icon name=\"star\" x=\"70\" y=\"130\" size=\"100\" class=\"pulse\" data-in=\"0.5\"/><icon name=\"reindeer\" x=\"60\" y=\"250\" size=\"320\" class=\"float\" data-in=\"1\"/><icon name=\"sleigh\" x=\"400\" y=\"280\" size=\"300\" class=\"float\" data-in=\"2.5\"/><icon name=\"question mark\" x=\"740\" y=\"300\" size=\"220\" class=\"pulse\" data-in=\"4.8\"/></svg>",
+    "style": "grid",
+    "icons": {
+      "crescent moon": {
+        "body": "<g fill=\"none\"><g filter=\"url(#ictnqrd)\"><path fill=\"url(#izFXBUb)\" d=\"M23.51 5.632c.5 2.04.56 4.26.02 6.56c-1.26 5.33-5.64 9.51-11.02 10.48c-2.91.53-5.68.13-8.09-.92c-.56-.25-1.09.39-.8.93c2.65 4.88 8.11 8 14.22 7.19c6.23-.83 11.22-5.91 11.97-12.15c.6-5.18-1.6-9.86-5.28-12.75c-.47-.36-1.16.08-1.02.66\"/><path fill=\"url(#igRJrNc)\" d=\"M23.51 5.632c.5 2.04.56 4.26.02 6.56c-1.26 5.33-5.64 9.51-11.02 10.48c-2.91.53-5.68.13-8.09-.92c-.56-.25-1.09.39-.8.93c2.65 4.88 8.11 8 14.22 7.19c6.23-.83 11.22-5.91 11.97-12.15c.6-5.18-1.6-9.86-5.28-12.75c-.47-.36-1.16.08-1.02.66\"/><path fill=\"url(#ivNKt3b)\" d=\"M23.51 5.632c.5 2.04.56 4.26.02 6.56c-1.26 5.33-5.64 9.51-11.02 10.48c-2.91.53-5.68.13-8.09-.92c-.56-.25-1.09.39-.8.93c2.65 4.88 8.11 8 14.22 7.19c6.23-.83 11.22-5.91 11.97-12.15c.6-5.18-1.6-9.86-5.28-12.75c-.47-.36-1.16.08-1.02.66\"/></g><path fill=\"url(#i1Hy4wc)\" d=\"M23.51 5.632c.5 2.04.56 4.26.02 6.56c-1.26 5.33-5.64 9.51-11.02 10.48c-2.91.53-5.68.13-8.09-.92c-.56-.25-1.09.39-.8.93c2.65 4.88 8.11 8 14.22 7.19c6.23-.83 11.22-5.91 11.97-12.15c.6-5.18-1.6-9.86-5.28-12.75c-.47-.36-1.16.08-1.02.66\"/><g filter=\"url(#i27eOod)\"><path stroke=\"url(#i6DQUze)\" stroke-width=\".3\" d=\"M13.48 27.012a1.57 1.57 0 1 0 0-3.14a1.57 1.57 0 0 0 0 3.14Z\"/></g><g filter=\"url(#ig2oX5c)\"><path fill=\"url(#iQEHmmd)\" d=\"M13.48 27.012a1.57 1.57 0 1 0 0-3.14a1.57 1.57 0 0 0 0 3.14\"/></g><g filter=\"url(#idZvoJd)\"><path stroke=\"url(#ijQihRc)\" stroke-width=\".2\" d=\"M26.4 14.132a1.57 1.57 0 1 0 0-3.14a1.57 1.57 0 0 0 0 3.14Z\"/></g><g filter=\"url(#ieNP9Vd)\"><path fill=\"url(#iEbxmYc)\" d=\"M26.4 14.132a1.57 1.57 0 1 0 0-3.14a1.57 1.57 0 0 0 0 3.14\"/></g><g filter=\"url(#i4uNyyb)\"><path stroke=\"url(#ipMUcxa)\" stroke-width=\".2\" d=\"M26.9 18.972a.99.99 0 1 0 0-1.98a.99.99 0 0 0 0 1.98Z\"/></g><g filter=\"url(#iAbQcBb)\"><path fill=\"url(#iagTMOe)\" d=\"M26.9 18.972a.99.99 0 1 0 0-1.98a.99.99 0 0 0 0 1.98\"/></g><g filter=\"url(#ihd7Zfq)\"><path stroke=\"url(#iEzdN7G)\" stroke-width=\".3\" d=\"M21.9 24.982a3 3 0 1 0 0-6a3 3 0 0 0 0 6Z\"/></g><g filter=\"url(#iDepxDb)\"><path fill=\"url(#iiCZI7U)\" d=\"M21.9 24.982a3 3 0 1 0 0-6a3 3 0 0 0 0 6\"/></g><defs><filter id=\"ictnqrd\" width=\"26.87\" height=\"25.658\" x=\"3.538\" y=\"4.342\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\".5\" dy=\"-.5\"/><feGaussianBlur stdDeviation=\".5\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.721569 0 0 0 0 0.372549 0 0 0 0 0.356863 0 0 0 1 0\"/><feBlend in2=\"shape\" result=\"effect1_innerShadow_18_14563\"/></filter><filter id=\"i27eOod\" width=\"4.04\" height=\"4.04\" x=\"11.46\" y=\"23.422\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feGaussianBlur result=\"effect1_foregroundBlur_18_14563\" stdDeviation=\".15\"/></filter><filter id=\"ig2oX5c\" width=\"3.69\" height=\"3.79\" x=\"11.659\" y=\"23.472\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\"-.25\" dy=\".25\"/><feGaussianBlur stdDeviation=\".375\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.780392 0 0 0 0 0.462745 0 0 0 0 0.254902 0 0 0 1 0\"/><feBlend in2=\"shape\" result=\"effect1_innerShadow_18_14563\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\".3\" dy=\"-.4\"/><feGaussianBlur stdDeviation=\".5\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 1 0 0 0 0 0.839216 0 0 0 0 0.513726 0 0 0 1 0\"/><feBlend in2=\"effect1_innerShadow_18_14563\" result=\"effect2_innerShadow_18_14563\"/></filter><filter id=\"idZvoJd\" width=\"3.74\" height=\"3.74\" x=\"24.53\" y=\"10.692\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feGaussianBlur result=\"effect1_foregroundBlur_18_14563\" stdDeviation=\".1\"/></filter><filter id=\"ieNP9Vd\" width=\"3.69\" height=\"3.69\" x=\"24.579\" y=\"10.692\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\"-.25\" dy=\".25\"/><feGaussianBlur stdDeviation=\".2\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.847059 0 0 0 0 0.552941 0 0 0 0 0.235294 0 0 0 1 0\"/><feBlend in2=\"shape\" result=\"effect1_innerShadow_18_14563\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\".3\" dy=\"-.3\"/><feGaussianBlur stdDeviation=\".15\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 1 0 0 0 0 0.921569 0 0 0 0 0.682353 0 0 0 1 0\"/><feBlend in2=\"effect1_innerShadow_18_14563\" result=\"effect2_innerShadow_18_14563\"/></filter><filter id=\"i4uNyyb\" width=\"2.58\" height=\"2.58\" x=\"25.61\" y=\"16.692\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feGaussianBlur result=\"effect1_foregroundBlur_18_14563\" stdDeviation=\".1\"/></filter><filter id=\"iAbQcBb\" width=\"2.33\" height=\"2.33\" x=\"25.759\" y=\"16.792\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\"-.15\" dy=\".15\"/><feGaussianBlur stdDeviation=\".1\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.847059 0 0 0 0 0.552941 0 0 0 0 0.235294 0 0 0 1 0\"/><feBlend in2=\"shape\" result=\"effect1_innerShadow_18_14563\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\".2\" dy=\"-.2\"/><feGaussianBlur stdDeviation=\".1\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 1 0 0 0 0 0.921569 0 0 0 0 0.682353 0 0 0 1 0\"/><feBlend in2=\"effect1_innerShadow_18_14563\" result=\"effect2_innerShadow_18_14563\"/></filter><filter id=\"ihd7Zfq\" width=\"6.9\" height=\"6.9\" x=\"18.45\" y=\"18.532\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feGaussianBlur result=\"effect1_foregroundBlur_18_14563\" stdDeviation=\".15\"/></filter><filter id=\"iDepxDb\" width=\"6.55\" height=\"6.65\" x=\"18.649\" y=\"18.582\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\"-.25\" dy=\".25\"/><feGaussianBlur stdDeviation=\".375\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.8 0 0 0 0 0.537255 0 0 0 0 0.270588 0 0 0 1 0\"/><feBlend in2=\"shape\" result=\"effect1_innerShadow_18_14563\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\".3\" dy=\"-.4\"/><feGaussianBlur stdDeviation=\".5\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 1 0 0 0 0 0.882353 0 0 0 0 0.611765 0 0 0 1 0\"/><feBlend in2=\"effect1_innerShadow_18_14563\" result=\"effect2_innerShadow_18_14563\"/></filter><radialGradient id=\"igRJrNc\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(-23.408 47.47 -27.137)scale(15.7323 16.4902)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".769\" stop-color=\"#FFECAE\" stop-opacity=\"0\"/><stop offset=\".984\" stop-color=\"#FFECAE\"/></radialGradient><radialGradient id=\"ivNKt3b\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"matrix(10.75852 -8.9783 9.41086 11.27684 8.705 31.214)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF984F\"/><stop offset=\"1\" stop-color=\"#FF984F\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"i1Hy4wc\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(13.627 -37.103 98.544)scale(2.62816 6.65588)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".23\" stop-color=\"#BA935B\"/><stop offset=\".979\" stop-color=\"#BA935B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"iQEHmmd\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(-22.978 69.701 -18.654)scale(2.4298)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FFBA6A\"/><stop offset=\"1\" stop-color=\"#EB9E58\"/></radialGradient><radialGradient id=\"iEbxmYc\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(-15.521 60.009 -87.983)scale(2.32168)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FFD778\"/><stop offset=\"1\" stop-color=\"#FFC767\"/></radialGradient><radialGradient id=\"iagTMOe\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(-15.521 79.877 -88.064)scale(1.46399)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FFDE8F\"/><stop offset=\"1\" stop-color=\"#FFC25B\"/></radialGradient><radialGradient id=\"iiCZI7U\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(-22.978 65.74 -39.472)scale(4.64293)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FFC75F\"/><stop offset=\"1\" stop-color=\"#FABC5A\"/></radialGradient><linearGradient id=\"izFXBUb\" x1=\"28.688\" x2=\"10.75\" y1=\"11.188\" y2=\"29.313\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FFD874\"/><stop offset=\"1\" stop-color=\"#FFBC4C\"/></linearGradient><linearGradient id=\"i6DQUze\" x1=\"14.857\" x2=\"13.074\" y1=\"24.65\" y2=\"25.582\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#D0883B\"/><stop offset=\"1\" stop-color=\"#FFCA6D\"/></linearGradient><linearGradient id=\"ijQihRc\" x1=\"27.748\" x2=\"25.295\" y1=\"11.227\" y2=\"13.854\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#E7AC47\"/><stop offset=\"1\" stop-color=\"#FFE9A7\"/></linearGradient><linearGradient id=\"ipMUcxa\" x1=\"27.75\" x2=\"26.203\" y1=\"17.141\" y2=\"18.797\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#E7AC47\"/><stop offset=\"1\" stop-color=\"#FFE9A7\"/></linearGradient><linearGradient id=\"iEzdN7G\" x1=\"24.531\" x2=\"21.125\" y1=\"20.469\" y2=\"22.25\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#E2A842\"/><stop offset=\"1\" stop-color=\"#FFD778\"/></linearGradient></defs></g>",
+        "width": 32,
+        "height": 32
+      },
+      "star": {
+        "body": "<g fill=\"none\"><g filter=\"url(#iycMXqn)\"><path fill=\"url(#iEvtg7b)\" d=\"m18.605 3.744l2.203 4.62c.34.686.963 1.169 1.685 1.276l4.928.696c2.538.376 3.496 3.101 1.527 5.086l-3.453 3.562a2.49 2.49 0 0 0-.682 2.187l.776 5.063c.441 2.626-1.77 4.49-4.008 3.29l-4.536-2.413a2.14 2.14 0 0 0-2.006 0l-4.536 2.412c-2.238 1.19-4.586-.617-3.93-3.351l.766-4.953a2.49 2.49 0 0 0-.682-2.187l-3.521-3.688c-1.985-1.961-1.011-4.632 1.527-5.007L9.41 9.64c.723-.107 1.552-.579 1.883-1.276l2.248-4.62c1.144-2.325 3.93-2.325 5.065 0\"/><path fill=\"url(#iGAM1ho)\" d=\"m18.605 3.744l2.203 4.62c.34.686.963 1.169 1.685 1.276l4.928.696c2.538.376 3.496 3.101 1.527 5.086l-3.453 3.562a2.49 2.49 0 0 0-.682 2.187l.776 5.063c.441 2.626-1.77 4.49-4.008 3.29l-4.536-2.413a2.14 2.14 0 0 0-2.006 0l-4.536 2.412c-2.238 1.19-4.586-.617-3.93-3.351l.766-4.953a2.49 2.49 0 0 0-.682-2.187l-3.521-3.688c-1.985-1.961-1.011-4.632 1.527-5.007L9.41 9.64c.723-.107 1.552-.579 1.883-1.276l2.248-4.62c1.144-2.325 3.93-2.325 5.065 0\"/></g><path fill=\"url(#ieN0Cle)\" d=\"m18.605 3.744l2.203 4.62c.34.686.963 1.169 1.685 1.276l4.928.696c2.538.376 3.496 3.101 1.527 5.086l-3.453 3.562a2.49 2.49 0 0 0-.682 2.187l.776 5.063c.441 2.626-1.77 4.49-4.008 3.29l-4.536-2.413a2.14 2.14 0 0 0-2.006 0l-4.536 2.412c-2.238 1.19-4.586-.617-3.93-3.351l.766-4.953a2.49 2.49 0 0 0-.682-2.187l-3.521-3.688c-1.985-1.961-1.011-4.632 1.527-5.007L9.41 9.64c.723-.107 1.552-.579 1.883-1.276l2.248-4.62c1.144-2.325 3.93-2.325 5.065 0\"/><path fill=\"url(#i9PUN5i)\" d=\"m18.605 3.744l2.203 4.62c.34.686.963 1.169 1.685 1.276l4.928.696c2.538.376 3.496 3.101 1.527 5.086l-3.453 3.562a2.49 2.49 0 0 0-.682 2.187l.776 5.063c.441 2.626-1.77 4.49-4.008 3.29l-4.536-2.413a2.14 2.14 0 0 0-2.006 0l-4.536 2.412c-2.238 1.19-4.586-.617-3.93-3.351l.766-4.953a2.49 2.49 0 0 0-.682-2.187l-3.521-3.688c-1.985-1.961-1.011-4.632 1.527-5.007L9.41 9.64c.723-.107 1.552-.579 1.883-1.276l2.248-4.62c1.144-2.325 3.93-2.325 5.065 0\"/><path fill=\"url(#i8N0h7d)\" d=\"m18.605 3.744l2.203 4.62c.34.686.963 1.169 1.685 1.276l4.928.696c2.538.376 3.496 3.101 1.527 5.086l-3.453 3.562a2.49 2.49 0 0 0-.682 2.187l.776 5.063c.441 2.626-1.77 4.49-4.008 3.29l-4.536-2.413a2.14 2.14 0 0 0-2.006 0l-4.536 2.412c-2.238 1.19-4.586-.617-3.93-3.351l.766-4.953a2.49 2.49 0 0 0-.682-2.187l-3.521-3.688c-1.985-1.961-1.011-4.632 1.527-5.007L9.41 9.64c.723-.107 1.552-.579 1.883-1.276l2.248-4.62c1.144-2.325 3.93-2.325 5.065 0\"/><path fill=\"url(#iReInnd)\" d=\"m18.605 3.744l2.203 4.62c.34.686.963 1.169 1.685 1.276l4.928.696c2.538.376 3.496 3.101 1.527 5.086l-3.453 3.562a2.49 2.49 0 0 0-.682 2.187l.776 5.063c.441 2.626-1.77 4.49-4.008 3.29l-4.536-2.413a2.14 2.14 0 0 0-2.006 0l-4.536 2.412c-2.238 1.19-4.586-.617-3.93-3.351l.766-4.953a2.49 2.49 0 0 0-.682-2.187l-3.521-3.688c-1.985-1.961-1.011-4.632 1.527-5.007L9.41 9.64c.723-.107 1.552-.579 1.883-1.276l2.248-4.62c1.144-2.325 3.93-2.325 5.065 0\"/><defs><radialGradient id=\"iEvtg7b\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(132.939 10.318 9.828)scale(19.9803 19.7731)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FAC632\"/><stop offset=\"1\" stop-color=\"#F7C632\"/></radialGradient><radialGradient id=\"iGAM1ho\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"matrix(0 13.9478 -13.9614 0 16.039 15.948)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#DDBA38\"/><stop offset=\"1\" stop-color=\"#DDBA38\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"ieN0Cle\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"matrix(.62228 2.178 -7.26854 2.07673 7.06 10.082)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#DDBA38\"/><stop offset=\"1\" stop-color=\"#DDBA38\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"i9PUN5i\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"matrix(3.77717 1.089 -1.09006 3.78086 2.077 11.52)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#B5953A\"/><stop offset=\"1\" stop-color=\"#B5953A\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"i8N0h7d\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"matrix(1.47791 -2.41136 2.41371 1.47936 8.888 30.811)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#C47E42\"/><stop offset=\"1\" stop-color=\"#C47E42\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"iReInnd\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"rotate(150.751 14.005 9.89)scale(2.2288 2.93061)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FFF246\"/><stop offset=\"1\" stop-color=\"#FFF246\" stop-opacity=\"0\"/></radialGradient><filter id=\"iycMXqn\" width=\"30.673\" height=\"29.645\" x=\".827\" y=\"1.5\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dy=\"-.5\"/><feGaussianBlur stdDeviation=\"1.5\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.772549 0 0 0 0 0.494118 0 0 0 0 0.282353 0 0 0 1 0\"/><feBlend in2=\"shape\" result=\"effect1_innerShadow_18_14837\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\"-1.25\" dy=\"1.25\"/><feGaussianBlur stdDeviation=\".75\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 1 0 0 0 0 0.952941 0 0 0 0 0.286275 0 0 0 1 0\"/><feBlend in2=\"effect1_innerShadow_18_14837\" result=\"effect2_innerShadow_18_14837\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\"1.5\" dy=\"-.5\"/><feGaussianBlur stdDeviation=\".75\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.698039 0 0 0 0 0.537255 0 0 0 0 0.192157 0 0 0 1 0\"/><feBlend in2=\"effect2_innerShadow_18_14837\" result=\"effect3_innerShadow_18_14837\"/></filter></defs></g>",
+        "width": 32,
+        "height": 32
+      },
+      "question mark": {
+        "body": "<g fill=\"none\"><circle cx=\"15.688\" cy=\"27.447\" r=\"2.5\" fill=\"url(#iSdxuOt)\"/><circle cx=\"15.688\" cy=\"27.447\" r=\"2.5\" fill=\"url(#iL0YE9d)\"/><circle cx=\"15.688\" cy=\"27.447\" r=\"2.5\" fill=\"url(#iLSQ0Bc)\"/><g filter=\"url(#iSPPyLb)\"><path fill=\"url(#iEI9Dtd)\" fill-rule=\"evenodd\" d=\"M15.413 7.126c-.946.225-1.45.655-1.736 1.05c-.32.44-.458.965-.458 1.407a2.5 2.5 0 1 1-5 0c0-2.793 1.716-6.34 6.134-7.344l.098-.02c2.888-.535 5.41.255 7.18 1.984c1.703 1.661 2.51 3.989 2.51 6.255c0 2.253-.647 4.093-2.117 5.654c-1.012 1.074-2.355 1.942-3.852 2.762v1.99a2.5 2.5 0 1 1-5 0v-3.5a2.5 2.5 0 0 1 1.362-2.225c2.088-1.068 3.207-1.773 3.85-2.455c.483-.513.757-1.072.757-2.226c0-1.14-.41-2.1-1.002-2.677c-.516-.504-1.347-.898-2.726-.655\" clip-rule=\"evenodd\"/></g><g stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" filter=\"url(#iuT1nur)\"><path stroke=\"url(#ipuUmvc)\" d=\"M11.282 9.364c0-1.828 1.094-4.203 4.187-4.906c4.297-.797 6.735 2.375 6.735 5.781s-1.844 4.797-5.969 6.906v2.704\"/><path stroke=\"url(#i9didrb)\" d=\"M11.282 9.364c0-1.828 1.094-4.203 4.187-4.906c4.297-.797 6.735 2.375 6.735 5.781s-1.844 4.797-5.969 6.906v2.704\"/></g><defs><linearGradient id=\"iSdxuOt\" x1=\"15.688\" x2=\"15.688\" y1=\"26.161\" y2=\"29.947\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF0B38\"/><stop offset=\"1\" stop-color=\"#F62093\"/></linearGradient><linearGradient id=\"iEI9Dtd\" x1=\"16.18\" x2=\"16.18\" y1=\"2.537\" y2=\"23.365\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#ED1F28\"/><stop offset=\"1\" stop-color=\"#F41585\"/></linearGradient><linearGradient id=\"ipuUmvc\" x1=\"22.547\" x2=\"17.86\" y1=\"7.224\" y2=\"11.099\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".103\" stop-color=\"#FF5867\"/><stop offset=\"1\" stop-color=\"#FF5867\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"i9didrb\" x1=\"18.86\" x2=\"22.204\" y1=\"21.474\" y2=\"13.724\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#FF3C80\"/><stop offset=\"1\" stop-color=\"#FF3C80\" stop-opacity=\"0\"/></linearGradient><radialGradient id=\"iL0YE9d\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"matrix(1.53125 -1.75 1.5386 1.34627 16.657 27.099)\" gradientUnits=\"userSpaceOnUse\"><stop offset=\".234\" stop-color=\"#FF5878\"/><stop offset=\"1\" stop-color=\"#FF5878\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"iLSQ0Bc\" cx=\"0\" cy=\"0\" r=\"1\" gradientTransform=\"matrix(2.5 1.21874 -3.2999 6.7691 13.188 25.536)\" gradientUnits=\"userSpaceOnUse\"><stop stop-color=\"#C8404B\"/><stop offset=\"1\" stop-color=\"#C8404B\" stop-opacity=\"0\"/></radialGradient><filter id=\"iSPPyLb\" width=\"16.672\" height=\"22.061\" x=\"8.219\" y=\"2.053\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feColorMatrix in=\"SourceAlpha\" result=\"hardAlpha\" values=\"0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0\"/><feOffset dx=\".75\" dy=\".75\"/><feGaussianBlur stdDeviation=\".75\"/><feComposite in2=\"hardAlpha\" k2=\"-1\" k3=\"1\" operator=\"arithmetic\"/><feColorMatrix values=\"0 0 0 0 0.8 0 0 0 0 0.180392 0 0 0 0 0.258824 0 0 0 1 0\"/><feBlend in2=\"shape\" result=\"effect1_innerShadow_18590_1806\"/></filter><filter id=\"iuT1nur\" width=\"15.922\" height=\"20.515\" x=\"8.782\" y=\"1.834\" color-interpolation-filters=\"sRGB\" filterUnits=\"userSpaceOnUse\"><feFlood flood-opacity=\"0\" result=\"BackgroundImageFix\"/><feBlend in=\"SourceGraphic\" in2=\"BackgroundImageFix\" result=\"shape\"/><feGaussianBlur result=\"effect1_foregroundBlur_18590_1806\" stdDeviation=\".75\"/></filter></defs></g>",
+        "width": 32,
+        "height": 32
+      }
+    },
+    "reveal": 4.7
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/697ea92d53ff.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

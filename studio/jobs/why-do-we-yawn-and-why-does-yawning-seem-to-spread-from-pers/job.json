@@ -1,7 +1,7 @@
 {
   "slug": "why-do-we-yawn-and-why-does-yawning-seem-to-spread-from-pers",
   "topic": "Why do we yawn, and why does yawning seem to spread from person to person?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -60,6 +60,11 @@
       "at": "2026-12-10T16:34:17.970Z",
       "status": "done",
       "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-11T07:14:49.118Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -125,5 +130,6 @@
         "at": "2026-12-11T03:22:44.940Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }

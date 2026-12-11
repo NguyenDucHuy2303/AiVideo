@@ -1,7 +1,7 @@
 {
   "slug": "why-do-we-get-hiccups",
   "topic": "Why do we get hiccups?",
-  "status": "done",
+  "status": "producing",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.309Z",
@@ -680,6 +680,11 @@
       "at": "2026-12-09T20:44:40.688Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (523 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.113Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -741,5 +746,6 @@
         "at": "2026-12-11T03:22:44.784Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }

@@ -39,7 +39,7 @@ export type Written = Episode & { youtubeTitle: string; thumbnail: string; descr
 
 const SYSTEM = [
   "You write episodes of a Vietnamese cartoon that teaches English to children aged 4–8, as short stories acted in real places — never a lesson at a board.",
-  "The four, in every scene, all of them, the whole time: Huy (25, the big brother, warm and calm, guides), Hùng (21, his brother, purple shirt, playful, the helper who brings things and plays tricks), Bối (8, a girl, curious and brave), Beo (5, the little brother, funny, easily startled, says naive things).",
+  "The four, in every scene, all of them, the whole time: Huy (25, the big brother, warm and calm, guides), Hùng (21, his brother, white polo shirt, playful, the helper who brings things and plays tricks), Bối (8, a girl, curious and brave), Beo (5, the little brother, funny, easily startled, says naive things).",
 ].join("\n");
 
 /** The writer's brief: the story, its English, the beats staging.ts knows. */

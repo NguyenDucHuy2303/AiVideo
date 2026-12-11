@@ -13,7 +13,7 @@ import { writeLesson } from "./lesson.ts";
 import { buildEpisode, writeLessonEpisode } from "./episode.ts";
 import { formatOf } from "./formats.ts";
 import { writeStoryCopy } from "./copy.ts";
-import { prepareQA, renderQA } from "./qaproduce.ts";
+import { freshCast, prepareQA, renderQA } from "./qaproduce.ts";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { ROOT } from "../config.ts";
@@ -191,6 +191,8 @@ export async function render(slug: string, log: (s: string) => void = console.lo
     // (marked as rendering: the scheduler takes "ready" jobs, so a render started by hand is not started twice)
     job.stage = "rendering";
     job = await setStatus(job, "producing", "đang render");
+    // (Huy, Hùng, Bối and Beo as they look today, also in a film prepared before a change)
+    if (await freshCast(projectOf(slug))) log("  nhân vật: bộ mới nhất");
     let out: string;
     if (job.kind === "lesson") out = await renderStory(projectOf(slug), { onLog: log });
     else if (isQA(job.kind)) out = await renderQA(slug, log);

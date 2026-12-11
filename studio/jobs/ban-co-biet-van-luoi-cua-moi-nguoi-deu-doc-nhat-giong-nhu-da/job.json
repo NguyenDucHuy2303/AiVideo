@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-van-luoi-cua-moi-nguoi-deu-doc-nhat-giong-nhu-da",
   "topic": "Bạn có biết vân lưỡi của mỗi người đều độc nhất, giống như dấu vân tay, và lưỡi là một khối cơ không có xương?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -55,6 +55,11 @@
       "at": "2026-12-09T18:13:22.468Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (43 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.046Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact-vi",
@@ -95,5 +100,6 @@
         "at": "2026-12-11T03:22:44.810Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }

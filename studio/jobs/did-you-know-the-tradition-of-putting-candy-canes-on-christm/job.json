@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-the-tradition-of-putting-candy-canes-on-christm",
   "topic": "Did you know the tradition of putting candy canes on Christmas trees may come from a choir director who handed out sugar sticks to keep kids quiet? Legend says he bent them into a shepherd's hook shape!",
-  "status": "review",
+  "status": "approved",
   "notes": [],
   "history": [
     {
@@ -11,9 +11,16 @@
     {
       "at": "2026-12-10T09:28:00.858Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-11T10:00:06.235Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (cho dịp Giáng sinh, còn 14 ngày)"
     }
   ],
   "kind": "fact",
   "summary": "Christmas is in 14 days, so it fits the season. It's a fun, kid-friendly story, and the candy cane's history is on Wikipedia. It is told as a legend, so the script should say 'legend says'. Visuals are one picture of a choir director with children and one of a bent candy cane.",
-  "by": "claude-sonnet"
+  "by": "claude-sonnet",
+  "autoPicked": true,
+  "longJob": "why-is-it-that-the-tradition-of-putting-candy-canes-on-chris"
 }

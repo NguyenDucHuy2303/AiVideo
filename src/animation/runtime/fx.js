@@ -10,6 +10,11 @@
  *   { fx: "smoke", x, at, dur }              a column of battle smoke
  *   { fx: "embers", x, at, dur }             sparks drifting up
  *   { fx: "sparkle", on, at, dur }           golden sparkles around someone (magic, a blessing)
+ *   { fx: "twinkle", x, y, at, dur, size }  sparkles at a spot (something just built)
+ *   { fx: "splash", x, y, at, size }         water bursting out of a hole
+ *   { fx: "dirt", x, y, at, dir, size }     a shovelful of earth thrown · { fx: "hit", x, y, at, size } a blow landing
+ *   { fx: "stream", x, y, x2, y2, at, dur, bend, size }  water poured from one point to another
+ *   { fx: "emote", on, at, dur, kind }      a sign over the head: ! ? sweat stars anger heart zzz, or any word
  *   { fx: "glow", on, at, dur }              a soft halo that swells and fades
  *   { fx: "rays", x, at, dur }               light falling from the sky in shafts
  *   { fx: "pop", on, at }                    bits bursting off (threads of a shirt too small)
@@ -120,6 +125,93 @@
             const sz = (6 + 10 * r()) * (1 - k) * Math.max(0.6, p.height / 400);
             html += `<path class="glow" d="M 0 ${f2(-sz * 2)} L ${f2(sz * 0.4)} ${f2(-sz * 0.4)} L ${f2(sz * 2)} 0 L ${f2(sz * 0.4)} ${f2(sz * 0.4)} L 0 ${f2(sz * 2)} L ${f2(-sz * 0.4)} ${f2(sz * 0.4)} L ${f2(-sz * 2)} 0 L ${f2(-sz * 0.4)} ${f2(-sz * 0.4)} Z" fill="#fff2b0" opacity="${f2(1 - k)}" transform="translate(${f2(x)},${f2(y)})"/>`;
           }
+          break;
+        }
+        case "twinkle": { // sparkles at a spot of the world (a thing just built: cutaway.js)
+          const dur = e.dur ?? 0.8, sz0 = e.size ?? 1;
+          for (let i = 0; i < 26; i++) {
+            const r = rand(seed + i), born = e.at + r() * dur * 0.5, age = t - born, life = 0.7;
+            if (age < 0 || age > life) continue;
+            const k = age / life, a = r() * Math.PI * 2, d = (60 + r() * 140) * sz0 * (0.4 + EASE.out(k));
+            const x = e.x + Math.cos(a) * d, y = (e.y ?? -120) + Math.sin(a) * d * 0.8 - age * 60;
+            const sz = (8 + 12 * r()) * (1 - k) * sz0;
+            html += `<path d="M 0 ${f2(-sz * 2)} L ${f2(sz * 0.4)} ${f2(-sz * 0.4)} L ${f2(sz * 2)} 0 L ${f2(sz * 0.4)} ${f2(sz * 0.4)} L 0 ${f2(sz * 2)} L ${f2(-sz * 0.4)} ${f2(sz * 0.4)} L ${f2(-sz * 2)} 0 L ${f2(-sz * 0.4)} ${f2(-sz * 0.4)} Z" fill="#fff6b8" stroke="#f0b020" stroke-width="2" opacity="${f2(1 - k)}" transform="translate(${f2(x)},${f2(y)})"/>`;
+          }
+          break;
+        }
+        case "splash": { // water bursting out of a hole: blue drops thrown up and falling back
+          for (let i = 0; i < 30; i++) {
+            const r = rand(seed + i), age = t - e.at - r() * 0.25, life = 0.9;
+            if (age < 0 || age > life) continue;
+            const a = -Math.PI / 2 + (r() - 0.5) * 1.6, v = (500 + r() * 700) * (e.size ?? 1);
+            const x = e.x + Math.cos(a) * v * age, y = (e.y ?? 0) + Math.sin(a) * v * age + 1400 * age * age, rr = (8 + r() * 12) * (e.size ?? 1) * (1 - 0.5 * age / life);
+            html += `<ellipse cx="${f2(x)}" cy="${f2(y)}" rx="${f2(rr * 0.8)}" ry="${f2(rr)}" fill="${i % 3 ? "#5fb0ea" : "#bfe6ff"}" stroke="#1d5f9a" stroke-width="2" opacity="${f2(1 - age / life)}"/>`;
+          }
+          break;
+        }
+        case "dirt": { // a shovelful of earth thrown (dir 1 right, -1 left): clumps flying in an arc and falling
+          const s = e.size ?? 1, dir = e.dir ?? 1;
+          for (let i = 0; i < 16; i++) {
+            const r = rand(seed + i), age = t - e.at - r() * 0.08, life = 0.75;
+            if (age < 0 || age > life) continue;
+            const vx = dir * (180 + r() * 320) * s, vy = -(380 + r() * 380) * s;
+            const x = e.x + vx * age, y = (e.y ?? 0) + vy * age + 1500 * age * age, rr = (7 + r() * 11) * s;
+            html += `<ellipse cx="${f2(x)}" cy="${f2(y)}" rx="${f2(rr)}" ry="${f2(rr * 0.8)}" fill="${i % 3 ? "#8a5e38" : "#6a4428"}" stroke="#3a2416" stroke-width="2" opacity="${f2(Math.min(1, 3 * (1 - age / life)))}" transform="rotate(${f2(age * 400 * (r() - 0.5))} ${f2(x)} ${f2(y)})"/>`;
+          }
+          break;
+        }
+        case "stream": { // water pouring from (x,y) to (x2,y2) for dur: a wobbling blue ribbon with drops
+          const dur = e.dur ?? 1, k = seg(t, e.at, e.at + 0.15), off = smooth(seg(t, end - 0.2, end));
+          if (t < e.at || t > end) break;
+          const x1 = e.x, y1 = e.y, x2 = e.x2, y2 = e.y2, mx = (x1 + x2) / 2 + (e.bend ?? 40), my = Math.min(y1, y2) - 30;
+          const head = Math.min(1, k), tail = off, wob = 4 * Math.sin(t * 40);
+          const P = (u) => [(1 - u) ** 2 * x1 + 2 * (1 - u) * u * mx + u * u * x2, (1 - u) ** 2 * y1 + 2 * (1 - u) * u * my + u * u * y2];
+          const pts = [];
+          for (let u = tail; u <= head + 1e-6; u += 0.08) pts.push(P(Math.min(u, head)));
+          if (pts.length > 1) {
+            const d = pts.map((p, i) => `${i ? "L" : "M"} ${f2(p[0])} ${f2(p[1] + (i % 2 ? wob : -wob))}`).join(" ");
+            const w = 22 * (e.size ?? 1);
+            html += `<path d="${d}" stroke="#1d5f9a" stroke-width="${f2(w + 6)}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+            html += `<path d="${d}" stroke="#5fb0ea" stroke-width="${f2(w)}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+            html += `<path d="${d}" stroke="#d6f0ff" stroke-width="${f2(w * 0.25)}" fill="none" stroke-linecap="round" stroke-dasharray="14 22" stroke-dashoffset="${f2(-t * 600)}"/>`;
+          }
+          for (let i = 0; i < 6; i++) { // drops splashing where it lands
+            const r = rand(seed + i), age = ((t - e.at) * 3 + r()) % 1;
+            if (head < 1) break;
+            html += `<circle cx="${f2(x2 + (r() - 0.5) * 60 + (r() - 0.5) * 80 * age)}" cy="${f2(y2 - 50 * Math.sin(Math.PI * age))}" r="${f2(5 + r() * 5)}" fill="#bfe6ff" stroke="#1d5f9a" stroke-width="1.5" opacity="${f2(1 - age)}"/>`;
+          }
+          break;
+        }
+        case "hit": { // a blow landing (hammer on a stake): a burst of short strokes and a ring
+          const age = t - e.at, life = 0.22, s = e.size ?? 1;
+          if (age < 0 || age > life) break;
+          const k = age / life, R1 = (24 + 70 * EASE.out(k)) * s, R0 = (14 + 40 * EASE.out(k)) * s;
+          let b = "";
+          for (let i = 0; i < 8; i++) { const a = (i / 8) * Math.PI * 2 + 0.3; b += `M ${f2(e.x + Math.cos(a) * R0)} ${f2(e.y + Math.sin(a) * R0)} L ${f2(e.x + Math.cos(a) * R1)} ${f2(e.y + Math.sin(a) * R1)} `; }
+          html += `<path d="${b}" stroke="#fff6c8" stroke-width="${f2(8 * s * (1 - k))}" stroke-linecap="round" fill="none"/>`;
+          html += `<circle cx="${f2(e.x)}" cy="${f2(e.y)}" r="${f2(R0)}" fill="none" stroke="#ffffff" stroke-width="${f2(5 * s * (1 - k))}" opacity="${f2(1 - k)}"/>`;
+          break;
+        }
+        case "emote": { // a sign over someone's head: ! ? sweat stars anger heart zzz, or a word ("CHÍT!")
+          const dur = e.dur ?? 1, k = seg(t, e.at, end);
+          if (t < e.at || t > end) break;
+          const p = ctx.pointsAt(e.on, t), R = Math.max(18, p.headR || 40), hx = p.head[0], top = p.top;
+          const inn = EASE.backOut(Math.min(1, (t - e.at) / 0.18)), out = 1 - smooth(seg(t, end - 0.15, end)), sc = inn * out;
+          const ink = 'stroke="#24150c" stroke-linejoin="round"';
+          const at = (x, y, body) => `<g transform="translate(${f2(x)},${f2(y)}) scale(${f2(sc * R / 40)})">${body}</g>`;
+          const kind = e.kind || "!";
+          if (kind === "!") html += at(hx + R * 0.6, top - R * 0.4, `<path d="M -9 -70 L 9 -70 L 5 -14 L -5 -14 Z" fill="#ffd23a" ${ink} stroke-width="5"/><circle cx="0" cy="2" r="8" fill="#ffd23a" ${ink} stroke-width="5"/>`);
+          else if (kind === "?") html += at(hx + R * 0.6, top - R * 0.4, `<path d="M -20 -50 Q -20 -76 2 -76 Q 26 -76 24 -54 Q 22 -38 6 -30 L 6 -14" fill="none" stroke="#24150c" stroke-width="17" stroke-linecap="round"/><path d="M -20 -50 Q -20 -76 2 -76 Q 26 -76 24 -54 Q 22 -38 6 -30 L 6 -14" fill="none" stroke="#7ad0ff" stroke-width="9" stroke-linecap="round"/><circle cx="6" cy="4" r="8" fill="#7ad0ff" ${ink} stroke-width="4"/>`);
+          else if (kind === "sweat") html += at(hx - R * 0.9, p.head[1] - R * 0.5 + 30 * k, `<path d="M 0 -26 Q 16 0 10 10 Q 0 20 -10 10 Q -16 0 0 -26 Z" fill="#8fd6ff" ${ink} stroke-width="3.5"/><path d="M -4 2 q 0 6 5 8" stroke="#fff" stroke-width="3" fill="none"/>`);
+          else if (kind === "anger") html += at(hx - R * 0.5, top - R * 0.1, `<g fill="none" stroke="#e0322c" stroke-width="7" stroke-linecap="round">${[0, 90, 180, 270].map((a) => `<path d="M 6 -18 Q 6 -6 18 -6" transform="rotate(${a})"/>`).join("")}</g>`);
+          else if (kind === "heart") html += at(hx + R * 0.4, top - R * 0.3 - 30 * k, `<path d="M 0 12 C -30 -8 -22 -34 0 -20 C 22 -34 30 -8 0 12 Z" fill="#ff5a7a" ${ink} stroke-width="4"/>`);
+          else if (kind === "zzz") html += at(hx + R * 0.5, top - R * 0.2 - 30 * k, `<text x="0" y="0" font-family="Noto Sans, sans-serif" font-weight="800" font-size="44" fill="#fff" stroke="#24150c" stroke-width="3" paint-order="stroke">Z z</text>`);
+          else if (kind === "stars") { // dizzy: little stars circling the head
+            for (let i = 0; i < 3; i++) {
+              const a = t * 7 + (i * 2 * Math.PI) / 3, x = hx + Math.cos(a) * R * 1.2, y = top + R * 0.1 + Math.sin(a) * R * 0.3;
+              html += `<path d="M 0 -14 L 4 -4 L 14 -4 L 6 3 L 9 13 L 0 7 L -9 13 L -6 3 L -14 -4 L -4 -4 Z" fill="#ffd23a" stroke="#24150c" stroke-width="2.5" transform="translate(${f2(x)},${f2(y)}) scale(${f2(sc * R / 30)})"/>`;
+            }
+          } else html += at(hx + R * 0.3, top - R * 0.5, `<text x="0" y="0" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="800" font-size="40" fill="#fff" stroke="#24150c" stroke-width="7" paint-order="stroke" transform="rotate(-8)">${kind}</text>`);
           break;
         }
         case "glow": {

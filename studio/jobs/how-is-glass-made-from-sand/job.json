@@ -1,7 +1,7 @@
 {
   "slug": "how-is-glass-made-from-sand",
   "topic": "How is glass made from sand?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -46,6 +46,11 @@
       "at": "2026-12-02T13:13:01.130Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (565 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.096Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -116,5 +121,6 @@
     "folder": "How Is Glass Made From Sand 🏖️➡️🪟",
     "mtime": 1796217181178.9224,
     "at": "2026-12-02T13:17:46.353Z"
-  }
+  },
+  "stage": "ready"
 }

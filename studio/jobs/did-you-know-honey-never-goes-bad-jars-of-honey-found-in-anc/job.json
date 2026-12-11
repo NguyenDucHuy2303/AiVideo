@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-honey-never-goes-bad-jars-of-honey-found-in-anc",
   "topic": "Did you know honey never goes bad? Jars of honey found in ancient Egyptian tombs were still safe to eat after thousands of years!",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -40,6 +40,11 @@
       "at": "2026-11-29T13:21:20.145Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (59 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.069Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact",
@@ -85,5 +90,6 @@
     "folder": "The Food That Never Goes Bad",
     "mtime": 1795958480227.394,
     "at": "2026-11-29T13:27:41.296Z"
-  }
+  },
+  "stage": "ready"
 }

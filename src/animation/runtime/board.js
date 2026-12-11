@@ -261,7 +261,7 @@
   }
 
   /** The scoreboard and the clocks of a game, fixed to the screen (over any layout). */
-  const TEAMS = [["Bối", "#f4a62a", "#b8730c"], ["Beo", "#4caf62", "#2f8040"]];
+  const TEAMS = [["Bối", "#2fb9b0", "#1e8c86"], ["Beo", "#d8372f", "#9e2620"]];
   function overlay(S, spec, parent) {
     const { W, H } = S, tall = H > W, root = g(parent), O = { root, score: null, clocks: [] };
     const u = tall ? W / 1080 : H / 1080;

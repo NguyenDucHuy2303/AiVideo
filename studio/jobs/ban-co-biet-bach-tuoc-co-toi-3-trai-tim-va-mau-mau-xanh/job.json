@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-bach-tuoc-co-toi-3-trai-tim-va-mau-mau-xanh",
   "topic": "Bạn có biết bạch tuộc có tới 3 trái tim và máu màu xanh?",
-  "status": "done",
+  "status": "producing",
   "notes": [
     {
       "at": "2026-11-12T10:05:14.837Z",
@@ -129,6 +129,11 @@
       "at": "2026-11-19T20:23:58.007Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (40 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:48.963Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact-vi",
@@ -170,5 +175,6 @@
     "folder": "Bạch tuộc có 3 trái tim và máu màu xanh!",
     "mtime": 1795119838094.8616,
     "at": "2026-11-19T21:49:51.393Z"
-  }
+  },
+  "stage": "ready"
 }

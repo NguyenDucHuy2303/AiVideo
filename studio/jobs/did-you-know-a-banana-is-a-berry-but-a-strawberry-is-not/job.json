@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-a-banana-is-a-berry-but-a-strawberry-is-not",
   "topic": "Did you know a banana is a berry, but a strawberry is not?",
-  "status": "done",
+  "status": "producing",
   "notes": [
     {
       "at": "2026-11-12T09:59:06.301Z",
@@ -100,6 +100,11 @@
       "at": "2026-11-20T19:07:28.230Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (56 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.052Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact",
@@ -152,5 +157,6 @@
       "url": "https://www.facebook.com/reel/2967030623674736/",
       "at": "2026-12-09T14:55:33.531Z"
     }
-  }
+  },
+  "stage": "ready"
 }

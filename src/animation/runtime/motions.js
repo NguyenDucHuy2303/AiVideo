@@ -179,6 +179,29 @@
     hop: (τ, c) => { const k = Math.abs(sin(τ * 5.5)); return { ...human.idle(τ, c), dy: -34 * k, legF: [12 * k, -24 * k], legB: [-6 * k, -24 * k], armF: [40 + 40 * k, 30], armB: [30 + 40 * k, 30], face: c.face || "joy" }; },
     /** Peeking: bent sideways, the head stretched to look round something. */
     peek: (τ, c) => { const k = EASE.out(Math.min(1, τ / 0.5)); return { dy: 12 * k, lean: 26 * k, headTilt: 14 * k, legF: [16 * k, -24 * k], legB: [-10, -14 * k], armF: [40, 50], armB: [10, 40], face: c.face || "surprised" }; },
+    /** Crouched, knocking on something on the ground (a melon: is it a real one?). */
+    /** Hammering with a mallet: wind up over the shoulder, strike down. Hits at τ = every·(n + 0.78). */
+    hammer: (τ, c) => {
+      const P = c.params.every || 0.42, k = τ / P, u = k - Math.floor(k);
+      const up = EASE.out(seg(u, 0, 0.6)), down = EASE.in(seg(u, 0.6, 0.78)), rec = bump(u, 0.78, 1);
+      const sh = u < 0.6 ? lerp(c.params.low ?? 50, 165, up) : u < 0.78 ? lerp(165, c.params.low ?? 50, down) : (c.params.low ?? 50) + 8 * rec;
+      const el = u < 0.6 ? lerp(14, 70, up) : u < 0.78 ? lerp(70, 8, down) : 8;
+      const hit = u >= 0.78 ? 1 - seg(u, 0.78, 1) : 0;
+      return { breath: 0, lean: 6 + 10 * (u >= 0.6 ? down : 0) - 4 * up, dy: 6 * hit, headTilt: 4 * hit, legF: [14, -8], legB: [-12, -6], armF: [sh, el], armB: [40 + 14 * hit, 60], face: c.face || "determined" };
+    },
+    /** Digging with a shovel: push in, lever, toss the earth over the side. Tosses at τ = every·(n + 0.62). */
+    dig: (τ, c) => {
+      const P = c.params.every || 0.7, k = τ / P, u = k - Math.floor(k);
+      const push = EASE.inOut(seg(u, 0, 0.35)), lift = EASE.out(seg(u, 0.35, 0.62)), back = EASE.inOut(seg(u, 0.62, 1));
+      const lean = u < 0.35 ? lerp(10, 34, push) : u < 0.62 ? lerp(34, 4, lift) : lerp(4, 10, back);
+      const sh = u < 0.35 ? lerp(60, 34, push) : u < 0.62 ? lerp(34, 120, lift) : lerp(120, 60, back);
+      return { lean, dy: 10 * push * (1 - lift), headTilt: 6, legF: [24, -18], legB: [-14, -10], armF: [sh, 30], armB: [sh - 24, 50], face: c.face || "determined" };
+    },
+    /** Pouring from a bucket held in front: lift and tip it (the prop turns with the hand). */
+    pour: (τ, c) => { const k = EASE.inOut(seg(τ, 0, 0.45)); return { ...human.idle(τ, c), lean: 8 * k, armF: [lerp(20, 118, k), lerp(30, 10, k)], armB: [lerp(10, 96, k), 30], headTilt: 6 * k, face: c.face || "determined" }; },
+    /** Reaching up on tiptoe to hang something, a little hop on each reach. */
+    reach: (τ, c) => { const P = c.params.every || 0.3, u = (τ / P) % 1; return { dy: -10 - 8 * Math.sin(Math.PI * u), lean: -4, headTilt: -14, legF: [2, 0], legB: [-2, 0], armF: [150 + 10 * Math.sin(TAU * u), 10], armB: [130 - 10 * Math.sin(TAU * u), 20], face: c.face || "joy" }; },
+    knock_low: (τ, c) => ({ ...human.crouch(τ, c), armF: [72, 6 + 34 * Math.max(0, sin(τ * 14))], face: c.face || "determined" }),
     /** Knocking: the hand up at the door, three knocks. */
     knock: (τ, c) => ({ ...human.idle(τ, c), lean: 4, armF: [64, 34 + 26 * Math.max(0, sin(τ * 14))], face: c.face || "happy" }),
     /** A hug (of a thing or someone in front): the arms open, then close round it. */
@@ -225,6 +248,10 @@
       const leg = (ph, front) => { const v = TAU * (u + ph); return [16 * sin(v), (front ? -50 : 40) * Math.max(0, sin(v + 1.2))]; };
       return { bob: -4 * Math.abs(sin(TAU * u * 2)), pitch: 1.5 * sin(TAU * u), legs: [leg(0.5, true), leg(0, false), leg(0, true), leg(0.5, false)], neck: 4 * sin(TAU * u), head: 4 * sin(TAU * u + 1), tail: -4, maneFlow: 0.3 };
     },
+    /** Climbing something straight up (a fence, a pole): body nose-up, legs scrabbling. */
+    climb: (τ, c) => { const w = horse.walk(τ * 1.6, c); return { ...w, pitch: -62, bob: -6, neck: 6, head: 10 }; },
+    /** Lying down, legs folded under, breathing slowly (a cat asleep). */
+    lie: (τ) => { const b = sin(τ * 2.2); return { bob: 34, pitch: 0, legs: [[78, -150], [-70, 140], [78, -150], [-70, 140]], neck: -14 + 1.5 * b, head: 10 + b, tail: 18, maneFlow: 0, breathe: b }; },
     /** Rears up on the hind legs and comes down (for a snort of fire, a battle cry). */
     rear: (τ, c) => {
       const r = bump(τ, 0, c.dur || 0.75);

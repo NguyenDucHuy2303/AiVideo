@@ -1,7 +1,7 @@
 {
   "slug": "why-can-you-float-so-easily-in-the-dead-sea",
   "topic": "Why can you float so easily in the Dead Sea?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -60,6 +60,11 @@
       "at": "2026-12-10T03:00:00.510Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (477 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.108Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -121,5 +126,6 @@
         "at": "2026-12-11T03:22:44.927Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }

@@ -347,6 +347,9 @@
     const layer = S.layer(o.layer || (o.type === "footprint" || o.type === "mat" ? "ground" : o.type === "boat_deck" ? "deck" : "back"));
     const sc = (o.scale || (boat ? boat[1] : 1)), y = o.y ?? (boat ? boat[0] : 0);
     const c = g(layer, { transform: `translate(${o.x || 0},${y}) scale(${sc * (o.facing === -1 ? -1 : 1)},${sc})` });
+    // (where it stands, for things that pop in with a bounce: cutaway.js tick)
+    c.dataset.base = JSON.stringify([o.x || 0, y, sc * (o.facing === -1 ? -1 : 1), sc]);
+    if (WA.cutaway && WA.cutaway.object(S, o, c)) return c;
     switch (o.type) {
       case "boat": sampan(S, c); break;
       case "royal_boat": royalBoat(S, c); break;
@@ -450,6 +453,15 @@
     clouds(S, 8, 21);
     // Only the painting (question channel places: a studio, a beach, a rooftop…) and the objects.
     if (name === "plain") return (opts.objects || []).map((o) => ({ o, node: object(S, o) }));
+    // The ground cut open (Shorts that build something up bit by bit): cutaway.js.
+    if (name === "cutaway") {
+      hills(S, 30);
+      const Rc = rand(opts.seed ?? 3);
+      for (let i = 0; i < 14; i++) bamboo(S, S.layer("mid"), -3000 + i * 460 + Rc() * 200, 0.55, 140 + i, shade(S.palette.mid[0], -0.1));
+      for (let i = 0; i < 10; i++) palm(S, S.layer("village"), -2600 + i * 620 + Rc() * 200, 0.6, 240 + i);
+      WA.cutaway.set(S, opts);
+      return (opts.objects || []).map((o) => ({ o, node: object(S, o) }));
+    }
     if (name === "sky") {
       cloudFloor(S);
       return (opts.objects || []).map((o) => ({ o, node: object(S, o) }));

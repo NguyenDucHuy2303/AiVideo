@@ -1,0 +1,117 @@
+{
+  "castFile": "cast.json",
+  "duration": 18.07,
+  "time": "day",
+  "style": "hien_dai",
+  "styleLook": {},
+  "set": {
+    "name": "plain"
+  },
+  "place": "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights",
+  "cast": [
+    {
+      "id": "huy",
+      "type": "human",
+      "look": "huy",
+      "x": 0,
+      "facing": 1
+    },
+    {
+      "id": "hung",
+      "type": "human",
+      "look": "hung",
+      "x": -300,
+      "facing": 1
+    },
+    {
+      "id": "boi",
+      "type": "human",
+      "look": "boi",
+      "x": -100,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    },
+    {
+      "id": "beo",
+      "type": "human",
+      "look": "beo",
+      "x": -390,
+      "y": 48,
+      "scale": 1.04,
+      "facing": 1
+    }
+  ],
+  "actions": [
+    {
+      "actor": "huy",
+      "at": 0,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 1.4,
+      "do": "point",
+      "face": "happy"
+    },
+    {
+      "actor": "huy",
+      "at": 12.65,
+      "do": "talk",
+      "face": "happy"
+    },
+    {
+      "actor": "hung",
+      "at": 0,
+      "do": "give",
+      "face": "proud"
+    },
+    {
+      "actor": "boi",
+      "at": 0,
+      "do": "talk",
+      "face": "laugh"
+    },
+    {
+      "actor": "beo",
+      "at": 0,
+      "do": "idle",
+      "face": "surprised"
+    }
+  ],
+  "shots": [
+    {
+      "at": 0,
+      "type": "full",
+      "on": [
+        "huy",
+        "hung",
+        "boi",
+        "beo"
+      ],
+      "region": [
+        0.02,
+        0.36
+      ],
+      "share": 0.5,
+      "gy": 0.85,
+      "push": 0.05
+    }
+  ],
+  "mood": "playful",
+  "board": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1000 600\"><text x=\"500\" y=\"80\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"52\" font-weight=\"bold\" fill=\"#2a2a40\" data-in=\"0.3\">The Hidden Mirror</text><circle data-in=\"1\" cx=\"340\" cy=\"340\" r=\"215\" fill=\"#fff\" stroke=\"#3a2a20\" stroke-width=\"6\"/><ellipse data-in=\"2\" cx=\"160\" cy=\"340\" rx=\"30\" ry=\"75\" fill=\"#4aa3e0\" stroke=\"#3a2a20\" stroke-width=\"5\"/><path data-in=\"5\" d=\"M458 172 A205 205 0 0 1 458 508\" fill=\"none\" stroke=\"#b0bec5\" stroke-width=\"22\" stroke-linecap=\"round\"/><path data-in=\"3\" d=\"M446 189 A185 185 0 0 1 446 491\" fill=\"none\" stroke=\"#e53935\" stroke-width=\"14\" stroke-linecap=\"round\"/><path class=\"pulse\" data-in=\"5\" d=\"M440 150 L470 190\" stroke=\"#ffd23f\" stroke-width=\"10\" fill=\"none\"/><text data-in=\"3.5\" x=\"620\" y=\"230\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#2a2a40\">Retina</text><line data-in=\"3.5\" x1=\"615\" y1=\"215\" x2=\"506\" y2=\"260\" stroke=\"#3a2a20\" stroke-width=\"5\"/><text data-in=\"7\" x=\"625\" y=\"440\" font-family=\"sans-serif\" font-size=\"44\" font-weight=\"bold\" fill=\"#2a2a40\">Tapetum lucidum</text><text data-in=\"9\" x=\"625\" y=\"505\" font-family=\"sans-serif\" font-size=\"44\" fill=\"#8e24aa\">the hidden mirror</text><line data-in=\"7\" x1=\"620\" y1=\"425\" x2=\"520\" y2=\"420\" stroke=\"#3a2a20\" stroke-width=\"5\"/></svg>",
+    "style": "grid",
+    "icons": {},
+    "reveal": 10.84
+  },
+  "speakerShots": false,
+  "backdrop": {
+    "src": "file:///home/huynguyen/WataCreateVideo/assets/library/generated/backdrops/7e60aa45de35.png",
+    "size": [
+      768,
+      448
+    ]
+  }
+}

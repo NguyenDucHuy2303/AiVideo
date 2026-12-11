@@ -61,6 +61,15 @@
       "at": "2026-12-11T05:49:40.169Z",
       "status": "producing",
       "info": "đang render"
+    },
+    {
+      "at": "2026-12-11T06:22:43.682Z",
+      "status": "video"
+    },
+    {
+      "at": "2026-12-11T07:14:49.122Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -69,5 +78,15 @@
   "fromShort": "did-you-know-a-group-of-crows-can-remember-human-faces-and-t",
   "by": "claude-opus",
   "autoPicked": true,
-  "stage": "rendering"
+  "inspect": {
+    "at": "2026-12-11T06:22:43.681Z",
+    "perMinute": 0.4,
+    "byKind": {
+      "still": {
+        "count": 3,
+        "seconds": 20.7
+      }
+    }
+  },
+  "stage": "ready"
 }

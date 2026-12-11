@@ -1,7 +1,7 @@
 {
   "slug": "why-is-it-that-reindeer-eyes-change-color-with-the-seasons-t",
   "topic": "Why is it that reindeer eyes change color with the seasons? They look golden in summer and blue in winter, which helps them see in the dark?",
-  "status": "review",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -11,11 +11,22 @@
     {
       "at": "2026-12-10T09:22:14.431Z",
       "status": "review"
+    },
+    {
+      "at": "2026-12-11T10:00:06.233Z",
+      "status": "approved",
+      "info": "tự chọn lúc 17:00 (cho dịp Giáng sinh, còn 14 ngày)"
+    },
+    {
+      "at": "2026-12-11T10:19:23.862Z",
+      "status": "producing",
+      "info": "chuẩn bị"
     }
   ],
   "kind": "qa",
   "summary": "Bản dài của Short \"Did you know reindeer eyes change color with the seasons? They look golden in summer and blue in winter, which helps them see in the dark!\"",
   "wanted": true,
   "fromShort": "did-you-know-reindeer-eyes-change-color-with-the-seasons-the",
-  "by": "claude-opus"
+  "by": "claude-opus",
+  "autoPicked": true
 }

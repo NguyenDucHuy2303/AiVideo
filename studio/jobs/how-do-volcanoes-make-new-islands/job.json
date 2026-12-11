@@ -1,7 +1,7 @@
 {
   "slug": "how-do-volcanoes-make-new-islands",
   "topic": "How do volcanoes make new islands?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -546,6 +546,11 @@
       "at": "2026-11-24T19:09:12.465Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (449 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.094Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -638,5 +643,6 @@
       "url": "https://www.facebook.com/reel/1514083740601294/",
       "at": "2026-12-10T05:01:48.384Z"
     }
-  }
+  },
+  "stage": "ready"
 }

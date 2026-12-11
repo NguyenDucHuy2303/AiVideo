@@ -1,7 +1,7 @@
 {
   "slug": "why-is-it-that-the-eiffel-tower-grows-taller-in-summer-hot-w",
   "topic": "Why is it that the Eiffel Tower grows taller in summer? Hot weather makes the iron expand by about 15 centimetres?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -46,6 +46,11 @@
       "at": "2026-11-28T13:50:44.257Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (474 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.126Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -109,5 +114,6 @@
     "folder": "Does the Eiffel Tower Really Grow in Summer",
     "mtime": 1795873844306.339,
     "at": "2026-11-28T14:52:45.035Z"
-  }
+  },
+  "stage": "ready"
 }

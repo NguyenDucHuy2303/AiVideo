@@ -24,6 +24,12 @@
   const SHARE = { wide: 0.5, full: 0.75, medium: 0.95, track: 0.5 };
 
   function frame(shot, t, ctx, S) {
+    // A fixed view of the world (cutaway Shorts: the whole build stays in frame): centre and zoom.
+    if (shot.view) {
+      const k = smooth(seg(t, shot.at, shot.end ?? shot.at + 4)), v = shot.view;
+      // (z as at 1080 pixels across the short side, so a small preview frames the same)
+      return { x: v.x, y: v.y, z: ((v.z * Math.min(S.W, S.H)) / 1080) * (1 + (shot.push || 0) * k) };
+    }
     const ids = [].concat(shot.on || []);
     const pts = ids.map((id) => ctx.pointsAt(id, t));
     const lockT = shot.follow || shot.type === "track" ? t : shot.at;

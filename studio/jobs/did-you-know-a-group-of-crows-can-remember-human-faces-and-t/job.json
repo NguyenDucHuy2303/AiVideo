@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-a-group-of-crows-can-remember-human-faces-and-t",
   "topic": "Did you know a group of crows can remember human faces, and they can even teach their friends who to be careful of?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -40,6 +40,11 @@
       "at": "2026-12-04T16:59:16.630Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (58 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.062Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact",
@@ -85,5 +90,6 @@
     "folder": "Crows Remember Your Face and Tell Their Friends!",
     "mtime": 1796403556758.918,
     "at": "2026-12-04T17:04:45.265Z"
-  }
+  },
+  "stage": "ready"
 }

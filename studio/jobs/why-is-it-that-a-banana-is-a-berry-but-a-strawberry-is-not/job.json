@@ -1,7 +1,7 @@
 {
   "slug": "why-is-it-that-a-banana-is-a-berry-but-a-strawberry-is-not",
   "topic": "Why is it that a banana is a berry, but a strawberry is not?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -76,6 +76,11 @@
       "at": "2026-12-09T23:01:01.981Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (407 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.119Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -135,5 +140,6 @@
         "at": "2026-12-11T03:22:44.847Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }

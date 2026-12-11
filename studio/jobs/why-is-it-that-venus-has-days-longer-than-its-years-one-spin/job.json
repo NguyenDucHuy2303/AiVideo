@@ -1,7 +1,7 @@
 {
   "slug": "why-is-it-that-venus-has-days-longer-than-its-years-one-spin",
   "topic": "Why is it that Venus has days longer than its years? One spin on its axis takes longer than a trip around the Sun?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -46,6 +46,11 @@
       "at": "2026-11-27T15:01:49.031Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (421 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.128Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -113,5 +118,6 @@
     "folder": "Why Is a Day on Venus Longer Than Its Year",
     "mtime": 1795791709131.8308,
     "at": "2026-11-27T15:08:39.522Z"
-  }
+  },
+  "stage": "ready"
 }

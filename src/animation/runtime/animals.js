@@ -22,7 +22,7 @@
     fox: { color: "#d4692a", belly: "#fff3e0", body: [190, 78], front: [42, 38], hind: [46, 38], legW: 18, foot: "paw", neck: [86, -24, 34], head: "canine", snout: 1.3, ears: "pointy", tail: "bushy" },
     turtle: { color: "#8aa65a", shell: "#6e5a30", body: [190, 90], front: [16, 16], hind: [16, 16], legW: 26, foot: "pad", neck: [96, 8, 40], head: "turtle", tail: "tiny" },
     deer: { color: "#b5763a", belly: "#f3e2c4", pattern: "spots", body: [210, 96], front: [64, 62], hind: [68, 62], legW: 18, foot: "hoof", neck: [92, -40, 70], head: "canine", snout: 1.1, ears: "pointy", antlers: true, tail: "puff" },
-    mouse: { color: "#9c9aa6", belly: "#ece6ea", body: [96, 50], front: [16, 14], hind: [20, 16], legW: 10, foot: "paw", neck: [44, -14, 8], head: "feline", ears: "round", tail: "string", whiskers: true },
+    mouse: { color: "#9c9aa6", belly: "#ece6ea", body: [96, 50], front: [16, 14], hind: [20, 16], legW: 10, foot: "paw", neck: [44, -14, 8], head: "feline", ears: "round", tail: "string", whiskers: true, eyeK: 1.45 },
     goat: { color: "#e8e2d4", belly: "#f6f2e8", body: [190, 96], front: [48, 44], hind: [50, 44], legW: 20, foot: "hoof", neck: [84, -34, 40], head: "bovine", ears: "side", horns: "goat", beard: true, tail: "puff" },
   };
 
@@ -86,18 +86,92 @@
     A.head = g(A.neck);
     A.headAt = [nl * 0.55, -nl * 1.0];
     drawHead(S, A, sp, coat, belly);
+    headGear(S, A, look);
     A.height = Math.abs(ny) + bh + sp.front[0] + sp.front[1] + nl + 120;
     A.bodyY = -(bh * 0.22 + sp.front[0] + sp.front[1] + 10);
+    gear(S, A, look);
     return A;
   }
 
   function eye(S, A, x, y, r) {
     const e = g(A.head, { transform: `translate(${f2(x)},${f2(y)})` });
-    el("ellipse", { rx: f2(r), ry: f2(r * 1.1), fill: "#fffaf0", stroke: INK, "stroke-width": 2.5 }, e);
-    el("circle", { cx: f2(r * 0.25), cy: 0, r: f2(r * 0.6), fill: INK }, e);
-    el("circle", { cx: f2(r * 0.42), cy: f2(-r * 0.3), r: f2(r * 0.22), fill: "#fff" }, e);
+    // (every part kept, so a face can change them: apply() FACES, 11/12/2026)
+    const white = el("ellipse", { rx: f2(r), ry: f2(r * 1.1), fill: "#fffaf0", stroke: INK, "stroke-width": 2.5 }, e);
+    const pupil = el("circle", { cx: f2(r * 0.25), cy: 0, r: f2(r * 0.6), fill: INK }, e);
+    const glint = el("circle", { cx: f2(r * 0.42), cy: f2(-r * 0.3), r: f2(r * 0.22), fill: "#fff" }, e);
     A.lid = el("ellipse", { rx: f2(r * 1.15), ry: 0, fill: A.lidHex, stroke: INK, "stroke-width": 2 }, e);
+    // a closed, smiling eye (^), dizzy spirals, a brow above
+    const shut = el("path", { d: `M ${f2(-r)} ${f2(r * 0.3)} Q 0 ${f2(-r * 0.9)} ${f2(r)} ${f2(r * 0.3)}`, stroke: INK, "stroke-width": 4, fill: "none", "stroke-linecap": "round", opacity: 0 }, e);
+    let sp = `M 0 0`;
+    for (let k = 1; k <= 14; k++) { const a = k * 0.9, rr = (r * 0.95 * k) / 14; sp += ` L ${f2(Math.cos(a) * rr)} ${f2(Math.sin(a) * rr)}`; }
+    const spiral = el("path", { d: sp, stroke: INK, "stroke-width": 2.5, fill: "none", opacity: 0 }, e);
+    const brow = el("path", { d: "", stroke: INK, "stroke-width": 4.5, fill: "none", "stroke-linecap": "round", opacity: 0 }, e);
+    A.eye = { e, white, pupil, glint, shut, spiral, brow, r };
     A.eyeR = r;
+  }
+
+  /**
+   * Animal faces (the mice of the cutaway Shorts, 11/12/2026): the eyes and a brow, by name.
+   * eye: size of the white, pupil size, lid (0 open … 1 shut), brow tilt (+ = angry, down
+   * towards the snout; - = worried), brow lift, mouth opening.
+   */
+  const FACES = {
+    shock: { eye: 1.4, pupil: 0.45, brow: -0.2, lift: 1, mouth: 0.8 }, surprised: { eye: 1.3, pupil: 0.5, brow: -0.1, lift: 0.9, mouth: 0.5 },
+    scared: { eye: 1.3, pupil: 0.42, brow: -0.7, lift: 0.7, mouth: 0.5 }, worried: { eye: 1.1, pupil: 0.6, brow: -0.6, lift: 0.4 },
+    angry: { eye: 1, pupil: 0.65, brow: 0.8, lift: -0.2, lid: 0.25 }, determined: { eye: 1, pupil: 0.65, brow: 0.5, lift: 0, lid: 0.15 },
+    smug: { eye: 1, pupil: 0.6, brow: 0.2, lift: 0.1, lid: 0.5 }, proud: { eye: 1, pupil: 0.6, brow: 0, lift: 0.3, lid: 0.4 },
+    joy: { shut: true, mouth: 0.6, lift: 0.4 }, happy: { shut: true, lift: 0.3 }, laugh: { shut: true, mouth: 0.9, lift: 0.5 },
+    sleep: { shut: true, lift: -0.2 }, dizzy: { spiral: true, mouth: 0.4, brow: -0.3, lift: 0.3 }, sad: { eye: 1, pupil: 0.6, brow: -0.8, lift: 0.3, lid: 0.3 },
+  };
+
+  /** Hats and things worn (look.hat "helmet" a mũ cối, look.goggles), on the head. */
+  function headGear(S, A, look) {
+    const h = A.head, c = A.headC || [16, 0, 46], [cx, cy, R] = c;
+    if (look.hat === "helmet") {
+      el("path", { d: `M ${f2(cx - R * 1.05)} ${f2(cy - R * 0.42)} Q ${f2(cx)} ${f2(cy - R * 1.95)} ${f2(cx + R * 1.05)} ${f2(cy - R * 0.42)} Z`, fill: S.mat(look.hatColor || "#6f7a3a", true), ...OUT }, h);
+      el("ellipse", { cx: f2(cx), cy: f2(cy - R * 0.42), rx: f2(R * 1.3), ry: f2(R * 0.2), fill: S.mat(shade(look.hatColor || "#6f7a3a", -0.12), true), ...OUT, "stroke-width": 3 }, h);
+      el("circle", { cx: f2(cx + R * 0.15), cy: f2(cy - R * 0.95), r: f2(R * 0.16), fill: "#f2c230", ...OUT, "stroke-width": 2.5 }, h);
+    }
+    if (look.goggles) {
+      const y = cy - R * (look.hat ? 0.62 : 0.35);
+      el("path", { d: `M ${f2(cx - R)} ${f2(y)} L ${f2(cx + R)} ${f2(y)}`, stroke: "#5a3a22", "stroke-width": 6 }, h);
+      for (const dx of [R * 0.2, R * 0.72]) {
+        el("circle", { cx: f2(cx + dx), cy: f2(y), r: f2(R * 0.24), fill: "#bfe6f5", stroke: "#7a4a22", "stroke-width": 5 }, h);
+        el("path", { d: `M ${f2(cx + dx - R * 0.1)} ${f2(y - R * 0.08)} l ${f2(R * 0.1)} ${f2(-R * 0.06)}`, stroke: "#fff", "stroke-width": 3, "stroke-linecap": "round" }, h);
+      }
+    }
+  }
+
+  /**
+   * Things an animal carries for a while (look.gear: [{ kind, from, until }]), over its body:
+   * "melon" a watermelon rind it hides in (only the feet and the tail show), "coin" a coin held up, "leafchute" a
+   * banana leaf it floats down under. They pop off at `until`.
+   */
+  function gear(S, A, look) {
+    A.gear = [];
+    const [bw, bh] = A.sp.body;
+    for (const it of look.gear || []) {
+      const node = g(A.root);
+      if (it.kind === "melon") {
+        // (big enough to hide the head too: only the feet and the tail give it away)
+        const m = g(node, { transform: `translate(${f2(bw * 0.34)},${f2(A.bodyY - bh * 0.5)})` });
+        el("ellipse", { cx: 0, cy: 0, rx: f2(bw * 1.0), ry: f2(bh * 1.4), fill: S.mat("#3f8a32"), ...OUT }, m);
+        for (let k = -2; k <= 2; k++) el("path", { d: `M ${f2(k * bw * 0.28)} ${f2(-bh * 1.2)} Q ${f2(k * bw * 0.4)} 0 ${f2(k * bw * 0.28)} ${f2(bh * 1.2)}`, stroke: "#245a1e", "stroke-width": 9, fill: "none" }, m);
+        el("ellipse", { cx: f2(-bw * 0.3), cy: f2(-bh * 0.7), rx: f2(bw * 0.2), ry: f2(bh * 0.18), fill: "#fff", opacity: 0.28 }, m);
+        el("path", { d: `M ${f2(bw * 0.05)} ${f2(-bh * 1.2)} q 6 -18 22 -20`, stroke: "#5a7a2a", "stroke-width": 5, fill: "none", "stroke-linecap": "round" }, m);
+      } else if (it.kind === "coin") { // a coin held up in front (to pay for something)
+        const c = g(node, { transform: `translate(${f2(bw * 0.62)},${f2(A.bodyY - bh * 0.05)})` });
+        el("circle", { r: 17, fill: "#f2c230", ...OUT, "stroke-width": 3 }, c);
+        el("circle", { r: 10, fill: "none", stroke: "#c8901a", "stroke-width": 3 }, c);
+        el("path", { d: "M -6 -9 l 4 -3", stroke: "#fff", "stroke-width": 3, "stroke-linecap": "round" }, c);
+      } else if (it.kind === "leafchute") {
+        const top = A.bodyY - bh * 0.5 - 150;
+        for (const dx of [-bw * 0.45, bw * 0.45]) el("line", { x1: f2(dx * 1.8), y1: f2(top + 40), x2: f2(dx * 0.3), y2: f2(A.bodyY - bh * 0.3), stroke: "#5a4026", "stroke-width": 2.5 }, node);
+        el("path", { d: `M ${f2(-bw * 1.1)} ${f2(top + 50)} Q 0 ${f2(top - 70)} ${f2(bw * 1.1)} ${f2(top + 50)} Q 0 ${f2(top + 10)} ${f2(-bw * 1.1)} ${f2(top + 50)} Z`, fill: S.mat("#5ea83a", true), ...OUT }, node);
+        el("path", { d: `M ${f2(-bw * 1.0)} ${f2(top + 42)} Q 0 ${f2(top - 30)} ${f2(bw * 1.0)} ${f2(top + 42)}`, stroke: "#3d7a2a", "stroke-width": 4, fill: "none" }, node);
+      }
+      A.gear.push({ it, node });
+    }
   }
 
   /** The head (in head coordinates: the neck joint at 0,0, the face towards +x). */
@@ -129,7 +203,7 @@
         el("ellipse", { cx: 48, cy: 18, rx: 26, ry: 20, fill: belly, ...OUT, "stroke-width": 2.5 }, h);
         el("path", { d: "M 62 6 L 76 8 L 68 18 Z", fill: "#c0605a", ...OUT, "stroke-width": 2 }, h);
         if (sp.whiskers) for (const dy of [-4, 6]) el("path", { d: `M 66 ${16 + dy} l 40 ${dy - 4}`, stroke: INK, "stroke-width": 2 }, h);
-        eye(S, A, 34, -10, 9);
+        eye(S, A, 34, -10, 9 * (sp.eyeK || 1));
         mouth(60, 32, 22);
         break;
       }
@@ -192,11 +266,35 @@
     tr(A.tail, -A.sp.body[0] * 0.48, -A.sp.body[1] * 0.2, (p.tail || 0) + 8 * Math.sin(t * 5 + A.seed));
     if (A.trunk) tr(A.trunk, 74, 14, 6 * Math.sin(t * 1.7));
     if (A.ear) A.ear.setAttribute("transform", `rotate(${f2(4 * Math.sin(t * 2.2))} -10 -10)`);
-    // Blink now and then; talk opens the mouth (lower jaw drops).
+    // Blink now and then; talk opens the mouth (lower jaw drops). A face (FACES) sets the eyes.
+    const F = (typeof p.face === "string" && FACES[p.face]) || null, E = A.eye;
     const blink = ((t + (A.seed % 7)) % 4.3) < 0.13;
-    A.lid?.setAttribute("ry", f2(blink ? A.eyeR * 1.2 : 0));
+    if (E) {
+      const r = E.r, k = F?.eye ?? 1, show = (n, on) => n.setAttribute("opacity", on ? 1 : 0);
+      const open = !F?.shut && !F?.spiral;
+      show(E.white, !F?.shut); show(E.pupil, open); show(E.glint, open); show(E.shut, !!F?.shut); show(E.spiral, !!F?.spiral);
+      E.white.setAttribute("rx", f2(r * k)); E.white.setAttribute("ry", f2(r * 1.1 * k));
+      E.pupil.setAttribute("r", f2(r * (F?.pupil ?? 0.6) * Math.min(1.2, k)));
+      if (F?.spiral) E.spiral.setAttribute("transform", `rotate(${f2((t * 540) % 360)})`);
+      const lid = blink ? 1.2 : F?.lid ?? 0;
+      A.lid.setAttribute("ry", f2(lid ? r * 1.15 * k * Math.min(1, lid + 0.1) : 0));
+      A.lid.setAttribute("cy", f2(lid && lid < 1 ? -r * k * (1 - lid) : 0));
+      const tilt = F?.brow ?? 0, lift = F?.lift ?? 0;
+      if (F && (F.brow !== undefined || F.lift !== undefined)) {
+        const y = -r * k * 1.25 - lift * r * 0.5;
+        E.brow.setAttribute("d", `M ${f2(-r * 1.1)} ${f2(y - tilt * r * 0.45)} L ${f2(r * 1.1)} ${f2(y + tilt * r * 0.45)}`);
+        show(E.brow, true);
+      } else show(E.brow, false);
+    } else A.lid?.setAttribute("ry", f2(blink ? A.eyeR * 1.2 : 0));
+    // Things carried for a while pop off (up and away, spinning) at their end.
+    for (const { it, node } of A.gear || []) {
+      const on = (it.from === undefined || t >= it.from);
+      const off = it.until !== undefined ? clamp((t - it.until) / 0.45) : 0;
+      node.setAttribute("opacity", f2(on ? 1 - off : 0));
+      node.setAttribute("transform", off > 0 ? `translate(${f2(-60 * off)},${f2(-260 * off + 200 * off * off)}) rotate(${f2(-200 * off)})` : "");
+    }
     if (A.mouth) {
-      const [mx, my, mw] = A.mouthAt, open = clamp(p.talk || 0) * mw * 0.7;
+      const [mx, my, mw] = A.mouthAt, open = clamp(Math.max(p.talk || 0, F?.mouth ?? 0)) * mw * 0.7;
       A.mouth.setAttribute("d", `M ${f2(mx - mw / 2)} ${f2(my)} Q ${f2(mx)} ${f2(my + 4 + open)} ${f2(mx + mw / 2)} ${f2(my - 2)} Q ${f2(mx)} ${f2(my + 2)} ${f2(mx - mw / 2)} ${f2(my)} Z`);
     }
   }

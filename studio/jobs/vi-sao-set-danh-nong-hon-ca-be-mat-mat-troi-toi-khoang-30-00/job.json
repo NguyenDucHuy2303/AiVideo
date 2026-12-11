@@ -1,7 +1,7 @@
 {
   "slug": "vi-sao-set-danh-nong-hon-ca-be-mat-mat-troi-toi-khoang-30-00",
   "topic": "Vì sao sét đánh nóng hơn cả bề mặt Mặt Trời, tới khoảng 30.000 độ C?",
-  "status": "writing",
+  "status": "rejected",
   "notes": [],
   "history": [
     {
@@ -2062,11 +2062,15 @@
       "at": "2026-12-11T05:22:43.282Z",
       "status": "writing",
       "info": "chờ thử lại: job \"vi-sao-set-danh-nong-hon-ca-be-mat-mat-troi-toi-khoang-30-00\" has spent 88378 of its 80000 write tokens (this round); gemma3:12b is not installed, so the w"
+    },
+    {
+      "at": "2026-12-11T06:16:48.545Z",
+      "status": "rejected",
+      "info": "người dùng bỏ bài 11/12/2026: vượt trần token viết (88k/80k)"
     }
   ],
   "kind": "qa-vi",
   "summary": "Bản dài của Short \"Bạn có biết sét đánh nóng hơn cả bề mặt Mặt Trời, tới khoảng 30.000 độ C?\"",
   "wanted": true,
-  "fromShort": "ban-co-biet-set-danh-nong-hon-ca-be-mat-mat-troi-toi-khoang-",
-  "retryAt": "2026-12-11T05:52:43.281Z"
+  "fromShort": "ban-co-biet-set-danh-nong-hon-ca-be-mat-mat-troi-toi-khoang-"
 }

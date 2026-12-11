@@ -1,7 +1,7 @@
 {
   "slug": "hop-qua-bi-mat",
   "topic": "Hộp quà bí mật",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -71,6 +71,11 @@
       "at": "2026-11-17T17:00:47.910Z",
       "status": "done",
       "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-11T07:14:49.079Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "lesson",
@@ -102,5 +107,6 @@
     "shorts/1.mp4",
     "shorts/2.mp4",
     "shorts/3.mp4"
-  ]
+  ],
+  "stage": "ready"
 }

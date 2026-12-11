@@ -1,7 +1,7 @@
 {
   "slug": "did-you-know-a-wombat-s-poop-is-shaped-like-little-cubes",
   "topic": "Did you know a wombat's poop is shaped like little cubes?",
-  "status": "done",
+  "status": "producing",
   "notes": [
     {
       "at": "2026-11-12T10:05:14.813Z",
@@ -89,6 +89,11 @@
       "at": "2026-11-18T21:31:08.702Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (64 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.066Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact",
@@ -146,5 +151,6 @@
       "url": "https://www.facebook.com/reel/1163232916636205/",
       "at": "2026-12-09T13:18:02.243Z"
     }
-  }
+  },
+  "stage": "ready"
 }

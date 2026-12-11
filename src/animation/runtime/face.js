@@ -74,8 +74,13 @@
     const { cx, cy, R } = o;
     const F = { o, shape, seed, eyes: [], brows: [], front: !!o.front };
     // Ears (the far one of the turned head; both, seen from the front) and the head itself.
-    for (const side of o.front ? [-1, 1] : [-1]) {
-      const ex = o.front ? cx + side * R * shape.rx * 0.92 : cx - R * 0.78, k = side;
+    // o.appeal (presenters, 11/12/2026): the softer, prettier face of today's kids' cartoons:
+    // big clear eyes with a heavy upper lash and a fine lower line, a small nose, small ears,
+    // a little colour on the cheeks all the time.
+    const ap = !!o.appeal, ek = ap ? 0.78 : 1;
+    // (hair over the ears, a bob: no ears)
+    for (const side of o.noEars ? [] : o.front ? [-1, 1] : [-1]) {
+      const ex = o.front ? cx + side * R * shape.rx * (ap ? 0.95 : 0.92) : cx - R * 0.78, k = side * ek;
       el("path", { d: `M ${f2(ex)} ${f2(cy - R * 0.12)} C ${f2(ex + k * R * 0.3)} ${f2(cy - R * 0.28)} ${f2(ex + k * R * 0.36)} ${f2(cy + R * 0.32)} ${f2(ex - k * R * 0.02)} ${f2(cy + R * 0.38)} Z`, fill: S.mat(shade(o.skin, -0.06)), ...OUT }, head);
       el("path", { d: `M ${f2(ex + k * R * 0.06)} ${f2(cy - R * 0.04)} q ${f2(k * R * 0.12)} ${f2(R * 0.12)} ${f2(-k * R * 0.02)} ${f2(R * 0.28)}`, stroke: shade(o.skin, -0.3), "stroke-width": 3, fill: "none", "stroke-linecap": "round" }, head);
     }
@@ -95,10 +100,13 @@
     if (!o.front) el("ellipse", { cx: f2(cx + R * 0.55), cy: f2(cy + R * 0.05), rx: f2(R * 0.3), ry: f2(R * 0.4), fill: "#ffffff", opacity: 0.12 }, head);
 
     const xc = o.front ? cx : cx + R * 0.28; // the face's centre line, turned towards +x (or in the middle)
-    const eR = R * (o.child ? 0.21 : 0.18) * (fc.eyeScale || 1);
-    const [ew, eh] = EYE_SHAPES[fc.eyes || (o.child ? "round" : "almond")] || EYE_SHAPES.almond;
+    const eR = R * (o.child ? 0.21 : 0.18) * (fc.eyeScale || 1) * (ap ? (o.child ? 1.22 : 1.3) : 1);
+    const [ew, eh0] = EYE_SHAPES[fc.eyes || (o.child ? "round" : "almond")] || EYE_SHAPES.almond;
+    const eh = ap ? Math.max(eh0, 1.0) * 1.05 : eh0;
     const iris = fc.iris || "#3a2414";
-    const eyesAt = o.front ? [[cx - R * 0.36, cy - R * 0.08, 1], [cx + R * 0.36, cy - R * 0.08, 1]] : [[xc - R * 0.34, cy - R * 0.08, 1], [xc + R * 0.32, cy - R * 0.1, 0.82]];
+    // (appeal: the eyes a little lower and wider apart, which reads younger and kinder)
+    const ey = ap ? R * 0.0 : -R * 0.08, sp = ap ? 1.08 : 1;
+    const eyesAt = o.front ? [[cx - R * 0.36 * sp, cy + ey, 1], [cx + R * 0.36 * sp, cy + ey, 1]] : [[xc - R * 0.34 * sp, cy + ey, 1], [xc + R * 0.32 * sp, cy + ey - R * 0.02, 0.82]];
     eyesAt.forEach(([x, y, k], i) => {
       const rx = eR * ew * k * (i && !o.front ? 0.85 : 1), ry = eR * eh * k;
       const eg = g(head, { transform: `translate(${f2(x)},${f2(y)})` });
@@ -108,35 +116,43 @@
       el("ellipse", { rx: f2(rx), ry: f2(ry), fill: "#fffdf6" }, open);
       const inner = g(open, { "clip-path": `url(#${clip})` });
       const pupil = g(inner);
-      el("circle", { r: f2(ry * 0.72), fill: iris }, pupil);
+      el("circle", { r: f2(ry * (ap ? 0.8 : 0.72)), fill: iris }, pupil);
+      // (appeal: the iris lighter towards the bottom, as if lit through)
+      if (ap) el("ellipse", { cy: f2(ry * 0.3), rx: f2(ry * 0.6), ry: f2(ry * 0.38), fill: shade(iris, 0.45), opacity: 0.55 }, pupil);
       const dot = el("circle", { r: f2(ry * 0.38), fill: "#120a05" }, pupil);
-      el("circle", { cx: f2(ry * 0.24), cy: f2(-ry * 0.28), r: f2(ry * 0.2), fill: "#fff" }, pupil);
-      el("circle", { cx: f2(-ry * 0.2), cy: f2(ry * 0.22), r: f2(ry * 0.09), fill: "#fff", opacity: 0.8 }, pupil);
-      const upper = el("path", { fill: S.mat(shade(o.skin, -0.04)) }, inner);
-      const lower = el("path", { fill: S.mat(shade(o.skin, -0.02)) }, inner);
+      el("circle", { cx: f2(ry * 0.24), cy: f2(-ry * 0.28), r: f2(ry * (ap ? 0.27 : 0.2)), fill: "#fff" }, pupil);
+      el("circle", { cx: f2(-ry * 0.2), cy: f2(ry * 0.22), r: f2(ry * (ap ? 0.12 : 0.09)), fill: "#fff", opacity: 0.8 }, pupil);
+      // (appeal: the lids in plain skin colour; a gradient of their own showed as a pale disc round the eye)
+      const upper = el("path", { fill: ap ? shade(o.skin, -0.06) : S.mat(shade(o.skin, -0.04)) }, inner);
+      const lower = el("path", { fill: ap ? shade(o.skin, -0.03) : S.mat(shade(o.skin, -0.02)) }, inner);
       // A smiling cheek pushes the lower lid up: the line follows the lid, and the outline
       // under it is hidden (else the eye reads as a ring with the iris rolled up).
       const lowerLine = el("path", { fill: "none", stroke: INK, "stroke-width": 5, "stroke-linecap": "round" }, inner);
       const oClip = S.id("eyeo");
       const outlineClip = el("path", {}, el("clipPath", { id: oClip }, S.defs));
-      el("ellipse", { rx: f2(rx), ry: f2(ry), fill: "none", stroke: INK, "stroke-width": 2.5, "clip-path": `url(#${oClip})` }, open);
-      const lash = el("path", { fill: "none", stroke: INK, "stroke-width": o.female ? 4.5 : 3.5, "stroke-linecap": "round" }, open);
+      el("ellipse", { rx: f2(rx), ry: f2(ry), fill: "none", stroke: INK, "stroke-width": ap ? 1.6 : 2.5, opacity: ap ? 0.55 : 1, "clip-path": `url(#${oClip})` }, open);
+      const lash = el("path", { fill: "none", stroke: INK, "stroke-width": ap ? (o.female || o.child ? 6 : 5.5) : o.female ? 4.5 : 3.5, "stroke-linecap": "round" }, open);
       const closedArc = el("path", { fill: "none", stroke: INK, "stroke-width": 4, "stroke-linecap": "round" }, eg);
       F.eyes.push({ eg, open, pupil, dot, upper, lower, lowerLine, outlineClip, lash, closedArc, x, y, rx, ry, droopy: fc.eyes === "droopy" });
-      const bw = { thin: 4, thick: 7.5, bushy: 10.5 }[fc.brows || (o.child ? "thin" : "thick")] || 6;
+      const bw = ({ thin: 4, thick: 7.5, bushy: 10.5 }[fc.brows || (o.child ? "thin" : "thick")] || 6) * (ap ? 0.8 : 1);
       // A brow is a tapered shape: full at the inner end (towards the nose), fine at the tail.
       const brow = el("path", { fill: o.browColor || o.hairColor || INK, stroke: shade(o.browColor || o.hairColor || INK, -0.3), "stroke-width": 0.8, "stroke-linejoin": "round" }, head);
       brow.bw = bw * (i && !o.front ? 0.85 : 1); brow.inner = i ? -1 : 1;   // the inner end is towards the face's centre line
       F.brows.push(brow);
     });
     // Nose, on the centre line, pointing to the side the head is turned to.
-    const nose = fc.nose || (o.child ? "button" : "round"), nx = o.front ? cx : xc + R * 0.12, ny = cy + R * 0.2, nc = shade(o.skin, -0.28);
+    const nose = fc.nose || (o.child ? "button" : "round"), nx = o.front ? cx : xc + R * 0.12, ny = cy + R * (ap ? 0.3 : 0.2), nc = shade(o.skin, -0.28);
     // One line in the cartoon manner: down the bridge (on the side turned away from the light),
     // round the tip, back into a small nostril curl. A soft shadow sits under the tip.
     const bridge = { button: 0.08, round: 0.17, long: 0.24 }[nose] ?? 0.18, tip = { button: 0.1, round: 0.15, long: 0.14 }[nose] ?? 0.15;
     el("ellipse", { cx: f2(nx + (o.front ? 0 : R * 0.02)), cy: f2(ny + R * 0.13), rx: f2(R * tip * 0.95), ry: f2(R * 0.045), fill: shade(o.skin, -0.18), opacity: 0.45 }, head);
     // From the front: the tip as a small curve between two nostril dots, a hint of the bridge.
-    if (o.front) {
+    if (ap) {
+      // appeal: only the underside of the tip, a short soft curve (front) or a little hook (three-quarter).
+      const tw = R * 0.07;
+      el("path", { d: o.front ? `M ${f2(nx - tw)} ${f2(ny + R * 0.08)} Q ${f2(nx)} ${f2(ny + R * 0.14)} ${f2(nx + tw)} ${f2(ny + R * 0.08)}`
+        : `M ${f2(nx + R * 0.02)} ${f2(ny - R * 0.02)} Q ${f2(nx + R * 0.11)} ${f2(ny + R * 0.06)} ${f2(nx + R * 0.02)} ${f2(ny + R * 0.11)}`, stroke: nc, "stroke-width": 2.6, fill: "none", "stroke-linecap": "round" }, head);
+    } else if (o.front) {
       const tw = R * tip * 0.9;
       el("path", { d: `M ${f2(nx - tw)} ${f2(ny + R * 0.06)} Q ${f2(nx)} ${f2(ny + R * 0.15)} ${f2(nx + tw)} ${f2(ny + R * 0.06)}`, stroke: nc, "stroke-width": 3, fill: "none", "stroke-linecap": "round" }, head);
       el("path", { d: `M ${f2(nx - R * 0.03)} ${f2(ny - R * bridge * 0.8)} q ${f2(-R * 0.025)} ${f2(R * bridge * 0.5)} ${f2(-R * 0.01)} ${f2(R * bridge * 0.75)}`, stroke: nc, "stroke-width": 2.2, fill: "none", "stroke-linecap": "round", opacity: 0.55 }, head);
@@ -145,9 +161,9 @@
       stroke: nc, "stroke-width": nose === "button" ? 3 : 3.2, fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round",
     }, head);
     // Blush, wrinkles, mustache.
-    F.blush = o.front ? [-1, 1].map((sd) => el("ellipse", { cx: f2(cx + sd * R * 0.52), cy: f2(cy + R * 0.3), rx: f2(R * 0.15), ry: f2(R * 0.085), fill: "#f07a6a", opacity: 0 }, head)) : [
-      el("ellipse", { cx: f2(xc - R * 0.48), cy: f2(cy + R * 0.3), rx: f2(R * 0.17), ry: f2(R * 0.09), fill: "#f07a6a", opacity: 0 }, head),
-      el("ellipse", { cx: f2(xc + R * 0.42), cy: f2(cy + R * 0.28), rx: f2(R * 0.11), ry: f2(R * 0.07), fill: "#f07a6a", opacity: 0 }, head),
+    F.blush = o.front ? [-1, 1].map((sd) => el("ellipse", { cx: f2(cx + sd * R * 0.52), cy: f2(cy + R * (ap ? 0.4 : 0.3)), rx: f2(R * (ap ? 0.17 : 0.15)), ry: f2(R * (ap ? 0.1 : 0.085)), fill: "#f07a6a", opacity: 0 }, head)) : [
+      el("ellipse", { cx: f2(xc - R * 0.48), cy: f2(cy + R * (ap ? 0.4 : 0.3)), rx: f2(R * 0.17), ry: f2(R * 0.09), fill: "#f07a6a", opacity: 0 }, head),
+      el("ellipse", { cx: f2(xc + R * 0.42), cy: f2(cy + R * (ap ? 0.38 : 0.28)), rx: f2(R * 0.11), ry: f2(R * 0.07), fill: "#f07a6a", opacity: 0 }, head),
     ];
     if (fc.wrinkles) {
       const wc = shade(o.skin, -0.3);
@@ -165,7 +181,7 @@
     F.mouthLine = el("path", { fill: "none", stroke: INK, "stroke-width": 3, "stroke-linecap": "round" }, head);
     // Smile creases beside the mouth corners, shown on big smiles.
     F.creases = [0, 1].map(() => el("path", { fill: "none", stroke: shade(o.skin, -0.35), "stroke-width": 2.5, "stroke-linecap": "round", opacity: 0 }, head));
-    F.mouthAt = [o.front ? cx : xc + R * 0.02, cy + R * 0.55];
+    F.mouthAt = [o.front ? cx : xc + R * 0.02, cy + R * (ap ? 0.6 : 0.55)];
     F.mouthW = R * (o.child ? 0.48 : 0.46);
     if (fc.mustache && fc.mustache !== "none") {
       const mw = { thin: 0.1, thick: 0.16, droopy: 0.14 }[fc.mustache] || 0.12, [mx, my] = F.mouthAt, hc = o.hairColor || INK;
@@ -211,7 +227,7 @@
       const ly = -ry + 2 * ry * lid, inner = ly + lt * ry, outer = ly - lt * ry;
       eye.upper.setAttribute("d", `M ${f2(-rx * 1.2)} ${f2(-ry * 1.3)} L ${f2(rx * 1.2)} ${f2(-ry * 1.3)} L ${f2(rx * 1.2)} ${f2(inner)} Q 0 ${f2(ly - ry * 0.12)} ${f2(-rx * 1.2)} ${f2(outer)} Z`);
       eye.lash.setAttribute("d", `M ${f2(-rx * 1.05)} ${f2(outer + ry * 0.05)} Q 0 ${f2(ly - ry * 0.16)} ${f2(rx * 1.05)} ${f2(inner + ry * 0.05)}`);
-      const sq = clamp(x.squint || 0), lo = ry - 2 * ry * sq * 0.6, lc = lo + ry * 0.2 - sq * ry * 0.9;
+      const sq = clamp(x.squint || 0) * (F.o.appeal ? 0.45 : 1), lo = ry - 2 * ry * sq * 0.6, lc = lo + ry * 0.2 - sq * ry * 0.9;
       eye.lower.setAttribute("d", `M ${f2(-rx * 1.2)} ${f2(ry * 1.3)} L ${f2(rx * 1.2)} ${f2(ry * 1.3)} L ${f2(rx * 1.2)} ${f2(lo)} Q 0 ${f2(lc)} ${f2(-rx * 1.2)} ${f2(lo)} Z`);
       eye.lowerLine.setAttribute("d", `M ${f2(-rx * 1.2)} ${f2(lo)} Q 0 ${f2(lc)} ${f2(rx * 1.2)} ${f2(lo)}`);
       eye.lowerLine.setAttribute("opacity", sq > 0.15 ? 1 : 0);
@@ -269,7 +285,7 @@
     F.tongue.setAttribute("cx", f2(mx)); F.tongue.setAttribute("cy", f2(my + corner + depth * 0.85));
     F.tongue.setAttribute("rx", f2(tg ? w * 0.3 : 0)); F.tongue.setAttribute("ry", f2(tg ? depth * 0.35 : 0));
     // Marks.
-    F.blush.forEach((b) => b.setAttribute("opacity", f2(0.55 * (x.blush || 0) + (F.o.child ? 0.25 : 0))));
+    F.blush.forEach((b) => b.setAttribute("opacity", f2(0.55 * (x.blush || 0) + (F.o.child ? 0.25 : 0) + (F.o.appeal ? 0.18 : 0))));
     F.sweat.setAttribute("opacity", f2(x.sweat ? 0.9 : 0));
     if (x.sweat) F.sweat.setAttribute("transform", `translate(0,${f2(((t * 40) % 30) - 5)})`);
     F.vein.setAttribute("opacity", f2(x.vein ? 0.9 * (0.7 + 0.3 * Math.sin(t * 8)) : 0));

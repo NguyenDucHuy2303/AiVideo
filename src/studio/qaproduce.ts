@@ -32,14 +32,18 @@ const STYLE = "hien_dai";
 /** The channel's home: one painting for every studio scene. */
 const STUDIO = "a bright, cheerful children's TV studio: pastel walls with simple shapes of stars, planets and question marks, a wooden floor, soft lights";
 
-/** Huy, Hùng, Bối and Beo, always the same (the human rig: modern clothes made of parts). Hùng,
- *  Huy's brother of 21, is slimmer, with a squarer face; Bối wears what Mai wore (the same girl,
- *  renamed 2026-11-12); Beo, her brother of 5, is smaller. */
+/** Huy, Hùng, Bối and Beo, always the same (the human rig: modern clothes made of parts), drawn
+ *  after the real four (photos 11/12/2026, kept private in studio/secrets/nguoi-that): Huy in a
+ *  yellow sports shirt, slim, a thick messy fringe; Hùng in a white polo with a navy collar,
+ *  broad, a swept fringe (he wore purple before 11/12/2026); Bối with a black bob and straight
+ *  bangs, a teal tee with a little bear; Beo, small, spiky hair, a white tee with a dinosaur.
+ *  appeal: the softer, cuter face, hair and proportions (human.js, face.js). Every render takes
+ *  these afresh (freshCast), so a film made again shows the four as they are now. */
 export const LOOKS = {
-  huy: { body: "man", build: "slim", skin: "#e0a878", outfit: { type: "parts", top: { cut: "chui", color: "#2f7fd0", trim: "#1d5a9a", length: "hip", sleeves: "short" }, lower: { type: "pants", color: "#3b4a63", length: "ankle" } }, hair: { style: "short", color: "#1a1410" }, shoes: "#2f3440", face: { shape: "oval", eyes: "round", nose: "button", brows: "thick", iris: "#2b1a0e", eyeScale: 1.15 } },
-  hung: { body: "man", build: "slim", skin: "#e4ad7c", outfit: { type: "parts", top: { cut: "chui", color: "#7b52c4", trim: "#583a94", length: "hip", sleeves: "short" }, lower: { type: "pants", color: "#c8b48a", length: "ankle" } }, hair: { style: "short", color: "#231a14" }, shoes: "#f2f2f2", face: { shape: "square", eyes: "almond", nose: "round", brows: "thin", iris: "#2b1a0e", eyeScale: 1.1 } },
-  boi: { body: "child", skin: "#f0c08e", outfit: { type: "parts", top: { cut: "chui", color: "#f4a62a", length: "hip", sleeves: "short" }, lower: { type: "skirt", color: "#d9435a", length: "knee" } }, hair: { style: "long", color: "#1a1410" }, shoes: "#e05a6e", face: { shape: "round", eyes: "round", nose: "button", brows: "thin", iris: "#2b1a0e" } },
-  beo: { body: "small", skin: "#eebb88", outfit: { type: "parts", top: { cut: "chui", color: "#4caf62", trim: "#2f8040", length: "hip", sleeves: "short" }, lower: { type: "pants", color: "#e2a93b", length: "knee" } }, hair: { style: "short", color: "#1a1410" }, shoes: "#3a6fc4", face: { shape: "round", eyes: "round", nose: "button", brows: "thin", iris: "#2b1a0e", eyeScale: 1.1 } },
+  huy: {"body": "man", "build": "slim", "skin": "#eebc93", "outfit": {"type": "parts", "top": {"cut": "chui", "color": "#f6c623", "trim": "#d9452b", "yoke": "#ef7d2a", "cuff": "#d9452b", "length": "hip", "sleeves": "short"}, "lower": {"type": "pants", "color": "#2c3444", "length": "ankle"}}, "hair": {"style": "short", "fringe": "messy", "color": "#231915"}, "shoes": "#30343c", "face": {"shape": "oval", "eyes": "round", "nose": "button", "brows": "thick", "iris": "#4a2c18", "eyeScale": 1.1}, "appeal": true},
+  hung: {"body": "man", "build": "broad", "skin": "#f0c29a", "outfit": {"type": "parts", "top": {"cut": "chui", "color": "#f7f8fa", "trim": "#c9d0da", "collar": "polo", "collarColor": "#23439a", "yoke": "#23439a", "cuff": "#23439a", "print": "badge", "printColor": "#ef8a2a", "length": "hip", "sleeves": "short"}, "lower": {"type": "pants", "color": "#1d1f24", "length": "knee"}}, "hair": {"style": "short", "fringe": "swept", "color": "#231915"}, "shoes": "#f2f2f2", "face": {"shape": "square", "eyes": "almond", "nose": "round", "brows": "thick", "iris": "#4a2c18", "eyeScale": 1.05}, "appeal": true},
+  boi: {"body": "child", "skin": "#f7d0aa", "outfit": {"type": "parts", "top": {"cut": "chui", "color": "#2fb9b0", "trim": "#1e8c86", "print": "bear", "printColor": "#e9eef2", "length": "hip", "sleeves": "short"}, "lower": {"type": "pants", "color": "#2aa59d", "length": "knee"}}, "hair": {"style": "bob", "fringe": "straight", "color": "#231915"}, "shoes": "#f07a8c", "face": {"shape": "round", "eyes": "round", "nose": "button", "brows": "thin", "iris": "#4a2c18"}, "appeal": true},
+  beo: {"body": "small", "skin": "#f6cda4", "outfit": {"type": "parts", "top": {"cut": "chui", "color": "#f4f5f7", "trim": "#c7cdd6", "print": "dino", "printColor": "#3e9a7a", "length": "hip", "sleeves": "short"}, "lower": {"type": "pants", "color": "#d8372f", "length": "knee"}}, "hair": {"style": "short", "fringe": "spiky", "color": "#231915"}, "shoes": "#2f6fd0", "face": {"shape": "round", "eyes": "round", "nose": "button", "brows": "thin", "iris": "#4a2c18", "eyeScale": 1.1}, "appeal": true},
 };
 /** Outfits for places that need them (space, the Moon, Mars…): the same faces, other clothes. */
 const SUIT = { type: "parts", top: { cut: "chui", color: "#f2f4f7", trim: "#9aa8b6", length: "hip", sleeves: "long" }, lower: { type: "pants", color: "#e6e9ee", length: "ankle" }, belt: { color: "#7d8b99", ends: false } };
@@ -372,6 +376,21 @@ export async function prepareQA(slug: string, log: (s: string) => void = console
 }
 
 /** The film (heavy: nights and weekends), linked into the job folder as video.mp4. */
+/**
+ * The four as they look now, into a project's anim/cast.json before it is rendered (any kind:
+ * Q&A, Shorts, lessons, episodes): its other parts (talking animals, things) stay. A film made
+ * again (rerender) thus shows today's characters, not those of the day it was prepared.
+ */
+export async function freshCast(proj: string): Promise<boolean> {
+  const file = path.join(proj, "anim", "cast.json");
+  const cast = JSON.parse(await fs.readFile(file, "utf8").catch(() => "null"));
+  if (!cast || typeof cast !== "object" || !("huy" in cast)) return false;
+  const L = LOOKS as Record<string, unknown>;
+  for (const k of Object.keys(L)) cast[k] = L[k];
+  await fs.writeFile(file, JSON.stringify(cast, null, 2));
+  return true;
+}
+
 export async function renderQA(slug: string, log: (s: string) => void = console.log): Promise<string> {
   // The channel's own intro, outro, corner logo and thumbnail (assets/brand/ask-huy).
   const job = await loadJob(slug), P = profileOf(job.kind);

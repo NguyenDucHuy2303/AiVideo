@@ -92,7 +92,15 @@
     const front = look.view === "front", color = top.color || "#6a4a2a";
     // Front view: the chest's middle is x 2; three-quarter: the chest is towards +x.
     const mx = front ? 2 : -w * 0.04;
-    if (top.yoke) {
+    if (top.yoke && look.appeal) {
+      // On the soft tee the yoke is cut to the tee's own outline (a clip), its lower edge a curve.
+      const id = S.id("yk"), cxm = front ? 2 : 0, yb = -T + T * 0.17;
+      S.addDefs(`<clipPath id="${id}"><path d="${softTop(w, T, look)}"/></clipPath>`);
+      const yg = g(t, { "clip-path": `url(#${id})` });
+      el("path", { d: `M ${f2(-w)} ${f2(-T - 30)} L ${f2(w)} ${f2(-T - 30)} L ${f2(w)} ${f2(yb)} Q ${f2(cxm)} ${f2(yb - T * 0.14)} ${f2(-w)} ${f2(yb)} Z`, fill: S.mat(top.yoke) }, yg);
+      el("path", { d: `M ${f2(w)} ${f2(yb)} Q ${f2(cxm)} ${f2(yb - T * 0.14)} ${f2(-w)} ${f2(yb)}`, stroke: INK, "stroke-width": 2.5, fill: "none" }, yg);
+      el("path", { d: softTop(w, T, look), fill: "none", ...OUT }, t);
+    } else if (top.yoke) {
       el("path", { d: `M ${f2(-w * 0.46)} ${f2(-T + 6)} Q ${f2(front ? 2 : 0)} ${f2(-T - 14)} ${f2(w * 0.48)} ${f2(-T + 6)} L ${f2(w * 0.49)} ${f2(-T + T * 0.16)} Q ${f2(front ? 2 : 0)} ${f2(-T + T * 0.02)} ${f2(-w * 0.47)} ${f2(-T + T * 0.16)} Z`, fill: S.mat(top.yoke), ...OUT, "stroke-width": 2.5 }, t);
     }
     if (top.collar === "polo") {
@@ -150,6 +158,24 @@
     }
   }
 
+  /**
+   * A soft tee (look.appeal, 11/12/2026): rounded shoulders, the chest curving out, grown-ups a
+   * little narrower at the hem than at the chest, the hem a gentle curve, instead of a box.
+   */
+  function softTop(w, T, look) {
+    const kid = look.body === "child" || look.body === "small", hem = kid ? 0.5 : 0.46;
+    if (look.view === "front") {
+      const X = (k) => f2(2 + w * k);
+      return `M ${X(-hem)} -2 C ${X(-0.53)} ${f2(-T * 0.4)} ${X(-0.53)} ${f2(-T * 0.74)} ${X(-0.46)} ${f2(-T + 8)}`
+        + ` Q ${X(-0.4)} ${f2(-T - 5)} ${X(-0.16)} ${f2(-T - 8)} Q 2 ${f2(-T - 11)} ${X(0.16)} ${f2(-T - 8)} Q ${X(0.4)} ${f2(-T - 5)} ${X(0.46)} ${f2(-T + 8)}`
+        + ` C ${X(0.53)} ${f2(-T * 0.74)} ${X(0.53)} ${f2(-T * 0.4)} ${X(hem)} -2 Q 2 9 ${X(-hem)} -2 Z`;
+    }
+    // Three-quarter, facing +x: the back gently curved, the chest rounder.
+    return `M ${f2(-w * (hem + 0.02))} -2 C ${f2(-w * 0.55)} ${f2(-T * 0.35)} ${f2(-w * 0.53)} ${f2(-T * 0.75)} ${f2(-w * 0.43)} ${f2(-T + 6)}`
+      + ` Q ${f2(-w * 0.32)} ${f2(-T - 8)} ${f2(-w * 0.04)} ${f2(-T - 10)} Q ${f2(w * 0.32)} ${f2(-T - 11)} ${f2(w * 0.45)} ${f2(-T + 5)}`
+      + ` C ${f2(w * 0.57)} ${f2(-T * 0.74)} ${f2(w * 0.57)} ${f2(-T * 0.42)} ${f2(w * (hem + 0.04))} -2 Q 2 9 ${f2(-w * (hem + 0.02))} -2 Z`;
+  }
+
   /** The upper body: top, yếm, collar, buttons, belt (torso coordinates: hips 0, shoulders -T). */
   function torso(S, t, B, outfit, skin, look) {
     const T = B.torsoH, w = B.torsoW, belly = (B.belly || 0) * w;
@@ -170,7 +196,7 @@
         break;
       }
       case "chui": {
-        el("path", { d: `M ${f2(-w / 2)} -2 L ${f2(-w * 0.46)} ${f2(-T + 6)} Q 0 ${f2(-T - 14)} ${f2(w * 0.48)} ${f2(-T + 6)} L ${f2(w / 2 + 4)} -2 Q 2 8 ${f2(-w / 2)} -2 Z`, fill: S.mat(color), ...OUT }, t);
+        el("path", { d: look.appeal ? softTop(w, T, look) : `M ${f2(-w / 2)} -2 L ${f2(-w * 0.46)} ${f2(-T + 6)} Q 0 ${f2(-T - 14)} ${f2(w * 0.48)} ${f2(-T + 6)} L ${f2(w / 2 + 4)} -2 Q 2 8 ${f2(-w / 2)} -2 Z`, fill: S.mat(color), ...OUT }, t);
         folds();
         // (seen from the front: the neck opening in the middle, the skin showing in it)
         if (look.view === "front") {

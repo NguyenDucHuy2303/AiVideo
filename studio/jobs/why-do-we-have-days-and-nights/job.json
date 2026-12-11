@@ -1,7 +1,7 @@
 {
   "slug": "why-do-we-have-days-and-nights",
   "topic": "Why do we have days and nights?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -105,6 +105,11 @@
       "at": "2026-11-24T16:27:39.645Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (439 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.114Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -197,5 +202,6 @@
       "url": "https://www.facebook.com/reel/1907365760626900/",
       "at": "2026-12-11T03:01:01.943Z"
     }
-  }
+  },
+  "stage": "ready"
 }

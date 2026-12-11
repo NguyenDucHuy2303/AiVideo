@@ -1,7 +1,7 @@
 {
   "slug": "vi-sao-chu-chim-canh-cut-duc-thuong-tang-ban-doi-mot-vien-da",
   "topic": "Vì sao chú chim cánh cụt đực thường tặng bạn đời một viên đá nhỏ đẹp để \"tỏ tình\"?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -70,6 +70,11 @@
       "at": "2026-12-10T16:18:58.147Z",
       "status": "done",
       "info": "3 shorts"
+    },
+    {
+      "at": "2026-12-11T07:14:49.104Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa-vi",
@@ -128,5 +133,6 @@
         "at": "2026-12-11T03:22:44.802Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }

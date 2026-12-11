@@ -1,7 +1,7 @@
 {
   "slug": "why-is-it-that-a-wombat-s-poop-is-shaped-like-little-cubes",
   "topic": "Why is it that a wombat's poop is shaped like little cubes?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -60,6 +60,11 @@
       "at": "2026-12-09T20:45:27.073Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (426 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.123Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -122,5 +127,6 @@
         "at": "2026-12-11T03:22:44.820Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }

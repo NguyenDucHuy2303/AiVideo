@@ -1,7 +1,7 @@
 {
   "slug": "ban-co-biet-set-danh-nong-hon-ca-be-mat-mat-troi-toi-khoang-",
   "topic": "Bạn có biết sét đánh nóng hơn cả bề mặt Mặt Trời, tới khoảng 30.000 độ C?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -40,6 +40,11 @@
       "at": "2026-11-29T17:20:05.786Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (43 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.024Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "fact-vi",
@@ -80,5 +85,6 @@
     "folder": "Sét nóng gấp 5 lần Mặt Trời!",
     "mtime": 1795972806266.9124,
     "at": "2026-11-29T17:23:35.989Z"
-  }
+  },
+  "stage": "ready"
 }

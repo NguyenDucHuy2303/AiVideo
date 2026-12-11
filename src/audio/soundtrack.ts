@@ -12,7 +12,8 @@ export const MUSIC_MOODS = ["calm", "tense", "battle", "majestic", "playful", "c
 export type MusicMood = (typeof MUSIC_MOODS)[number];
 // The cartoon sounds (18/11/2026, the family comedy): boing, thud, slide whistle up and down,
 // zip (a dash away), rattle (a thing shaking, a cockroach scuttling), sting (dun-dun), knock, clap.
-export const SFX_TYPES = ["boom", "whoosh", "drums", "wind", "shimmer", "chime", "pop", "boing", "thud", "slide_up", "slide_down", "zip", "rattle", "sting", "knock", "clap"] as const;
+// squeak (a mouse: chít chít), meow, splash (water rushing), ding (something built: the cutaway Shorts, 11/12/2026).
+export const SFX_TYPES = ["boom", "whoosh", "drums", "wind", "shimmer", "chime", "pop", "boing", "thud", "slide_up", "slide_down", "zip", "rattle", "sting", "knock", "clap", "squeak", "meow", "splash", "ding"] as const;
 export type SfxType = (typeof SFX_TYPES)[number];
 
 export interface MusicSection {
@@ -137,6 +138,20 @@ export function sfxSource(type: SfxType, dur?: number): { src: string; chain: st
       const hits = [0, 0.25, 0.5, 0.75, 1.0, 1.15, 1.3, 1.45].map((t0, i) => hit(t0, 0.5 + i * 0.06)).join("+");
       return { src: `aevalsrc='${hits}':s=${sr}:d=2.4`, chain: "lowpass=f=1200", duration: 2.4 };
     }
+    case "squeak": {
+      // chít chít: two quick high chirps that bend up and down
+      const chirp = (t0: number, f: number) => `gte(t,${t0})*lt(t,${t0 + 0.11})*sin(PI*(t-${t0})/0.11)*sin(2*PI*${f}*(t-${t0})+5*sin(2*PI*14*(t-${t0}))-3*cos(2*PI*28*(t-${t0})))`;
+      return { src: `aevalsrc='0.45*(${chirp(0, 2700)}+${chirp(0.16, 3100)})':s=${sr}:d=0.32`, chain: "highpass=f=1200,lowpass=f=7000", duration: 0.32 };
+    }
+    case "meow": {
+      // the pitch rises and falls (480→760→480 Hz) over 0.65 s; a few harmonics for the nasal voice
+      const ph = (k: number) => `${k}*2*PI*(480*t+280*0.65/PI*(1-cos(PI*t/0.65)))`;
+      return { src: `aevalsrc='0.42*(1-exp(-30*t))*exp(-1.6*t)*lt(t,0.65)*(sin(${ph(1)})+0.6*sin(${ph(2)})+0.4*sin(${ph(3)})+0.2*sin(${ph(4)}))':s=${sr}:d=0.75`, chain: "highpass=f=350,lowpass=f=3800,afade=t=out:st=0.55:d=0.2", duration: 0.75 };
+    }
+    case "splash":
+      return { src: `anoisesrc=color=pink:r=${sr}:d=1.1:a=0.7`, chain: "lowpass=f=2600,highpass=f=200,tremolo=f=11:d=0.4,afade=t=in:d=0.04,afade=t=out:st=0.15:d=0.95:curve=exp", duration: 1.1 };
+    case "ding":
+      return { src: `aevalsrc='0.4*exp(-5*t)*(sin(2*PI*1318.5*t)+0.5*sin(2*PI*1975.5*t)+0.25*sin(2*PI*2637*t))':s=${sr}:d=1`, chain: "afade=t=out:st=0.8:d=0.2", duration: 1 };
     case "wind":
       return { src: `anoisesrc=color=brown:r=${sr}:d=5:a=0.6`, chain: "lowpass=f=600,tremolo=f=0.35:d=0.6,afade=t=in:d=1.5,afade=t=out:st=3.3:d=1.7", duration: 5 };
     case "shimmer": {

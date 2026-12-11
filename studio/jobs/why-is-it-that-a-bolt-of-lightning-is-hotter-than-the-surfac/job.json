@@ -1,7 +1,7 @@
 {
   "slug": "why-is-it-that-a-bolt-of-lightning-is-hotter-than-the-surfac",
   "topic": "Why is it that a bolt of lightning is hotter than the surface of the Sun?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -45,6 +45,11 @@
       "at": "2026-12-03T15:33:13.592Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (511 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.121Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -112,5 +117,6 @@
     "folder": "Why Is Lightning Hotter Than the Sun's Surface",
     "mtime": 1796311993682.5754,
     "at": "2026-12-03T15:37:44.925Z"
-  }
+  },
+  "stage": "ready"
 }

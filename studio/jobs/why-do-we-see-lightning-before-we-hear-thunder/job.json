@@ -1,7 +1,7 @@
 {
   "slug": "why-do-we-see-lightning-before-we-hear-thunder",
   "topic": "Why do we see lightning before we hear thunder?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -45,6 +45,11 @@
       "at": "2026-12-01T16:31:16.390Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (475 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.116Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa",
@@ -115,5 +120,6 @@
     "folder": "Why Do We See Lightning Before We Hear Thunder",
     "mtime": 1796142676475.2378,
     "at": "2026-12-01T16:57:51.765Z"
-  }
+  },
+  "stage": "ready"
 }

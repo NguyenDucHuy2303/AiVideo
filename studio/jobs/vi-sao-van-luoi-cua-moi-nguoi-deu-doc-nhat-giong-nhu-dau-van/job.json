@@ -1,7 +1,7 @@
 {
   "slug": "vi-sao-van-luoi-cua-moi-nguoi-deu-doc-nhat-giong-nhu-dau-van",
   "topic": "Vì sao vân lưỡi của mỗi người đều độc nhất, giống như dấu vân tay, và lưỡi là một khối cơ không có xương?",
-  "status": "done",
+  "status": "producing",
   "notes": [],
   "history": [
     {
@@ -60,6 +60,11 @@
       "at": "2026-12-10T19:50:27.496Z",
       "status": "done",
       "info": "studio tự duyệt: anh chưa duyệt sau 1 giờ, kiểm tra máy đạt (389 giây, không đen màn, đứng hình hay im lặng)"
+    },
+    {
+      "at": "2026-12-11T07:14:49.107Z",
+      "status": "producing",
+      "info": "bạn: render lại với phong cách / intro / outro mới"
     }
   ],
   "kind": "qa-vi",
@@ -118,5 +123,6 @@
         "at": "2026-12-11T03:22:44.834Z"
       }
     ]
-  }
+  },
+  "stage": "ready"
 }
