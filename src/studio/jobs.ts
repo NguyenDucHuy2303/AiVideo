@@ -53,6 +53,8 @@ export interface Job {
   fromShort?: string;
   longJob?: string;
   /** Reels the studio posted to Facebook (facebook.ts), by socialKey; byHand: found posted already. */
+  /** Video files removed once out on YouTube (prune.ts, 11/12/2026): file → when. */
+  pruned?: Record<string, string>;
   facebook?: Record<string, {
     videoId: string; postId?: string; url: string; at: string; byHand?: boolean;
     /** The YouTube line to write as the Page's first comment (fbside.ts), its id once written, the tries. */

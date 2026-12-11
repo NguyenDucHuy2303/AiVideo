@@ -27,6 +27,7 @@ import { prepare, render, shorts, writeJob } from "./produce.ts";
 import { prepareEnglish, renderEnglish } from "./english.ts";
 import { startDrive } from "./drive.ts";
 import { startFacebookSide } from "./fbside.ts";
+import { prunePosted } from "./prune.ts";
 import { loadJob, saveJob, setStatus } from "./jobs.ts";
 import { autoApprove, dueAutoApprove, needsCheck } from "./autoreview.ts";
 import { proposeTopics, eras } from "./topics.ts";
@@ -281,6 +282,10 @@ export async function runScheduler(): Promise<never> {
   startDrive((l) => void log(l));
   // Facebook beside them too (fbside.ts): the YouTube link in each Reel's first comment, the daily numbers.
   startFacebookSide(settings, (l) => void log(l));
+  // Videos out on YouTube leave the disk (prune.ts, 11/12/2026): now and every 6 hours.
+  const prune = async () => { try { const s = await settings(); await prunePosted(s.publish, s.pick.lines, (l) => void log(l)); } catch (err) { void log(`Dọn video đã đăng: lỗi ${(err as Error).message}`); } };
+  setTimeout(prune, 2 * 60_000);
+  setInterval(prune, 6 * 3600_000);
   for (;;) {
     // Stopping (SIGTERM: the children are killed, the process exits in 3 s): start nothing more,
     // or every task fails at once and the loop spins through the job list until the exit.

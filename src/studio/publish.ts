@@ -607,6 +607,7 @@ export function sheetSection(n: number, file: string, meta: Meta, cfg: ChannelCf
 
 /** A hard link (same disk: no copy), else a copy. */
 async function place(from: string, to: string): Promise<void> {
+  if (!(await exists(from))) return; // (out on YouTube and its file removed since, prune.ts)
   await fsp.rm(to, { force: true });
   try { await fsp.link(from, to); } catch { await fsp.copyFile(from, to); }
 }

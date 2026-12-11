@@ -62,3 +62,10 @@ test("no Reel at night", () => {
   assert.equal(dueReel(job(), files, S, lines, at(3)), undefined);
   assert.ok(dueReel(job(), files, S, lines, at(21)));
 });
+
+test("youtubeOpen: only a video anyone can watch", async () => {
+  const { youtubeOpen } = await import("../src/studio/facebook.ts");
+  assert.equal(await youtubeOpen("https://youtu.be/x", (async () => new Response("{}", { status: 200 })) as typeof fetch), true);
+  assert.equal(await youtubeOpen("https://youtu.be/x", (async () => new Response("", { status: 401 })) as typeof fetch), false);
+  assert.equal(await youtubeOpen("https://youtu.be/x", (async () => new Response("", { status: 404 })) as typeof fetch), false);
+});

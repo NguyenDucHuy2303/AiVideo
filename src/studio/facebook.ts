@@ -79,6 +79,12 @@ export function dueReel(job: Job, files: string[], settings: PublishSettings, li
   return undefined;
 }
 
+/** Whether a YouTube video opens for everyone (public or unlisted): YouTube's oEmbed, no key. */
+export async function youtubeOpen(url: string, get: typeof fetch = fetch): Promise<boolean> {
+  const r = await get(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(url)}`, { signal: AbortSignal.timeout(20_000) });
+  return r.ok;
+}
+
 /** A Reel on the Page already whose words open the same way (posted by hand): its id. */
 async function alreadyOnPage(pageId: string, token: string, text: string): Promise<string | undefined> {
   const first = text.split("\n")[0]!.trim().toLowerCase();
@@ -118,6 +124,11 @@ export async function postDue(slug: string, settings: PublishSettings, lines: Li
     const text = post?.text.facebook;
     if (!text) throw new Error("không có lời đăng Facebook");
     if (text.includes(LINK_WAIT)) throw new Error("lời đăng Facebook còn chỗ trống chờ link");
+    // The video behind the link must open for everyone: the user may have set a later time on
+    // YouTube than the calendar's (11/12/2026). YouTube's public oEmbed answers only for a video
+    // anyone can watch (public or unlisted); private or scheduled: wait, ask again in 30 minutes.
+    const link = linkOfShort(job, due.index);
+    if (link && !(await youtubeOpen(link.url))) throw new Error(`video YouTube ${link.url} chưa công khai: chờ video mở cho mọi người rồi mới đăng Reel`);
     // The link in the Page's first comment when it may comment (fbside.ts writes it), the
     // caption pointing there; else in the caption, as before.
     const split = (await pageScopes(sec!, page.token)).includes(COMMENT_SCOPE) ? linkToComment(text, cfg.lang) : undefined;
